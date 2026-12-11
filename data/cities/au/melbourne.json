@@ -1,0 +1,91 @@
+{
+  "name": "Melbourne",
+  "country": "AU",
+  "slug": "melbourne",
+  "lat": -37.8136,
+  "lon": 144.9631,
+  "links": [
+    {
+      "title": "What's On — City of Melbourne",
+      "url": "https://whatson.melbourne.vic.gov.au/",
+      "type": "official",
+      "language": "en",
+      "description": "Official City of Melbourne events guide: what's on in the city.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Melbourne",
+      "url": "https://www.timeout.com/melbourne",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to Melbourne events, attractions and things to do.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "What's on — The Age",
+      "url": "https://www.theage.com.au/topic/What-s-on-Melbourne-1q0",
+      "type": "events",
+      "language": "en",
+      "description": "News, reviews and guides for what's on in Melbourne.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Melbourne",
+      "url": "https://www.meetup.com/en-AU/find/au--melbourne/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Melbourne.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Melbourne",
+      "url": "https://www.internations.org/melbourne-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats and newcomers in Melbourne.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Volunteering in Victoria — vic.gov.au",
+      "url": "https://www.vic.gov.au/volunteering",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official Victorian government page on finding a volunteer role.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "State Library Victoria",
+      "url": "https://www.slv.vic.gov.au/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Victoria's state library in Melbourne: collections, exhibitions, events and reading rooms.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "VCOSS — Victorian Council of Social Service",
+      "url": "https://vcoss.org.au/",
+      "type": "associations",
+      "language": "en",
+      "description": "Peak body for Victoria's social and community sector, with a member directory of community organisations.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Clubs & Societies — UMSU (University of Melbourne Student Union)",
+      "url": "https://umsu.unimelb.edu.au/buddy-up/clubs/",
+      "type": "students",
+      "language": "en",
+      "description": "Student clubs and societies at the University of Melbourne, including international student communities.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

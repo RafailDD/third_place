@@ -1,0 +1,82 @@
+{
+  "name": "New York",
+  "country": "US",
+  "slug": "new-york",
+  "lat": 40.7128,
+  "lon": -74.006,
+  "links": [
+    {
+      "title": "NYC Event Calendar — City of New York",
+      "url": "https://www.nyc.gov/events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official citywide calendar of free and public events across New York City.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out New York — Things to Do",
+      "url": "https://www.timeout.com/newyork/things-to-do",
+      "type": "events",
+      "language": "en",
+      "description": "Curated agenda of concerts, parties, exhibitions and outings in New York City.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in New York",
+      "url": "https://www.meetup.com/find/?location=New+York%2C+NY",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in New York City.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "NYC Nonprofits — Mayor's Office of Nonprofit Services",
+      "url": "https://www.nyc.gov/site/nonprofits/index.page",
+      "type": "associations",
+      "language": "en",
+      "description": "Official city hub supporting and listing New York City's nonprofit and community organizations.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "The New York Public Library",
+      "url": "https://www.nypl.org/",
+      "type": "libraries",
+      "language": "en",
+      "description": "The NYPL network: catalogue, opening hours and addresses of branches across the city.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "NYU Engage",
+      "url": "https://engage.nyu.edu/",
+      "type": "students",
+      "language": "en",
+      "description": "New York University's platform listing student clubs, organizations and campus events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations New York",
+      "url": "https://www.internations.org/new-york-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in New York.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "NYC Service",
+      "url": "https://www.nycservice.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "The City of New York's official volunteering portal: find and sign up for opportunities citywide.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

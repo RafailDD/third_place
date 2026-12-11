@@ -1,0 +1,82 @@
+{
+  "name": "Toronto",
+  "country": "CA",
+  "slug": "toronto",
+  "lat": 43.6532,
+  "lon": -79.3832,
+  "links": [
+    {
+      "title": "Festivals & Events — City of Toronto",
+      "url": "https://www.toronto.ca/explore-enjoy/festivals-events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official calendar of City-produced and community-run festivals and events across Toronto.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "NOW Toronto — Events",
+      "url": "https://nowtoronto.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Long-running Toronto magazine's agenda of concerts, parties and cultural events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Toronto",
+      "url": "https://www.meetup.com/find/?location=Toronto%2C+ON",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Toronto.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Discover Community Organizations — Toronto Foundation",
+      "url": "https://torontofoundation.ca/discover-community-organizations/",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of high-impact community organizations and charities in Toronto.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Toronto Public Library — City of Toronto",
+      "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/city-administration/city-managers-office/agencies-corporations/agencies/toronto-public-library/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Official city page for the Toronto Public Library, the largest public library system in Canada.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Student Organization Portal — University of Toronto",
+      "url": "https://sop.utoronto.ca/",
+      "type": "students",
+      "language": "en",
+      "description": "Central hub where U of T's recognized student clubs and groups manage their activities.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Toronto",
+      "url": "https://www.internations.org/toronto-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Toronto.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Volunteer with the City — City of Toronto",
+      "url": "https://www.toronto.ca/community-people/get-involved/volunteer-with-the-city/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official city volunteering portal: browse and apply for opportunities with City of Toronto programs.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

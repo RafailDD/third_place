@@ -1,0 +1,91 @@
+{
+  "name": "Thessaloniki",
+  "country": "GR",
+  "slug": "thessaloniki",
+  "lat": 40.6401,
+  "lon": 22.9444,
+  "links": [
+    {
+      "title": "Events — Municipality of Thessaloniki",
+      "url": "https://thessaloniki.gr/events/?lang=en",
+      "type": "official",
+      "language": "en",
+      "description": "Official English-language events page of the Municipality of Thessaloniki.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Events — thessaloniki.travel",
+      "url": "https://thessaloniki.travel/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Thessaloniki events agenda: concerts, festivals, theatre and exhibitions.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "English events in Thessaloniki — AllEvents.in",
+      "url": "https://allevents.in/thessaloniki/english",
+      "type": "events",
+      "language": "en",
+      "description": "Listing of upcoming English-language events in Thessaloniki.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Thessaloniki",
+      "url": "https://www.meetup.com/find/?location=Thessaloniki%2C%20Greece",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Thessaloniki.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Associations & unions directory — vrisko.gr",
+      "url": "https://www.vrisko.gr/en/dir/associations-unions/thessaloniki/",
+      "type": "associations",
+      "language": "en",
+      "description": "Greek directory of associations and unions in Thessaloniki.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Central Library — Municipality of Thessaloniki",
+      "url": "https://thessaloniki.gr/locations/%CE%BA%CE%B5%CE%BD%CF%84%CF%81%CE%B9%CE%BA%CE%AE-%CE%B4%CE%B7%CE%BC%CE%BF%CF%84%CE%B9%CE%BA%CE%AE-%CE%B2%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7-central-library/",
+      "type": "libraries",
+      "language": "el",
+      "description": "The Central Municipal Library of Thessaloniki and the city's public library network.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN Thessaloniki",
+      "url": "https://esnthessaloniki.gr/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Thessaloniki: events and support for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Thessaloniki",
+      "url": "https://www.internations.org/thessaloniki-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Thessaloniki.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Volunteer Actions — Simetexo (Municipality of Thessaloniki)",
+      "url": "https://symmetexo.thessaloniki.gr/en/pillar/volunteer-actions/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official municipal platform for volunteering initiatives in Thessaloniki.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

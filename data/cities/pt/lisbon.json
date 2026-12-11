@@ -1,0 +1,82 @@
+{
+  "name": "Lisbon",
+  "country": "PT",
+  "slug": "lisbon",
+  "lat": 38.7223,
+  "lon": -9.1393,
+  "links": [
+    {
+      "title": "Schedule — Câmara Municipal de Lisboa",
+      "url": "https://www.lisboa.pt/en/cidade-informa/schedule",
+      "type": "official",
+      "language": "en",
+      "description": "Official Lisbon City Council schedule of what is happening in the city.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Agenda LX — Agenda Cultural de Lisboa",
+      "url": "https://www.agendalx.pt/?lang=en",
+      "type": "events",
+      "language": "pt",
+      "description": "Lisbon cultural agenda in English: concerts, theatre, cinema, exhibitions and free events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Lisbon",
+      "url": "https://www.timeout.com/lisbon",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to events, attractions and things to do in Lisbon.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Lisbon",
+      "url": "https://www.meetup.com/find/?location=Lisbon%2C%20Portugal",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Lisbon.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Bibliotecas Municipais de Lisboa (BLX)",
+      "url": "https://blx.cm-lisboa.pt/",
+      "type": "libraries",
+      "language": "pt",
+      "description": "Lisbon's municipal library network: catalogue, opening hours and branch addresses.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN Lisboa",
+      "url": "https://www.esnlisboa.org/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Lisboa: events and support for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Lisbon",
+      "url": "https://www.internations.org/lisbon-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Lisbon.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Bolsa do Voluntariado",
+      "url": "https://bolsadovoluntariado.pt/",
+      "type": "volunteering",
+      "language": "pt",
+      "description": "Portugal's national volunteering platform: register and find opportunities near Lisbon.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

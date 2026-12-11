@@ -1,0 +1,91 @@
+{
+  "name": "Brussels",
+  "country": "BE",
+  "slug": "brussels",
+  "lat": 50.8503,
+  "lon": 4.3517,
+  "links": [
+    {
+      "title": "Agenda — City of Brussels",
+      "url": "https://www.brussels.be/agenda",
+      "type": "official",
+      "language": "en",
+      "description": "Official agenda of the City of Brussels: concerts, exhibitions, shows and guided visits.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Agenda — Visit Brussels",
+      "url": "https://www.visit.brussels/en/visitors/agenda",
+      "type": "events",
+      "language": "en",
+      "description": "Official regional tourism agenda of festivals and events in Brussels.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Brussels",
+      "url": "https://www.timeout.com/brussels",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to the best things to do in Brussels right now.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Brussels",
+      "url": "https://www.meetup.com/find/?location=Brussels%2C%20Belgium",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Brussels.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Associations — Ville de Bruxelles",
+      "url": "https://www.bruxelles.be/associations",
+      "type": "associations",
+      "language": "fr",
+      "description": "Official City of Brussels page on associations: services, subsidies and projects.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "KBR — Royal Library of Belgium",
+      "url": "https://www.kbr.be/en/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Belgium's national library in central Brussels: catalogues, exhibitions and reading rooms.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN ULB Brussels",
+      "url": "https://esnulbbrussels.org/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section at ULB Brussels: buddy programme and events for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Brussels",
+      "url": "https://www.internations.org/brussels-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Brussels.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "La Plateforme francophone du Volontariat",
+      "url": "https://www.levolontariat.be/",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "French-speaking Belgian volunteering platform: find a mission with an organisation in Brussels.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

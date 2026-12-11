@@ -1,0 +1,91 @@
+{
+  "name": "Bangkok",
+  "country": "TH",
+  "slug": "bangkok",
+  "lat": 13.7563,
+  "lon": 100.5018,
+  "links": [
+    {
+      "title": "Bangkok Metropolitan Administration (English)",
+      "url": "https://official.bangkok.go.th/?lang=en",
+      "type": "official",
+      "language": "en",
+      "description": "Official website of the Bangkok Metropolitan Administration, English version.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Festival Calendar — Visit Bangkok (Tourism Authority of Thailand)",
+      "url": "https://visit.bangkok.go.th/festival-calendar/",
+      "type": "official",
+      "language": "en",
+      "description": "Official tourism festival calendar: year-round festivals and events in Bangkok.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Bangkok",
+      "url": "https://www.timeout.com/bangkok/en",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to the best events, attractions and what's on in Bangkok.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Things to Do — BK Magazine",
+      "url": "https://www.bkmagazine.com/things-to-do/",
+      "type": "events",
+      "language": "en",
+      "description": "Insider's guide to Bangkok with weekly and seasonal event listings.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Bangkok",
+      "url": "https://www.meetup.com/find/th--bangkok/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Bangkok.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Bangkok",
+      "url": "https://www.internations.org/bangkok-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, forums and events for expats living in Bangkok.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Volunteer Thailand",
+      "url": "https://volunteerthailand.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "English-language volunteer projects and programmes in Bangkok and across Thailand.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Activities and Clubs — Chulalongkorn University",
+      "url": "https://www.chula.ac.th/en/life-at-cu/student-activities-and-clubs/",
+      "type": "students",
+      "language": "en",
+      "description": "Student activities and clubs at Chulalongkorn University, including international student groups.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Associations and NGOs in Bangkok — Expat.com directory",
+      "url": "https://www.expat.com/en/business/asia/thailand/bangkok/24_associations-ngo/",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of associations and NGOs in Bangkok.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

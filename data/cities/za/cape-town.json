@@ -1,0 +1,100 @@
+{
+  "name": "Cape Town",
+  "country": "ZA",
+  "slug": "cape-town",
+  "lat": -33.9249,
+  "lon": 18.4241,
+  "links": [
+    {
+      "title": "Find an event in the City — City of Cape Town",
+      "url": "https://www.capetown.gov.za/local-and-communities/events-and-your-city/find-an-event-in-the-city/",
+      "type": "official",
+      "language": "en",
+      "description": "Official City of Cape Town page for finding events in the city.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Events — Cape Town Tourism",
+      "url": "https://www.capetown.travel/events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official Cape Town tourism events listing: what's on now and coming up.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Cape Town",
+      "url": "https://www.timeout.com/cape-town",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to the best events and things to do in Cape Town.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Cape Town Events Calendar — Cape Town Is Awesome",
+      "url": "https://www.capetownisawesome.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Editorial calendar of music, food, art and sport events in Cape Town.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Cape Town",
+      "url": "https://www.meetup.com/find/za--cape-town/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Cape Town.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Cape Town",
+      "url": "https://www.internations.org/cape-town-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Cape Town.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Volunteer — City of Cape Town",
+      "url": "https://www.capetown.gov.za/City-Connect/Get-involved/Volunteer",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official City of Cape Town page on volunteering with the city and local organisations.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Libraries — City of Cape Town",
+      "url": "https://www.capetown.gov.za/see-all-city-facilities/our-service-facilities/libraries/",
+      "type": "libraries",
+      "language": "en",
+      "description": "The City of Cape Town's 100+ public library service points and their facilities.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "NPO Register Search — Dept. of Social Development (South Africa)",
+      "url": "https://www.dsd.gov.za/index.php/npo/search",
+      "type": "associations",
+      "language": "en",
+      "description": "Official national register: search registered non-profit organisations in South Africa.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "UCT Societies — University of Cape Town",
+      "url": "https://societies.uct.ac.za/",
+      "type": "students",
+      "language": "en",
+      "description": "Directory of student societies at the University of Cape Town.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

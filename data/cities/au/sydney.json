@@ -1,0 +1,91 @@
+{
+  "name": "Sydney",
+  "country": "AU",
+  "slug": "sydney",
+  "lat": -33.8688,
+  "lon": 151.2093,
+  "links": [
+    {
+      "title": "What's On — City of Sydney",
+      "url": "https://whatson.cityofsydney.nsw.gov.au/",
+      "type": "official",
+      "language": "en",
+      "description": "Official City of Sydney event guide: major events, free things to do and what's on today.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Sydney",
+      "url": "https://www.timeout.com/sydney",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to Sydney events, activities and things to do.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "What's on — The Sydney Morning Herald",
+      "url": "https://www.smh.com.au/topic/What-s-on-Sydney-1q2",
+      "type": "events",
+      "language": "en",
+      "description": "News and reviews of what's on in Sydney: performing arts, music and events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Sydney",
+      "url": "https://www.meetup.com/find/au--sydney/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Sydney.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Sydney",
+      "url": "https://www.internations.org/sydney-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats and newcomers in Sydney.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Volunteer opportunities in Sydney — NSW Volunteering",
+      "url": "https://makeadifference.volunteering.nsw.gov.au/volunteering/in-all-sydney-nsw",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official NSW government portal: search volunteer opportunities in Sydney.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Libraries — City of Sydney",
+      "url": "https://www.cityofsydney.nsw.gov.au/libraries",
+      "type": "libraries",
+      "language": "en",
+      "description": "City of Sydney library network: branches, free wifi, computers and collections.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Community groups — City of Sydney",
+      "url": "https://www.cityofsydney.nsw.gov.au/community-groups",
+      "type": "associations",
+      "language": "en",
+      "description": "Official directory of community groups in the City of Sydney.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "International Students — University of Sydney Union",
+      "url": "https://usu.edu.au/get-involved/international-students/",
+      "type": "students",
+      "language": "en",
+      "description": "Support and community for international students at the University of Sydney.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Tokyo",
+  "country": "JP",
+  "slug": "tokyo",
+  "lat": 35.6895,
+  "lon": 139.6917,
+  "links": [
+    {
+      "title": "Events — Tokyo Metropolitan Government",
+      "url": "https://www.english.metro.tokyo.lg.jp/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official events page of the Tokyo Metropolitan Government.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Calendar — GO TOKYO (Official Tokyo Travel Guide)",
+      "url": "https://www.gotokyo.org/en/calendar/index.html",
+      "type": "official",
+      "language": "en",
+      "description": "Official Tokyo travel guide calendar of festivals and events all year round.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Events — TOKYO UPDATES (Tokyo Metropolitan Government)",
+      "url": "https://www.tokyoupdates.metro.tokyo.lg.jp/en/tag/events/",
+      "type": "official",
+      "language": "en",
+      "description": "Events section of the official TMG information website.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Tokyo",
+      "url": "https://www.timeout.com/tokyo",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to the best things to do, events and attractions in Tokyo.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Tokyo Art Beat",
+      "url": "https://www.tokyoartbeat.com/",
+      "type": "events",
+      "language": "ja",
+      "description": "Bilingual art media listing museum exhibitions and art events across Japan, with a Tokyo focus.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Tokyo",
+      "url": "https://www.meetup.com/find/jp--tokyo/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Tokyo.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Tokyo",
+      "url": "https://www.internations.org/tokyo-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Tokyo.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Tokyo Metropolitan Library",
+      "url": "https://www.library.metro.tokyo.lg.jp/english/",
+      "type": "libraries",
+      "language": "en",
+      "description": "English pages of the Tokyo Metropolitan Library network: catalogue, branches and opening hours.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "activo — NPO and social enterprise directory for Tokyo",
+      "url": "https://activo.jp/users/tokyo/",
+      "type": "associations",
+      "language": "ja",
+      "description": "Database of NPOs, public-interest corporations and social enterprises active in Tokyo.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "International Student Associations — University of Tokyo",
+      "url": "https://www.u-tokyo.ac.jp/adm/inbound/en/life-interact-isa.html",
+      "type": "students",
+      "language": "en",
+      "description": "List of international student associations at the University of Tokyo.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Community and Volunteer Groups in Tokyo — Metropolis Japan",
+      "url": "https://metropolisjapan.com/tokyo-volunteer-groups/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "English-friendly community and volunteer groups in Tokyo.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

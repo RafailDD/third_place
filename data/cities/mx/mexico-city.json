@@ -1,0 +1,82 @@
+{
+  "name": "Mexico City",
+  "country": "MX",
+  "slug": "mexico-city",
+  "lat": 19.4326,
+  "lon": -99.1332,
+  "links": [
+    {
+      "title": "México es Cultura — cartelera nacional",
+      "url": "https://mexicoescultura.com/",
+      "type": "official",
+      "language": "es",
+      "description": "Official national cultural agenda of the Secretaría de Cultura; filter by Ciudad de México for concerts, exhibitions and festivals.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Mexico City — Things to Do",
+      "url": "https://www.timeout.com/mexico-city/things-to-do",
+      "type": "events",
+      "language": "en",
+      "description": "Curated agenda of the best events, festivals and attractions in Mexico City.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Chilango — Ciudad de México",
+      "url": "https://www.chilango.com/",
+      "type": "events",
+      "language": "es",
+      "description": "Long-running Mexico City magazine with news, restaurants and cultural events in the capital.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Mexico City",
+      "url": "https://www.meetup.com/find/?location=Mexico+City%2C+Mexico",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Mexico City.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Red de Bibliotecas Públicas de la CDMX",
+      "url": "https://web.sectei.cdmx.gob.mx/bibliotecas/red/",
+      "type": "libraries",
+      "language": "es",
+      "description": "The network of 200+ public libraries across the 16 alcaldías of Mexico City.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Cultura UNAM — agenda cultural",
+      "url": "https://cultura.unam.mx/",
+      "type": "students",
+      "language": "es",
+      "description": "Cultural agenda of the National Autonomous University of Mexico: exhibitions, theatre, music and talks, many free.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Mexico City",
+      "url": "https://www.internations.org/mexico-city-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Mexico City.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "EnCausa — plataforma de voluntariado",
+      "url": "https://encausa.org.mx/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Mexican volunteering platform: find a cause and sign up for volunteer opportunities, including in Mexico City.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

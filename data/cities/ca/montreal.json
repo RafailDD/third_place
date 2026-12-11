@@ -1,0 +1,82 @@
+{
+  "name": "Montréal",
+  "country": "CA",
+  "slug": "montreal",
+  "lat": 45.5019,
+  "lon": -73.5674,
+  "links": [
+    {
+      "title": "Événements — Ville de Montréal",
+      "url": "https://montreal.ca/evenements",
+      "type": "official",
+      "language": "fr",
+      "description": "Official agenda of the City of Montréal: festivals, exhibitions, workshops and neighbourhood events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Cult MTL",
+      "url": "https://cultmtl.com/",
+      "type": "events",
+      "language": "fr",
+      "description": "Long-running Montréal media with a curated agenda of concerts, parties and cultural events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Montréal",
+      "url": "https://www.meetup.com/find/?location=Montreal%2C+QC",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Montréal.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Répertoire des organismes de l'Île de Montréal — 211 Grand Montréal",
+      "url": "https://www.211qc.ca/repertoire/montreal",
+      "type": "associations",
+      "language": "fr",
+      "description": "Directory of community, public and non-profit organizations on the Island of Montréal.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Bibliothèques — Ville de Montréal",
+      "url": "https://montreal.ca/bibliotheques",
+      "type": "libraries",
+      "language": "fr",
+      "description": "The City of Montréal's network of 46 public libraries across the 19 boroughs.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Student groups — Concordia University",
+      "url": "https://www.concordia.ca/students/life/all-groups.html",
+      "type": "students",
+      "language": "en",
+      "description": "Directory of Concordia University's student groups, clubs and associations in Montréal.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Montréal",
+      "url": "https://www.internations.org/montreal-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Montréal.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Centre d'action bénévole de Montréal (CABM)",
+      "url": "https://www.cabm.net/fr/",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Volunteer Bureau of Montréal: browse volunteering opportunities and initiatives across the city.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

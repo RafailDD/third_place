@@ -1,0 +1,82 @@
+{
+  "name": "San Francisco",
+  "country": "US",
+  "slug": "san-francisco",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "links": [
+    {
+      "title": "Events — SF.gov",
+      "url": "https://www.sf.gov/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official citywide calendar of meetings, hearings and public events in San Francisco.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Funcheap SF — free and cheap events",
+      "url": "https://www.funcheapsf.com/",
+      "type": "events",
+      "language": "en",
+      "description": "Long-running listings of free and cheap events and things to do in San Francisco.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in San Francisco",
+      "url": "https://www.meetup.com/find/?location=San%20Francisco%2C%20CA",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in San Francisco.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Idealist — nonprofit organizations directory",
+      "url": "https://www.idealist.org/",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of nonprofit organizations and associations, searchable by city including San Francisco.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "San Francisco Public Library",
+      "url": "https://sfpl.org/",
+      "type": "libraries",
+      "language": "en",
+      "description": "The SFPL network: catalogue, locations, hours and events of the Main Library and all branches.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Student Activities & Events — San Francisco State University",
+      "url": "https://activities.sfsu.edu/",
+      "type": "students",
+      "language": "en",
+      "description": "SFSU's platform for its 270+ student clubs, organizations and campus events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations San Francisco",
+      "url": "https://www.internations.org/san-francisco-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in San Francisco.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Bay Area Volunteer Information Center",
+      "url": "https://volunteerinfo.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteer listings for San Francisco and the Bay Area: find opportunities by cause, location and date.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,46 @@
+---
+import type { GetStaticPaths } from "astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import LinksPanel from "../../../components/LinksPanel.astro";
+import PlacesMap from "../../../components/PlacesMap.astro";
+import { loadCuratedCityFiles } from "../../../lib/cities";
+import type { City } from "../../../lib/schemas";
+
+export const getStaticPaths: GetStaticPaths = () => {
+  return loadCuratedCityFiles().map((f) => ({
+    params: { cc: f.cc, slug: f.slug },
+    props: { city: f.city },
+  }));
+};
+
+interface Props {
+  city: City;
+}
+
+const { city } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title={`${city.name} — Third Places`} description={`Third places and local event agendas in ${city.name}.`}>
+  <div class="city-page">
+    <p><a href={`${base}`}>← Back to the world map</a></p>
+    <h1>{city.name}</h1>
+    <p class="city-sub">{city.country} · curated links and places · last verified {city.links[0]?.verified ?? city.places[0]?.verified ?? "—"}</p>
+
+    <section class="city-section" aria-labelledby="links-heading">
+      <h2 id="links-heading">Links</h2>
+      <LinksPanel links={city.links} />
+    </section>
+
+    <section class="city-section" aria-labelledby="places-heading">
+      <h2 id="places-heading">Places map</h2>
+      {
+        city.places.length > 0 ? (
+          <PlacesMap places={city.places} cityLat={city.lat} cityLon={city.lon} />
+        ) : (
+          <p>No places curated for {city.name} yet.</p>
+        )
+      }
+    </section>
+  </div>
+</BaseLayout>

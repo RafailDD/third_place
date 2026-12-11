@@ -1,0 +1,38 @@
+---
+import { LINK_TYPES, LINK_TYPE_LABELS, type Link } from "../lib/schemas";
+
+interface Props {
+  links: Link[];
+}
+
+const { links } = Astro.props;
+const grouped = LINK_TYPES.map((type) => ({
+  type,
+  links: links.filter((l) => l.type === type),
+})).filter((g) => g.links.length > 0);
+---
+
+{
+  grouped.length === 0 ? (
+    <p>No links curated for this city yet.</p>
+  ) : (
+    grouped.map((g) => (
+      <div class="link-group">
+        <h3>{LINK_TYPE_LABELS[g.type]}</h3>
+        <ul class="link-cards">
+          {g.links.map((l) => (
+            <li class="link-card">
+              <a href={l.url}>{l.title}</a>
+              <p>{l.description}</p>
+              <div class="link-meta">
+                {l.free && <span class="badge">free</span>}
+                <span class="badge">{l.language}</span>
+                <span class="badge">verified {l.verified}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))
+  )
+}

@@ -1,0 +1,26 @@
+{
+  "note": "Links found but NOT verified by opening them in a session. Never shown on the site. The owner reviews these. Move a link to data/cities/<cc>/<city>.json only after opening it and confirming it matches the description.",
+  "candidates": [
+    {
+      "city": "Berlin",
+      "cc": "DE",
+      "url": "https://www.eventbrite.com/d/germany--berlin/",
+      "type": "events",
+      "note": "Eventbrite's Berlin event listing. Could not be opened/verified (blocks automated access). Well-known and stable, but verify manually before promoting."
+    },
+    {
+      "city": "Berlin",
+      "cc": "DE",
+      "url": "https://www.berlin.de/adressen/verein/",
+      "type": "associations",
+      "note": "Official BerlinFinder directory of Vereine. Could not be opened/verified (blocks automated access). Verify manually before promoting."
+    },
+    {
+      "city": "Berlin",
+      "cc": "DE",
+      "url": "https://www.berlin.de/vereine/",
+      "type": "associations",
+      "note": "City page about associations in Berlin. Could not be opened/verified (blocks automated access). Verify manually before promoting."
+    }
+  ]
+}

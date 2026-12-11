@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+*.local
+.DS_Store
+public/cities-index.json
+public/curated-cities.json
+public/data-attribution.txt

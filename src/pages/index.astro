@@ -1,0 +1,59 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import WorldMap from "../components/WorldMap.astro";
+import CitySearch from "../components/CitySearch.astro";
+import { loadCuratedCityFiles } from "../lib/cities";
+
+const base = import.meta.env.BASE_URL;
+const files = loadCuratedCityFiles();
+const mapCities = files.map((f) => ({
+  name: f.city.name,
+  country: f.city.country,
+  slug: f.slug,
+  lat: f.city.lat,
+  lon: f.city.lon,
+  nLinks: f.city.links.length,
+  nPlaces: f.city.places.length,
+}));
+---
+
+<BaseLayout title="Third Places — find a third place in any city">
+  <div class="home-wrap">
+    <WorldMap cities={mapCities} />
+    <div class="map-overlay">
+      <CitySearch />
+      <button id="city-list-toggle" class="city-list-toggle" type="button" aria-expanded="false" aria-controls="city-list">
+        Curated cities ({files.length})
+      </button>
+    </div>
+    <aside id="city-list" class="city-list" hidden aria-label="List of curated cities">
+      <h2>Curated cities</h2>
+      <ul>
+        {
+          files.map((f) => (
+            <li>
+              <a href={`${base}city/${f.cc}/${f.slug}/`}>
+                {f.city.name}, {f.city.country}
+                <span class="city-meta">
+                  {f.city.links.length} links · {f.city.places.length} places
+                </span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </aside>
+  </div>
+  <script>
+    const toggle = document.getElementById("city-list-toggle");
+    const list = document.getElementById("city-list");
+    toggle?.addEventListener("click", () => {
+      const open = list?.hasAttribute("hidden") ?? false;
+      if (list) {
+        if (open) list.removeAttribute("hidden");
+        else list.setAttribute("hidden", "");
+      }
+      toggle?.setAttribute("aria-expanded", String(open));
+    });
+  </script>
+</BaseLayout>

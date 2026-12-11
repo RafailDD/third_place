@@ -1,0 +1,197 @@
+---
+import { PLACE_CATEGORY_LABELS, type Place } from "../lib/schemas";
+
+interface Props {
+  places: Place[];
+  cityLat: number;
+  cityLon: number;
+}
+
+const { places, cityLat, cityLon } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const categories = [...new Set(places.map((p) => p.category))];
+---
+
+<div class="places-block" data-base={base} data-places={JSON.stringify(places)} data-lat={cityLat} data-lon={cityLon}>
+  <div class="filter-chips" role="group" aria-label="Filter places by category">
+    <button type="button" class="filter-chip" data-category="all" aria-pressed="true">All</button>
+    {
+      categories.map((c) => (
+        <button type="button" class="filter-chip" data-category={c} aria-pressed="false">
+          {PLACE_CATEGORY_LABELS[c]}
+        </button>
+      ))
+    }
+  </div>
+  <div class="places-layout">
+    <div id="places-map" class="places-map" role="application" aria-label="Map of places in this city. The list next to it is a text alternative."></div>
+    <ul class="place-list" id="place-list" aria-label="List of places"></ul>
+  </div>
+</div>
+
+<script>
+  import maplibregl from "maplibre-gl";
+  import "maplibre-gl/dist/maplibre-gl.css";
+  import type { Place } from "../lib/schemas";
+
+  const PLACE_CATEGORY_LABELS: Record<string, string> = {
+    cafe: "Café",
+    library: "Library",
+    "community-centre": "Community centre",
+    makerspace: "Makerspace",
+    boardgames: "Board-game café",
+    park: "Park",
+    club: "Club",
+    coworking: "Coworking",
+    other: "Other",
+  };
+
+  const CATEGORY_COLORS: Record<string, string> = {
+    cafe: "#8c5a2b",
+    library: "#3b6ea5",
+    "community-centre": "#6a4c93",
+    makerspace: "#b3541e",
+    boardgames: "#c2185b",
+    park: "#2e7d32",
+    club: "#00838f",
+    coworking: "#5d4037",
+    other: "#616161",
+  };
+
+  const block = document.querySelector(".places-block") as HTMLElement | null;
+  if (block) {
+    const places = JSON.parse(block.dataset.places ?? "[]") as Place[];
+    const lat = Number(block.dataset.lat);
+    const lon = Number(block.dataset.lon);
+
+    const mapEl = block.querySelector("#places-map") as HTMLElement;
+    const list = block.querySelector("#place-list") as HTMLUListElement;
+    const chips = [...block.querySelectorAll(".filter-chip")] as HTMLButtonElement[];
+
+    const map = new maplibregl.Map({
+      container: mapEl,
+      style: "https://tiles.openfreemap.org/styles/liberty",
+      center: [lon, lat],
+      zoom: 12,
+      attributionControl: false,
+    });
+    map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+
+    let activeCategory = "all";
+
+    function toFeature(p: Place) {
+      return {
+        type: "Feature" as const,
+        geometry: { type: "Point" as const, coordinates: [p.lon, p.lat] },
+        properties: p,
+      };
+    }
+
+    function renderList() {
+      list.textContent = "";
+      const visible = places.filter((p) => activeCategory === "all" || p.category === activeCategory);
+      for (const p of visible) {
+        const li = document.createElement("li");
+        li.className = "place-item";
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = p.name;
+        btn.addEventListener("click", () => {
+          map.flyTo({ center: [p.lon, p.lat], zoom: 15 });
+          new maplibregl.Popup()
+            .setLngLat([p.lon, p.lat])
+            .setText(`${p.name} — ${PLACE_CATEGORY_LABELS[p.category]}`)
+            .addTo(map);
+        });
+        li.appendChild(btn);
+        const meta = document.createElement("div");
+        meta.className = "place-note";
+        meta.textContent = `${PLACE_CATEGORY_LABELS[p.category]}${p.note ? ` · ${p.note}` : ""}`;
+        li.appendChild(meta);
+        if (p.tags.length > 0) {
+          const tags = document.createElement("div");
+          tags.className = "place-tags";
+          for (const t of p.tags) {
+            const b = document.createElement("span");
+            b.className = "badge";
+            b.textContent = t;
+            tags.appendChild(b);
+          }
+          li.appendChild(tags);
+        }
+        if (p.url) {
+          const a = document.createElement("a");
+          a.href = p.url;
+          a.textContent = "Website";
+          a.style.marginLeft = "0.5rem";
+          li.appendChild(a);
+        }
+        list.appendChild(li);
+      }
+      if (visible.length === 0) {
+        const li = document.createElement("li");
+        li.className = "place-item";
+        li.textContent = "No places in this category yet.";
+        list.appendChild(li);
+      }
+    }
+
+    map.on("load", () => {
+      map.addSource("places", {
+        type: "geojson",
+        data: { type: "FeatureCollection", features: places.map(toFeature) },
+      });
+      const colorMatch = [
+        "match",
+        ["get", "category"],
+        ...places.flatMap((p) => [p.category, CATEGORY_COLORS[p.category] ?? "#616161"]),
+        "#616161",
+      ] as unknown as maplibregl.ExpressionSpecification;
+      map.addLayer({
+        id: "place-points",
+        type: "circle",
+        source: "places",
+        paint: {
+          "circle-color": colorMatch,
+          "circle-radius": 7,
+          "circle-stroke-width": 2,
+          "circle-stroke-color": "#ffffff",
+        },
+      });
+      map.on("click", "place-points", (e) => {
+        const f = e.features?.[0];
+        if (!f) return;
+        const p = f.properties as unknown as Place;
+        const coords = (f.geometry as GeoJSON.Point).coordinates.slice() as [number, number];
+        new maplibregl.Popup()
+          .setLngLat(coords)
+          .setText(`${p.name} — ${PLACE_CATEGORY_LABELS[p.category]}`)
+          .addTo(map);
+      });
+      map.on("mouseenter", "place-points", () => {
+        map.getCanvas().style.cursor = "pointer";
+      });
+      map.on("mouseleave", "place-points", () => {
+        map.getCanvas().style.cursor = "";
+      });
+
+      const applyFilter = () => {
+        const filter =
+          activeCategory === "all"
+            ? null
+            : (["==", ["get", "category"], activeCategory] as maplibregl.FilterSpecification);
+        map.setFilter("place-points", filter);
+        renderList();
+      };
+      for (const chip of chips) {
+        chip.addEventListener("click", () => {
+          activeCategory = chip.dataset.category ?? "all";
+          for (const c of chips) c.setAttribute("aria-pressed", String(c === chip));
+          applyFilter();
+        });
+      }
+      renderList();
+    });
+  }
+</script>

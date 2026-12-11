@@ -1,0 +1,149 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+
+<div class="city-search" data-base={base}>
+  <label for="city-search-input">Search for any city in the world</label>
+  <input
+    id="city-search-input"
+    type="search"
+    role="combobox"
+    aria-expanded="false"
+    aria-controls="city-search-results"
+    aria-autocomplete="list"
+    autocomplete="off"
+    placeholder="Search any city in the world…"
+  />
+  <ul id="city-search-results" class="search-results" role="listbox" aria-label="City results"></ul>
+</div>
+
+<script>
+  type IndexEntry = [string, string, string, string, number, number, number];
+  interface CuratedCity {
+    cc: string;
+    slug: string;
+    name: string;
+  }
+
+  const wrap = document.querySelector(".city-search") as HTMLElement | null;
+  if (wrap) {
+    const base = wrap.dataset.base ?? "/";
+    const input = wrap.querySelector("#city-search-input") as HTMLInputElement;
+    const results = wrap.querySelector("#city-search-results") as HTMLUListElement;
+
+    let index: IndexEntry[] = [];
+    let curated: CuratedCity[] = [];
+    let loaded = false;
+
+    const normalize = (s: string) =>
+      s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().trim();
+
+    async function ensureLoaded() {
+      if (loaded) return;
+      loaded = true;
+      const [idx, cur] = await Promise.all([
+        fetch(`${base}cities-index.json`).then((r) => r.json() as Promise<IndexEntry[]>),
+        fetch(`${base}curated-cities.json`).then((r) => r.json() as Promise<CuratedCity[]>),
+      ]);
+      index = idx;
+      curated = cur;
+    }
+
+    function findCurated(cc: string, name: string): CuratedCity | undefined {
+      const n = normalize(name);
+      return curated.find((c) => c.cc === cc.toLowerCase() && normalize(c.name) === n);
+    }
+
+    function search(q: string): IndexEntry[] {
+      const nq = normalize(q);
+      if (nq.length < 2) return [];
+      const starts: IndexEntry[] = [];
+      const contains: IndexEntry[] = [];
+      for (const e of index) {
+        const name = normalize(e[0]);
+        const ascii = normalize(e[1]);
+        if (name.startsWith(nq) || ascii.startsWith(nq)) starts.push(e);
+        else if (name.includes(nq) || ascii.includes(nq)) contains.push(e);
+        if (starts.length >= 8) break;
+      }
+      return [...starts, ...contains].slice(0, 8);
+    }
+
+    function go(e: IndexEntry) {
+      const [name, , cc, , lat, lon] = e;
+      const c = findCurated(cc, name);
+      if (c) {
+        window.location.href = `${base}city/${c.cc}/${c.slug}/`;
+      } else {
+        const params = new URLSearchParams({
+          cc: cc.toLowerCase(),
+          name,
+          lat: String(lat),
+          lon: String(lon),
+        });
+        window.location.href = `${base}empty-city/?${params.toString()}`;
+      }
+    }
+
+    let activeIndex = -1;
+    let current: IndexEntry[] = [];
+
+    function render() {
+      const q = input.value;
+      current = search(q);
+      activeIndex = -1;
+      results.textContent = "";
+      input.setAttribute("aria-expanded", String(current.length > 0));
+      current.forEach((e, i) => {
+        const li = document.createElement("li");
+        li.id = `city-option-${i}`;
+        li.setAttribute("role", "option");
+        li.setAttribute("aria-selected", "false");
+        const label = document.createElement("span");
+        label.textContent = e[0];
+        const sub = document.createElement("span");
+        sub.className = "place-sub";
+        const region = [e[3], e[2]].filter(Boolean).join(", ");
+        sub.textContent = `${region} · pop. ${e[6].toLocaleString("en")}`;
+        li.append(label, sub);
+        li.addEventListener("mousedown", (ev) => {
+          ev.preventDefault();
+          go(e);
+        });
+        results.appendChild(li);
+      });
+    }
+
+    input.addEventListener("input", () => {
+      void ensureLoaded().then(render);
+    });
+    input.addEventListener("focus", () => {
+      void ensureLoaded().then(render);
+    });
+    input.addEventListener("keydown", (ev) => {
+      if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
+        ev.preventDefault();
+        if (current.length === 0) return;
+        activeIndex =
+          ev.key === "ArrowDown"
+            ? (activeIndex + 1) % current.length
+            : (activeIndex - 1 + current.length) % current.length;
+        [...results.children].forEach((li, i) => {
+          (li as HTMLElement).setAttribute("aria-selected", String(i === activeIndex));
+        });
+        input.setAttribute("aria-activedescendant", `city-option-${activeIndex}`);
+      } else if (ev.key === "Enter" && activeIndex >= 0 && current[activeIndex]) {
+        go(current[activeIndex]);
+      } else if (ev.key === "Escape") {
+        results.textContent = "";
+        input.setAttribute("aria-expanded", "false");
+      }
+    });
+    document.addEventListener("click", (ev) => {
+      if (!wrap.contains(ev.target as Node)) {
+        results.textContent = "";
+        input.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+</script>

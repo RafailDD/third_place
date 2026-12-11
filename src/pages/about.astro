@@ -1,0 +1,51 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="About — Third Places" description="What Third Places is, where the data comes from, and how it is licensed.">
+  <div class="about-page">
+    <h1>About Third Places</h1>
+    <p>
+      Third Places is a free, global, map-based website for finding <em>third places</em> — the
+      spots where people meet outside home and work: cafés, libraries, community centres,
+      makerspaces, board-game cafés, parks, clubs and associations — plus the websites where each
+      city's local events are listed.
+    </p>
+    <p>
+      The site is fully static: no server, no database, no API keys, no tracking. Open the
+      <a href={`${base}`}>world map</a>, search for any city, and open its page.
+    </p>
+
+    <h2>Data &amp; attributions</h2>
+    <ul>
+      <li>
+        City search uses the <a href="https://download.geonames.org/export/dump/">GeoNames cities15000</a>
+        dataset, © <a href="https://www.geonames.org">GeoNames</a>, licensed
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The index is rebuilt
+        from GeoNames at build time.
+      </li>
+      <li>
+        Map tiles © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>,
+        served by <a href="https://openfreemap.org">OpenFreeMap</a> (free, no API key).
+      </li>
+      <li>
+        Curated city links and places live in this repository under <code>data/cities/</code> and are
+        reviewed by the owner through pull requests.
+      </li>
+      <li>
+        If places are enriched from OpenStreetMap, that data is © OpenStreetMap contributors under
+        <a href="https://opendatacommons.org/licenses/odbl/">ODbL</a>.
+      </li>
+    </ul>
+
+    <h2>How to add a city</h2>
+    <p>
+      Add a file <code>data/cities/&lt;country-code&gt;/&lt;city-slug&gt;.json</code> following the
+      schema in <code>AGENTS.md</code> / <code>README.md</code>, verify every link by opening it,
+      and open a pull request. <code>npm run validate</code> checks the data; unverified links go
+      to <code>data/candidates/</code> instead.
+    </p>
+  </div>
+</BaseLayout>

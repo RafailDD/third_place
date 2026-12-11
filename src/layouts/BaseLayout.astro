@@ -1,0 +1,79 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "A free, global map of third places: cafés, libraries, parks, community spaces and local event agendas." } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <title>{title}</title>
+    <script is:inline>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href={`${base}`}>
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 2a10 10 0 0 0-10 10c0 7 10 18 10 18s10-11 10-18A10 10 0 0 0 16 2zm0 13.5A3.5 3.5 0 1 1 16 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
+        <span>Third Places</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href={`${base}`}>Map</a>
+        <a href={`${base}about/`}>About</a>
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+      </nav>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>
+        Map tiles © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>,
+        hosted by <a href="https://openfreemap.org">OpenFreeMap</a> · City search data from
+        <a href="https://www.geonames.org">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)
+      </p>
+      <p><a href={`${base}about/`}>About &amp; attributions</a></p>
+    </footer>
+    <script>
+      const toggle = document.getElementById("theme-toggle");
+      const root = document.documentElement;
+      const sync = () => {
+        const dark = root.dataset.theme === "dark";
+        toggle?.setAttribute("aria-pressed", String(dark));
+        if (toggle) toggle.textContent = dark ? "☀️" : "🌙";
+      };
+      toggle?.addEventListener("click", () => {
+        const next = root.dataset.theme === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem("theme", next);
+        } catch {
+          /* private mode */
+        }
+        sync();
+      });
+      sync();
+    </script>
+  </body>
+</html>

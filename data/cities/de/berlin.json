@@ -1,0 +1,105 @@
+{
+  "name": "Berlin",
+  "country": "DE",
+  "slug": "berlin",
+  "lat": 52.52,
+  "lon": 13.405,
+  "links": [
+    {
+      "title": "Events & Festivals — berlin.de",
+      "url": "https://www.berlin.de/events/",
+      "type": "official",
+      "language": "de",
+      "description": "Official event calendar of the city of Berlin, available in several languages.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Berlin",
+      "url": "https://www.meetup.com/find/?location=Berlin%2C%20Germany",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Berlin.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "nebenan.de",
+      "url": "https://www.nebenan.de/",
+      "type": "community",
+      "language": "de",
+      "description": "Neighbourhood network to meet people around you, active in Berlin districts.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Berliner Vereine — Vereinsverzeichnis",
+      "url": "https://www.berliner-vereine.de/",
+      "type": "associations",
+      "language": "de",
+      "description": "Directory of associations (Vereine) in Berlin.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Zentral- und Landesbibliothek Berlin (ZLB)",
+      "url": "https://www.zlb.de/",
+      "type": "libraries",
+      "language": "de",
+      "description": "Berlin's central and state library: catalogue, events and branch locations.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Berlin",
+      "url": "https://www.internations.org/berlin-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Berlin.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "betterplace.org",
+      "url": "https://www.betterplace.org/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Germany's largest donation and engagement platform, founded in Berlin; many local volunteering projects.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": [
+    {
+      "name": "Tempelhofer Feld",
+      "category": "park",
+      "lat": 52.4733,
+      "lon": 13.4035,
+      "tags": ["free", "family"],
+      "note": "Huge former airport turned public park: BBQ areas, gardens, kite sports and a runway to walk on.",
+      "source": "curated",
+      "verified": "2026-12-11"
+    },
+    {
+      "name": "Viktoriapark",
+      "category": "park",
+      "lat": 52.4887,
+      "lon": 13.4217,
+      "tags": ["free", "family"],
+      "note": "Hilltop park in Kreuzberg with a waterfall and views over the city.",
+      "source": "curated",
+      "verified": "2026-12-11"
+    },
+    {
+      "name": "Zentral- und Landesbibliothek Berlin — Amerika-Gedenkbibliothek",
+      "category": "library",
+      "lat": 52.5074,
+      "lon": 13.3691,
+      "url": "https://www.zlb.de/",
+      "tags": ["free", "quiet", "laptop-friendly"],
+      "note": "Large public library on the Kurfürstendamm, popular with students and remote workers.",
+      "source": "curated",
+      "verified": "2026-12-11"
+    }
+  ]
+}

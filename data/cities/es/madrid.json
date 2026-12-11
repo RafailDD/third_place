@@ -1,0 +1,82 @@
+{
+  "name": "Madrid",
+  "country": "ES",
+  "slug": "madrid",
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "links": [
+    {
+      "title": "Agenda de eventos — Turismo Madrid",
+      "url": "https://www.esmadrid.com/agenda-eventos-madrid",
+      "type": "official",
+      "language": "es",
+      "description": "Official Madrid tourism agenda of concerts, exhibitions, theatre and festivals.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Madrid Events Calendar — Madrid City Tourism",
+      "url": "https://www.madridcitytourism.com/en/whats-on-madrid/events-calendar",
+      "type": "events",
+      "language": "en",
+      "description": "English-language calendar of the main events taking place in Madrid.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Madrid",
+      "url": "https://www.meetup.com/find/?location=Madrid%2C%20Spain",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Madrid.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Registro de Asociaciones de la Comunidad de Madrid",
+      "url": "https://www.comunidad.madrid/asociaciones-fundaciones-colegios-profesionales/registro-asociaciones-comunidad-madrid",
+      "type": "associations",
+      "language": "es",
+      "description": "Official public register of associations in the Community of Madrid.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Portal de las Bibliotecas de Madrid",
+      "url": "https://bibliotecas.madrid.es/",
+      "type": "libraries",
+      "language": "es",
+      "description": "Madrid's network of public libraries: catalogue, services and branch locations.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN Madrid",
+      "url": "https://esnmadrid.org/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Madrid: events and support for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Madrid",
+      "url": "https://www.internations.org/madrid-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Madrid.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Plataforma del Voluntariado de España",
+      "url": "https://www.plataformavoluntariado.org/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Spain's national volunteering platform: search for missions with organisations in Madrid.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Geneva",
+  "country": "CH",
+  "slug": "geneva",
+  "lat": 46.2044,
+  "lon": 6.1432,
+  "links": [
+    {
+      "title": "Agenda — Ville de Genève",
+      "url": "https://www.geneve.ch/agenda",
+      "type": "official",
+      "language": "fr",
+      "description": "Agenda officiel de la Ville de Genève : animations et événements culturels, sportifs et festifs.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Sortir à Genève — Temps Libre",
+      "url": "https://www.tempslibre.ch/ou-sortir/gen-ve-329",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda des sorties à Genève : spectacles, concerts, expositions, festivals et manifestations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Informations pour les associations — Ville de Genève",
+      "url": "https://www.geneve.ch/public/associations",
+      "type": "associations",
+      "language": "fr",
+      "description": "Informations officielles de la Ville de Genève pour les organismes à but non lucratif et les associations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bibliothèques de la Ville de Genève — swisscovery",
+      "url": "https://libraries.swisscovery.help/?scope=vge&lang=fr",
+      "type": "libraries",
+      "language": "fr",
+      "description": "Liste et horaires des bibliothèques municipales de la Ville de Genève dans le réseau swisscovery.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student life — HES-SO Genève",
+      "url": "https://www.hesge.ch/geneve/student-affairs",
+      "type": "students",
+      "language": "en",
+      "description": "Vie étudiante à la HES-SO Genève : activités, associations et services pour les étudiants.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bénévolat Genève",
+      "url": "https://www.benevolatgeneve.ch/",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Plateforme de référence pour faire du bénévolat à Genève : consultez les missions et organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats à Genève",
+      "url": "https://www.internations.org/geneva-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Communauté InterNations des expatriés à Genève : événements, groupes, guides pratiques.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat.com — réseau des expats à Genève",
+      "url": "https://www.expat.com/en/network/europe/switzerland/geneva/",
+      "type": "expats",
+      "language": "en",
+      "description": "Rencontrez et échangez avec la communauté d'expatriés de Genève.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groupes et événements à Genève",
+      "url": "https://www.meetup.com/cities/ch/gen%C3%A8ve/",
+      "type": "community",
+      "language": "en",
+      "description": "Trouvez des groupes Meetup et des événements à Genève.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -15,3 +15,6 @@ https://www.vrisko.gr/en/dir/associations-unions/thessaloniki/
 https://www.comunidad.madrid/asociaciones-fundaciones-colegios-profesionales/registro-asociaciones-comunidad-madrid
 # Pre-existing link in data/cities/fr/lyon.json (blocks bots with 403)
 https://www.helloasso.com/
+# City of Brussels pages verified in-session; time out from CI runners
+https://www.brussels.be/agenda
+https://www.bruxelles.be/associations

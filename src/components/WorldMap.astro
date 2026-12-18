@@ -28,6 +28,9 @@ const base = import.meta.env.BASE_URL;
 </div>
 
 <script>
+  import type * as maplibregl from "maplibre-gl";
+  import { countryCodeToFlag } from "../lib/flags";
+
   interface MapCity {
     name: string;
     country: string;
@@ -38,7 +41,12 @@ const base = import.meta.env.BASE_URL;
     nPlaces: number;
   }
 
-  import type * as maplibregl from "maplibre-gl";
+  interface FlyToDetail {
+    lat: number;
+    lon: number;
+    zoom?: number;
+    href?: string;
+  }
 
   const el = document.getElementById("world-map");
   if (el) {
@@ -47,122 +55,223 @@ const base = import.meta.env.BASE_URL;
     const cities = JSON.parse(el.dataset.cities ?? "[]") as MapCity[];
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+    const theme = () => document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+    const styleUrl = () => `${base}styles/map-${theme()}.json`;
+    const cssVar = (name: string) =>
+      getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
     let started = false;
+    let map: maplibregl.Map | null = null;
+
+    function markerColors() {
+      return {
+        fill: cssVar("--accent") || "#c14e24",
+        stroke: cssVar("--bg-raised") || "#fffdf8",
+        text: cssVar("--on-accent") || "#fff8f2",
+      };
+    }
+
+    // Marker radius grows with the number of links a city has.
+    const pointRadius = (f: number): maplibregl.ExpressionSpecification =>
+      ["*", f, ["step", ["get", "nLinks"], 9, 2, 12, 6, 16, 12, 24, 18, 1000, 24]] as never;
+    const clusterRadius = (f: number): maplibregl.ExpressionSpecification =>
+      ["*", f, ["step", ["get", "point_count"], 15, 50, 20, 200, 26]] as never;
+
+    function addCityLayers(m: maplibregl.Map) {
+      const c = markerColors();
+      m.addSource("cities", {
+        type: "geojson",
+        data: {
+          type: "FeatureCollection",
+          features: cities.map((city) => ({
+            type: "Feature" as const,
+            geometry: { type: "Point" as const, coordinates: [city.lon, city.lat] },
+            properties: city,
+          })),
+        },
+        cluster: true,
+        clusterMaxZoom: 14,
+        clusterRadius: 50,
+      });
+
+      m.addLayer({
+        id: "city-halo",
+        type: "circle",
+        source: "cities",
+        paint: {
+          "circle-color": c.fill,
+          "circle-opacity": 0.16,
+          "circle-radius": ["+", pointRadius(1), 7],
+        },
+      });
+      m.addLayer({
+        id: "clusters",
+        type: "circle",
+        source: "cities",
+        filter: ["has", "point_count"],
+        paint: {
+          "circle-color": c.fill,
+          "circle-radius": clusterRadius(1),
+          "circle-stroke-width": 2,
+          "circle-stroke-color": c.stroke,
+        },
+      });
+      m.addLayer({
+        id: "cluster-count",
+        type: "symbol",
+        source: "cities",
+        filter: ["has", "point_count"],
+        layout: {
+          "text-field": ["get", "point_count_abbreviated"],
+          "text-size": 12,
+          "text-font": ["Noto Sans Bold"],
+        },
+        paint: { "text-color": c.text },
+      });
+      m.addLayer({
+        id: "unclustered-point",
+        type: "circle",
+        source: "cities",
+        filter: ["!", ["has", "point_count"]],
+        paint: {
+          "circle-color": c.fill,
+          "circle-radius": pointRadius(1),
+          "circle-stroke-width": 2,
+          "circle-stroke-color": c.stroke,
+        },
+      });
+
+      m.on("click", "clusters", (e) => {
+        const features = m.queryRenderedFeatures(e.point, { layers: ["clusters"] });
+        const clusterId = features[0]?.properties?.["cluster_id"];
+        const source = m.getSource("cities") as maplibregl.GeoJSONSource;
+        void source.getClusterExpansionZoom(clusterId).then((zoom) => {
+          const coords = (features[0].geometry as GeoJSON.Point).coordinates as [number, number];
+          if (reduceMotion) m.jumpTo({ center: coords, zoom });
+          else m.easeTo({ center: coords, zoom, duration: 600 });
+        });
+      });
+      for (const layer of ["clusters", "unclustered-point"]) {
+        m.on("mouseenter", layer, () => {
+          m.getCanvas().style.cursor = "pointer";
+        });
+        m.on("mouseleave", layer, () => {
+          m.getCanvas().style.cursor = "";
+        });
+      }
+
+    }
+
     async function init() {
       if (started) return;
       started = true;
       const ml = await import("maplibre-gl");
       await import("maplibre-gl/dist/maplibre-gl.css");
 
-      const map = new ml.Map({
-        container: container,
-        style: "https://tiles.openfreemap.org/styles/liberty",
+      map = new ml.Map({
+        container,
+        style: styleUrl(),
         center: [10, 35],
         zoom: 1.4,
         minZoom: 1,
         attributionControl: false,
       });
-      map.addControl(new ml.AttributionControl({ compact: true }), "bottom-right");
-      const nav = new ml.NavigationControl({ showCompass: false });
-      map.addControl(nav, "top-right");
-      map.getCanvas().setAttribute("aria-label", "World map. Markers show curated cities.");
+      const m = map;
+      m.addControl(new ml.AttributionControl({ compact: true }), "bottom-right");
+      m.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
+      m.getCanvas().setAttribute("aria-label", "World map. Markers show curated cities.");
 
-      const moveTo = (center: [number, number], zoom: number) => {
-        if (reduceMotion) map.jumpTo({ center, zoom });
-        else map.easeTo({ center, zoom, duration: 600 });
+      const growIn = () => {
+        if (reduceMotion) return;
+        const t0 = performance.now();
+        const dur = 550;
+        const tick = (t: number) => {
+          const f = Math.min(1, (t - t0) / dur);
+          const eased = 1 - (1 - f) ** 3;
+          m.setPaintProperty("unclustered-point", "circle-radius", pointRadius(eased));
+          m.setPaintProperty("city-halo", "circle-radius", ["+", pointRadius(eased), 7] as never);
+          m.setPaintProperty("clusters", "circle-radius", clusterRadius(eased));
+          if (f < 1 && m.getLayer("unclustered-point")) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
       };
 
-      map.on("load", () => {
-        map.addSource("cities", {
-          type: "geojson",
-          data: {
-            type: "FeatureCollection",
-            features: cities.map((c) => ({
-              type: "Feature" as const,
-              geometry: { type: "Point" as const, coordinates: [c.lon, c.lat] },
-              properties: c,
-            })),
-          },
-          cluster: true,
-          clusterMaxZoom: 14,
-          clusterRadius: 50,
-        });
+      const wireLayers = () => {
+        if (m.getSource("cities")) return;
+        addCityLayers(m);
+        growIn();
+      };
+      m.on("load", wireLayers);
+      m.on("style.load", wireLayers);
 
-        map.addLayer({
-          id: "clusters",
-          type: "circle",
-          source: "cities",
-          filter: ["has", "point_count"],
-          paint: {
-            "circle-color": "#c4552d",
-            "circle-radius": ["step", ["get", "point_count"], 14, 50, 18, 200, 22],
-            "circle-stroke-width": 2,
-            "circle-stroke-color": "#ffffff",
-          },
-        });
-        map.addLayer({
-          id: "cluster-count",
-          type: "symbol",
-          source: "cities",
-          filter: ["has", "point_count"],
-          layout: {
-            "text-field": ["get", "point_count_abbreviated"],
-            "text-size": 12,
-            "text-font": ["Noto Sans Bold"],
-          },
-          paint: { "text-color": "#ffffff" },
-        });
-        map.addLayer({
-          id: "unclustered-point",
-          type: "circle",
-          source: "cities",
-          filter: ["!", ["has", "point_count"]],
-          paint: {
-            "circle-color": "#c4552d",
-            "circle-radius": 8,
-            "circle-stroke-width": 2,
-            "circle-stroke-color": "#ffffff",
-          },
-        });
+      // Click a single city marker: popup with a link to the city page.
+      m.on("click", "unclustered-point", (e) => {
+        const f = e.features?.[0];
+        if (!f) return;
+        const p = f.properties as unknown as MapCity;
+        const coords = (f.geometry as GeoJSON.Point).coordinates.slice() as [number, number];
+        const popupEl = document.createElement("div");
+        popupEl.className = "map-popup";
+        const title = document.createElement("div");
+        title.className = "map-popup-title";
+        const flag = countryCodeToFlag(p.country);
+        if (flag) title.append(document.createTextNode(`${flag} `));
+        title.append(document.createTextNode(`${p.name}, ${p.country}`));
+        const meta = document.createElement("div");
+        meta.className = "map-popup-meta";
+        meta.textContent = `${p.nLinks} links · ${p.nPlaces} places`;
+        const link = document.createElement("a");
+        link.className = "map-popup-link";
+        link.href = `${base}city/${p.country.toLowerCase()}/${p.slug}/`;
+        link.textContent = "Open city page →";
+        popupEl.append(title, meta, link);
+        new ml.Popup().setLngLat(coords).setDOMContent(popupEl).addTo(m);
+      });
 
-        map.on("click", "clusters", (e) => {
-          const features = map.queryRenderedFeatures(e.point, { layers: ["clusters"] });
-          const clusterId = features[0]?.properties?.["cluster_id"];
-          const source = map.getSource("cities") as maplibregl.GeoJSONSource;
-          void source.getClusterExpansionZoom(clusterId).then((zoom) => {
-            const coords = (features[0].geometry as GeoJSON.Point).coordinates as [number, number];
-            moveTo(coords, zoom);
-          });
+      // Smooth fly-to when a city is picked from search or a featured chip.
+      window.addEventListener("tp:flyto-city", (ev) => {
+        const d = (ev as CustomEvent<FlyToDetail>).detail;
+        if (!d) return;
+        window.dispatchEvent(new CustomEvent("tp:flyto-city-ack"));
+        if (!m || !m.getSource("cities")) {
+          if (d.href) window.location.href = d.href;
+          return;
+        }
+        m.flyTo({
+          center: [d.lon, d.lat],
+          zoom: d.zoom ?? 10,
+          duration: reduceMotion ? 0 : 1300,
         });
-        for (const layer of ["clusters", "unclustered-point"]) {
-          map.on("mouseenter", layer, () => {
-            map.getCanvas().style.cursor = "pointer";
-          });
-          map.on("mouseleave", layer, () => {
-            map.getCanvas().style.cursor = "";
+        if (d.href) {
+          m.once("moveend", () => {
+            window.location.href = d.href as string;
           });
         }
+      });
 
-        map.on("click", "unclustered-point", (e) => {
-          const f = e.features?.[0];
-          if (!f) return;
-          const p = f.properties as unknown as MapCity;
-          const coords = (f.geometry as GeoJSON.Point).coordinates.slice() as [number, number];
-          const popupEl = document.createElement("div");
-          const title = document.createElement("strong");
-          title.textContent = `${p.name}, ${p.country}`;
-          const meta = document.createElement("div");
-          meta.textContent = `${p.nLinks} links · ${p.nPlaces} places`;
-          const link = document.createElement("a");
-          link.href = `${base}city/${p.country.toLowerCase()}/${p.slug}/`;
-          link.textContent = "Open city page";
-          popupEl.append(title, meta, document.createElement("br"), link);
-          new ml.Popup().setLngLat(coords).setDOMContent(popupEl).addTo(map);
+      window.addEventListener("tp:theme", () => {
+        if (!m) return;
+        m.setStyle(styleUrl());
+        m.once("style.load", () => {
+          const c = markerColors();
+          for (const [layer, prop] of [
+            ["clusters", "circle-color"],
+            ["unclustered-point", "circle-color"],
+            ["city-halo", "circle-color"],
+            ["cluster-count", "text-color"],
+          ] as const) {
+            m.setPaintProperty(layer, prop, prop === "text-color" ? c.text : c.fill);
+          }
+          for (const [layer, prop] of [
+            ["clusters", "circle-stroke-color"],
+            ["unclustered-point", "circle-stroke-color"],
+          ] as const) {
+            m.setPaintProperty(layer, prop, c.stroke);
+          }
         });
       });
     }
 
-    // Lazy-load the map only when it is (nearly) on screen.
     if ("IntersectionObserver" in window) {
       const io = new IntersectionObserver(
         (entries) => {

@@ -1,0 +1,112 @@
+/* ==========================================================================
+   Third Places — design tokens
+   See src/styles/README.md for the full documentation.
+   @font-face rules live in BaseLayout.astro so they can use the site base.
+   ========================================================================== */
+
+:root {
+  /* palette — light (warm paper) */
+  --bg: #f6efe3;
+  --bg-sunken: #efe5d3;
+  --bg-raised: #fffdf8;
+  --text: #2e2419;
+  --text-muted: #6f6152;
+  --accent: #c14e24;
+  --accent-hover: #9c3c17;
+  --accent-soft: #f6ddcd;
+  --on-accent: #fff8f2;
+  --green: #2f7d4f;
+  --border: #e5d9c4;
+  --chip: #f0e6d2;
+
+  /* place-category colors (shared by map pins, chips and list dots) */
+  --cat-cafe: #8c5a2b;
+  --cat-library: #3b6ea5;
+  --cat-community-centre: #6a4c93;
+  --cat-makerspace: #b3541e;
+  --cat-boardgames: #c2185b;
+  --cat-park: #2e7d32;
+  --cat-club: #00838f;
+  --cat-coworking: #5d4037;
+  --cat-other: #616161;
+
+  /* spacing scale */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+
+  /* radius */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* elevation */
+  --shadow-sm: 0 1px 2px rgba(46, 36, 25, 0.08), 0 1px 3px rgba(46, 36, 25, 0.1);
+  --shadow-md: 0 4px 12px rgba(46, 36, 25, 0.1), 0 8px 28px rgba(46, 36, 25, 0.12);
+  --shadow-lg: 0 8px 20px rgba(46, 36, 25, 0.14), 0 20px 48px rgba(46, 36, 25, 0.18);
+
+  /* motion */
+  --dur-fast: 120ms;
+  --dur-med: 220ms;
+  --dur-slow: 450ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* type */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-text:
+    "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* z-index */
+  --z-overlay: 10;
+  --z-header: 20;
+  --z-sheet: 30;
+  --z-toast: 40;
+
+  /* map chrome */
+  --map-controls-bg: #fffdf8;
+  --map-controls-text: #6f6152;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #161210;
+  --bg-sunken: #100d0b;
+  --bg-raised: #211a15;
+  --text: #f1e8dc;
+  --text-muted: #b3a496;
+  --accent: #e8794f;
+  --accent-hover: #f2946b;
+  --accent-soft: #3a2a20;
+  --on-accent: #2a1408;
+  --green: #6fbf8f;
+  --border: #3a3026;
+  --chip: #2b231c;
+
+  --cat-cafe: #c89b6a;
+  --cat-library: #6fa3d8;
+  --cat-community-centre: #a58ad0;
+  --cat-makerspace: #e07a4a;
+  --cat-boardgames: #e0609a;
+  --cat-park: #5aa864;
+  --cat-club: #4db6c4;
+  --cat-coworking: #a08a7a;
+  --cat-other: #9a9a9a;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45), 0 8px 28px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.55), 0 20px 48px rgba(0, 0, 0, 0.6);
+
+  --map-controls-bg: #211a15;
+  --map-controls-text: #b3a496;
+
+  color-scheme: dark;
+}

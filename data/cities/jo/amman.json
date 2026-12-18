@@ -1,0 +1,91 @@
+{
+  "name": "Amman",
+  "country": "JO",
+  "slug": "amman",
+  "lat": 31.9454,
+  "lon": 35.9284,
+  "links": [
+    {
+      "title": "What's on around Amman — Oazis",
+      "url": "https://oazis.app/en/whats-on/amman",
+      "type": "events",
+      "language": "en",
+      "description": "Events guide listing upcoming concerts, parties, theatre and exhibitions around Amman.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "All Events in Amman — AllEvents.in",
+      "url": "https://allevents.in/amman/all",
+      "type": "events",
+      "language": "en",
+      "description": "All upcoming events in Amman, filterable by category: music, nightlife, performances.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Calendar — Jordan Cultural Agenda",
+      "url": "https://joculturalagenda.com/calendar/",
+      "type": "events",
+      "language": "en",
+      "description": "Cultural events and news on one platform, covering Amman's art and music scene.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events — Goethe-Institut Jordan (Amman)",
+      "url": "https://www.goethe.de/ins/jo/en/ver.cfm",
+      "type": "events",
+      "language": "en",
+      "description": "Events calendar of the Goethe-Institut in Amman: language, culture and community events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Amman",
+      "url": "https://www.meetup.com/find/?location=Amman%2C%20Jordan",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Amman.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Amman",
+      "url": "https://www.internations.org/amman-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and forum for expats living in Amman.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Abdul Hameed Shoman Foundation Library",
+      "url": "https://shoman.org/en/library",
+      "type": "libraries",
+      "language": "en",
+      "description": "Major public research library in Amman with branches across the city (Jabal Amman, Ashrafieh and more).",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer — Tkiyet Um Ali",
+      "url": "https://www.tua.jo/en/volunteer",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Jordanian NGO offering volunteering opportunities in Amman, including food-security programmes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "NGOs in Amman — FindGLocal directory",
+      "url": "https://www.findglocal.com/JO/Amman/145744-49/genre/2235/Non-Governmental+Organizations+(NGOs)",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of non-governmental organisations working in Amman.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

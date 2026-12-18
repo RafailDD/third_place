@@ -1,0 +1,91 @@
+{
+  "name": "Casablanca",
+  "country": "MA",
+  "slug": "casablanca",
+  "lat": 33.57311,
+  "lon": -7.58981,
+  "links": [
+    {
+      "title": "CasablancaCity.ma — official city portal",
+      "url": "https://www.casablancacity.ma/fr",
+      "type": "official",
+      "language": "fr",
+      "description": "Portail officiel de la ville de Casablanca : actualités, services et vie municipale.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's on in Casablanca — casa.ma",
+      "url": "https://casa.ma/guide/events?lang=en",
+      "type": "events",
+      "language": "fr",
+      "description": "City guide agenda for Casablanca: exhibitions, sport, food, cinema and talks.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Calendrier des événements — Visit Casablanca",
+      "url": "https://visitcasablanca.ma/calendrier-des-evenements/",
+      "type": "events",
+      "language": "fr",
+      "description": "Official tourism events calendar of Casablanca.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Casablanca",
+      "url": "https://www.meetup.com/find/ma--casablanca/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Casablanca.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "AssoHelp — annuaire des associations marocaines",
+      "url": "https://www.assohelp.org/",
+      "type": "associations",
+      "language": "fr",
+      "description": "Directory and agenda of Moroccan associations; register your association or browse events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bibliothèques — CasablancaCity.ma",
+      "url": "https://www.casablancacity.ma/fr/article/219/bibliotheques",
+      "type": "libraries",
+      "language": "fr",
+      "description": "The City of Casablanca's public libraries and reading venues.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Médiathèque de la Fondation de la Mosquée Hassan II",
+      "url": "https://www.mediatheque-fmh2.ma/fr",
+      "type": "libraries",
+      "language": "fr",
+      "description": "Casablanca's Hassan II Mosque media library: books, cultural programme and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student clubs — Université Hassan II de Casablanca",
+      "url": "https://www.univh2c.ma/en/page/cultural-and-associative-activities",
+      "type": "students",
+      "language": "en",
+      "description": "Cultural and associative life at Hassan II University of Casablanca: 180+ active student clubs.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Casablanca",
+      "url": "https://www.internations.org/casablanca-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Casablanca.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

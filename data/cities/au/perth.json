@@ -1,0 +1,82 @@
+{
+  "name": "Perth",
+  "country": "AU",
+  "slug": "perth",
+  "lat": -31.95224,
+  "lon": 115.86132,
+  "links": [
+    {
+      "title": "Events in the City — City of Perth",
+      "url": "https://perth.wa.gov.au/public-notices/events-in-the-city",
+      "type": "official",
+      "language": "en",
+      "description": "Official City of Perth events listing for the city centre and local community events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events — Visit Perth",
+      "url": "https://www.visitperth.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Official tourism events calendar for Perth and Western Australia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Perth",
+      "url": "https://www.meetup.com/find/au--perth/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Perth.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "State Library of Western Australia",
+      "url": "https://slwa.wa.gov.au/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Western Australia's state library in Perth: research collections, exhibitions and public programs.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "City of Perth Library",
+      "url": "https://perth.wa.gov.au/community/community-services-and-facilities/city-of-perth-library",
+      "type": "libraries",
+      "language": "en",
+      "description": "The City of Perth Library on Hay Street: catalogue, membership, e-resources and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "StudyPerth",
+      "url": "https://www.studyperth.com.au/",
+      "type": "students",
+      "language": "en",
+      "description": "Official portal for international students in Perth: free support services and student hub.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Perth",
+      "url": "https://www.internations.org/perth-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Perth.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteering WA",
+      "url": "https://volunteeringwa.org.au/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Find volunteering roles with community organisations across Western Australia, including Perth.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

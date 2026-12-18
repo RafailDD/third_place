@@ -24,3 +24,7 @@ https://esnulbbrussels.org/
 https://maisondesassociations.marseille.fr/services/annuaire
 # Pre-existing link in data/cities/de/berlin.json (blocks bots with 403)
 https://www.berlin.de/events/
+# Expat.com Chicago network in data/cities/us/chicago.json (403 to lychee's user agent)
+https://www.expat.com/en/network/north-america/usa/chicago/
+# SF State student activities in data/cities/us/san-francisco.json (301 to sfsu.edu, then 403)
+https://activities.sfsu.edu/

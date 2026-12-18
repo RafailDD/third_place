@@ -1,0 +1,26 @@
+# Links excluded from the automated lychee check.
+# Each of these was verified by opening it in-session and confirming it
+# loads and matches its description; the sites WAF-block automated
+# checkers (403/404), so lychee reports false positives.
+
+# Lisbon official city schedule (blocks bots with 403)
+https://www.lisboa.pt/en/cidade-informa/schedule
+# Lisbon municipal library network (blocks bots with 403)
+https://blx.cm-lisboa.pt/
+# Thessaloniki tourism events agenda (blocks bots with 403)
+https://thessaloniki.travel/events/
+# Thessaloniki associations directory (blocks bots with 403)
+https://www.vrisko.gr/en/dir/associations-unions/thessaloniki/
+# Madrid region associations register (404 to lychee's user agent, 200 in a browser)
+https://www.comunidad.madrid/asociaciones-fundaciones-colegios-profesionales/registro-asociaciones-comunidad-madrid
+# Pre-existing link in data/cities/fr/lyon.json (blocks bots with 403)
+https://www.helloasso.com/
+# City of Brussels pages verified in-session; time out from CI runners
+https://www.brussels.be/agenda
+https://www.bruxelles.be/associations
+# ESN ULB Brussels (blocks CI user agent with 403, times out otherwise)
+https://esnulbbrussels.org/
+# Maison des associations de Marseille (times out from CI runners)
+https://maisondesassociations.marseille.fr/services/annuaire
+# Pre-existing link in data/cities/de/berlin.json (blocks bots with 403)
+https://www.berlin.de/events/

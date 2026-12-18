@@ -1,0 +1,91 @@
+{
+  "name": "Paris",
+  "country": "FR",
+  "slug": "paris",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "links": [
+    {
+      "title": "Que faire à Paris — Ville de Paris",
+      "url": "https://www.paris.fr/quefaire",
+      "type": "official",
+      "language": "fr",
+      "description": "Official agenda of the City of Paris: concerts, exhibitions, workshops and neighbourhood events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Sortir à Paris",
+      "url": "https://www.sortiraparis.com/",
+      "type": "events",
+      "language": "fr",
+      "description": "Long-running Parisian agenda of outings, exhibitions, concerts and free events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Paris",
+      "url": "https://www.timeout.com/paris",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to the best things to do in Paris this week.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Paris",
+      "url": "https://www.meetup.com/find/?location=Paris%2C%20France",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Paris.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Associations — Ville de Paris",
+      "url": "https://www.paris.fr/associations",
+      "type": "associations",
+      "language": "fr",
+      "description": "Official City of Paris page on associative life: information, grants and volunteering.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Bibliothèques — Ville de Paris",
+      "url": "https://www.paris.fr/bibliotheques",
+      "type": "libraries",
+      "language": "fr",
+      "description": "The City of Paris library network: 58 lending libraries and 16 specialised libraries with catalogue and opening hours.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN Paris",
+      "url": "https://paris.esnfrance.org/en/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Paris: events, buddy programme and support for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Paris",
+      "url": "https://www.internations.org/paris-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Paris.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "France Bénévolat",
+      "url": "https://www.francebenevolat.org/",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Find a volunteering mission with an association near you, including in the Paris region.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

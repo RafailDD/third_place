@@ -1,0 +1,91 @@
+{
+  "name": "Vienna",
+  "country": "AT",
+  "slug": "vienna",
+  "lat": 48.2082,
+  "lon": 16.3738,
+  "links": [
+    {
+      "title": "Event search — vienna.info",
+      "url": "https://www.wien.info/en/now-on/event-search",
+      "type": "official",
+      "language": "en",
+      "description": "Official Vienna events search: concerts, exhibitions and happenings grouped by category.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Vienna",
+      "url": "https://www.timeout.com/vienna",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to where to go, eat and what to see in Vienna.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Vienna",
+      "url": "https://www.meetup.com/find/?location=Vienna%2C%20Austria",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Vienna.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Central Association Register (ZVR) search",
+      "url": "https://vereinsregisterauszug.at/suche",
+      "type": "associations",
+      "language": "de",
+      "description": "Official Austrian register: search registered associations (Vereine) nationwide, including Vienna.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Wienbibliothek im Rathaus",
+      "url": "https://www.wienbibliothek.at/",
+      "type": "libraries",
+      "language": "de",
+      "description": "Vienna City Library in the Rathaus: catalogue, events and exhibitions.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN Vienna",
+      "url": "https://esnvienna.com/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Vienna: events and support for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Vienna",
+      "url": "https://www.internations.org/vienna-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Vienna.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Freiwillig engagieren in Wien — Stadt Wien",
+      "url": "https://www.wien.gv.at/zusammenleben/ehrenamtliche-arbeit",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Official City of Vienna page on volunteering and civic engagement in Vienna.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Die Helfer Wiens — volunteer platform",
+      "url": "https://diehelferwiens.wien.gv.at/ehrenamtlich-mithelfen",
+      "type": "volunteering",
+      "language": "de",
+      "description": "City of Vienna volunteer matching platform: find a regular engagement for a good cause.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

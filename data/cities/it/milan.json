@@ -1,0 +1,82 @@
+{
+  "name": "Milan",
+  "country": "IT",
+  "slug": "milan",
+  "lat": 45.4642,
+  "lon": 9.19,
+  "links": [
+    {
+      "title": "Time Out Milan",
+      "url": "https://www.timeout.com/milan",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to events and things to do in Milan.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Milan",
+      "url": "https://www.meetup.com/find/?location=Milan%2C%20Italy",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Milan.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Couchsurfing — Milan",
+      "url": "https://www.couchsurfing.com/places/milan",
+      "type": "community",
+      "language": "en",
+      "description": "Couchsurfing hangouts and community events in Milan to meet locals and travellers.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Italia non profit",
+      "url": "https://www.italianonprofit.it/",
+      "type": "associations",
+      "language": "it",
+      "description": "Directory of over 270,000 Italian non-profit organisations, searchable by city including Milan.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN Milano IULM",
+      "url": "https://milanoiulm.esn.it/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section at IULM Milan: events and support for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Students — Politecnico di Milano",
+      "url": "https://www.polimi.it/en/students",
+      "type": "students",
+      "language": "en",
+      "description": "Student life at Politecnico di Milano: enrolment, student services and organisations.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Milan",
+      "url": "https://www.internations.org/milan-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Milan.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "CSVnet",
+      "url": "https://www.csvnet.it/",
+      "type": "volunteering",
+      "language": "it",
+      "description": "Italian network of Volunteer Service Centres: find volunteering opportunities in Milan.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

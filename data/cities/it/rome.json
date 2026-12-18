@@ -1,0 +1,82 @@
+{
+  "name": "Rome",
+  "country": "IT",
+  "slug": "rome",
+  "lat": 41.9028,
+  "lon": 12.4964,
+  "links": [
+    {
+      "title": "Events — Turismo Roma",
+      "url": "https://www.turismoroma.it/en/tipo-evento/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official Rome tourism events calendar: exhibitions, concerts, festivals and seasonal events.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Rome",
+      "url": "https://www.timeout.com/rome",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to things to do and events in Rome.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Wanted in Rome",
+      "url": "https://www.wantedinrome.com/",
+      "type": "events",
+      "language": "en",
+      "description": "Long-running English-language source for news, events and going out in Rome.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Rome",
+      "url": "https://www.meetup.com/find/?location=Rome%2C%20Italy",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Rome.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Italia non profit",
+      "url": "https://www.italianonprofit.it/",
+      "type": "associations",
+      "language": "it",
+      "description": "Directory of over 270,000 Italian non-profit organisations, searchable by city including Rome.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN Roma ASE",
+      "url": "https://romaase.esn.it/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section in Rome: events and support for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Rome",
+      "url": "https://www.internations.org/rome-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Rome.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "CSVnet",
+      "url": "https://www.csvnet.it/",
+      "type": "volunteering",
+      "language": "it",
+      "description": "Italian network of Volunteer Service Centres: find volunteering opportunities in Rome.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

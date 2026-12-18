@@ -21,6 +21,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: lycheeaction/lychee-action@v2
+      - uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --exclude-mail --max-retries 2 data/cities
+          args: --verbose --no-progress --max-retries 5 --retry-wait-time 5 --timeout 45 --accept '200..=299, 429' 'data/cities/**/*.json'

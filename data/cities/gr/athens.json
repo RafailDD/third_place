@@ -1,0 +1,91 @@
+{
+  "name": "Athens",
+  "country": "GR",
+  "slug": "athens",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "links": [
+    {
+      "title": "Events — Municipality of Athens",
+      "url": "https://www.cityofathens.gr/en/calendar-events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official English-language events calendar of the Municipality of Athens.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Events — The Official Athens Guide",
+      "url": "https://www.thisisathens.org/events",
+      "type": "events",
+      "language": "en",
+      "description": "Events listings from the official Athens visitors guide: festivals, exhibitions and concerts.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Athens",
+      "url": "https://www.timeout.com/athens",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to where to go, eat and what to see in Athens.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Athens",
+      "url": "https://www.meetup.com/find/?location=Athens%2C%20Greece",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Athens.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "SynAthina — Municipality of Athens civic platform",
+      "url": "https://www.synathina.gr/en/",
+      "type": "associations",
+      "language": "en",
+      "description": "The Municipality of Athens' platform bringing together citizens, associations and civic initiatives.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Libraries — Culture is Athens",
+      "url": "https://cultureisathens.gr/en/venuecat/vivliothikes-en/",
+      "type": "libraries",
+      "language": "en",
+      "description": "City of Athens library listings, including the City of Athens Central Library.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Student Clubs — Athens University of Economics and Business",
+      "url": "https://www.aueb.gr/en/content/student-clubs",
+      "type": "students",
+      "language": "en",
+      "description": "List of student organisations and clubs at AUEB in Athens.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Athens",
+      "url": "https://www.internations.org/athens-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Athens.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "volunteer.org.gr",
+      "url": "https://volunteer.org.gr/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteering platform active in Athens and across Greece: local and online actions.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Marseille",
+  "country": "FR",
+  "slug": "marseille",
+  "lat": 43.2965,
+  "lon": 5.3698,
+  "links": [
+    {
+      "title": "Agenda des sorties — Marseille Tourisme",
+      "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/",
+      "type": "official",
+      "language": "fr",
+      "description": "Official tourism office agenda of events and outings in Marseille.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "OnVaSortir Marseille",
+      "url": "https://marseille.onvasortir.com/",
+      "type": "events",
+      "language": "fr",
+      "description": "Community agenda of concerts, parties and outings in Marseille.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Marseille",
+      "url": "https://www.timeout.com/marseille",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to the best things to do in Marseille right now.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Marseille",
+      "url": "https://www.meetup.com/find/?location=Marseille%2C%20France",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Marseille.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Annuaire — Maison des associations de Marseille",
+      "url": "https://maisondesassociations.marseille.fr/services/annuaire",
+      "type": "associations",
+      "language": "fr",
+      "description": "Official directory of associations in Marseille, searchable by activity and district.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Bibliothèques de Marseille (BMVR)",
+      "url": "https://www.bmvr.marseille.fr/",
+      "type": "libraries",
+      "language": "fr",
+      "description": "The Marseille public library network: catalogue, opening hours and branch addresses.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "ESN Marseille",
+      "url": "https://marseille.esnfrance.org/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Marseille: events and support for international students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Marseille",
+      "url": "https://www.internations.org/marseille-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Marseille.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "France Bénévolat",
+      "url": "https://www.francebenevolat.org/",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Find a volunteering mission with an association near you, including in the Marseille area.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

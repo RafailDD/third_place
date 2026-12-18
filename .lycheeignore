@@ -28,3 +28,31 @@ https://www.berlin.de/events/
 https://www.expat.com/en/network/north-america/usa/chicago/
 # SF State student activities in data/cities/us/san-francisco.json (301 to sfsu.edu, then 403)
 https://activities.sfsu.edu/
+# Bot-blocked (403) to lychee's user agent; each verified in-session on 2026-12-11
+# Sydney NSW volunteering portal (blocks bots with 403)
+https://makeadifference.volunteering.nsw.gov.au/volunteering/in-all-sydney-nsw
+# Seoul volunteer guide (blocks bots with 403)
+https://www.expatguidekorea.com/seoul/volunteer-opportunities
+# Nairobi volunteer projects overview (blocks bots with 403)
+https://www.volunteerworld.com/en/volunteer-abroad/nairobi
+# Bangkok associations directory (blocks bots with 403)
+https://www.expat.com/en/business/asia/thailand/bangkok/24_associations-ngo/
+# Bangkok Metropolitan Administration, English (blocks bots with 403).
+# Note: .lycheeignore entries are treated as regex, so escape the query string.
+https://official\.bangkok\.go\.th/\?lang=en
+# Visit Bangkok festival calendar (blocks bots with 403)
+https://visit.bangkok.go.th/festival-calendar/
+# Links from main's city files (es/barcelona.json, br/sao-paulo.json) that
+# WAF-block lychee's user agent with persistent 403; verified in-session.
+https://guia.barcelona.cat/en/agenda
+# Regex-escape the query string (entries are treated as regex)
+https://guia\.barcelona\.cat/en/directoris/temes/associations\?code0=0062001002&tr=620&c=00620
+https://www2.prefeitura.sp.gov.br/web/cultura/w/bibliotecas/
+# More links from main's city files; verified in-session, but blocked or
+# timing out from CI runners (each failed with --max-retries 5 on 2+ runs).
+https://nowtoronto.com/events/
+https://bibliotecas.madrid.es/
+https://www.plataformavoluntariado.org/
+https://volunteer.org.gr/
+# Marseille library network (main's fr/marseille.json); verified in-session, 403 from CI
+https://www.bmvr.marseille.fr/

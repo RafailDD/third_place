@@ -1,0 +1,91 @@
+{
+  "name": "Nairobi",
+  "country": "KE",
+  "slug": "nairobi",
+  "lat": -1.2921,
+  "lon": 36.8219,
+  "links": [
+    {
+      "title": "Nairobi Events Calendar — Nairobi Events",
+      "url": "https://nairobievents.com/nairobi-events-calendar/",
+      "type": "events",
+      "language": "en",
+      "description": "Calendar of concerts, parties, food events, comedy and hikes happening in Nairobi.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Events in Nairobi — ikoNairobi",
+      "url": "https://ikonairobi.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Weekly refreshed list of things to do and events in Nairobi.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "What's on Nairobi",
+      "url": "https://whats-on-nairobi.com/",
+      "type": "events",
+      "language": "en",
+      "description": "Kenya's event guide: calendar, nightlife, markets and entertainment in Nairobi.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Nairobi",
+      "url": "https://www.meetup.com/find/ke--nairobi/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Nairobi.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Nairobi",
+      "url": "https://www.internations.org/nairobi-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Nairobi.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Kenya National Library Service",
+      "url": "https://www.knls.ac.ke/",
+      "type": "libraries",
+      "language": "en",
+      "description": "National library service, including the McMillan Memorial Library in Nairobi and branch libraries.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "NGOs in Nairobi City County — The NGO Portal (ngos.ke)",
+      "url": "https://ngos.ke/listing-county/nairobi-city-county/",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of NGOs and community organisations registered in Nairobi City County.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Nairobi International Students — Meetup",
+      "url": "https://www.meetup.com/nairobi-international-students/",
+      "type": "students",
+      "language": "en",
+      "description": "Meetup community for international students in Nairobi.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Volunteer in Nairobi — Volunteer World",
+      "url": "https://www.volunteerworld.com/en/volunteer-abroad/nairobi",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Overview of volunteer projects and programmes available in Nairobi.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

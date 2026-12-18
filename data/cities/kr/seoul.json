@@ -1,0 +1,109 @@
+{
+  "name": "Seoul",
+  "country": "KR",
+  "slug": "seoul",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "links": [
+    {
+      "title": "Events — Visit Seoul (Official Travel Guide to Seoul)",
+      "url": "https://english.visitseoul.net/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official Seoul tourism guide: ongoing events and upcoming festivals in Seoul.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Seoul",
+      "url": "https://www.timeout.com/seoul",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to the best things to do, events and attractions in Seoul.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Events Calendar — SeoulEat",
+      "url": "https://seouleat.com/en/events",
+      "type": "events",
+      "language": "en",
+      "description": "Events calendar for Seoul: concerts, festivals and cultural events happening now.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Seoul",
+      "url": "https://www.meetup.com/find/kr--seoul/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Seoul.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Seoul",
+      "url": "https://www.internations.org/seoul-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Seoul.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Seoul Metropolitan Library",
+      "url": "https://lib.seoul.go.kr/en",
+      "type": "libraries",
+      "language": "en",
+      "description": "English pages of the Seoul Metropolitan Library network: branches, hours and services.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Volunteer Opportunities in Seoul — Expat Guide Korea",
+      "url": "https://www.expatguidekorea.com/seoul/volunteer-opportunities",
+      "type": "volunteering",
+      "language": "en",
+      "description": "English-language listing of non-profit and volunteer organisations in Seoul.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Seoul Volunteer Center (서울시자원봉사센터)",
+      "url": "https://volunteer.seoul.go.kr/",
+      "type": "volunteering",
+      "language": "ko",
+      "description": "Official Seoul Metropolitan Government volunteer center: find and register volunteer activities.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Korea Volunteer Center (1365)",
+      "url": "https://www.v1365.or.kr/en",
+      "type": "volunteering",
+      "language": "en",
+      "description": "English pages of the national 1365 volunteer portal run by the Korean government.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Registered non-profit organisations — Seoul Open Data Plaza",
+      "url": "https://data.seoul.go.kr/dataList/OA-15612/S/1/datasetView.do",
+      "type": "associations",
+      "language": "ko",
+      "description": "Official Seoul open-data list of registered non-profit organisations in Seoul.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "SISA — SNU International Students Association",
+      "url": "https://snusisa.com/",
+      "type": "students",
+      "language": "en",
+      "description": "International student association at Seoul National University: events, clubs and community.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

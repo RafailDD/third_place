@@ -1,0 +1,100 @@
+{
+  "name": "Singapore",
+  "country": "SG",
+  "slug": "singapore",
+  "lat": 1.3521,
+  "lon": 103.8198,
+  "links": [
+    {
+      "title": "Events — onePA (People's Association)",
+      "url": "https://www.onepa.gov.sg/events",
+      "type": "events",
+      "language": "en",
+      "description": "Government-run community events across Singapore: arts, culture, dialogues and festivities.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Sport Events — ActiveSG Circle (Sport Singapore)",
+      "url": "https://www.activesgcircle.gov.sg/things-to-do/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official listing of sporting events, competitions and community activities in Singapore.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Singapore Events Calendar — Singapore Tourism Board",
+      "url": "https://eventsingapore.com/insights/singapore-events-calendar/",
+      "type": "official",
+      "language": "en",
+      "description": "Official tourism-board events calendar: festivals, shows and free events by month.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Singapore",
+      "url": "https://www.meetup.com/find/sg--singapore/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Singapore.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Singapore",
+      "url": "https://www.internations.org/singapore-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Singapore.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Communities SG — Singapore Global Network",
+      "url": "https://singaporeglobalnetwork.gov.sg/communities-sg/",
+      "type": "community",
+      "language": "en",
+      "description": "Government-run community directory to make friends and find support in Singapore.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "volunteer.gov.sg",
+      "url": "https://www.volunteer.gov.sg/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official national volunteering portal: search volunteer opportunities across Singapore.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Charity Portal — Charities Commissioner (ACRA)",
+      "url": "https://www.charities.gov.sg/Pages/AdvanceSearch.aspx",
+      "type": "associations",
+      "language": "en",
+      "description": "Official register: search registered charities and Institutions of a Public Character in Singapore.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "International Student Experience — NUS Office of Student Affairs",
+      "url": "https://osa.nus.edu.sg/experience-communities/international-student-experience/",
+      "type": "students",
+      "language": "en",
+      "description": "Support, communities and student life resources for international students at NUS.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Community Clubs — People's Association",
+      "url": "https://www.pa.gov.sg/our-network/community-clubs/",
+      "type": "community",
+      "language": "en",
+      "description": "Network of neighbourhood community clubs offering courses, sports, study areas and programmes.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

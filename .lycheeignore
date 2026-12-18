@@ -18,3 +18,9 @@ https://www.helloasso.com/
 # City of Brussels pages verified in-session; time out from CI runners
 https://www.brussels.be/agenda
 https://www.bruxelles.be/associations
+# ESN ULB Brussels (blocks CI user agent with 403, times out otherwise)
+https://esnulbbrussels.org/
+# Maison des associations de Marseille (times out from CI runners)
+https://maisondesassociations.marseille.fr/services/annuaire
+# Pre-existing link in data/cities/de/berlin.json (blocks bots with 403)
+https://www.berlin.de/events/

@@ -1,0 +1,51 @@
+{
+  "name": "Japan",
+  "code": "JP",
+  "links": [
+    {
+      "title": "JapanGov — The Government of Japan",
+      "url": "https://www.japan.go.jp/",
+      "type": "official",
+      "language": "en",
+      "description": "Official portal of the Government of Japan: policies, services and life in Japan, with English version.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "NPO Homepage — Cabinet Office",
+      "url": "https://www.npo-homepage.go.jp/",
+      "type": "associations",
+      "language": "ja",
+      "description": "Official Cabinet Office portal for NPOs: registry information, laws and support for non-profit organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "National Diet Library",
+      "url": "https://www.ndl.go.jp/",
+      "type": "libraries",
+      "language": "ja",
+      "description": "Japan's national library: catalogues, digital collections and research services, open to the public.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "JASSO — Japan Student Services Organization",
+      "url": "https://www.jasso.go.jp/",
+      "type": "students",
+      "language": "ja",
+      "description": "Official support organisation for international students in Japan: scholarships, housing and daily life advice.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Tokyo",
+      "url": "https://www.meetup.com/find/?location=Tokyo%2C%20Japan",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Japan.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

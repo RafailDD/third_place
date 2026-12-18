@@ -6,15 +6,6 @@
   "lon": 36.8219,
   "links": [
     {
-      "title": "Nairobi Events Calendar — Nairobi Events",
-      "url": "https://nairobievents.com/nairobi-events-calendar/",
-      "type": "events",
-      "language": "en",
-      "description": "Calendar of concerts, parties, food events, comedy and hikes happening in Nairobi.",
-      "free": true,
-      "verified": "2026-12-11"
-    },
-    {
       "title": "Events in Nairobi — ikoNairobi",
       "url": "https://ikonairobi.com/events/",
       "type": "events",

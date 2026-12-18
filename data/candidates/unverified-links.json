@@ -21,6 +21,13 @@
       "url": "https://www.berlin.de/vereine/",
       "type": "associations",
       "note": "City page about associations in Berlin. Could not be opened/verified (blocks automated access). Verify manually before promoting."
+    },
+    {
+      "city": "Nairobi",
+      "cc": "KE",
+      "url": "https://nairobievents.com/nairobi-events-calendar/",
+      "type": "events",
+      "note": "Nairobi events calendar. Responds 200 from some networks but consistently times out from GitHub Actions runners, failing the lychee link-check (2026-12-18). Moved out of data/cities until it can be reached reliably; verify manually before promoting."
     }
   ]
 }

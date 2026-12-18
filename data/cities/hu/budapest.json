@@ -1,0 +1,82 @@
+{
+  "name": "Budapest",
+  "country": "HU",
+  "slug": "budapest",
+  "lat": 47.4979,
+  "lon": 19.04023,
+  "links": [
+    {
+      "title": "Budapest Info — official tourist website",
+      "url": "https://budapestinfo.hu/en/",
+      "type": "official",
+      "language": "en",
+      "description": "Official tourist information website of Budapest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events calendar — Budapest Info",
+      "url": "https://budapestinfo.hu/en/events-calendar",
+      "type": "events",
+      "language": "en",
+      "description": "Official events calendar of Budapest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "We Love Budapest",
+      "url": "https://www.welovebudapest.com/en",
+      "type": "events",
+      "language": "en",
+      "description": "News, restaurants and events guide for Budapest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Budapest",
+      "url": "https://www.meetup.com/find/?location=Budapest%2C%20Hungary",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Budapest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "NGOs, charities and nonprofits in Budapest — ngobase",
+      "url": "https://ngobase.org/ci/HU.BU.BU/budapest-ngos-charities",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of NGOs, charities and nonprofits based in Budapest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Budapest",
+      "url": "https://www.internations.org/budapest-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Budapest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Hungary — sections incl. Budapest",
+      "url": "https://esn.hu/esn_hungary_sections",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network sections at Budapest universities.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "betterplace.org",
+      "url": "https://www.betterplace.org/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Large donation and engagement platform with many local volunteering projects.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Medellín",
+  "country": "CO",
+  "slug": "medellin",
+  "lat": 6.2442,
+  "lon": -75.5812,
+  "links": [
+    {
+      "title": "Medellín Vibra — agenda cultural",
+      "url": "https://www.medellinvibra.co/",
+      "type": "events",
+      "language": "es",
+      "description": "Cultural agenda of Medellín: concerts, festivals, theatre and city events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Eventos en Medellín — Descubre Medellín",
+      "url": "https://descubremedellin.co/es/agenda/",
+      "type": "events",
+      "language": "es",
+      "description": "Official tourism agenda of Medellín with events and things to do in the city.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda Comfama",
+      "url": "https://www.comfama.com/agenda/",
+      "type": "events",
+      "language": "es",
+      "description": "Events agenda of Comfama, the family compensation fund, with cultural and recreational activities in Medellín.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Medellín",
+      "url": "https://www.meetup.com/find/?location=Medellin%2C+Colombia",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Medellín.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Ruta N",
+      "url": "https://rutanmedellin.org/",
+      "type": "community",
+      "language": "es",
+      "description": "Medellín's innovation and entrepreneurship district, with coworking spaces, events and community programmes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Sistema de Bibliotecas Públicas de Medellín",
+      "url": "https://bibliotecasmedellin.gov.co/",
+      "type": "libraries",
+      "language": "es",
+      "description": "The city's public library system, including the Parque Bibliotecas, with locations and catalogues.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Únete como voluntario — Fundación Aurelio Llano Posada",
+      "url": "https://aureliollano.org.co/unete-como-voluntario-a-la-fundacion/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Volunteering programme of a long-standing Medellín foundation; sign up to support social projects.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Medellín",
+      "url": "https://www.internations.org/medellin-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats and internationals living in Medellín.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Eventos — Universidad de Antioquia",
+      "url": "https://www.udea.edu.co/wps/portal/udea/web/inicio/eventos",
+      "type": "students",
+      "language": "es",
+      "description": "Events listing of the University of Antioquia, including public cultural and academic activities.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

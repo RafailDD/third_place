@@ -22,8 +22,9 @@ const mapCities = files.map((f) => ({
     <WorldMap cities={mapCities} />
     <div class="map-overlay">
       <CitySearch />
+      <span class="cities-count">{files.length} cities with links</span>
       <button id="city-list-toggle" class="city-list-toggle" type="button" aria-expanded="false" aria-controls="city-list">
-        Curated cities ({files.length})
+        Curated cities
       </button>
     </div>
     <aside id="city-list" class="city-list" hidden aria-label="List of curated cities">

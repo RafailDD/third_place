@@ -56,3 +56,11 @@ https://www.plataformavoluntariado.org/
 https://volunteer.org.gr/
 # Marseille library network (main's fr/marseille.json); verified in-session, 403 from CI
 https://www.bmvr.marseille.fr/
+# Antwerp city and tourism pages added in data/cities/be/antwerp.json; verified in-session
+# on 2026-12-18, but the sites WAF-block automated checkers (403) or time out.
+https://www\.antwerpen\.be/nl/info/5a00b529b85c8dbbb22c73f6/agenda-en-tips
+https://visit\.antwerpen\.be/en/events-exhibitions-en
+https://inantwerpen\.be/
+https://www\.antwerpen\.be/verenigingen
+https://www\.antwerpen\.be/bibliotheken
+https://www\.antwerpen\.be/vrijwilligerswerk-vinden

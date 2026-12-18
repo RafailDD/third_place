@@ -1,0 +1,51 @@
+{
+  "name": "Belgium",
+  "code": "BE",
+  "links": [
+    {
+      "title": "Le Volontariat — Plateforme du Volontariat",
+      "url": "https://www.levolontariat.be/",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "National volunteering platform for French-speaking Belgium: activities, training and local networks.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Integratie en Inburgering — Flemish integration agency",
+      "url": "https://www.integratie-inburgering.be/",
+      "type": "official",
+      "language": "nl",
+      "description": "Official Flemish portal for integration and civic orientation, available in many languages including English.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Myria — Belgian Migration Studies Centre",
+      "url": "https://www.myria.be/",
+      "type": "official",
+      "language": "nl",
+      "description": "Independent federal expert centre on migration: reliable information on residence and rights in Belgium.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "FEF — Fédération des Étudiant·e·s Francophones",
+      "url": "https://www.fef.be/",
+      "type": "students",
+      "language": "fr",
+      "description": "National student federation for French-speaking students in Belgium.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Brussels",
+      "url": "https://www.meetup.com/find/?location=Brussels%2C%20Belgium",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Belgium.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

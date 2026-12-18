@@ -1,0 +1,51 @@
+{
+  "name": "Australia",
+  "code": "AU",
+  "links": [
+    {
+      "title": "australia.gov.au — official portal",
+      "url": "https://www.australia.gov.au/",
+      "type": "official",
+      "language": "en",
+      "description": "Official Australian government portal: payments, services and information for residents and newcomers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "GoVolunteer",
+      "url": "https://www.govolunteer.com.au/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "National volunteering platform: search thousands of volunteer roles across Australia by location and cause.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "National Library of Australia",
+      "url": "https://www.nla.gov.au/",
+      "type": "libraries",
+      "language": "en",
+      "description": "National Library of Australia in Canberra: catalogues, exhibitions and free public events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Settling in Australia — Home Affairs",
+      "url": "https://immi.homeaffairs.gov.au/settling-in-australia",
+      "type": "official",
+      "language": "en",
+      "description": "Official guide for migrants and refugees settling in Australia: housing, work, health and local support.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Sydney",
+      "url": "https://www.meetup.com/find/?location=Sydney%2C%20Australia",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Australia.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

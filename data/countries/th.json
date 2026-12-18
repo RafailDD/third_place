@@ -1,0 +1,51 @@
+{
+  "name": "Thailand",
+  "code": "TH",
+  "links": [
+    {
+      "title": "V.Volunteer Thailand",
+      "url": "https://volunteer.in.th/",
+      "type": "volunteering",
+      "language": "th",
+      "description": "National volunteering platform matching volunteers with organisations and activities across Thailand.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Thai Red Cross Society — Volunteers",
+      "url": "https://redcross.or.th/volunteer/",
+      "type": "volunteering",
+      "language": "th",
+      "description": "Volunteer with the Thai Red Cross Society's humanitarian and community programmes nationwide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "THAILAND.GO.TH — Immigration and Citizenship",
+      "url": "https://thailand.go.th/issue-focus/immigration-and-citizenship",
+      "type": "official",
+      "language": "en",
+      "description": "Official government information on immigration and citizenship for people moving to or staying in Thailand.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "National Assembly Library of Thailand",
+      "url": "https://library.parliament.go.th/en",
+      "type": "libraries",
+      "language": "en",
+      "description": "National parliamentary library with digital collections and research services, open to the public.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Bangkok",
+      "url": "https://www.meetup.com/find/?location=Bangkok%2C%20Thailand",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Thailand.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

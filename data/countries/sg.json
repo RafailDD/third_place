@@ -1,0 +1,51 @@
+{
+  "name": "Singapore",
+  "code": "SG",
+  "links": [
+    {
+      "title": "gov.sg — official portal",
+      "url": "https://www.gov.sg/",
+      "type": "official",
+      "language": "en",
+      "description": "Official Singapore government portal: services, policies and practical information for residents and newcomers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Charities.gov.sg — Charity Portal",
+      "url": "https://www.charities.gov.sg/",
+      "type": "associations",
+      "language": "en",
+      "description": "Official Commissioner of Charities portal: search the register of all charities and IPC-status organisations in Singapore.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Immigration & Checkpoints Authority (ICA)",
+      "url": "https://www.ica.gov.sg/",
+      "type": "official",
+      "language": "en",
+      "description": "Official authority for immigration and border control: passes, permits and services for foreigners in Singapore.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "volunteer.gov.sg — national volunteering portal",
+      "url": "https://www.volunteer.gov.sg/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official national volunteering portal: find volunteer opportunities with community partners across Singapore.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Singapore",
+      "url": "https://www.meetup.com/find/?location=Singapore",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Singapore.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

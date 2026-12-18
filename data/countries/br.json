@@ -1,0 +1,51 @@
+{
+  "name": "Brazil",
+  "code": "BR",
+  "links": [
+    {
+      "title": "gov.br — official portal",
+      "url": "https://www.gov.br/",
+      "type": "official",
+      "language": "pt",
+      "description": "Official Brazilian federal government portal: services, programmes and information for residents and newcomers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Mapa das OSC — Ipea",
+      "url": "https://mapaosc.ipea.gov.br/",
+      "type": "associations",
+      "language": "pt",
+      "description": "National map and directory of Brazilian civil society organisations, searchable by cause, state and city.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "UNE — União Nacional dos Estudantes",
+      "url": "https://www.une.org.br/",
+      "type": "students",
+      "language": "pt",
+      "description": "National Union of Students of Brazil: representation and activities for students across the country.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Atados — plataforma de voluntariado",
+      "url": "https://www.atados.com.br/",
+      "type": "volunteering",
+      "language": "pt",
+      "description": "Brazil's largest volunteering platform, connecting volunteers with thousands of NGOs nationwide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in São Paulo",
+      "url": "https://www.meetup.com/find/?location=Sao%20Paulo%2C%20Brazil",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Brazil.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

@@ -42,3 +42,9 @@ https://www.expat.com/en/business/asia/thailand/bangkok/24_associations-ngo/
 https://official\.bangkok\.go\.th/\?lang=en
 # Visit Bangkok festival calendar (blocks bots with 403)
 https://visit.bangkok.go.th/festival-calendar/
+# Links from main's city files (es/barcelona.json, br/sao-paulo.json) that
+# WAF-block lychee's user agent with persistent 403; verified in-session.
+https://guia.barcelona.cat/en/agenda
+# Regex-escape the query string (entries are treated as regex)
+https://guia\.barcelona\.cat/en/directoris/temes/associations\?code0=0062001002&tr=620&c=00620
+https://www2.prefeitura.sp.gov.br/web/cultura/w/bibliotecas/

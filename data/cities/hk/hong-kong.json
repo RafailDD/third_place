@@ -1,0 +1,91 @@
+{
+  "name": "Hong Kong",
+  "country": "HK",
+  "slug": "hong-kong",
+  "lat": 22.3193,
+  "lon": 114.1694,
+  "links": [
+    {
+      "title": "Major Local International Events — LCSD",
+      "url": "https://www.lcsd.gov.hk/en/programmes/programmeslist/mqme_prog/major.html",
+      "type": "official",
+      "language": "en",
+      "description": "Official list of major local and international events in Hong Kong from the Leisure and Cultural Services Department.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Performing Arts Event Calendar — LCSD",
+      "url": "https://www.lcsd.gov.hk/en/stth/programmes/eventcalendar.html",
+      "type": "events",
+      "language": "en",
+      "description": "LCSD performing arts event calendar covering venues across Hong Kong.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Event Calendar — Hong Kong Cultural Centre",
+      "url": "https://www.lcsd.gov.hk/en/hkcc/programmes/currentmonth.html",
+      "type": "events",
+      "language": "en",
+      "description": "Current month event calendar of the Hong Kong Cultural Centre.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Hong Kong Public Libraries — English",
+      "url": "https://www.hkpl.gov.hk/en/index.html",
+      "type": "libraries",
+      "language": "en",
+      "description": "English site of Hong Kong Public Libraries: 71 static libraries, mobile libraries and self-service points.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agency for Volunteer Service — English",
+      "url": "https://www.avs.org.hk/eng/home",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Hong Kong's Agency for Volunteer Service (founded 1970): volunteer registration and the V-HK portal.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Hong Kong",
+      "url": "https://www.internations.org/hong-kong-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Hong Kong.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Hong Kong",
+      "url": "https://www.meetup.com/find/hk--hong-kong/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Hong Kong.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student Societies — The University of Hong Kong",
+      "url": "https://leaf.cedars.hku.hk/student-societies/",
+      "type": "students",
+      "language": "en",
+      "description": "List of HKU student societies, including the International Cultural Exchange association.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Hong Kong Council of Social Service — English",
+      "url": "https://www.hkcss.org.hk/?lang=en",
+      "type": "associations",
+      "language": "en",
+      "description": "Federation of non-governmental social welfare organizations in Hong Kong, with an NGO directory.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

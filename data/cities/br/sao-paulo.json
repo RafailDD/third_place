@@ -1,0 +1,82 @@
+{
+  "name": "São Paulo",
+  "country": "BR",
+  "slug": "sao-paulo",
+  "lat": -23.5505,
+  "lon": -46.6333,
+  "links": [
+    {
+      "title": "Time Out São Paulo",
+      "url": "https://www.timeout.com/sao-paulo",
+      "type": "events",
+      "language": "en",
+      "description": "Ultimate guide to where to go, eat and sleep in São Paulo, with a curated events agenda.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "VEJA SÃO PAULO",
+      "url": "https://vejasp.abril.com.br/",
+      "type": "events",
+      "language": "pt",
+      "description": "Long-running São Paulo magazine with culture, concerts and city events coverage.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in São Paulo",
+      "url": "https://www.meetup.com/find/?location=Sao+Paulo%2C+Brazil",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in São Paulo.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Cadastro Único de Entidades (CENTS) — Prefeitura de São Paulo",
+      "url": "https://cents.prefeitura.sp.gov.br/default.aspx",
+      "type": "associations",
+      "language": "pt",
+      "description": "The City of São Paulo's unified registry of partner civil society organizations (terceiro setor).",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Bibliotecas — Secretaria Municipal de Cultura e Economia Criativa",
+      "url": "https://www2.prefeitura.sp.gov.br/web/cultura/w/bibliotecas/",
+      "type": "libraries",
+      "language": "pt",
+      "description": "The Sistema Municipal de Bibliotecas: 54 public libraries across São Paulo with addresses and hours.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Eventos — Jornal da USP",
+      "url": "https://jornal.usp.br/editorias/universidade/eventos/",
+      "type": "students",
+      "language": "pt",
+      "description": "Events agenda of the University of São Paulo's newspaper, covering campus and city cultural life.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations São Paulo",
+      "url": "https://www.internations.org/sao-paulo-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in São Paulo.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Atados — plataforma de voluntariado em São Paulo",
+      "url": "https://atados.com.br/cidade/sao-paulo",
+      "type": "volunteering",
+      "language": "pt",
+      "description": "Brazilian volunteering platform: browse and join volunteer projects in São Paulo.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

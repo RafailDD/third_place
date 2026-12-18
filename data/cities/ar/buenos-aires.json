@@ -1,0 +1,82 @@
+{
+  "name": "Buenos Aires",
+  "country": "AR",
+  "slug": "buenos-aires",
+  "lat": -34.6037,
+  "lon": -58.3816,
+  "links": [
+    {
+      "title": "Eventos — Turismo Buenos Aires",
+      "url": "https://turismo.buenosaires.gob.ar/es/eventos",
+      "type": "official",
+      "language": "es",
+      "description": "Official tourism site of the City of Buenos Aires: thousands of concerts, shows and cultural events each year.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Buenos Aires — Things to Do",
+      "url": "https://www.timeout.com/buenos-aires/things-to-do",
+      "type": "events",
+      "language": "en",
+      "description": "Curated agenda of the best things to do, eat and see in Buenos Aires.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Buenos Aires",
+      "url": "https://www.meetup.com/find/?location=Buenos+Aires%2C+Argentina",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Buenos Aires.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Registro de Organizaciones de la Sociedad Civil (CIOBA) — Buenos Aires Ciudad",
+      "url": "https://www.buenosaires.gob.ar/tramites/inscripcion-registro-organizaciones-de-la-sociedad-civil-cioba",
+      "type": "associations",
+      "language": "es",
+      "description": "The City of Buenos Aires' official registry of civil society organizations (CIOBA).",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Bibliotecas Públicas de la Ciudad — Buenos Aires",
+      "url": "https://www.buenosaires.gob.ar/bibliotecas",
+      "type": "libraries",
+      "language": "es",
+      "description": "The Red de Bibliotecas Públicas de la Ciudad: locations, hours and services of the city's public libraries.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Comunidad UBA — Universidad de Buenos Aires",
+      "url": "https://www.uba.ar/comunidaduba",
+      "type": "students",
+      "language": "es",
+      "description": "University of Buenos Aires community portal: sports, activities and student life for UBA students.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "InterNations Buenos Aires",
+      "url": "https://www.internations.org/buenos-aires-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Buenos Aires.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Programas de voluntariado (Voluntarios BA) — Buenos Aires Ciudad",
+      "url": "https://www.buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/programas-de-voluntariado",
+      "type": "volunteering",
+      "language": "es",
+      "description": "The City of Buenos Aires' volunteering programs: join Voluntarios BA and take part in city initiatives.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

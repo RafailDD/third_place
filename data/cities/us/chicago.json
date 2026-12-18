@@ -1,0 +1,82 @@
+{
+  "name": "Chicago",
+  "country": "US",
+  "slug": "chicago",
+  "lat": 41.8781,
+  "lon": -87.6298,
+  "links": [
+    {
+      "title": "Chicago Events — Choose Chicago",
+      "url": "https://www.choosechicago.com/events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official tourism office calendar of shows, festivals, concerts and sports events in Chicago.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Time Out Chicago — Things to Do",
+      "url": "https://www.timeout.com/chicago/things-to-do",
+      "type": "events",
+      "language": "en",
+      "description": "Curated guide to the best events, food and culture in Chicago.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Chicago Reader",
+      "url": "https://www.chicagoreader.com/",
+      "type": "events",
+      "language": "en",
+      "description": "Long-running alternative weekly with Chicago news, music listings (Early Warnings) and events (EverOut).",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Meetup — groups and events in Chicago",
+      "url": "https://www.meetup.com/find/?location=Chicago%2C%20IL",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Chicago.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Associations & Organizations — Choose Chicago",
+      "url": "https://www.choosechicago.com/listings/associations-organizations/",
+      "type": "associations",
+      "language": "en",
+      "description": "Official tourism directory of associations, clubs and organizations in and around Chicago.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Blueprint — University of Chicago student organizations",
+      "url": "https://blueprint.uchicago.edu/organizations",
+      "type": "students",
+      "language": "en",
+      "description": "UChicago's platform to browse, join and find events from 400+ recognized student organizations.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Expat.com — Chicago expat network",
+      "url": "https://www.expat.com/en/network/north-america/usa/chicago/",
+      "type": "expats",
+      "language": "en",
+      "description": "Social network and forums to connect with the expat community in Chicago.",
+      "free": true,
+      "verified": "2026-12-11"
+    },
+    {
+      "title": "Idealist — volunteering and nonprofit opportunities",
+      "url": "https://www.idealist.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Search volunteering opportunities and nonprofit organizations, including in Chicago.",
+      "free": true,
+      "verified": "2026-12-11"
+    }
+  ],
+  "places": []
+}

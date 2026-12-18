@@ -8,20 +8,27 @@ const base = import.meta.env.BASE_URL;
 <BaseLayout title="No links here yet — Third Places">
   <div class="empty-state" id="empty-city" data-base={base}>
     <h1 id="empty-city-name">This city</h1>
-    <p>
-      No links here yet — this city hasn't been curated so far. Know a good third place or event
-      agenda there? It can be added through a pull request on GitHub.
+    <p class="empty-copy">
+      No links here yet — this city hasn't been curated so far. If you know a good third place or a
+      local event agenda there, it can be added through a pull request on GitHub.
     </p>
-    <div class="map-overlay" style="position: static; justify-content: center; margin-bottom: 1.5rem;">
+    <button type="button" class="btn btn-disabled" disabled aria-disabled="true">
+      Suggest a link (coming soon)
+    </button>
+    <div class="map-overlay" style="position: static; justify-content: center; margin: 1.5rem 0;">
       <CitySearch />
     </div>
     <div id="empty-city-map" class="places-map" style="max-width: 560px; margin: 0 auto 1.5rem;" role="application" aria-label="Map showing the city location"></div>
+    <section class="nearest-cities" aria-labelledby="nearest-heading">
+      <h2 id="nearest-heading">Nearest curated cities</h2>
+      <ul id="nearest-list" class="nearest-list"></ul>
+    </section>
     <p><a class="btn" href={`${base}`}>Back to the world map</a></p>
   </div>
 
   <script>
-    import maplibregl from "maplibre-gl";
-    import "maplibre-gl/dist/maplibre-gl.css";
+    import { distanceKm } from "../lib/geo";
+    import type { CuratedCityRef } from "../lib/search";
 
     const root = document.getElementById("empty-city");
     if (root) {
@@ -33,9 +40,15 @@ const base = import.meta.env.BASE_URL;
       const lon = Number(params.get("lon") ?? "0");
       const heading = document.getElementById("empty-city-name");
       if (heading) heading.textContent = cc ? `${name}, ${cc}` : name;
+
       const mapEl = document.getElementById("empty-city-map");
-      if (mapEl && Number.isFinite(lat) && Number.isFinite(lon)) {
-        const map = new maplibregl.Map({
+      let mapStarted = false;
+      async function initMap() {
+        if (mapStarted || !mapEl || !Number.isFinite(lat) || !Number.isFinite(lon)) return;
+        mapStarted = true;
+        const ml = await import("maplibre-gl");
+        await import("maplibre-gl/dist/maplibre-gl.css");
+        const map = new ml.Map({
           container: mapEl,
           style: "https://tiles.openfreemap.org/styles/liberty",
           center: [lon, lat],
@@ -43,12 +56,56 @@ const base = import.meta.env.BASE_URL;
           attributionControl: false,
           interactive: false,
         });
-        map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
+        map.addControl(new ml.AttributionControl({ compact: true }), "bottom-right");
         map.on("load", () => {
-          new maplibregl.Marker().setLngLat([lon, lat]).addTo(map);
+          new ml.Marker().setLngLat([lon, lat]).addTo(map);
         });
       }
-      void base;
+      if ("IntersectionObserver" in window && mapEl) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            if (entries.some((en) => en.isIntersecting)) {
+              void initMap();
+              io.disconnect();
+            }
+          },
+          { rootMargin: "200px" },
+        );
+        io.observe(mapEl);
+      } else {
+        void initMap();
+      }
+
+      const nearestList = document.getElementById("nearest-list");
+      if (nearestList && Number.isFinite(lat) && Number.isFinite(lon)) {
+        fetch(`${base}curated-cities.json`)
+          .then((r) => r.json() as Promise<CuratedCityRef[]>)
+          .then((curated) => {
+            const withCoords = curated.filter(
+              (c): c is CuratedCityRef & { lat: number; lon: number } =>
+                typeof c.lat === "number" && typeof c.lon === "number",
+            );
+            const nearest = withCoords
+              .map((c) => ({ ...c, km: distanceKm(lat, lon, c.lat, c.lon) }))
+              .sort((a, b) => a.km - b.km)
+              .slice(0, 5);
+            nearestList.textContent = "";
+            for (const c of nearest) {
+              const li = document.createElement("li");
+              const a = document.createElement("a");
+              a.href = `${base}city/${c.cc}/${c.slug}/`;
+              a.textContent = c.name;
+              const meta = document.createElement("span");
+              meta.className = "city-meta";
+              meta.textContent = `${c.cc.toUpperCase()} · ${Math.round(c.km)} km away`;
+              li.append(a, meta);
+              nearestList.appendChild(li);
+            }
+          })
+          .catch(() => {
+            nearestList.textContent = "";
+          });
+      }
     }
   </script>
 </BaseLayout>

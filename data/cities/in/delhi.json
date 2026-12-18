@@ -1,0 +1,82 @@
+{
+  "name": "Delhi",
+  "country": "IN",
+  "slug": "delhi",
+  "lat": 28.7041,
+  "lon": 77.1025,
+  "links": [
+    {
+      "title": "Events in Delhi — Visit Delhi",
+      "url": "https://visitdilli.com/events",
+      "type": "events",
+      "language": "en",
+      "description": "Festivals, concerts, exhibitions and other events in Delhi.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "AllEvents — New Delhi events",
+      "url": "https://allevents.in/new-delhi",
+      "type": "events",
+      "language": "en",
+      "description": "Upcoming events and activities in Delhi (New Delhi).",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "BookMyShow — Delhi events",
+      "url": "https://in.bookmyshow.com/explore/events-delhi",
+      "type": "events",
+      "language": "en",
+      "description": "Music, comedy, theatre, sports and workshops happening in Delhi.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Delhi",
+      "url": "https://www.meetup.com/find/in--delhi/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Delhi.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat groups in Delhi — Meetup",
+      "url": "https://www.meetup.com/topics/expats-in-delhi/all/",
+      "type": "expats",
+      "language": "en",
+      "description": "Meetup groups for expats and internationals in Delhi.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "British Council New Delhi library",
+      "url": "https://www.britishcouncil.in/library/about/new-delhi",
+      "type": "libraries",
+      "language": "en",
+      "description": "British Council library in New Delhi with membership, collections and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer — Goonj",
+      "url": "https://goonj.org/volunteer/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteer with Goonj, an NGO with a Delhi office working on clothing, education and disaster relief.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "International Students — Jawaharlal Nehru University",
+      "url": "https://www.jnu.ac.in/Admission/International",
+      "type": "students",
+      "language": "en",
+      "description": "Admission procedures and support for international students at JNU in New Delhi.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

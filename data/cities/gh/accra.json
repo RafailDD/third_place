@@ -1,0 +1,82 @@
+{
+  "name": "Accra",
+  "country": "GH",
+  "slug": "accra",
+  "lat": 5.60375,
+  "lon": -0.18698,
+  "links": [
+    {
+      "title": "AccraAgenda — what's on in Accra",
+      "url": "https://www.accragenda.com/",
+      "type": "events",
+      "language": "en",
+      "description": "Accra's events agenda: music, art, food and community happenings around the city.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Things to Do in Accra — events and festivals",
+      "url": "https://thingstodoinaccra.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Events and festivals calendar for Accra: what's on this year, month by month.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Accra",
+      "url": "https://www.meetup.com/find/gh--accra/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Accra.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Local NGO directory — BusinessGhana",
+      "url": "https://www.businessghana.com/site/directory/ngo-local/ngos",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of Ghanaian NGOs and associations, searchable by region and cause.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Ghana Library Authority",
+      "url": "https://www.library.gov.gh/",
+      "type": "libraries",
+      "language": "en",
+      "description": "National public library service of Ghana, running branch libraries across Greater Accra.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student Services — University of Ghana",
+      "url": "https://www.ug.edu.gh/students-services",
+      "type": "students",
+      "language": "en",
+      "description": "University of Ghana student services and Students' Representative Council (SRC) information.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Accra",
+      "url": "https://www.internations.org/accra-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Accra.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer — Ghana Red Cross Society",
+      "url": "https://redcross-ghana.org/volunteer/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Become a volunteer with the Ghana Red Cross Society, headquartered in Accra.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Auckland",
+  "country": "NZ",
+  "slug": "auckland",
+  "lat": -36.84846,
+  "lon": 174.76333,
+  "links": [
+    {
+      "title": "Auckland Events — OurAuckland (Auckland Council)",
+      "url": "https://ourauckland.aucklandcouncil.govt.nz/events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official Auckland Council events listing: festivals, markets, workshops and neighbourhood events across the region.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's On in Auckland — AucklandNZ",
+      "url": "https://www.aucklandnz.com/events",
+      "type": "events",
+      "language": "en",
+      "description": "What's on in Auckland: concerts, gigs, shows, sport and festivals.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Auckland",
+      "url": "https://www.meetup.com/find/nz--auckland/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Auckland.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Charities Register — Charities Services",
+      "url": "https://www.charities.govt.nz/charities-in-new-zealand/the-charities-register",
+      "type": "associations",
+      "language": "en",
+      "description": "New Zealand's official public register of charities and community organisations, searchable by location and cause.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Auckland Libraries — OverDrive e-collection",
+      "url": "https://auckland.overdrive.com/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Free e-books and audiobooks from Auckland Council Libraries via OverDrive/Libby.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Auckland University Students' Association (AUSA)",
+      "url": "https://ausa.org.nz/",
+      "type": "students",
+      "language": "en",
+      "description": "Student association of the University of Auckland: advocacy, clubs, events and support services.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Auckland",
+      "url": "https://www.internations.org/auckland-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Auckland.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteering Auckland",
+      "url": "https://volunteeringauckland.org.nz/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Browse volunteering opportunities with Auckland non-profit organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

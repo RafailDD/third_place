@@ -1,0 +1,91 @@
+{
+  "name": "Kigali",
+  "country": "RW",
+  "slug": "kigali",
+  "lat": -1.94406,
+  "lon": 30.06193,
+  "links": [
+    {
+      "title": "City of Kigali — kigalicity.gov.rw",
+      "url": "https://www.kigalicity.gov.rw/",
+      "type": "official",
+      "language": "en",
+      "description": "Official City of Kigali website: news, services and guide to living and doing business in Kigali.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "AllEvents — Kigali",
+      "url": "https://allevents.in/kigali/all",
+      "type": "events",
+      "language": "en",
+      "description": "Upcoming events in Kigali: concerts, conferences, parties and performances.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "EventsBash — events in Kigali and Rwanda",
+      "url": "https://eventsbash.rw/",
+      "type": "events",
+      "language": "en",
+      "description": "Rwandan events platform listing every upcoming event in Kigali.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Kigali",
+      "url": "https://www.meetup.com/find/rw--kigali/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Kigali.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Rwanda NGOs Forum",
+      "url": "https://rwandangoforum.rw/",
+      "type": "associations",
+      "language": "en",
+      "description": "National network and directory of local NGOs in Rwanda.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Kigali Public Library",
+      "url": "https://kplonline.org/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Kigali's public library in Kacyiru: open to all, with reading, learning and community programmes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Students — University of Rwanda",
+      "url": "https://ur.ac.rw/?-Students-",
+      "type": "students",
+      "language": "en",
+      "description": "Student information and services of the University of Rwanda, with campuses in Kigali.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Kigali",
+      "url": "https://www.internations.org/kigali-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Kigali.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "UN Volunteer — UNDP Rwanda",
+      "url": "https://www.undp.org/rwanda/un-volunteer-0",
+      "type": "volunteering",
+      "language": "en",
+      "description": "United Nations Volunteer opportunities in Rwanda, based in Kigali.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -42,3 +42,18 @@
   with the geojson changes and the per-city summary.
 - Seeded `data/places-osm/` for 21 of 30 cities in-session; the scheduled action completes
   the rest. Tests: category mapping, Overpass parsing, diff counts, dedup (66 total).
+
+## 2026-12-18 — Links: Oceania and Africa (third_place T8i)
+
+- Added 9 city files (`places` left empty): Auckland (NZ), Brisbane (AU), Perth (AU),
+  Lagos (NG), Accra (GH), Casablanca (MA), Cairo (EG), Johannesburg (ZA), Kigali (RW).
+  Each has 8–10 curated links across events, community, official, associations, libraries,
+  students, expats and volunteering.
+- Every link in `data/cities/` was opened in-session on 2026-12-18 and only added with
+  `"verified": "2026-12-18"` if it loaded and matched its description. Links that could not
+  be opened (Eventbrite pages, aucklandlibraries.govt.nz, ama.gov.gh, cairo.gov.eg, bot-check
+  or network-failure sites) went to `data/candidates/<cc>-<slug>.md` with a one-line note.
+- `npm run validate`: 39 city files valid. Link checker (lychee 0.24.2, same args as CI over
+  the 9 new files): 72/77 OK; the 5 errors are 403/502 bot-block responses from sites that do
+  load in a browser session (ourauckland, charities.govt.nz, undp.org ×2, britishcouncil.org.ng)
+  — they were verified via in-session page opens. (third_place T8i)

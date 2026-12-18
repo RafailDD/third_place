@@ -1,0 +1,6788 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67071,
+          40.4261
+        ]
+      },
+      "properties": {
+        "name": "[B]-bar Specialty Coffee",
+        "category": "cafe",
+        "url": "https://instagram.com/b.bar.madrid",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "osmId": "node/13745464875"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69496,
+          40.41188
+        ]
+      },
+      "properties": {
+        "name": "Acid Café",
+        "category": "cafe",
+        "url": "https://www.acidcafe.es/",
+        "osmId": "node/10608895927"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71576,
+          40.42475
+        ]
+      },
+      "properties": {
+        "name": "Adorado Bar Ferraz",
+        "category": "cafe",
+        "url": "https://www.adoradobar.es/",
+        "opening_hours": "We-Th 09:00-17:00; Fr-Su 09:00-21:00",
+        "osmId": "node/623071230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70467,
+          40.41061
+        ]
+      },
+      "properties": {
+        "name": "Adorado Bar Lavapies",
+        "category": "cafe",
+        "url": "https://www.adoradobar.es/",
+        "opening_hours": "Sa-Su 10:00-21:00; Mo-Fr 09:00-21:00",
+        "osmId": "node/8808516523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64531,
+          40.43298
+        ]
+      },
+      "properties": {
+        "name": "Alma Nomad Fabrica",
+        "category": "cafe",
+        "url": "https://almanomadbakery.com/",
+        "opening_hours": "Tu-Sa 09:00-15:00",
+        "osmId": "node/13670427701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65525,
+          40.4112
+        ]
+      },
+      "properties": {
+        "name": "Amazonia Açaí",
+        "category": "cafe",
+        "url": "https://amazoniacai.com/local/madrid/amazonia-acai-moratalaz/",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "osmId": "node/13088847102"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70632,
+          40.42417
+        ]
+      },
+      "properties": {
+        "name": "Ambu Coffee",
+        "category": "cafe",
+        "url": "https://ambu.coffee/",
+        "osmId": "node/2668463117"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71113,
+          40.41794
+        ]
+      },
+      "properties": {
+        "name": "Bajocero",
+        "category": "cafe",
+        "url": "https://bajocero.es/tiendas/",
+        "osmId": "node/9872634506"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70167,
+          40.42439
+        ]
+      },
+      "properties": {
+        "name": "Bianchi Kiosko Caffè",
+        "category": "cafe",
+        "url": "http://www.bianchikioskocaffe.com/",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-20:00",
+        "osmId": "node/4324998191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69415,
+          40.39457
+        ]
+      },
+      "properties": {
+        "name": "Bite Me Café",
+        "category": "cafe",
+        "url": "https://bitememadrid.com/",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa-Su 10:00-20:30",
+        "osmId": "node/9788535217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6823,
+          40.42913
+        ]
+      },
+      "properties": {
+        "name": "Black Ristretto",
+        "category": "cafe",
+        "url": "https://www.blackristretto.es/",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00",
+        "osmId": "node/11222675304"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70415,
+          40.41968
+        ]
+      },
+      "properties": {
+        "name": "Bon Appetit",
+        "category": "cafe",
+        "url": "https://www.hotelavenidagranvia.com/cafeteria",
+        "opening_hours": "PH off",
+        "osmId": "node/4456198027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69884,
+          40.41417
+        ]
+      },
+      "properties": {
+        "name": "Brown Bear Bakery",
+        "category": "cafe",
+        "url": "http://www.brownbearbakery.es/",
+        "opening_hours": "Mo-Su 08:30-21:00",
+        "osmId": "node/4394691969"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7028,
+          40.42162
+        ]
+      },
+      "properties": {
+        "name": "Brunch Club Cafe",
+        "category": "cafe",
+        "url": "https://www.brunchclubcafe.com/",
+        "opening_hours": "Mo-Th 09:30-17:00; Fr 09:30-17:00; Sa 10:00-17:00; Su 10:00-17:00",
+        "osmId": "node/6329045141"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70858,
+          40.42572
+        ]
+      },
+      "properties": {
+        "name": "Brunchit",
+        "category": "cafe",
+        "url": "https://brunchit.es/restaurantes/brunch-madrid-malasana/",
+        "opening_hours": "Mo-Su 08:30-15:30",
+        "osmId": "node/14471377402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70733,
+          40.41752
+        ]
+      },
+      "properties": {
+        "name": "Café & Té",
+        "category": "cafe",
+        "url": "http://cafeandte.com/",
+        "opening_hours": "Mo-Su 08:00-02:00",
+        "osmId": "node/1645108338"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70184,
+          40.41663
+        ]
+      },
+      "properties": {
+        "name": "Café & Té",
+        "category": "cafe",
+        "url": "http://cafeandte.com/",
+        "osmId": "node/4237445572"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70396,
+          40.41788
+        ]
+      },
+      "properties": {
+        "name": "Café & Té",
+        "category": "cafe",
+        "url": "http://cafeandte.com/",
+        "opening_hours": "PH off",
+        "osmId": "node/5431727958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70737,
+          40.42324
+        ]
+      },
+      "properties": {
+        "name": "Café Angélica",
+        "category": "cafe",
+        "url": "https://cafeangelica.es/",
+        "osmId": "node/2681923270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69663,
+          40.42427
+        ]
+      },
+      "properties": {
+        "name": "Café Belén",
+        "category": "cafe",
+        "url": "https://elcafebelen.com/",
+        "osmId": "node/4962850621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70086,
+          40.40932
+        ]
+      },
+      "properties": {
+        "name": "Café de Barbieri",
+        "category": "cafe",
+        "url": "https://www.cafebarbieri.com/",
+        "osmId": "node/1645108302"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71038,
+          40.42073
+        ]
+      },
+      "properties": {
+        "name": "Café de Chinitas",
+        "category": "cafe",
+        "url": "https://www.chinitas.com/",
+        "opening_hours": "Mo-Su 19:00-00:00",
+        "osmId": "node/4356511611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70394,
+          40.42814
+        ]
+      },
+      "properties": {
+        "name": "Café de Ruiz",
+        "category": "cafe",
+        "url": "https://cafederuiz.com/",
+        "osmId": "node/2704017922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.55236,
+          40.4077
+        ]
+      },
+      "properties": {
+        "name": "Café di Mario",
+        "category": "cafe",
+        "url": "https://cafedamario.deterrazas.com/",
+        "osmId": "node/10836463154"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71477,
+          40.43298
+        ]
+      },
+      "properties": {
+        "name": "Café Green Bakery",
+        "category": "cafe",
+        "url": "https://www.cafegreenbakery.es/",
+        "opening_hours": "Tu-Fr 09:30-20:00; Sa 09:00-17:00; Su 10:00-17:00",
+        "osmId": "node/4323143131"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7028,
+          40.41123
+        ]
+      },
+      "properties": {
+        "name": "Café Lula | Brunch Lavapiés",
+        "category": "cafe",
+        "url": "https://www.instagram.com/lulacafelavapies",
+        "osmId": "node/13943778103"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69132,
+          40.41304
+        ]
+      },
+      "properties": {
+        "name": "Café Murillo",
+        "category": "cafe",
+        "url": "https://murillocafe.com/",
+        "opening_hours": "Mo-Sa 12:00-24:00; Su 12:00-17:30",
+        "osmId": "node/4481242981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67316,
+          40.40597
+        ]
+      },
+      "properties": {
+        "name": "Café P.A.T.",
+        "category": "cafe",
+        "url": "https://www.cafepat.com/",
+        "opening_hours": "Su 10:00-17:00; We-Sa 10:00-17:00, 20:00-23:00",
+        "osmId": "node/13912188601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68563,
+          40.4698
+        ]
+      },
+      "properties": {
+        "name": "Café Plaza",
+        "category": "cafe",
+        "url": "https://cafe-plaza.eatbu.com/",
+        "opening_hours": "Mo-Fr 07:00-21:00",
+        "osmId": "node/6635179671"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70433,
+          40.44173
+        ]
+      },
+      "properties": {
+        "name": "Café Run Run Run",
+        "category": "cafe",
+        "url": "https://grupolamusa.com/en/cafe-run-run-run",
+        "opening_hours": "Mo-Th 10:00-23:00; Fr, Sa 10:00-00:00; Su 10:00-18:00",
+        "osmId": "node/10718588272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70061,
+          40.43316
+        ]
+      },
+      "properties": {
+        "name": "Café Té Ando",
+        "category": "cafe",
+        "url": "http://cafeteando.es/",
+        "opening_hours": "Mo-Fr 09:00-13:00,15:00-19:00; Sa 10:00-19:00; Su 10:00-14:00",
+        "osmId": "node/4705244976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67272,
+          40.40677
+        ]
+      },
+      "properties": {
+        "name": "Café Troy",
+        "category": "cafe",
+        "url": "http://cafe-bar-troy.eatbu.com/",
+        "opening_hours": "Mo-Su 07:00-00:00",
+        "osmId": "node/2836475122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71538,
+          40.42522
+        ]
+      },
+      "properties": {
+        "name": "Café Viena",
+        "category": "cafe",
+        "url": "http://www.vienacapellanes.com/",
+        "osmId": "node/623071231"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68984,
+          40.42105
+        ]
+      },
+      "properties": {
+        "name": "Café Villalar",
+        "category": "cafe",
+        "url": "https://cafeteriavillalar.eatbu.com/",
+        "osmId": "node/2977298934"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70509,
+          40.40217
+        ]
+      },
+      "properties": {
+        "name": "Café Ziryab (Tablao Flamenco)",
+        "category": "cafe",
+        "url": "https://www.cafeziryab.com/",
+        "osmId": "node/6253362485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7178,
+          40.42889
+        ]
+      },
+      "properties": {
+        "name": "Cafebrería ad Hoc",
+        "category": "cafe",
+        "url": "https://cafebreriaadhoc.com/",
+        "opening_hours": "Mo-Sa 10:00-22:00",
+        "osmId": "node/11502956898"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70277,
+          40.40835
+        ]
+      },
+      "properties": {
+        "name": "Cafelito",
+        "category": "cafe",
+        "url": "https://www.cafelito.es/",
+        "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 09:00-21:00",
+        "osmId": "node/3225103427"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70713,
+          40.4351
+        ]
+      },
+      "properties": {
+        "name": "Cafés Guayacán",
+        "category": "cafe",
+        "url": "https://www.cafesguayacan.com/",
+        "opening_hours": "Mo-Sa",
+        "osmId": "node/3890161701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70382,
+          40.4177
+        ]
+      },
+      "properties": {
+        "name": "Cafetería Armenia",
+        "category": "cafe",
+        "url": "https://cafeteriaarmenia.es/",
+        "opening_hours": "PH off",
+        "osmId": "node/5431727961"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64817,
+          40.42728
+        ]
+      },
+      "properties": {
+        "name": "Cafetería Bar Norte",
+        "category": "cafe",
+        "url": "https://bar-cafeteria-norte.eatbu.com/",
+        "osmId": "node/11945313881"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7005,
+          40.41439
+        ]
+      },
+      "properties": {
+        "name": "A.R.G.O.",
+        "category": "community-centre",
+        "url": "https://argoasociacion.es/",
+        "osmId": "node/5676157527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.691,
+          40.46889
+        ]
+      },
+      "properties": {
+        "name": "ADRA Centro de atención a Inmigrantes",
+        "category": "community-centre",
+        "osmId": "node/4461333783"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69634,
+          40.46818
+        ]
+      },
+      "properties": {
+        "name": "Agrupación Astronómica de Madrid",
+        "category": "community-centre",
+        "osmId": "node/3441257230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7843,
+          40.45891
+        ]
+      },
+      "properties": {
+        "name": "Aravaca Innovation Lab AIL",
+        "category": "community-centre",
+        "url": "https://www.madridinnova.es/espacios/aravaca/",
+        "osmId": "way/1193085078"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76614,
+          40.39205
+        ]
+      },
+      "properties": {
+        "name": "Artestudio",
+        "category": "community-centre",
+        "osmId": "node/9496532112"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69494,
+          40.42634
+        ]
+      },
+      "properties": {
+        "name": "ASM 28",
+        "category": "community-centre",
+        "osmId": "node/1319826831"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62682,
+          40.37972
+        ]
+      },
+      "properties": {
+        "name": "Asociación benéfica cultural árabe",
+        "category": "community-centre",
+        "osmId": "node/6195249609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65664,
+          40.38547
+        ]
+      },
+      "properties": {
+        "name": "Asociación Cultural LaKalle",
+        "category": "community-centre",
+        "osmId": "node/6478969812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74596,
+          40.40262
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Amigos de las Brigadas Internacionales (AABI)",
+        "category": "community-centre",
+        "osmId": "node/11113937423"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69164,
+          40.39846
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Amigos del Ferrocarril de Madrid",
+        "category": "community-centre",
+        "url": "https://www.aafmadrid.es/",
+        "osmId": "node/12324539599"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64882,
+          40.40885
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Estudiantes de Diseño de Madrid",
+        "category": "community-centre",
+        "url": "https://aedm.org.es/",
+        "opening_hours": "Mo-Fr 08:30-14:30, 15:30-21:35",
+        "osmId": "node/13710607201"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72633,
+          40.41064
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Vecinos Colonia Juan Tornero - Puerta del Ángel",
+        "category": "community-centre",
+        "osmId": "way/60321351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69037,
+          40.34195
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Vecinos La Unidad",
+        "category": "community-centre",
+        "osmId": "way/287275360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6406,
+          40.39254
+        ]
+      },
+      "properties": {
+        "name": "Asociación de vecinos Nuevas Palomeras",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 18:00-20:30",
+        "osmId": "node/9129835465"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63936,
+          40.38322
+        ]
+      },
+      "properties": {
+        "name": "Asociación de vecinos Palomeras Sureste",
+        "category": "community-centre",
+        "url": "https://www.avpalomerassureste.org/",
+        "osmId": "way/1071627646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73654,
+          40.41106
+        ]
+      },
+      "properties": {
+        "name": "Asociación La Pértiga",
+        "category": "community-centre",
+        "url": "https://asociacionlapertiga.wordpress.com/",
+        "osmId": "way/338313755"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64208,
+          40.47389
+        ]
+      },
+      "properties": {
+        "name": "Asociación Pueblo de Hortaleza",
+        "category": "community-centre",
+        "osmId": "way/1466353027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67115,
+          40.43553
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal \"La Atenea\"",
+        "category": "community-centre",
+        "osmId": "node/11032368105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76999,
+          40.39871
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal Campamento",
+        "category": "community-centre",
+        "url": "https://avcampamento.org/",
+        "osmId": "node/13202102448"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76077,
+          40.39008
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal de Aluche",
+        "category": "community-centre",
+        "url": "https://www.avaluche.org/",
+        "osmId": "node/11103060731"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74477,
+          40.403
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal de Lucero",
+        "category": "community-centre",
+        "osmId": "node/6796036925"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66432,
+          40.39187
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal Puente de Vallecas San Diego",
+        "category": "community-centre",
+        "osmId": "node/11107337517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69831,
+          40.41517
+        ]
+      },
+      "properties": {
+        "name": "Ateneo Científico, Literario y Artístico de Madrid",
+        "category": "community-centre",
+        "url": "https://www.ateneodemadrid.com/",
+        "osmId": "way/1022094161"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70449,
+          40.40342
+        ]
+      },
+      "properties": {
+        "name": "Ateneo La Maliciosa",
+        "category": "community-centre",
+        "url": "https://ateneomaliciosa.net/",
+        "osmId": "node/9538589025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65144,
+          40.38844
+        ]
+      },
+      "properties": {
+        "name": "Ateneo Republicano de Vallekas",
+        "category": "community-centre",
+        "url": "https://www.ateneorepublicanodevallecas.org/",
+        "osmId": "node/11113877074"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69549,
+          40.4074
+        ]
+      },
+      "properties": {
+        "name": "Auditorio (Museo Nacional Centro de Arte Reina Sofía)",
+        "category": "community-centre",
+        "osmId": "way/288994064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67767,
+          40.44604
+        ]
+      },
+      "properties": {
+        "name": "Auditorio Nacional de Música",
+        "category": "community-centre",
+        "url": "https://www.auditorionacional.mcu.es/contenido/informacion/es/informacion-general/",
+        "osmId": "way/27125344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76413,
+          40.38523
+        ]
+      },
+      "properties": {
+        "name": "Auditorio y Sala de Exposiciones Paco de Lucía",
+        "category": "community-centre",
+        "osmId": "node/4173744318"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66729,
+          40.3933
+        ]
+      },
+      "properties": {
+        "name": "Boa mistura",
+        "category": "community-centre",
+        "url": "https://boamistura.com/",
+        "osmId": "node/9915124575"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65021,
+          40.42445
+        ]
+      },
+      "properties": {
+        "name": "C. Servicios Sociales Santa Felicidad",
+        "category": "community-centre",
+        "osmId": "way/320240479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71063,
+          40.4019
+        ]
+      },
+      "properties": {
+        "name": "C.D. Pirámides",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 10:00-17:00",
+        "osmId": "node/4220272211"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70292,
+          40.40591
+        ]
+      },
+      "properties": {
+        "name": "C.S.A. Tabacalera de Lavapiés",
+        "category": "community-centre",
+        "url": "https://www.latabacalera.net/",
+        "opening_hours": "\"Suele abrir por las tardes.\"",
+        "osmId": "node/6618793711"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67521,
+          40.41325
+        ]
+      },
+      "properties": {
+        "name": "Casa de Cantabria en Madrid",
+        "category": "community-centre",
+        "url": "https://casacantabriamadrid.com/",
+        "osmId": "way/245262899"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70061,
+          40.45604
+        ]
+      },
+      "properties": {
+        "name": "Casa de Familias Eduardo Dato",
+        "category": "community-centre",
+        "osmId": "node/12681470208"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70402,
+          40.42293
+        ]
+      },
+      "properties": {
+        "name": "Casa de León",
+        "category": "community-centre",
+        "url": "https://www.casaleon.org/",
+        "osmId": "node/2665141549"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.75343,
+          40.36988
+        ]
+      },
+      "properties": {
+        "name": "Casa del Barrio de Carabanchel",
+        "category": "community-centre",
+        "osmId": "way/238818616"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69872,
+          40.3924
+        ]
+      },
+      "properties": {
+        "name": "Casa del Lector",
+        "category": "community-centre",
+        "osmId": "way/25850695"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68683,
+          40.34253
+        ]
+      },
+      "properties": {
+        "name": "Casa San Cristóbal",
+        "category": "community-centre",
+        "url": "https://www.fundacionmontemadrid.es/casa-san-cristobal/",
+        "osmId": "way/402782959"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73455,
+          40.39196
+        ]
+      },
+      "properties": {
+        "name": "Casabanchel",
+        "category": "community-centre",
+        "osmId": "node/13650170844"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67655,
+          40.40652
+        ]
+      },
+      "properties": {
+        "name": "Centro Actúa",
+        "category": "community-centre",
+        "osmId": "node/9592714274"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70329,
+          40.42214
+        ]
+      },
+      "properties": {
+        "name": "Centro Asociativo Pedro Zerolo",
+        "category": "community-centre",
+        "url": "https://www.cogam.es/centro-asociativo-pedro-zerolo/",
+        "osmId": "node/6245710135"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65563,
+          40.39336
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Alberto Sánchez",
+        "category": "community-centre",
+        "osmId": "way/309031197"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62167,
+          40.41971
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Antonio Machado",
+        "category": "community-centre",
+        "osmId": "way/169959650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.78605,
+          40.45843
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Aravaca",
+        "category": "community-centre",
+        "osmId": "way/27323321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67092,
+          40.43206
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Buenavista",
+        "category": "community-centre",
+        "osmId": "way/316207515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65465,
+          40.46093
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Carril del Conde",
+        "category": "community-centre",
+        "osmId": "way/416627764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70035,
+          40.39443
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Casa del Reloj",
+        "category": "community-centre",
+        "osmId": "node/4173744323"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.59799,
+          40.44842
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Ciudad Pegaso",
+        "category": "community-centre",
+        "osmId": "way/416627765"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70973,
+          40.42768
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Clara del Rey - Museo ABC",
+        "category": "community-centre",
+        "osmId": "way/382050440"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69016,
+          40.42823
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Coreano",
+        "category": "community-centre",
+        "url": "https://spain.korean-culture.org/es",
+        "osmId": "node/13673796671"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67703,
+          40.4018
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Daoiz y Velarde",
+        "category": "community-centre",
+        "url": "https://www.madrid-destino.com/daoiz-velarde",
+        "osmId": "node/14329834702"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67803,
+          40.43408
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de China",
+        "category": "community-centre",
+        "opening_hours": "Tu-Fr 11:30-13:30,17:30-20:30; Sa 11:30-14:00",
+        "osmId": "node/6325593428"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74669,
+          40.40274
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de la Mujer",
+        "category": "community-centre",
+        "osmId": "node/4173744325"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6897,
+          40.42525
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de la Villa de Madrid",
+        "category": "community-centre",
+        "osmId": "node/5423721318"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68372,
+          40.40456
+        ]
+      },
+      "properties": {
+        "name": "Centro cultural de personas sordas de Madrid",
+        "category": "community-centre",
+        "osmId": "node/11887511654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60703,
+          40.49285
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de Valdebebas - Alfonso Ussía",
+        "category": "community-centre",
+        "osmId": "way/1435700601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6976,
+          40.46902
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Eduardo Úrculo",
+        "category": "community-centre",
+        "osmId": "node/2085310026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60858,
+          40.4053
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural El Madroño",
+        "category": "community-centre",
+        "osmId": "way/132635686"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66001,
+          40.37368
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural el Pozo del Tío Raimundo",
+        "category": "community-centre",
+        "osmId": "way/255493340"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64678,
+          40.4061
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural El Torito",
+        "category": "community-centre",
+        "osmId": "way/145281834"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69013,
+          40.42573
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Emilia Pardo Bazán",
+        "category": "community-centre",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Cultura-y-ocio/Direcciones-y-telefonos/Centro-Cultural-Emilia-Pardo-Bazan-Salamanca-/",
+        "osmId": "node/13167698895"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65074,
+          40.46492
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Federico Chueca",
+        "category": "community-centre",
+        "osmId": "way/338170296"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65074,
+          40.46496
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Federico Chueca",
+        "category": "community-centre",
+        "osmId": "way/338170297"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.75621,
+          40.39559
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Fernando de los Ríos",
+        "category": "community-centre",
+        "osmId": "way/4950426"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7169,
+          40.39146
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Fernando Lázaro Carreter",
+        "category": "community-centre",
+        "osmId": "way/302644187"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60124,
+          40.40238
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Fuente de San Pedro - Valderrivas",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-21:30; Sa-Su 09:00-21:30; PH 09:00-21:30; Jan 01,Dec 24,25,31 closed",
+        "osmId": "way/1456307628"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71067,
+          40.43386
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Galileo",
+        "category": "community-centre",
+        "osmId": "way/347355745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.59378,
+          40.46076
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Gloria Fuertes",
+        "category": "community-centre",
+        "osmId": "way/50829523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64201,
+          40.47692
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Hortaleza",
+        "category": "community-centre",
+        "osmId": "way/339068450"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70756,
+          40.38509
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Islámico Dar-Us-Salam",
+        "category": "community-centre",
+        "osmId": "node/12644308420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.57284,
+          40.44668
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural José Luis López Vázquez",
+        "category": "community-centre",
+        "osmId": "way/256920188"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7492,
+          40.40151
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural José Luis Sampedro",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-21:30; Sa 09:00-13:30",
+        "osmId": "way/126868711"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71214,
+          40.45825
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Juan Gris",
+        "category": "community-centre",
+        "osmId": "way/356570022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71946,
+          40.46677
+        ]
+      },
+      "properties": {
+        "name": "Centro cultural Julio Cortázar",
+        "category": "community-centre",
+        "osmId": "way/184262362"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70747,
+          40.38989
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Juvenil Usera",
+        "category": "community-centre",
+        "osmId": "way/401613785"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65045,
+          40.42409
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural La Elipa",
+        "category": "community-centre",
+        "osmId": "node/4610120697"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70915,
+          40.47959
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural La Vaguada",
+        "category": "community-centre",
+        "osmId": "way/97158785"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67365,
+          40.39697
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Las Californias",
+        "category": "community-centre",
+        "osmId": "way/244747732"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6717,
+          40.38624
+        ]
+      },
+      "properties": {
+        "name": "Centro cultural Lope de Vega",
+        "category": "community-centre",
+        "osmId": "way/299758530"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67669,
+          40.35098
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Los Rosales",
+        "category": "community-centre",
+        "osmId": "way/334270363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67722,
+          40.41814
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Mercado de Ibiza",
+        "category": "community-centre",
+        "osmId": "node/4173744324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70831,
+          40.36937
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Meseta de Orcasitas",
+        "category": "community-centre",
+        "osmId": "way/254025042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70114,
+          40.36667
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Orcasur",
+        "category": "community-centre",
+        "osmId": "way/330451578"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.75839,
+          40.39763
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Pablo Picasso",
+        "category": "community-centre",
+        "osmId": "node/11103124732"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61348,
+          40.38111
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Pilar Miró",
+        "category": "community-centre",
+        "url": "https://www.comunidad.madrid/centros/centro-cultural-pilar-miro",
+        "osmId": "way/296119217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63746,
+          40.43633
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Príncipe de Asturias",
+        "category": "community-centre",
+        "osmId": "way/335346629"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71187,
+          40.40745
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Puerta de Toledo",
+        "category": "community-centre",
+        "osmId": "way/345791042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66281,
+          40.42242
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Quinta del Berro",
+        "category": "community-centre",
+        "osmId": "way/300526178"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74189,
+          40.37703
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural San Francisco-La Prensa",
+        "category": "community-centre",
+        "osmId": "way/403548248"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73269,
+          40.40638
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural San José de Calasanz",
+        "category": "community-centre",
+        "osmId": "way/416627766"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65776,
+          40.45225
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural San Juan Bautista",
+        "category": "community-centre",
+        "osmId": "way/175662020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6557,
+          40.4901
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Sanchinarro",
+        "category": "community-centre",
+        "url": "https://centroculturalsanchinarro.com/",
+        "osmId": "way/236316088"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.77457,
+          40.3997
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Sara Montiel",
+        "category": "community-centre",
+        "osmId": "way/416627767"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.58756,
+          40.45528
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Teresa de Calcuta",
+        "category": "community-centre",
+        "osmId": "way/47219821"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71095,
+          40.38116
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Usera I",
+        "category": "community-centre",
+        "osmId": "way/404746881"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70901,
+          40.38434
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Usera II",
+        "category": "community-centre",
+        "osmId": "way/403067068"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62103,
+          40.39959
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Valdebernardo",
+        "category": "community-centre",
+        "osmId": "way/274052801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69324,
+          40.48097
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Valle Inclán",
+        "category": "community-centre",
+        "osmId": "way/15581800"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61606,
+          40.36686
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural y Biblioteca Benjamín Palencia",
+        "category": "community-centre",
+        "osmId": "way/1456257518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60621,
+          40.3829
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Zazuar",
+        "category": "community-centre",
+        "osmId": "way/315554010"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65756,
+          40.40652
+        ]
+      },
+      "properties": {
+        "name": "Centro de Atención Temprana de ADEMO",
+        "category": "community-centre",
+        "osmId": "way/292746420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69553,
+          40.43498
+        ]
+      },
+      "properties": {
+        "name": "Centro de día \"Hijas de la Caridad\"",
+        "category": "community-centre",
+        "osmId": "node/4862387021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62049,
+          40.39666
+        ]
+      },
+      "properties": {
+        "name": "Centro de Día de Soporte Social",
+        "category": "community-centre",
+        "osmId": "node/2809402418"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64977,
+          40.40385
+        ]
+      },
+      "properties": {
+        "name": "Centro de Educación de Personas Adultas Moratalaz",
+        "category": "community-centre",
+        "osmId": "way/290056120"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69033,
+          40.35856
+        ]
+      },
+      "properties": {
+        "name": "Centro de fomento de empleo Villaverde",
+        "category": "community-centre",
+        "osmId": "way/173458320"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65088,
+          40.44039
+        ]
+      },
+      "properties": {
+        "name": "Centro de Mayores \"Canal de Panamá\"",
+        "category": "community-centre",
+        "osmId": "way/482228841"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61706,
+          40.42111
+        ]
+      },
+      "properties": {
+        "name": "Centro de Mayores \"San Blas\"",
+        "category": "community-centre",
+        "osmId": "way/482228219"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70544,
+          40.40894
+        ]
+      },
+      "properties": {
+        "name": "Centro de Mayores Embajadores",
+        "category": "community-centre",
+        "osmId": "node/12234766001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.654,
+          40.42922
+        ]
+      },
+      "properties": {
+        "name": "Centro de Mayores Manuel Alexandre",
+        "category": "community-centre",
+        "osmId": "way/319290948"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7214,
+          40.39388
+        ]
+      },
+      "properties": {
+        "name": "Centro de Mayores Puerta de Toledo",
+        "category": "community-centre",
+        "osmId": "node/3508434609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69076,
+          40.37175
+        ]
+      },
+      "properties": {
+        "name": "Centro de mayores San Fermín",
+        "category": "community-centre",
+        "osmId": "way/328689531"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65798,
+          40.45243
+        ]
+      },
+      "properties": {
+        "name": "Centro de Mayores San Juan Bautista",
+        "category": "community-centre",
+        "osmId": "way/1459293544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6989,
+          40.39172
+        ]
+      },
+      "properties": {
+        "name": "Centro de residencias artísticas",
+        "category": "community-centre",
+        "url": "https://www.mataderomadrid.org/programas/centro-de-residencias-artisticas",
+        "osmId": "node/11032139002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69385,
+          40.47315
+        ]
+      },
+      "properties": {
+        "name": "Centro de Servicios Sociales Vicente Ferrer",
+        "category": "community-centre",
+        "osmId": "node/3645183675"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69569,
+          40.40286
+        ]
+      },
+      "properties": {
+        "name": "Centro Dotacional Integrado Arganzuela Ángel del Río",
+        "category": "community-centre",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Centro-Dotacional-Integrado-Arganzuela-Angel-del-Rio/?vgnextfmt=default&vgnextoid=f9ea79262ef5d010VgnVCM1000000b205a0aRCRD&vgnextchannel=1ccd566813946010VgnVCM100000dc0ca8c0RCRD",
+        "osmId": "node/13388249714"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.77191,
+          40.39479
+        ]
+      },
+      "properties": {
+        "name": "Centro Familiar",
+        "category": "community-centre",
+        "osmId": "node/2352895285"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70358,
+          40.41485
+        ]
+      },
+      "properties": {
+        "name": "Centro Gallego",
+        "category": "community-centre",
+        "url": "https://www.centrogallegodemadrid.es/",
+        "osmId": "node/2693010931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60479,
+          40.38284
+        ]
+      },
+      "properties": {
+        "name": "Centro Juvenil El Aleph",
+        "category": "community-centre",
+        "osmId": "way/416627769"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61689,
+          40.37976
+        ]
+      },
+      "properties": {
+        "name": "Centro Juvenil El Sitio de mi Recreo",
+        "category": "community-centre",
+        "osmId": "way/416627770"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69058,
+          40.49234
+        ]
+      },
+      "properties": {
+        "name": "Centro Juvenil Hontalbilla",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-15:00,16:00-21:00; Aug closed",
+        "osmId": "way/328889795"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70465,
+          40.45435
+        ]
+      },
+      "properties": {
+        "name": "Centro Juvenil La Balsa",
+        "category": "community-centre",
+        "url": "http://www.labalsa.org/portal/index.php",
+        "osmId": "way/225224019"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68862,
+          40.38951
+        ]
+      },
+      "properties": {
+        "name": "Centro Juvenil Ouka Leele",
+        "category": "community-centre",
+        "url": "https://www.cjoukaleele.com/",
+        "opening_hours": "Mo-Fr 09:00-22:00; Sa-Su 10:00-22:00",
+        "osmId": "way/1252083981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65785,
+          40.47624
+        ]
+      },
+      "properties": {
+        "name": "Centro Juvenil Santiago Apóstol",
+        "category": "community-centre",
+        "osmId": "way/420115403"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68916,
+          40.34093
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Innovación Vecinal y Desarrollo",
+        "category": "community-centre",
+        "url": "https://civydcinesia.wordpress.com/",
+        "osmId": "way/287275312"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7029,
+          40.41174
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores 'Antón Martín'",
+        "category": "community-centre",
+        "osmId": "way/376295753"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67572,
+          40.40142
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores 'Benito Pérez Galdós'",
+        "category": "community-centre",
+        "osmId": "way/242815792"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66641,
+          40.39513
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores 'Casa del Bulevar'",
+        "category": "community-centre",
+        "osmId": "way/407202278"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70167,
+          40.38324
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores 'Evangelios'",
+        "category": "community-centre",
+        "osmId": "way/405125875"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.75399,
+          40.36856
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores 'Francisco de Goya'",
+        "category": "community-centre",
+        "osmId": "way/140420015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65296,
+          40.41002
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de mayores Arroyo Belincoso",
+        "category": "community-centre",
+        "osmId": "way/292212503"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64004,
+          40.47279
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores Bucaramanga",
+        "category": "community-centre",
+        "osmId": "way/1462703307"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69889,
+          40.42385
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores Escuelas Pías",
+        "category": "community-centre",
+        "osmId": "way/287580392"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65676,
+          40.40125
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores Navacerrada",
+        "category": "community-centre",
+        "osmId": "way/361063599"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62074,
+          40.42611
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores Pablo Casals",
+        "category": "community-centre",
+        "osmId": "way/147255895"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64476,
+          40.38541
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores Pablo Neruda",
+        "category": "community-centre",
+        "osmId": "way/29997060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7151,
+          40.38589
+        ]
+      },
+      "properties": {
+        "name": "Centro Municipal de Mayores San Filiberto",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "node/12180413463"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66788,
+          40.38347
+        ]
+      },
+      "properties": {
+        "name": "Centro Obrero y Popular El Clavel",
+        "category": "community-centre",
+        "osmId": "node/12976777375"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65245,
+          40.42893
+        ]
+      },
+      "properties": {
+        "name": "Centro Ocupacional Ángel de la Guarda",
+        "category": "community-centre",
+        "osmId": "way/319290949"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71122,
+          40.4082
+        ]
+      },
+      "properties": {
+        "name": "Centro parroquial La Paloma",
+        "category": "community-centre",
+        "osmId": "way/380421483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70018,
+          40.41079
+        ]
+      },
+      "properties": {
+        "name": "Centro Social 3 Peces 3",
+        "category": "community-centre",
+        "url": "https://3peces3.wordpress.com/",
+        "osmId": "node/14246427245"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65786,
+          40.3779
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Adali Cali",
+        "category": "community-centre",
+        "osmId": "way/28797884"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69389,
+          40.47316
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Comunitario Josefa Amar",
+        "category": "community-centre",
+        "osmId": "node/3645183674"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63035,
+          40.40878
+        ]
+      },
+      "properties": {
+        "name": "Centro Social La Sede",
+        "category": "community-centre",
+        "osmId": "node/11400994742"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62382,
+          40.38011
+        ]
+      },
+      "properties": {
+        "name": "Centro social La Trinchera",
+        "category": "community-centre",
+        "osmId": "way/337611681"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70078,
+          40.40124
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Pasillo Verde Ferroviario",
+        "category": "community-centre",
+        "osmId": "node/11107212981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6072,
+          40.40279
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Polivalente de Vicálvaro",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-14:00,16:00-20:30",
+        "osmId": "way/140734082"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67377,
+          40.39729
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Seco",
+        "category": "community-centre",
+        "url": "https://www.cs-seco.org/",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "osmId": "way/244747736"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6791,
+          40.35137
+        ]
+      },
+      "properties": {
+        "name": "Centro Socio Cultural Marta Escudero",
+        "category": "community-centre",
+        "osmId": "way/1571765843"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.77786,
+          40.51979
+        ]
+      },
+      "properties": {
+        "name": "Centro Socio-Cultural Alfonso XII",
+        "category": "community-centre",
+        "osmId": "way/312814416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7474,
+          40.40711
+        ]
+      },
+      "properties": {
+        "name": "Centro Socio-cultural El Greco",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-14:00,16:00-18:30",
+        "osmId": "way/129265088"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61152,
+          40.43693
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural \"Miguel de Cervantes\"",
+        "category": "community-centre",
+        "osmId": "way/326514418"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70855,
+          40.34631
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Ágata",
+        "category": "community-centre",
+        "osmId": "way/416627778"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70855,
+          40.34638
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Ágata",
+        "category": "community-centre",
+        "osmId": "way/562010717"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.78025,
+          40.38282
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Almirante Churruca",
+        "category": "community-centre",
+        "osmId": "way/140486272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73277,
+          40.39491
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Blasco Ibáñez",
+        "category": "community-centre",
+        "osmId": "way/416627772"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69409,
+          40.35632
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Bohemios",
+        "category": "community-centre",
+        "osmId": "way/326533943"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70016,
+          40.38635
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Cánovas del Castillo",
+        "category": "community-centre",
+        "osmId": "way/360971038"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6517,
+          40.42343
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Ciudad Lineal",
+        "category": "community-centre",
+        "osmId": "way/320240475"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67741,
+          40.40229
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Clara Campoamor (Retiro)",
+        "category": "community-centre",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Centro-Sociocultural-Clara-Campoamor-Retiro-/?vgnextfmt=default&vgnextoid=0c057ab5c83db510VgnVCM2000001f4a900aRCRD&vgnextchannel=7911f073808fe410VgnVCM2000000c205a0aRCRD",
+        "opening_hours": "Mo-Fr 09:00-14:00",
+        "osmId": "node/6653180547"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70492,
+          40.42655
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Clara del Rey",
+        "category": "community-centre",
+        "osmId": "way/282328417"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65313,
+          40.40951
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Eduardo Chillida",
+        "category": "community-centre",
+        "osmId": "way/292212502"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62315,
+          40.37968
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Francisco Fatou",
+        "category": "community-centre",
+        "osmId": "way/335949061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7509,
+          40.3742
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural García Lorca",
+        "category": "community-centre",
+        "osmId": "way/404938488"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63649,
+          40.39925
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Juvenil Moratalaz",
+        "category": "community-centre",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Instalaciones/Centro-Sociocultural-Juvenil-Moratalaz?vgnextfmt=default&vgnextoid=bf388899fc81c010VgnVCM1000000b205a0aRCRD&vgnextchannel=fe07b7dd3f7fe410VgnVCM1000000b205a0aRCRD",
+        "opening_hours": "Mo-Fr 09:00-14:00,15:05-21:05, Sa,Su 10:00-14:00, Sa 16:00-22:00, Su 16:30-20:30, PH 10:00-14:00",
+        "osmId": "way/145165380"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67213,
+          40.50719
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Las Tablas",
+        "category": "community-centre",
+        "osmId": "way/1040036798"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76644,
+          40.37964
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Latina",
+        "category": "community-centre",
+        "osmId": "way/416627773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70164,
+          40.40965
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Lavapiés",
+        "category": "community-centre",
+        "osmId": "way/332582753"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67752,
+          40.44503
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Luis Gonzaga",
+        "category": "community-centre",
+        "osmId": "node/4173744330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66487,
+          40.42925
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Maestro Alonso",
+        "category": "community-centre",
+        "osmId": "way/207483711"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70097,
+          40.33469
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Marconi",
+        "category": "community-centre",
+        "osmId": "way/416627774"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6859,
+          40.51605
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Montecarmelo",
+        "category": "community-centre",
+        "osmId": "way/27958960"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72769,
+          40.38693
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Oporto",
+        "category": "community-centre",
+        "osmId": "way/407701773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69194,
+          40.37164
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural San Fermín",
+        "category": "community-centre",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Cultura-y-ocio/Direcciones-y-telefonos/Centro-Sociocultural-San-Fermin-Usera-/?vgnextfmt=default&vgnextoid=1b5b1e79ee71c010VgnVCM1000000b205a0aRCRD&vgnextchannel=76f3efff228fe410Vg",
+        "opening_hours": "Mo-Fr 09:00-14:00,16:00-22:00; Sa, Su, PH off; Aug off; Jul Mo-Fr 09:00-14:00,16:00-21:00",
+        "osmId": "way/328689529"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6918,
+          40.35096
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Santa Petronila",
+        "category": "community-centre",
+        "osmId": "way/334270366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65201,
+          40.43315
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Siena",
+        "category": "community-centre",
+        "osmId": "node/4173744331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66541,
+          40.3901
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Talleres de Creatividad y Aula de Aire Libre",
+        "category": "community-centre",
+        "osmId": "way/416627775"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70033,
+          40.45917
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Tetuán",
+        "category": "community-centre",
+        "osmId": "way/416627776"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.688,
+          40.49507
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Valverde",
+        "category": "community-centre",
+        "osmId": "way/416627777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6084,
+          40.40218
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociocultural Vicálvaro",
+        "category": "community-centre",
+        "osmId": "node/4173744332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69209,
+          40.41897
+        ]
+      },
+      "properties": {
+        "name": "CentroCentro",
+        "category": "community-centre",
+        "url": "https://www.centrocentro.org/",
+        "opening_hours": "Tu-Su 10:15-20:00",
+        "osmId": "node/4402846589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70304,
+          40.45978
+        ]
+      },
+      "properties": {
+        "name": "CEPI Tetuán (Centro de Participación e Integración de Inmigrantes)",
+        "category": "community-centre",
+        "url": "http://www.madrid.org/cs/Satellite?cid=1142341220721&idPaginaAsociada=1142341220721&pagename=PortalInmigrante%2FPage%2FINMI_pintarContenidoFinal",
+        "opening_hours": "Mo-Fr 09:00-15:00, 16:00-18:00",
+        "osmId": "node/2902600182"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6965,
+          40.41817
+        ]
+      },
+      "properties": {
+        "name": "Círculo de Bellas Artes",
+        "category": "community-centre",
+        "url": "https://www.circulobellasartes.com/",
+        "osmId": "way/4291319"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61615,
+          40.44861
+        ]
+      },
+      "properties": {
+        "name": "Círvite",
+        "category": "community-centre",
+        "url": "https://www.cirvite.org/",
+        "osmId": "way/500765723"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66323,
+          40.403
+        ]
+      },
+      "properties": {
+        "name": "Citycentro",
+        "category": "community-centre",
+        "osmId": "node/5916249592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65742,
+          40.40639
+        ]
+      },
+      "properties": {
+        "name": "Club de Ajedrez de Moratalaz",
+        "category": "community-centre",
+        "osmId": "way/292746419"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65412,
+          40.41976
+        ]
+      },
+      "properties": {
+        "name": "Club de mayores \"La Elipa\"",
+        "category": "community-centre",
+        "osmId": "way/310074363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70644,
+          40.37959
+        ]
+      },
+      "properties": {
+        "name": "Club de Tenis de Mesa de Usera",
+        "category": "community-centre",
+        "osmId": "node/13160654086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63008,
+          40.38432
+        ]
+      },
+      "properties": {
+        "name": "Club house Road Eagle MC MAD City",
+        "category": "community-centre",
+        "osmId": "way/1422348587"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71423,
+          40.42327
+        ]
+      },
+      "properties": {
+        "name": "Club Pasión Habanos",
+        "category": "community-centre",
+        "url": "https://www.clubpasionhabanos.com/",
+        "osmId": "node/7126073039"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62566,
+          40.37198
+        ]
+      },
+      "properties": {
+        "name": "Club Radio Control Villa Vallecas",
+        "category": "community-centre",
+        "url": "https://crvvrc.com/",
+        "osmId": "node/8415327557"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70929,
+          40.34669
+        ]
+      },
+      "properties": {
+        "name": "CNT Comarcal Sur",
+        "category": "community-centre",
+        "url": "https://comarcalsur.cnt.es/",
+        "osmId": "way/418347352"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64488,
+          40.39947
+        ]
+      },
+      "properties": {
+        "name": "Colegio Público Antonio Gil Alberdi",
+        "category": "community-centre",
+        "osmId": "way/289084458"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69025,
+          40.40005
+        ]
+      },
+      "properties": {
+        "name": "Complejo Cultural El Águila",
+        "category": "community-centre",
+        "url": "https://www.comunidad.madrid/centros/aguila",
+        "osmId": "way/1316330139"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65733,
+          40.38514
+        ]
+      },
+      "properties": {
+        "name": "Coordinadora Infantil y Juvenil de Tiempo Libre de Vallecas",
+        "category": "community-centre",
+        "url": "https://coordinadora.org.es/",
+        "osmId": "node/13114373343"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71785,
+          40.39576
+        ]
+      },
+      "properties": {
+        "name": "CS La Cheli",
+        "category": "community-centre",
+        "osmId": "node/13351033264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64121,
+          40.47399
+        ]
+      },
+      "properties": {
+        "name": "CSO La Animosa",
+        "category": "community-centre",
+        "osmId": "node/11113877057"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70447,
+          40.40792
+        ]
+      },
+      "properties": {
+        "name": "CSO La Canica",
+        "category": "community-centre",
+        "osmId": "node/9558833000"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70962,
+          40.40945
+        ]
+      },
+      "properties": {
+        "name": "CSO La Rosa",
+        "category": "community-centre",
+        "url": "https://csolarosa.net/",
+        "osmId": "way/585525205"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69315,
+          40.40165
+        ]
+      },
+      "properties": {
+        "name": "CSOA La Ferroviaria",
+        "category": "community-centre",
+        "osmId": "node/9690199319"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70136,
+          40.43948
+        ]
+      },
+      "properties": {
+        "name": "Depósito del Canal de Isabel II",
+        "category": "community-centre",
+        "osmId": "way/48238313"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70866,
+          40.40933
+        ]
+      },
+      "properties": {
+        "name": "Edad Dorada",
+        "category": "community-centre",
+        "osmId": "node/13078828759"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73106,
+          40.39177
+        ]
+      },
+      "properties": {
+        "name": "EKO Carabanchel",
+        "category": "community-centre",
+        "url": "https://eslaeko.net/",
+        "osmId": "node/7370287569"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6643,
+          40.39192
+        ]
+      },
+      "properties": {
+        "name": "El Espacio",
+        "category": "community-centre",
+        "url": "https://ladialectika.com/",
+        "osmId": "node/11107294712"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71282,
+          40.48114
+        ]
+      },
+      "properties": {
+        "name": "Escuela de Música Soto Mesa",
+        "category": "community-centre",
+        "osmId": "node/4831161070"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71202,
+          40.39429
+        ]
+      },
+      "properties": {
+        "name": "Escuela de pintura Stefan",
+        "category": "community-centre",
+        "osmId": "node/11305287182"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72885,
+          40.38572
+        ]
+      },
+      "properties": {
+        "name": "Escuela de Teatro de Mar Navarro",
+        "category": "community-centre",
+        "osmId": "node/3637609331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70761,
+          40.40948
+        ]
+      },
+      "properties": {
+        "name": "Escuela Mayor de Danza",
+        "category": "community-centre",
+        "osmId": "node/3208888461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73174,
+          40.39155
+        ]
+      },
+      "properties": {
+        "name": "ESPAC101",
+        "category": "community-centre",
+        "url": "https://espac101.org/",
+        "opening_hours": "Mo-Fr 10:00-19:00",
+        "osmId": "node/14221489101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67543,
+          40.43688
+        ]
+      },
+      "properties": {
+        "name": "Espacio Ardemans",
+        "category": "community-centre",
+        "url": "http://espacioardemans.es/",
+        "osmId": "node/13325237314"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.75355,
+          40.40465
+        ]
+      },
+      "properties": {
+        "name": "Espacio B",
+        "category": "community-centre",
+        "osmId": "node/4743722154"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68252,
+          40.4268
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural Núñez de Balboa, 40",
+        "category": "community-centre",
+        "osmId": "node/9787810472"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69359,
+          40.41045
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural Serrería Belga",
+        "category": "community-centre",
+        "osmId": "way/219016719"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6681,
+          40.40243
+        ]
+      },
+      "properties": {
+        "name": "Espacio de igualdad Elena Arnedo Soriano",
+        "category": "community-centre",
+        "osmId": "node/8607444120"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72173,
+          40.39534
+        ]
+      },
+      "properties": {
+        "name": "Espacio de igualdad Lourdes Hernández",
+        "category": "community-centre",
+        "osmId": "way/344077196"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62925,
+          40.37115
+        ]
+      },
+      "properties": {
+        "name": "Espacio de Igualdad María Moliner",
+        "category": "community-centre",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Direcciones-y-telefonos/Espacio-de-Igualdad-Maria-Moliner-Villa-de-Vallecas/?vgnextfmt=default&vgnextoid=67132bfd4f975710VgnVCM1000001d4a900aRCRD&vgnextchannel=ab79aaa26f535510VgnVC",
+        "osmId": "node/14180073423"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67019,
+          40.46094
+        ]
+      },
+      "properties": {
+        "name": "Espacio de Igualdad Nieves Torres",
+        "category": "community-centre",
+        "osmId": "node/11802371102"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.78455,
+          40.4588
+        ]
+      },
+      "properties": {
+        "name": "Espacio de Lectura Dolores Catarineu",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "way/24728873"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60868,
+          40.44507
+        ]
+      },
+      "properties": {
+        "name": "Espacio de participación ciudadana",
+        "category": "community-centre",
+        "osmId": "way/444062126"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61568,
+          40.36509
+        ]
+      },
+      "properties": {
+        "name": "Espacio interasociativo de Villa de Vallecas",
+        "category": "community-centre",
+        "url": "https://bukanerosdelrol.org/",
+        "osmId": "node/11411767655"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67221,
+          40.37734
+        ]
+      },
+      "properties": {
+        "name": "Espacio Joven 14 - 30",
+        "category": "community-centre",
+        "osmId": "way/319406639"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71168,
+          40.41143
+        ]
+      },
+      "properties": {
+        "name": "Espacio Mahou",
+        "category": "community-centre",
+        "osmId": "node/3603166807"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70118,
+          40.46106
+        ]
+      },
+      "properties": {
+        "name": "Espacio Naranjo",
+        "category": "community-centre",
+        "url": "https://espacio-naranjo.com/",
+        "osmId": "node/6861422023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70992,
+          40.41756
+        ]
+      },
+      "properties": {
+        "name": "Espacio Niram",
+        "category": "community-centre",
+        "url": "https://espacioniram.com/",
+        "osmId": "node/3373090977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68687,
+          40.35399
+        ]
+      },
+      "properties": {
+        "name": "Espacio PAD Joven",
+        "category": "community-centre",
+        "osmId": "node/12613528185"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72118,
+          40.39259
+        ]
+      },
+      "properties": {
+        "name": "Espacio Rosa Luxemburgo",
+        "category": "community-centre",
+        "url": "https://www.izquierdarevolucionaria.net/",
+        "osmId": "node/14096718373"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64511,
+          40.42594
+        ]
+      },
+      "properties": {
+        "name": "Espacio Social Okupado Autogestionado La Dragona",
+        "category": "community-centre",
+        "url": "https://www.nodo50.org/eldragondelaelipa/",
+        "osmId": "node/12056847224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69541,
+          40.39038
+        ]
+      },
+      "properties": {
+        "name": "Espacio Vecinal Arganzuela",
+        "category": "community-centre",
+        "url": "https://www.evarganzuela.org/",
+        "osmId": "node/3217462967"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63057,
+          40.37298
+        ]
+      },
+      "properties": {
+        "name": "Famylias",
+        "category": "community-centre",
+        "url": "https://www.famylias.org/es/",
+        "osmId": "node/14180052297"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7125,
+          40.39494
+        ]
+      },
+      "properties": {
+        "name": "Fedriani",
+        "category": "community-centre",
+        "osmId": "node/11305272865"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71268,
+          40.39453
+        ]
+      },
+      "properties": {
+        "name": "Fedriani",
+        "category": "community-centre",
+        "osmId": "node/11305287186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74404,
+          40.39447
+        ]
+      },
+      "properties": {
+        "name": "Frente Único del Pueblo (FUP)",
+        "category": "community-centre",
+        "url": "https://frenteunicopueblo.blogspot.com/",
+        "osmId": "node/12823304464"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.59481,
+          40.40254
+        ]
+      },
+      "properties": {
+        "name": "Fundación Juan XXIII",
+        "category": "community-centre",
+        "osmId": "way/140677245"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6984,
+          40.42493
+        ]
+      },
+      "properties": {
+        "name": "Galería de arte Dionis Bennassar",
+        "category": "community-centre",
+        "osmId": "node/390582227"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71029,
+          40.42757
+        ]
+      },
+      "properties": {
+        "name": "Galería de Arte Movart",
+        "category": "community-centre",
+        "osmId": "node/3461870818"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69518,
+          40.42577
+        ]
+      },
+      "properties": {
+        "name": "Galería Estampa",
+        "category": "community-centre",
+        "osmId": "node/1332770272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6366,
+          40.39897
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout 147 La Merced",
+        "category": "community-centre",
+        "osmId": "node/13206340748"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65694,
+          40.38534
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuria",
+        "category": "community-centre",
+        "url": "https://gruposcoutnuria.com/",
+        "opening_hours": "Sa 17:00-19:30; Jul-Aug off",
+        "osmId": "node/13114373342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63647,
+          40.39675
+        ]
+      },
+      "properties": {
+        "name": "Grupo scouts Kenya 225",
+        "category": "community-centre",
+        "opening_hours": "Sa 17:00-19:00; Jul-Sep off",
+        "osmId": "node/13175511380"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74866,
+          40.37986
+        ]
+      },
+      "properties": {
+        "name": "Hélade",
+        "category": "community-centre",
+        "osmId": "node/5341516924"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70402,
+          40.37429
+        ]
+      },
+      "properties": {
+        "name": "Iglesia Maris Stella",
+        "category": "community-centre",
+        "osmId": "way/1220985959"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6922,
+          40.42474
+        ]
+      },
+      "properties": {
+        "name": "Institut français de Madrid",
+        "category": "community-centre",
+        "url": "https://www.institutfrancais.es/madrid/",
+        "osmId": "way/116868015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69215,
+          40.41591
+        ]
+      },
+      "properties": {
+        "name": "Instituto Cultural Rumano de Madrid",
+        "category": "community-centre",
+        "url": "https://www.icr.ro/madrid/",
+        "opening_hours": "Mo-Fr 10:00-17:00",
+        "osmId": "node/4007010278"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66429,
+          40.39195
+        ]
+      },
+      "properties": {
+        "name": "Izquierda Unida Puente de Vallekas",
+        "category": "community-centre",
+        "osmId": "node/11107294714"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5946,
+          40.36811
+        ]
+      },
+      "properties": {
+        "name": "Kontracorriente",
+        "category": "community-centre",
+        "url": "https://www.kontracorriente.org/",
+        "osmId": "node/6288439678"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70152,
+          40.4601
+        ]
+      },
+      "properties": {
+        "name": "La Antigua",
+        "category": "community-centre",
+        "osmId": "node/2920238135"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76052,
+          40.39134
+        ]
+      },
+      "properties": {
+        "name": "La CABA",
+        "category": "community-centre",
+        "osmId": "node/11103225651"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7088,
+          40.40997
+        ]
+      },
+      "properties": {
+        "name": "La Cabeza No Para",
+        "category": "community-centre",
+        "osmId": "node/3209584687"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70157,
+          40.45568
+        ]
+      },
+      "properties": {
+        "name": "La Enredadera de Tetuán",
+        "category": "community-centre",
+        "url": "https://www.laenre.net/",
+        "osmId": "node/13641402357"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67177,
+          40.41601
+        ]
+      },
+      "properties": {
+        "name": "La esquinita del Artista",
+        "category": "community-centre",
+        "url": "http://www.laesquinitadelartista.com/",
+        "osmId": "node/8564194900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69935,
+          40.39989
+        ]
+      },
+      "properties": {
+        "name": "La Morada Madrid Arganzuela",
+        "category": "community-centre",
+        "osmId": "node/9784614478"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68399,
+          40.40466
+        ]
+      },
+      "properties": {
+        "name": "La Neomudéjar",
+        "category": "community-centre",
+        "url": "https://www.laneomudejar.com/",
+        "osmId": "way/238608553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70734,
+          40.47672
+        ]
+      },
+      "properties": {
+        "name": "La Piluka",
+        "category": "community-centre",
+        "url": "https://lapiluka.org/",
+        "osmId": "node/4853982631"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71644,
+          40.4289
+        ]
+      },
+      "properties": {
+        "name": "La Plaza CEU",
+        "category": "community-centre",
+        "url": "https://laplazaceu.es/",
+        "osmId": "node/14293934017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71232,
+          40.39174
+        ]
+      },
+      "properties": {
+        "name": "La Sala Milagros",
+        "category": "community-centre",
+        "osmId": "node/11230913285"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66788,
+          40.42426
+        ]
+      },
+      "properties": {
+        "name": "La Salamanquesa centro social autogestionado",
+        "category": "community-centre",
+        "url": "http://csvsalamanquesa.wordpress.com/",
+        "osmId": "node/1572572803"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6384,
+          40.42872
+        ]
+      },
+      "properties": {
+        "name": "La Vecinal",
+        "category": "community-centre",
+        "url": "https://lavecinalpueblonuevo.wordpress.com/",
+        "opening_hours": "Mo, We 17:30-20:30; Fr 11:00-13:00",
+        "osmId": "node/13929476601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66673,
+          40.38875
+        ]
+      },
+      "properties": {
+        "name": "La Villana de Vallekas",
+        "category": "community-centre",
+        "url": "https://lavillana.org/",
+        "osmId": "node/12606529447"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6945,
+          40.48409
+        ]
+      },
+      "properties": {
+        "name": "las Indias",
+        "category": "community-centre",
+        "url": "https://lasindias.com/",
+        "osmId": "node/4424114492"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70928,
+          40.42636
+        ]
+      },
+      "properties": {
+        "name": "Le Mur",
+        "category": "community-centre",
+        "url": "https://lemurgallery.com/",
+        "osmId": "node/8125287400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66906,
+          40.39709
+        ]
+      },
+      "properties": {
+        "name": "Luz Vallekas",
+        "category": "community-centre",
+        "url": "https://proyectosluzcasanova.org/luz-vallekas/",
+        "osmId": "way/403639272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71135,
+          40.40763
+        ]
+      },
+      "properties": {
+        "name": "MARES - Mar de Energía",
+        "category": "community-centre",
+        "url": "https://maresmadrid.es/energia/",
+        "opening_hours": "Mo-Th 09:30-18:30; Fr 09:30-14:30",
+        "osmId": "node/5720768683"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69783,
+          40.39159
+        ]
+      },
+      "properties": {
+        "name": "Matadero Madrid, Centro de creación Contemporánea",
+        "category": "community-centre",
+        "url": "http://www.mataderomadrid.com/",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "osmId": "way/25850576"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69769,
+          40.39257
+        ]
+      },
+      "properties": {
+        "name": "Medialab Matadero",
+        "category": "community-centre",
+        "url": "https://www.medialab-matadero.es/",
+        "osmId": "node/12397604631"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69459,
+          40.40804
+        ]
+      },
+      "properties": {
+        "name": "Museo Nacional Centro de Arte Reina Sofía",
+        "category": "community-centre",
+        "url": "https://www.museoreinasofia.es/",
+        "opening_hours": "Mo 10:00-21:00; We-Sa 10:00-21:00; Su 10:00-19:00",
+        "osmId": "way/991444051"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71674,
+          40.34857
+        ]
+      },
+      "properties": {
+        "name": "Nuevo Auditorio Plata y Castañar",
+        "category": "community-centre",
+        "osmId": "way/1472448013"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68206,
+          40.41359
+        ]
+      },
+      "properties": {
+        "name": "Palacio de Cristal",
+        "category": "community-centre",
+        "osmId": "way/23596451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68198,
+          40.41519
+        ]
+      },
+      "properties": {
+        "name": "Palacio de Velázquez",
+        "category": "community-centre",
+        "osmId": "way/23595002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66431,
+          40.39189
+        ]
+      },
+      "properties": {
+        "name": "PCE Puente de Vallekas",
+        "category": "community-centre",
+        "osmId": "node/11107294713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71586,
+          40.47994
+        ]
+      },
+      "properties": {
+        "name": "Pinturarte",
+        "category": "community-centre",
+        "osmId": "node/4784680004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6911,
+          40.49136
+        ]
+      },
+      "properties": {
+        "name": "Playa Gata",
+        "category": "community-centre",
+        "url": "https://www.avlaunionfuencarral.org/",
+        "osmId": "node/13308576242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71089,
+          40.43457
+        ]
+      },
+      "properties": {
+        "name": "Proyecto Geros",
+        "category": "community-centre",
+        "osmId": "node/6639993768"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69271,
+          40.39655
+        ]
+      },
+      "properties": {
+        "name": "QuedaT.com",
+        "category": "community-centre",
+        "url": "https://quedat.com.es/",
+        "osmId": "node/1474148274"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67133,
+          40.38159
+        ]
+      },
+      "properties": {
+        "name": "QuedaT.com",
+        "category": "community-centre",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Jovenes/Direcciones-y-telefonos/Sede-QuedaT-com-Puente-de-Vallecas/?vgnextoid=878d3b2237e6b610VgnVCM1000001d4a900aRCRD&vgnextchannel=fe07b7dd3f7fe410VgnVCM1000000b205a0aRCRD",
+        "osmId": "node/14141841793"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71002,
+          40.34314
+        ]
+      },
+      "properties": {
+        "name": "Recumadrid",
+        "category": "community-centre",
+        "url": "https://www.recumadrid.es/",
+        "osmId": "node/13510115288"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7605,
+          40.39007
+        ]
+      },
+      "properties": {
+        "name": "Red de Apoyo Mutuo de Aluche",
+        "category": "community-centre",
+        "url": "https://ramaaluche.org/",
+        "osmId": "node/11103006889"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70386,
+          40.45006
+        ]
+      },
+      "properties": {
+        "name": "Red de Mujeres Latinoamericanas y del Caribe",
+        "category": "community-centre",
+        "osmId": "node/4461297519"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69295,
+          40.51264
+        ]
+      },
+      "properties": {
+        "name": "Refugio Joven Montecarmelo",
+        "category": "community-centre",
+        "osmId": "way/1259335810"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70236,
+          40.41297
+        ]
+      },
+      "properties": {
+        "name": "Sala Dāna",
+        "category": "community-centre",
+        "url": "https://saladana.org/",
+        "osmId": "node/13083938919"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7177,
+          40.42046
+        ]
+      },
+      "properties": {
+        "name": "Sala Temple",
+        "category": "community-centre",
+        "osmId": "node/14085959916"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67044,
+          40.39576
+        ]
+      },
+      "properties": {
+        "name": "SEO BirdLife",
+        "category": "community-centre",
+        "url": "https://www.seo.org/",
+        "osmId": "way/308430397"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70412,
+          40.41221
+        ]
+      },
+      "properties": {
+        "name": "Sindicato de Oficios Varios - Confederación Anarcosindicalista - AIT",
+        "category": "community-centre",
+        "url": "https://sovmadrid.org/",
+        "opening_hours": "Mo, We-Th 10:00-12:00, 19:00-21:00",
+        "osmId": "node/14109963470"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66523,
+          40.43536
+        ]
+      },
+      "properties": {
+        "name": "Taller Social Ciclista de la Guindalera",
+        "category": "community-centre",
+        "opening_hours": "Tu 18:00-23:00;Sa 11:00-14:00;Aug off",
+        "osmId": "node/6900127395"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71249,
+          40.39345
+        ]
+      },
+      "properties": {
+        "name": "TuPatio",
+        "category": "community-centre",
+        "osmId": "node/11327476226"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65358,
+          40.3833
+        ]
+      },
+      "properties": {
+        "name": "Vallecas Todo Cultura",
+        "category": "community-centre",
+        "url": "https://www.vallecastodocultura.org/",
+        "osmId": "node/8005716266"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6895,
+          40.4709
+        ]
+      },
+      "properties": {
+        "name": "Voluntariado Madres Dominicanas Vomade-Vincit",
+        "category": "community-centre",
+        "osmId": "node/4461316645"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68127,
+          40.49621
+        ]
+      },
+      "properties": {
+        "name": "Zapadores Ciudad del Arte. Museo La Neomudejar",
+        "category": "community-centre",
+        "url": "https://zapadores.org/",
+        "osmId": "way/686471835"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71083,
+          40.42795
+        ]
+      },
+      "properties": {
+        "name": "Archivo de Villa de Madrid",
+        "category": "library",
+        "osmId": "node/3952636000"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71901,
+          40.43283
+        ]
+      },
+      "properties": {
+        "name": "Archivo General del Cuartel General del Ejército del Aire y del Espacio",
+        "category": "library",
+        "url": "https://patrimoniocultural.defensa.gob.es/es/centros/archivo-cuartel-general-ejercito-aire/portada",
+        "opening_hours": "Mo-Fr 09:00-14:00",
+        "osmId": "node/9712656915"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62692,
+          40.39051
+        ]
+      },
+      "properties": {
+        "name": "Bibioteca Universitaria Campus Sur",
+        "category": "library",
+        "url": "https://www.upm.es/UPM/Bibliotecauniversitaria/bucs",
+        "opening_hours": "Mo-Fr 09:00-21:00",
+        "osmId": "way/95794713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62476,
+          40.38228
+        ]
+      },
+      "properties": {
+        "name": "Bibliometro Sierra de Guadalupe",
+        "category": "library",
+        "opening_hours": "Mo-Fr 13:30-20:00",
+        "osmId": "node/11462802981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72042,
+          40.45096
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Bernardo de la Torre y Rojas",
+        "category": "library",
+        "osmId": "way/340205456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71907,
+          40.45322
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca CUNEF",
+        "category": "library",
+        "osmId": "node/1056098898"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68947,
+          40.54679
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Ciencias",
+        "category": "library",
+        "osmId": "way/225184585"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72629,
+          40.44881
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Ciencias Biológicas",
+        "category": "library",
+        "osmId": "node/412911553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70147,
+          40.43807
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Ciencias de la Docuñentación",
+        "category": "library",
+        "osmId": "node/8807212208"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72536,
+          40.44891
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Ciencias Geológicas",
+        "category": "library",
+        "osmId": "node/412911559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.724,
+          40.45037
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Ciencias Químicas",
+        "category": "library",
+        "osmId": "way/150772489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69669,
+          40.54502
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Económicas UAM",
+        "category": "library",
+        "osmId": "node/6885254479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72471,
+          40.44348
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Enfermería",
+        "category": "library",
+        "osmId": "node/13141916177"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73559,
+          40.44912
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Geografía e Historia",
+        "category": "library",
+        "url": "https://biblioteca.ucm.es/ghi",
+        "osmId": "way/30649229"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69954,
+          40.54347
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Humanidades",
+        "category": "library",
+        "osmId": "node/1544591296"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69158,
+          40.54702
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de la EPS",
+        "category": "library",
+        "osmId": "node/11243087140"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67526,
+          40.47141
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de la Escuela de Guerra Naval",
+        "category": "library",
+        "url": "https://patrimoniocultural.defensa.gob.es/es/centros/Biblioteca-Escuela-Guerra-Naval/",
+        "osmId": "node/9595709188"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68831,
+          40.44519
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de la Escuela Politécnica Superior del Ejército",
+        "category": "library",
+        "url": "https://patrimoniocultural.defensa.gob.es/es/centros/biblioteca-escuela-politecnica-superior-ejercito/portada",
+        "osmId": "node/9713142744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7176,
+          40.44963
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de la Facultad de Educación",
+        "category": "library",
+        "osmId": "node/2620185829"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72363,
+          40.44408
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Medicina",
+        "category": "library",
+        "osmId": "node/13141916178"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67155,
+          40.41874
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del hospital",
+        "category": "library",
+        "osmId": "node/5341570554"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74733,
+          40.38951
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Hospital Central de la Defensa Gómez Ulla",
+        "category": "library",
+        "url": "https://patrimoniocultural.defensa.gob.es/es/centros/biblioteca-gomez-ulla/portada",
+        "osmId": "node/12178446726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71074,
+          40.4285
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Digital memoriademadrid",
+        "category": "library",
+        "url": "https://www.memoriademadrid.es/",
+        "osmId": "node/4333590443"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67222,
+          40.40349
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Elena Fortún",
+        "category": "library",
+        "url": "http://www.madrid.org/cs/Satellite?cid=1354380826319&language=es&pagename=PortalLector%2FPage%2FPLEC_contenidoFinalNavegable",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-14:00",
+        "osmId": "way/242357756"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7534,
+          40.36155
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Elvira Lindo",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00; Sa 08:00-15:00; Su off; PH off",
+        "osmId": "way/1454790646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70324,
+          40.40797
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Escuelas Pías",
+        "category": "library",
+        "url": "https://unedmadrid.es/visita-escuelas-pias/",
+        "opening_hours": "Mo-Fr 09:15-21:45",
+        "osmId": "way/312777902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72929,
+          40.44314
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca ETSI Agrónomos",
+        "category": "library",
+        "osmId": "node/5160337425"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72492,
+          40.44092
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca ETSIAE",
+        "category": "library",
+        "osmId": "node/11691390164"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69118,
+          40.42052
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Francisco de Zabálburu",
+        "category": "library",
+        "osmId": "way/957893520"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72105,
+          40.43833
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca hispánica y biblioteca islámica",
+        "category": "library",
+        "osmId": "node/2622508931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7079,
+          40.42547
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Histórica Marqués de Valdecilla",
+        "category": "library",
+        "url": "https://biblioteca.ucm.es/historica",
+        "osmId": "way/283450022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71143,
+          40.42767
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Histórica Municipal de Madrid",
+        "category": "library",
+        "osmId": "node/3952635999"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70069,
+          40.40855
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Humanidades UNED",
+        "category": "library",
+        "osmId": "node/9611387099"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70776,
+          40.40026
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Municipal Pío Baroja",
+        "category": "library",
+        "osmId": "way/48609330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71089,
+          40.42842
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Musical Víctor Espinós",
+        "category": "library",
+        "osmId": "node/4173744319"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6899,
+          40.42373
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nacional de España",
+        "category": "library",
+        "url": "https://www.bne.es/",
+        "opening_hours": "Tu-Sa 10:00-21:00; Su 10:00-14:00",
+        "osmId": "node/167386167"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71701,
+          40.42794
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Acuña",
+        "category": "library",
+        "osmId": "node/3862610376"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76915,
+          40.37926
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Antonio Mingote",
+        "category": "library",
+        "osmId": "way/140419186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60832,
+          40.43782
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Canillejas",
+        "category": "library",
+        "osmId": "node/3452364276"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66155,
+          40.37965
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Centro Cultural Paco Rabal",
+        "category": "library",
+        "url": "https://www.comunidad.madrid/centros/centro-cultural-paco-rabal-biblioteca-publica",
+        "osmId": "node/14371354574"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69952,
+          40.43536
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Chamberí «José Luis Sampedro»",
+        "category": "library",
+        "url": "http://bibliotecasdemadrid.org/directorio_publicacion/i18n/comunidades/registro.cmd?id=447",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-14:00",
+        "osmId": "way/145730430"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74777,
+          40.37355
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública de Carabanchel 'Luis Rosales'",
+        "category": "library",
+        "osmId": "way/140950461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71043,
+          40.38201
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública de Usera José Hierro",
+        "category": "library",
+        "url": "https://www.comunidad.madrid/centros/biblioteca-jose-hierro",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su 11:00-19:00",
+        "osmId": "way/135662845"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70143,
+          40.36672
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Gabriel García Márquez",
+        "category": "library",
+        "url": "https://bibliotecas.madrid.es/sites/v/index.jsp?vgnextoid=e4bf3d0b5e71c010VgnVCM1000000b205a0aRCRD&vgnextchannel=666a0b6eb5cb3510VgnVCM1000008a4a900aRCRD",
+        "osmId": "node/3374152200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64951,
+          40.47723
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Hortaleza",
+        "category": "library",
+        "osmId": "node/3462578222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64958,
+          40.4041
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Javier Marías",
+        "category": "library",
+        "url": "https://www.comunidad.madrid/centros/biblioteca-javier-marias",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-14:00; Jul-Sep: Sa off; PH off; Jan 1, Jan 6, May 1, May 2, May 15, Dec 24, Dec 31 off",
+        "osmId": "way/145257595"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66886,
+          40.43422
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Manuel Alvar",
+        "category": "library",
+        "osmId": "node/327523355"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64351,
+          40.38482
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Miguel Hernández",
+        "category": "library",
+        "url": "https://www.comunidad.madrid/centros/biblioteca-miguel-hernandez",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-14:00; Jul-Sep: Sa off; PH off; Jan 1, Jan 6, May 1, May 2, May 15, Dec 24, Dec 31 off",
+        "osmId": "way/29997064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64162,
+          40.4294
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal \"Pablo Neruda\"",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00",
+        "osmId": "way/326592270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.75607,
+          40.39559
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Aluche",
+        "category": "library",
+        "osmId": "node/4138422404"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.72028,
+          40.39776
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Ana María Matute",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00",
+        "osmId": "way/319406629"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76635,
+          40.39698
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Ángel González",
+        "category": "library",
+        "osmId": "way/138055228"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61611,
+          40.36691
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Benjamín Palencia",
+        "category": "library",
+        "url": "https://bibliotecas.madrid.es/portales/bibliotecas/es/Informacion-y-servicios/Busca-tu-biblioteca/Biblioteca-Publica-Municipal-Benjamin-Palencia-Villa-de-Vallecas-/?vgnextfmt=default&vgnextoid=fbbd2743fba3e910VgnVCM100000891ecb1aRCRD&vgnextchannel=200b8e7",
+        "opening_hours": "Jan 1-Jun 14 Mo-Fr 08:30-21:00; Jun 15-Sep 15 08:30-20:00; Sep 16-Dec 30 08:30-21:00; PH off; Dec 24 off; Dec 31 off",
+        "osmId": "node/11387776374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67069,
+          40.43209
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Buenavista",
+        "category": "library",
+        "osmId": "node/4173744320"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63731,
+          40.43637
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Ciudad Lineal",
+        "category": "library",
+        "osmId": "node/4173744321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71098,
+          40.42829
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Conde Duque",
+        "category": "library",
+        "osmId": "node/3952636001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68465,
+          40.46746
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Dámaso Alonso",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00",
+        "osmId": "way/339068437"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61191,
+          40.44641
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal de Canillejas",
+        "category": "library",
+        "osmId": "node/1084145673"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67904,
+          40.41678
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Eugenio Trías",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00; Sa 09:10-17:50; Su 09:10-13:50",
+        "osmId": "way/308900139"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62106,
+          40.39986
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Francisco Ayala",
+        "category": "library",
+        "osmId": "way/274052800"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67626,
+          40.44834
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Francisco Ibáñez",
+        "category": "library",
+        "osmId": "node/3452364277"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.67888,
+          40.35149
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Francisco Umbral",
+        "category": "library",
+        "osmId": "node/14319703457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62281,
+          40.37776
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Gerardo Diego",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00; PH off",
+        "osmId": "way/329334573"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.59366,
+          40.46073
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Gloria Fuertes",
+        "category": "library",
+        "osmId": "node/3462578223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.64584,
+          40.47532
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Huerta de la Salud",
+        "category": "library",
+        "osmId": "way/23545719"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65203,
+          40.42317
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Islas Filipinas",
+        "category": "library",
+        "osmId": "way/310400610"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61041,
+          40.43344
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal José Hierro",
+        "category": "library",
+        "url": "https://bibliotecas.madrid.es/",
+        "osmId": "way/300880029"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70909,
+          40.47921
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal José Saramago",
+        "category": "library",
+        "osmId": "node/4173744322"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74226,
+          40.38331
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal La Chata",
+        "category": "library",
+        "osmId": "way/140419412"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71073,
+          40.45698
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Manuel Vázquez Montalbán",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-20:00",
+        "osmId": "way/218061407"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69929,
+          40.4265
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Mario Vargas Llosa",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00; Jun 15-Sep 15 Mo-Fr 08:30-20:00; PH off; Dec 24 off; Dec 31 off",
+        "osmId": "way/309097673"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65307,
+          40.40972
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Miguel Delibes (Moratalaz)",
+        "category": "library",
+        "url": "http://bibliotecasdemadrid.org/directorio_publicacion/i18n/comunidades/registro.cmd?id=728",
+        "osmId": "way/146366124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.65545,
+          40.39322
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Portazgo",
+        "category": "library",
+        "osmId": "node/3338704128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66027,
+          40.37385
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Pozo del Tío Raimundo",
+        "category": "library",
+        "osmId": "node/2611795833"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62154,
+          40.4198
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal San Blas",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00",
+        "osmId": "node/2788767362"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6927,
+          40.37086
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal San Fermín",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00, Sa-Su 08:30-15:00",
+        "osmId": "way/720932140"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66554,
+          40.39508
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Vallecas",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-21:00",
+        "osmId": "way/315030281"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.60833,
+          40.4052
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Municipal Vicálvaro",
+        "category": "library",
+        "osmId": "node/3462578224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71103,
+          40.40723
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Pedro Salinas",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-21:00",
+        "osmId": "way/49016389"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69811,
+          40.48798
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Rafael Alberti",
+        "category": "library",
+        "osmId": "way/15808332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7028,
+          40.44659
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Ruiz Egea",
+        "category": "library",
+        "osmId": "node/3462578225"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61391,
+          40.38104
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Villa de Vallecas Luis Martín Santos",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa,Su,PH 11:00-19:00",
+        "osmId": "way/1175702464"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70995,
+          40.34992
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Villaverde - María Moliner",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-14:00",
+        "osmId": "way/38624221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69057,
+          40.40018
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Regional Joaquín Leguina",
+        "category": "library",
+        "osmId": "node/339084977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69473,
+          40.40746
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Reina Sofía",
+        "category": "library",
+        "opening_hours": "Mo,We-Sa 10:00-20:45; Su 10:00-15:00; Tu 16:00-20:45",
+        "osmId": "way/288994040"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.62862,
+          40.43656
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Tomás Navarro Tomás",
+        "category": "library",
+        "url": "https://biblioteca.cchs.csic.es/",
+        "opening_hours": "Mo-Fr 09:00-14:00",
+        "osmId": "node/1686660176"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69032,
+          40.48147
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca UAM Medicina",
+        "category": "library",
+        "osmId": "way/383494544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73514,
+          40.436
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca UNED",
+        "category": "library",
+        "osmId": "way/15996131"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.78306,
+          40.38273
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca UNED",
+        "category": "library",
+        "osmId": "way/469932194"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71791,
+          40.4432
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Universidad San Pablo CEU",
+        "category": "library",
+        "osmId": "way/403859503"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73912,
+          40.44954
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Veterinaria",
+        "category": "library",
+        "osmId": "node/11269399969"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61183,
+          40.44658
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Buero Vallejo",
+        "category": "library",
+        "osmId": "way/550768429"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71321,
+          40.40703
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Espacio Ronda",
+        "category": "library",
+        "url": "https://espacioronda.com/",
+        "opening_hours": "Mo-Fr 09:00-14:00, 16:30-21:00; Sa-Su 09:00-14:00, 17:00-21:00",
+        "osmId": "node/10282294509"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70001,
+          40.44071
+        ]
+      },
+      "properties": {
+        "name": "Centro de Documentación del Consorcio Regional de Transportes de Madrid",
+        "category": "library",
+        "osmId": "node/14019713622"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69844,
+          40.42413
+        ]
+      },
+      "properties": {
+        "name": "COAM",
+        "category": "library",
+        "osmId": "node/4569910891"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.63723,
+          40.44015
+        ]
+      },
+      "properties": {
+        "name": "Editorial Sociedad de San Pablo",
+        "category": "library",
+        "osmId": "way/23526191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.71048,
+          40.42838
+        ]
+      },
+      "properties": {
+        "name": "Hemeroteca Municipal",
+        "category": "library",
+        "osmId": "node/4173744333"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68404,
+          40.44
+        ]
+      },
+      "properties": {
+        "name": "IE Business School Library",
+        "category": "library",
+        "url": "https://library.ie.edu/",
+        "osmId": "way/224503374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.74193,
+          40.38305
+        ]
+      },
+      "properties": {
+        "name": "La Chata",
+        "category": "library",
+        "osmId": "node/9429708419"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70562,
+          40.41038
+        ]
+      },
+      "properties": {
+        "name": "Local anarquista Magdalena",
+        "category": "library",
+        "url": "https://www.localanarquistamagdalena.org/",
+        "opening_hours": "Mo-Fr 18:00-21:00; Sa-Su 11:00-14:00",
+        "osmId": "node/8493729364"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.61013,
+          40.40704
+        ]
+      },
+      "properties": {
+        "name": "Miguel de Cervantes",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-20:30",
+        "osmId": "way/132613257"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.73567,
+          40.41115
+        ]
+      },
+      "properties": {
+        "name": "Sala de Estudio",
+        "category": "library",
+        "osmId": "node/4214697664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.68652,
+          40.39988
+        ]
+      },
+      "properties": {
+        "name": "Sala de Estudio",
+        "category": "library",
+        "opening_hours": "Mo-Su 08:00-21:00",
+        "osmId": "node/11715886431"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.76471,
+          40.3947
+        ]
+      },
+      "properties": {
+        "name": "Sala de lectura Maqueda",
+        "category": "library",
+        "osmId": "node/4870405674"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70019,
+          40.45523
+        ]
+      },
+      "properties": {
+        "name": "Servicio Bibliográfico de la ONCE",
+        "category": "library",
+        "url": "https://www.once.es/servicios-sociales/tecnologiayrecursosadaptados/servicio-bibliografico",
+        "osmId": "node/8844229173"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.66223,
+          40.39544
+        ]
+      },
+      "properties": {
+        "name": "Centro Social La Brecha",
+        "category": "makerspace",
+        "url": "https://www.cslabrecha.org/",
+        "osmId": "node/5427342157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69328,
+          40.4115
+        ]
+      },
+      "properties": {
+        "name": "IngoberLab",
+        "category": "makerspace",
+        "url": "https://hacklab.ingobernable.net/",
+        "osmId": "node/4907867084"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.70249,
+          40.39952
+        ]
+      },
+      "properties": {
+        "name": "Makespace",
+        "category": "makerspace",
+        "url": "https://makespacemadrid.org/",
+        "osmId": "node/6807487768"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7045,
+          40.46174
+        ]
+      },
+      "properties": {
+        "name": "Makespace Madrid",
+        "category": "makerspace",
+        "url": "https://makespacemadrid.org/",
+        "osmId": "node/12301222751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.69459,
+          40.40352
+        ]
+      },
+      "properties": {
+        "name": "MakeSpace Madrid",
+        "category": "makerspace",
+        "url": "https://makespacemadrid.org/",
+        "opening_hours": "Tu 19:00-21:00",
+        "osmId": "node/3049261617"
+      }
+    }
+  ]
+}

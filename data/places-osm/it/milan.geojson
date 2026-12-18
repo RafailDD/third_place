@@ -1,0 +1,7073 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19258,
+          45.52381
+        ]
+      },
+      "properties": {
+        "name": "Tardis",
+        "category": "boardgames",
+        "url": "https://tardispubmilano.it/",
+        "osmId": "node/3661352945"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17194,
+          45.45132
+        ]
+      },
+      "properties": {
+        "name": "101 Caffè Fast Gourmet",
+        "category": "cafe",
+        "url": "https://fastgourmet.101caffe.it/",
+        "osmId": "node/13338922602"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17568,
+          45.4683
+        ]
+      },
+      "properties": {
+        "name": "12oz",
+        "category": "cafe",
+        "url": "https://www.12ozcj.com/store-locator/",
+        "opening_hours": "Mo-Su 06:00-20:00",
+        "osmId": "node/5789449171"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.25475,
+          45.42877
+        ]
+      },
+      "properties": {
+        "name": "12oz",
+        "category": "cafe",
+        "url": "https://www.12ozcj.com/",
+        "opening_hours": "05:30-24:00",
+        "osmId": "node/11161081053"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16815,
+          45.43697
+        ]
+      },
+      "properties": {
+        "name": "12oz",
+        "category": "cafe",
+        "url": "https://www.12ozcj.com/",
+        "osmId": "node/13267344407"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18912,
+          45.4636
+        ]
+      },
+      "properties": {
+        "name": "12oz Cofee Joint",
+        "category": "cafe",
+        "url": "https://www.12ozcj.com/",
+        "opening_hours": "Mo-Th 07:30-22:30; Fr-Su,PH 07:30-23:00",
+        "osmId": "node/4170003690"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16776,
+          45.52166
+        ]
+      },
+      "properties": {
+        "name": "12oz coffee joint",
+        "category": "cafe",
+        "url": "https://www.12ozcj.com/store-locator/#store-locator",
+        "opening_hours": "Mo-Sa 07:00-19:00; Su off",
+        "osmId": "node/13777536276"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17611,
+          45.46553
+        ]
+      },
+      "properties": {
+        "name": "Actors' Studio Cafe",
+        "category": "cafe",
+        "url": "https://it-it.facebook.com/actorstudiocafe/",
+        "opening_hours": "Mo-Th 09:00-00:00; Fr 09:00-01:00; Sa 21:00-02:00; Su off",
+        "osmId": "node/1901845038"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13889,
+          45.53469
+        ]
+      },
+      "properties": {
+        "name": "Al Chiosco del Ghezzi",
+        "category": "cafe",
+        "url": "www.facebook.com/AlChioscodelGhezzi",
+        "osmId": "way/852062711"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16992,
+          45.45617
+        ]
+      },
+      "properties": {
+        "name": "Al panino 900",
+        "category": "cafe",
+        "url": "https://alpanino900.it/",
+        "osmId": "node/4400710065"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16464,
+          45.45166
+        ]
+      },
+      "properties": {
+        "name": "Armadi Silos Caffè",
+        "category": "cafe",
+        "url": "https://www.armanisilos.com/plan-your-visit/cafe/",
+        "opening_hours": "We, Fr, Su 11:00-19:00; Th, Sa 12:00-20:00;Mo,Tu off",
+        "osmId": "node/12879156507"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18994,
+          45.48988
+        ]
+      },
+      "properties": {
+        "name": "Aroma Napoletano",
+        "category": "cafe",
+        "url": "https://aromanapoletanomilano.com/",
+        "opening_hours": "Mo-Sa 07:00-18:30; Su 08:00-18:30",
+        "osmId": "node/3368777733"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18168,
+          45.47649
+        ]
+      },
+      "properties": {
+        "name": "Art Cafe",
+        "category": "cafe",
+        "url": "http://www.artcafemilano.it/",
+        "opening_hours": "Mo-Sa 07:00-24:00",
+        "osmId": "node/4457582690"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16546,
+          45.45592
+        ]
+      },
+      "properties": {
+        "name": "Art Cafe",
+        "category": "cafe",
+        "url": "https://art-cafe-bar-milano.eatbu.com/?lang=it#",
+        "opening_hours": "Mo-Sa 09:00-18:00; Su off",
+        "osmId": "node/7228889171"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2107,
+          45.48567
+        ]
+      },
+      "properties": {
+        "name": "Art Factory",
+        "category": "cafe",
+        "url": "http://www.hc-artfactory.it/",
+        "osmId": "node/1575722564"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20232,
+          45.44894
+        ]
+      },
+      "properties": {
+        "name": "Art Rock Cafè",
+        "category": "cafe",
+        "url": "https://artrockcafe.eatbu.com/",
+        "osmId": "node/439203964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21758,
+          45.47677
+        ]
+      },
+      "properties": {
+        "name": "Bar Basso",
+        "category": "cafe",
+        "url": "http://www.barbasso.com/",
+        "osmId": "node/1652687562"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18179,
+          45.46903
+        ]
+      },
+      "properties": {
+        "name": "Bar Castello",
+        "category": "cafe",
+        "url": "https://www.gelateriabarcastello.com/",
+        "osmId": "node/4348681394"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16385,
+          45.46338
+        ]
+      },
+      "properties": {
+        "name": "Bar Cosmo",
+        "category": "cafe",
+        "url": "https://bar-cosmo.business.site/",
+        "opening_hours": "Mo-Fr 06:45-20:15; Sa 06:45-18:00; Su off",
+        "osmId": "node/6913382393"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.05865,
+          45.43418
+        ]
+      },
+      "properties": {
+        "name": "Bar del Centenario",
+        "category": "cafe",
+        "url": "http://www.barcentenario.it/",
+        "osmId": "way/430792880"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22992,
+          45.46894
+        ]
+      },
+      "properties": {
+        "name": "Bar Fusina",
+        "category": "cafe",
+        "url": "https://www.barfusina.it/",
+        "osmId": "node/3465411604"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12216,
+          45.45496
+        ]
+      },
+      "properties": {
+        "name": "Bar La Creta",
+        "category": "cafe",
+        "url": "https://barlacreta.it/",
+        "osmId": "node/13593007966"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18862,
+          45.46294
+        ]
+      },
+      "properties": {
+        "name": "Bar Mercurio",
+        "category": "cafe",
+        "url": "http://www.barmercurio.it/",
+        "opening_hours": "Mo-Sa 05:30-20:30",
+        "osmId": "node/2399642737"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22814,
+          45.47331
+        ]
+      },
+      "properties": {
+        "name": "Bar Mida",
+        "category": "cafe",
+        "url": "http://www.barmida.com/",
+        "opening_hours": "07:00-20:00",
+        "osmId": "node/3641664431"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1944,
+          45.48879
+        ]
+      },
+      "properties": {
+        "name": "Bar Nilo",
+        "category": "cafe",
+        "url": "http://www.barnilo.it/",
+        "osmId": "node/282314360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27166,
+          45.57763
+        ]
+      },
+      "properties": {
+        "name": "Bar Rosalia",
+        "category": "cafe",
+        "url": "https://www.barrosalia.it/",
+        "osmId": "node/2388819304"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15776,
+          45.48804
+        ]
+      },
+      "properties": {
+        "name": "Bar Stella",
+        "category": "cafe",
+        "url": "https://www.facebook.com/people/Tabacchi-Bar-Stella/100063135375150/",
+        "osmId": "node/3092964432"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16545,
+          45.48786
+        ]
+      },
+      "properties": {
+        "name": "Bar tabacchi Cenisio",
+        "category": "cafe",
+        "url": "https://www.facebook.com/people/Bar-Tabacchi-Cenisio/100027689996195/",
+        "osmId": "node/5783661238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15027,
+          45.46897
+        ]
+      },
+      "properties": {
+        "name": "Bar Tabacchi Ravizza",
+        "category": "cafe",
+        "url": "https://www.facebook.com/people/Bar-tabacchi-Ravizza/100063953506209/",
+        "osmId": "node/7139721633"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20177,
+          45.48094
+        ]
+      },
+      "properties": {
+        "name": "Barba",
+        "category": "cafe",
+        "url": "https://barbamilano.it/",
+        "osmId": "node/5458682522"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20544,
+          45.4521
+        ]
+      },
+      "properties": {
+        "name": "Barbisa 1920",
+        "category": "cafe",
+        "url": "https://barbisa-1920.eatbu.com/",
+        "osmId": "node/4228929267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1768,
+          45.46024
+        ]
+      },
+      "properties": {
+        "name": "Barcollando",
+        "category": "cafe",
+        "url": "https://www.barcollandocafe.it/",
+        "opening_hours": "Mo-Sa 07:30-00:00; Su off",
+        "osmId": "node/4851445972"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18323,
+          45.46788
+        ]
+      },
+      "properties": {
+        "name": "Barlafus Cafè",
+        "category": "cafe",
+        "url": "https://www.barlafuscafe.it/",
+        "osmId": "node/5287291840"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15664,
+          45.47234
+        ]
+      },
+      "properties": {
+        "name": "Bastianello Columbus",
+        "category": "cafe",
+        "url": "https://bastianellocolumbus.playfun.tv/scheda.asp?id_scheda=978",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off",
+        "osmId": "node/9187134455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17243,
+          45.44256
+        ]
+      },
+      "properties": {
+        "name": "Biscottino Officina dei Sapori",
+        "category": "cafe",
+        "url": "https://biscottino-officina-dei-sapori.menu-world.com/",
+        "osmId": "node/9331830807"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21137,
+          45.47664
+        ]
+      },
+      "properties": {
+        "name": "Blanco",
+        "category": "cafe",
+        "url": "http://www.blancomilano.it/",
+        "osmId": "node/2185661793"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15131,
+          45.45021
+        ]
+      },
+      "properties": {
+        "name": "Blanco Café",
+        "category": "cafe",
+        "url": "https://www.blancocaffemilano.com/",
+        "osmId": "node/311820379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17783,
+          45.46605
+        ]
+      },
+      "properties": {
+        "name": "Boccascena Cafè",
+        "category": "cafe",
+        "url": "https://www.facebook.com/boccascenacafe/",
+        "osmId": "node/4741111491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1739,
+          45.45285
+        ]
+      },
+      "properties": {
+        "name": "Bugan coffe lab",
+        "category": "cafe",
+        "url": "https://bugancoffeelab.com/",
+        "osmId": "node/13131858185"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26981,
+          45.58162
+        ]
+      },
+      "properties": {
+        "name": "Bullonificio",
+        "category": "cafe",
+        "url": "https://www.bullonificio.it/",
+        "opening_hours": "Mo-Th 07:00-19:30; Fr,Sa 07:00-20:30",
+        "osmId": "node/2405943073"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19045,
+          45.4622
+        ]
+      },
+      "properties": {
+        "name": "Ca'puccino",
+        "category": "cafe",
+        "url": "https://www.ca-puccino.com/",
+        "opening_hours": "Mo-Su 07:30-23:00",
+        "osmId": "node/4170003389"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.06838,
+          45.42981
+        ]
+      },
+      "properties": {
+        "name": "360 Trecentosessanta",
+        "category": "community-centre",
+        "osmId": "way/431219763"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18874,
+          45.48627
+        ]
+      },
+      "properties": {
+        "name": "Alcolisti Anonimi",
+        "category": "community-centre",
+        "osmId": "node/13202087507"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19256,
+          45.46289
+        ]
+      },
+      "properties": {
+        "name": "Ambrosianeum",
+        "category": "community-centre",
+        "url": "https://ambrosianeum.org/",
+        "osmId": "node/9888148658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18966,
+          45.48652
+        ]
+      },
+      "properties": {
+        "name": "ANMIC",
+        "category": "community-centre",
+        "osmId": "node/13200144801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18966,
+          45.48652
+        ]
+      },
+      "properties": {
+        "name": "ANMIC",
+        "category": "community-centre",
+        "osmId": "node/13202087516"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1717,
+          45.45977
+        ]
+      },
+      "properties": {
+        "name": "Archivio Crepax, Caterina Crepax Paper Dreams",
+        "category": "community-centre",
+        "url": "https://www.catcrepaxpaperart.com/",
+        "osmId": "node/9831697592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08407,
+          45.43238
+        ]
+      },
+      "properties": {
+        "name": "ARCI Cesare Terranova",
+        "category": "community-centre",
+        "osmId": "node/1802111650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0612,
+          45.42633
+        ]
+      },
+      "properties": {
+        "name": "Arte e Arti",
+        "category": "community-centre",
+        "osmId": "way/434726062"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26303,
+          45.56237
+        ]
+      },
+      "properties": {
+        "name": "ASD Amici della Montagna",
+        "category": "community-centre",
+        "opening_hours": "Tu 09:00-11:00,21:00-22:30",
+        "osmId": "node/4606213684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19842,
+          45.34357
+        ]
+      },
+      "properties": {
+        "name": "Associazione Culturale Magna Grecia",
+        "category": "community-centre",
+        "url": "https://www.magnagreciapievemanuele.it/",
+        "osmId": "node/10185573681"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16851,
+          45.54431
+        ]
+      },
+      "properties": {
+        "name": "Associazione Nazionale Combattenti Reduci",
+        "category": "community-centre",
+        "osmId": "node/1133055348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08637,
+          45.46413
+        ]
+      },
+      "properties": {
+        "name": "Associazione Revdar",
+        "category": "community-centre",
+        "osmId": "node/13359506701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08308,
+          45.43493
+        ]
+      },
+      "properties": {
+        "name": "Associazione Spighe d'Oro",
+        "category": "community-centre",
+        "osmId": "way/496183355"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0985,
+          45.4652
+        ]
+      },
+      "properties": {
+        "name": "Associazione Unione Pescatori Aurora A.R.C.I. - APS",
+        "category": "community-centre",
+        "url": "https://www.cavaaurora.it/",
+        "osmId": "node/13240659326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22372,
+          45.35952
+        ]
+      },
+      "properties": {
+        "name": "Auditorium",
+        "category": "community-centre",
+        "osmId": "node/1213063491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15899,
+          45.46255
+        ]
+      },
+      "properties": {
+        "name": "Auditorium AEM",
+        "category": "community-centre",
+        "osmId": "node/12504634022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23726,
+          45.47954
+        ]
+      },
+      "properties": {
+        "name": "Auditorium di zona 3 \"Stefano Cerri\"",
+        "category": "community-centre",
+        "osmId": "node/13351692854"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12117,
+          45.42528
+        ]
+      },
+      "properties": {
+        "name": "Auditorium La Fagnana",
+        "category": "community-centre",
+        "osmId": "node/3969371363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21833,
+          45.55759
+        ]
+      },
+      "properties": {
+        "name": "Auser",
+        "category": "community-centre",
+        "osmId": "way/503085250"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16774,
+          45.53076
+        ]
+      },
+      "properties": {
+        "name": "Bagno Maria",
+        "category": "community-centre",
+        "osmId": "node/13603424901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19393,
+          45.4959
+        ]
+      },
+      "properties": {
+        "name": "Bangla Associazione Socio Culturale",
+        "category": "community-centre",
+        "osmId": "node/13135642511"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17104,
+          45.40553
+        ]
+      },
+      "properties": {
+        "name": "Baroni 85",
+        "category": "community-centre",
+        "osmId": "way/315608101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16365,
+          45.45311
+        ]
+      },
+      "properties": {
+        "name": "BASE Milano",
+        "category": "community-centre",
+        "url": "https://base.milano.it/",
+        "osmId": "node/5610989309"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15268,
+          45.50275
+        ]
+      },
+      "properties": {
+        "name": "BaseB Metriquadricreativi",
+        "category": "community-centre",
+        "osmId": "way/422457339"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16133,
+          45.38635
+        ]
+      },
+      "properties": {
+        "name": "BEAT Scuola d'Arte",
+        "category": "community-centre",
+        "url": "https://www.beatscuoladarte.it/",
+        "osmId": "node/3076938289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17236,
+          45.5467
+        ]
+      },
+      "properties": {
+        "name": "Bì La fabbrica del gioco e delle arti",
+        "category": "community-centre",
+        "url": "https://www.bilafabbricadelgiocoedellearti.it/",
+        "opening_hours": "Tu-Su 14:30-18:30",
+        "osmId": "way/142405400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22791,
+          45.43492
+        ]
+      },
+      "properties": {
+        "name": "C.I.Q. – Centro Internazionale di Quartiere",
+        "category": "community-centre",
+        "url": "https://www.ciqmilano.it/",
+        "opening_hours": "Mo-Su 10:00-00:00",
+        "osmId": "node/9516560849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15873,
+          45.55712
+        ]
+      },
+      "properties": {
+        "name": "CAF Due Assistenza domiciliare",
+        "category": "community-centre",
+        "osmId": "node/14160120744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.32123,
+          45.51816
+        ]
+      },
+      "properties": {
+        "name": "CAG Labirinto",
+        "category": "community-centre",
+        "osmId": "node/13978738105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13636,
+          45.51629
+        ]
+      },
+      "properties": {
+        "name": "CAM Sandro Lopopolo",
+        "category": "community-centre",
+        "osmId": "way/31075747"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2212,
+          45.52947
+        ]
+      },
+      "properties": {
+        "name": "Carroponte",
+        "category": "community-centre",
+        "url": "https://www.carroponte.net/",
+        "osmId": "way/326202527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18335,
+          45.47674
+        ]
+      },
+      "properties": {
+        "name": "Casa degli artisti",
+        "category": "community-centre",
+        "url": "https://www.casadegliartisti.net/",
+        "osmId": "way/42130418"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0847,
+          45.44851
+        ]
+      },
+      "properties": {
+        "name": "Casa dei Giovani",
+        "category": "community-centre",
+        "osmId": "way/495689017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14395,
+          45.45962
+        ]
+      },
+      "properties": {
+        "name": "Casa del Giovane Lavoratore \"Don Orione\"",
+        "category": "community-centre",
+        "url": "https://cdgl.donorionemilano.it/",
+        "osmId": "node/13768451019"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19842,
+          45.46597
+        ]
+      },
+      "properties": {
+        "name": "Casa della Cultura",
+        "category": "community-centre",
+        "url": "http://www.casadellacultura.it/",
+        "osmId": "node/4741108447"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.09412,
+          45.44536
+        ]
+      },
+      "properties": {
+        "name": "Casa della Musica",
+        "category": "community-centre",
+        "osmId": "way/495228368"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.33275,
+          45.52001
+        ]
+      },
+      "properties": {
+        "name": "Casa delle Arti",
+        "category": "community-centre",
+        "osmId": "way/212473064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27598,
+          45.41974
+        ]
+      },
+      "properties": {
+        "name": "Casa delle associazioni",
+        "category": "community-centre",
+        "osmId": "way/674290419"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12298,
+          45.48893
+        ]
+      },
+      "properties": {
+        "name": "Casa delle culture del mondo",
+        "category": "community-centre",
+        "osmId": "way/60096965"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.24806,
+          45.45951
+        ]
+      },
+      "properties": {
+        "name": "Casa di Quartiere Zante",
+        "category": "community-centre",
+        "url": "https://www.comune.milano.it/web/municipio-4/sedi/casa-di-quartiere-zante",
+        "opening_hours": "Mo-Su 15:00-18:00",
+        "osmId": "way/40348912"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17535,
+          45.45298
+        ]
+      },
+      "properties": {
+        "name": "Casa Occupata Gorizia",
+        "category": "community-centre",
+        "url": "https://puntello.org/place/Casa%20Occupata%20Gorizia",
+        "osmId": "node/13359642801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2087,
+          45.51609
+        ]
+      },
+      "properties": {
+        "name": "Casaloca",
+        "category": "community-centre",
+        "osmId": "node/11728243079"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12237,
+          45.50484
+        ]
+      },
+      "properties": {
+        "name": "Cascina Autogestita Torchiera Senz'acqua",
+        "category": "community-centre",
+        "url": "https://torchiera.noblogs.org/",
+        "osmId": "node/13357854301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.10317,
+          45.50665
+        ]
+      },
+      "properties": {
+        "name": "Cascina Merlata SPAZIO VIVO",
+        "category": "community-centre",
+        "url": "https://www.cascina-merlata.net/",
+        "opening_hours": "Mo-Su 07:00-00:00",
+        "osmId": "node/9216570241"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22428,
+          45.43139
+        ]
+      },
+      "properties": {
+        "name": "Cascina Nosedo",
+        "category": "community-centre",
+        "osmId": "node/6884915726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26495,
+          45.41501
+        ]
+      },
+      "properties": {
+        "name": "Cascina Roma Creative Hub",
+        "category": "community-centre",
+        "url": "https://cascinaromacreativehub.it/#creativehub",
+        "opening_hours": "Mo-Sa 08:00-18:00",
+        "osmId": "node/9433424890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12403,
+          45.46875
+        ]
+      },
+      "properties": {
+        "name": "Cascina Torrette di Trenno",
+        "category": "community-centre",
+        "url": "https://maremilano.org/",
+        "opening_hours": "Mo-We, Su 09:00-00:00; Th 09:00-01:00; Fr, Sa 09:00-02:00",
+        "osmId": "node/4432264665"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14313,
+          45.44986
+        ]
+      },
+      "properties": {
+        "name": "CD Giambellino",
+        "category": "community-centre",
+        "osmId": "way/482597481"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19569,
+          45.51217
+        ]
+      },
+      "properties": {
+        "name": "Centro Aggregazione Multifunzionale",
+        "category": "community-centre",
+        "osmId": "way/330252397"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07811,
+          45.45424
+        ]
+      },
+      "properties": {
+        "name": "Centro Aggregazione Multifunzionale Olmi",
+        "category": "community-centre",
+        "osmId": "node/13983811202"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17951,
+          45.45425
+        ]
+      },
+      "properties": {
+        "name": "Centro aggregazione multifunzionale Scaldasole",
+        "category": "community-centre",
+        "url": "http://www.cammunicipio1.aldia.it/",
+        "osmId": "node/10286231961"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13075,
+          45.40527
+        ]
+      },
+      "properties": {
+        "name": "Centro Anziani",
+        "category": "community-centre",
+        "osmId": "way/397043684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.10863,
+          45.42095
+        ]
+      },
+      "properties": {
+        "name": "Centro Anziani Romano Banco",
+        "category": "community-centre",
+        "osmId": "node/4035222320"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22455,
+          45.44229
+        ]
+      },
+      "properties": {
+        "name": "Centro Artistico Culturale Milanese",
+        "category": "community-centre",
+        "osmId": "node/12877296695"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1767,
+          45.43674
+        ]
+      },
+      "properties": {
+        "name": "Centro Asteria",
+        "category": "community-centre",
+        "osmId": "node/13301890493"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21281,
+          45.47811
+        ]
+      },
+      "properties": {
+        "name": "Centro Ceco",
+        "category": "community-centre",
+        "url": "http://milano.czechcentres.cz/",
+        "osmId": "node/3427522699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08221,
+          45.55709
+        ]
+      },
+      "properties": {
+        "name": "Centro Civico Agorà",
+        "category": "community-centre",
+        "osmId": "way/993633156"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23121,
+          45.53666
+        ]
+      },
+      "properties": {
+        "name": "Centro Civico Emanuela Loi e Claudio Traina",
+        "category": "community-centre",
+        "osmId": "way/123702822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11481,
+          45.49611
+        ]
+      },
+      "properties": {
+        "name": "Centro Civico Quarenghi 21",
+        "category": "community-centre",
+        "osmId": "way/549509620"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08616,
+          45.43391
+        ]
+      },
+      "properties": {
+        "name": "Centro Civico Tessera",
+        "category": "community-centre",
+        "osmId": "way/497113599"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11733,
+          45.43117
+        ]
+      },
+      "properties": {
+        "name": "Centro culturale Bramante",
+        "category": "community-centre",
+        "osmId": "node/4035222319"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.25397,
+          45.52888
+        ]
+      },
+      "properties": {
+        "name": "Centro Culturale Valmaggi",
+        "category": "community-centre",
+        "osmId": "node/12239714189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.09105,
+          45.44665
+        ]
+      },
+      "properties": {
+        "name": "Centro Culturale Villa Marazzi",
+        "category": "community-centre",
+        "osmId": "way/495476239"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23445,
+          45.4961
+        ]
+      },
+      "properties": {
+        "name": "Centro di Aggregazione Giovanile",
+        "category": "community-centre",
+        "url": "https://www.comune.milano.it/web/municipio-2/sedi/cag-tarabella",
+        "opening_hours": "Mo-Fr 14:00-18:00",
+        "osmId": "way/447826157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26349,
+          45.40678
+        ]
+      },
+      "properties": {
+        "name": "Centro di Aggregazione Giovanile - CAG",
+        "category": "community-centre",
+        "url": "https://www.comune.sandonatomilanese.mi.it/centro-aggregazione-giovanile-cag",
+        "opening_hours": "Mo-Tu 14:00-18:00; Th-Fr 14:00-18:00",
+        "osmId": "node/9598049127"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11703,
+          45.45027
+        ]
+      },
+      "properties": {
+        "name": "Centro di Aggregazione Multifunzionale",
+        "category": "community-centre",
+        "osmId": "node/12285760069"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1612,
+          45.49513
+        ]
+      },
+      "properties": {
+        "name": "Centro di aggregazione multifunzionale Pecetta",
+        "category": "community-centre",
+        "osmId": "way/288063696"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23395,
+          45.49136
+        ]
+      },
+      "properties": {
+        "name": "Centro di Nonviolenza Attiva",
+        "category": "community-centre",
+        "url": "https://www.centrononviolenzattiva.org/",
+        "osmId": "node/13959524780"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12116,
+          45.41875
+        ]
+      },
+      "properties": {
+        "name": "Centro diurno integrato Servizi Sociali",
+        "category": "community-centre",
+        "osmId": "node/4033274930"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16093,
+          45.54023
+        ]
+      },
+      "properties": {
+        "name": "Centro educativo parrocchia Sacro Cuore di Gesù",
+        "category": "community-centre",
+        "osmId": "way/97334848"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14135,
+          45.53261
+        ]
+      },
+      "properties": {
+        "name": "Centro Femminile Maria Immacolata",
+        "category": "community-centre",
+        "url": "https://www.chiesadinovate.it/",
+        "osmId": "way/854073962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22152,
+          45.35757
+        ]
+      },
+      "properties": {
+        "name": "Centro Giovani Rebelot",
+        "category": "community-centre",
+        "osmId": "node/7446508325"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08631,
+          45.43381
+        ]
+      },
+      "properties": {
+        "name": "Centro Giovani Tessera",
+        "category": "community-centre",
+        "osmId": "node/4887304586"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1466,
+          45.45108
+        ]
+      },
+      "properties": {
+        "name": "Centro IRDA - GVV Milano",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 14:30-19:00",
+        "osmId": "node/12866446702"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26141,
+          45.49066
+        ]
+      },
+      "properties": {
+        "name": "Centro Islamico di Milano e Lombardia",
+        "category": "community-centre",
+        "osmId": "node/4690482559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20134,
+          45.58848
+        ]
+      },
+      "properties": {
+        "name": "Centro Parrocchiale Don Rainaldo Grassi",
+        "category": "community-centre",
+        "osmId": "node/5817938023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15911,
+          45.54994
+        ]
+      },
+      "properties": {
+        "name": "Centro parrocchiale Papa Giovanni Paolo II",
+        "category": "community-centre",
+        "osmId": "way/96845233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1351,
+          45.44114
+        ]
+      },
+      "properties": {
+        "name": "Centro Polifunzionale Angelo Valdameri",
+        "category": "community-centre",
+        "osmId": "node/14049622225"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.02951,
+          45.49895
+        ]
+      },
+      "properties": {
+        "name": "Centro Polivalente Il Melograno",
+        "category": "community-centre",
+        "osmId": "way/462220952"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22463,
+          45.58663
+        ]
+      },
+      "properties": {
+        "name": "Centro promozione anziani “Cascina Faipò”",
+        "category": "community-centre",
+        "url": "https://comune.muggio.mb.it/it/page/centro-sociale-anziani-cascina-faipo",
+        "opening_hours": "Mo off; Tu-Su 13:30-18:30",
+        "osmId": "node/12459638367"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.02773,
+          45.44008
+        ]
+      },
+      "properties": {
+        "name": "Centro Ricreativo Pensionati",
+        "category": "community-centre",
+        "osmId": "way/469033758"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07311,
+          45.56527
+        ]
+      },
+      "properties": {
+        "name": "Centro Riunioni Il Picchio Rosso",
+        "category": "community-centre",
+        "opening_hours": "Mo,We 15:00-18:00; Tu,Th-Su off",
+        "osmId": "node/9467136662"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21425,
+          45.49759
+        ]
+      },
+      "properties": {
+        "name": "Centro Sammartini",
+        "category": "community-centre",
+        "opening_hours": "Mo-Tu, Th-Fr 09:00-13:00, 14:00-18:00; We 14:00-18:00",
+        "osmId": "node/12969485801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16758,
+          45.5408
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale Anziani \"E. Santinelli\"",
+        "category": "community-centre",
+        "osmId": "way/96895516"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14527,
+          45.47823
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale Cantiere",
+        "category": "community-centre",
+        "url": "https://www.cantiere.org/",
+        "osmId": "node/5759888945"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.09391,
+          45.44042
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale Curiel",
+        "category": "community-centre",
+        "osmId": "node/14096924031"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0544,
+          45.41044
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale Luigi Taverna",
+        "category": "community-centre",
+        "osmId": "way/457204665"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13961,
+          45.53132
+        ]
+      },
+      "properties": {
+        "name": "Centro Socio Culturale Coop",
+        "category": "community-centre",
+        "osmId": "node/7934055578"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08827,
+          45.47758
+        ]
+      },
+      "properties": {
+        "name": "Centro Socio Ricreativo e Culturale",
+        "category": "community-centre",
+        "osmId": "node/14240659990"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.06258,
+          45.42538
+        ]
+      },
+      "properties": {
+        "name": "Centro Socio-Culturale Carlo Alberto dalla Chiesa",
+        "category": "community-centre",
+        "osmId": "way/434726063"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.04284,
+          45.40725
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociosanitario",
+        "category": "community-centre",
+        "osmId": "way/456606976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.10078,
+          45.4885
+        ]
+      },
+      "properties": {
+        "name": "Centro SPRAR Gorlini",
+        "category": "community-centre",
+        "osmId": "way/733920922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21801,
+          45.5585
+        ]
+      },
+      "properties": {
+        "name": "Chalet Svizzero - Auser",
+        "category": "community-centre",
+        "osmId": "way/503085252"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19291,
+          45.55615
+        ]
+      },
+      "properties": {
+        "name": "Cinema Teatro San Giovanni Bosco",
+        "category": "community-centre",
+        "url": "https://www.cinemasgbosco.com/",
+        "osmId": "node/11166775398"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17609,
+          45.55148
+        ]
+      },
+      "properties": {
+        "name": "Circolo A. Grandi",
+        "category": "community-centre",
+        "osmId": "node/332510971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.09421,
+          45.44639
+        ]
+      },
+      "properties": {
+        "name": "Circolo Achille Grandi",
+        "category": "community-centre",
+        "osmId": "node/4870043189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22372,
+          45.51117
+        ]
+      },
+      "properties": {
+        "name": "Circolo anarchico Ponte della Ghisolfa",
+        "category": "community-centre",
+        "osmId": "way/407179912"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16221,
+          45.5186
+        ]
+      },
+      "properties": {
+        "name": "Circolo ARCI Alfredo Grossoni",
+        "category": "community-centre",
+        "osmId": "node/13357818401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2233,
+          45.4876
+        ]
+      },
+      "properties": {
+        "name": "Circolo ARCI Angelo Fiocchi",
+        "category": "community-centre",
+        "osmId": "node/13359463502"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19494,
+          45.44876
+        ]
+      },
+      "properties": {
+        "name": "Circolo ARCI Bellezza",
+        "category": "community-centre",
+        "url": "https://www.arcibellezza.it/",
+        "osmId": "node/13360083301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15039,
+          45.49301
+        ]
+      },
+      "properties": {
+        "name": "Circolo ARCI L'impegno",
+        "category": "community-centre",
+        "url": "http://www.arcilimpegno.it/",
+        "osmId": "node/13364390201"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1618,
+          45.50294
+        ]
+      },
+      "properties": {
+        "name": "Circolo ARCI La Scighera",
+        "category": "community-centre",
+        "url": "https://www.lascighera.org/",
+        "opening_hours": "Mo-Su 18:00-02:00",
+        "osmId": "node/11486224530"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18307,
+          45.48203
+        ]
+      },
+      "properties": {
+        "name": "Circolo ARCI Lato B",
+        "category": "community-centre",
+        "url": "https://www.latobmilano.it/",
+        "osmId": "node/5862942085"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.32699,
+          45.48663
+        ]
+      },
+      "properties": {
+        "name": "Circolo Arci Malabrocca",
+        "category": "community-centre",
+        "osmId": "node/3174719799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.24428,
+          45.43118
+        ]
+      },
+      "properties": {
+        "name": "Circolo ARCI Mondini",
+        "category": "community-centre",
+        "url": "https://www.arcimondini.it/",
+        "osmId": "node/13583579002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2002,
+          45.45511
+        ]
+      },
+      "properties": {
+        "name": "Circolo Arci Shireen Abu Akleh",
+        "category": "community-centre",
+        "osmId": "node/13583569601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08432,
+          45.43239
+        ]
+      },
+      "properties": {
+        "name": "Circolo dei Sardi Domo Nostra",
+        "category": "community-centre",
+        "osmId": "node/1802111655"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22248,
+          45.50409
+        ]
+      },
+      "properties": {
+        "name": "Circolo familiare di unità proletaria",
+        "category": "community-centre",
+        "osmId": "node/11662465513"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.24667,
+          45.5099
+        ]
+      },
+      "properties": {
+        "name": "Circolo Familiare Romeo Cerizza",
+        "category": "community-centre",
+        "osmId": "node/4622682241"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18708,
+          45.46725
+        ]
+      },
+      "properties": {
+        "name": "Circolo Filologico Milanese",
+        "category": "community-centre",
+        "url": "https://www.filologico.it/",
+        "osmId": "node/1931953413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13651,
+          45.53231
+        ]
+      },
+      "properties": {
+        "name": "Circolo Sempre Avanti Angelo Airaghi",
+        "category": "community-centre",
+        "url": "https://circolosempreavanti.org/",
+        "opening_hours": "Mo 09:00-19:00; Tu-Th 09:00-23:00; Fr 09:00-24:00; Sa 00:00-01:00, 09:00-12:00, 14:00-24:00; Su 00:00-01:00, 09:00-12:00, 14:00-23:00; Mo[1] off",
+        "osmId": "node/9604111712"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16339,
+          45.39402
+        ]
+      },
+      "properties": {
+        "name": "Circolo Svolta",
+        "category": "community-centre",
+        "url": "http://www.circolosvolta.it/",
+        "osmId": "node/6035343969"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21559,
+          45.55756
+        ]
+      },
+      "properties": {
+        "name": "Civica Scuola di Musica",
+        "category": "community-centre",
+        "osmId": "node/1642850867"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18406,
+          45.46061
+        ]
+      },
+      "properties": {
+        "name": "Club Grande Milano",
+        "category": "community-centre",
+        "osmId": "node/4971708365"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12219,
+          45.42217
+        ]
+      },
+      "properties": {
+        "name": "Comitato civico Anziani",
+        "category": "community-centre",
+        "osmId": "way/392523115"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14779,
+          45.50104
+        ]
+      },
+      "properties": {
+        "name": "Comunità di Villapizzone",
+        "category": "community-centre",
+        "url": "https://comunitavillapizzone.org/",
+        "osmId": "node/8327160971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.09367,
+          45.44573
+        ]
+      },
+      "properties": {
+        "name": "Corsi FaiDaTe",
+        "category": "community-centre",
+        "osmId": "way/216061075"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17247,
+          45.45385
+        ]
+      },
+      "properties": {
+        "name": "Corte dei Miracoli",
+        "category": "community-centre",
+        "url": "https://www.latigredicarta.it/corte_dei_miracoli",
+        "osmId": "node/11808042470"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16042,
+          45.49028
+        ]
+      },
+      "properties": {
+        "name": "CRAEM",
+        "category": "community-centre",
+        "osmId": "node/13324012374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27813,
+          45.49547
+        ]
+      },
+      "properties": {
+        "name": "CSA Baraonda",
+        "category": "community-centre",
+        "url": "https://csa-baraonda.noblogs.org/",
+        "osmId": "node/3890093799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.25197,
+          45.50614
+        ]
+      },
+      "properties": {
+        "name": "CSA Lambretta",
+        "category": "community-centre",
+        "url": "https://milanoinmovimento.com/?s=Lambretta",
+        "osmId": "node/12439603801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2111,
+          45.45134
+        ]
+      },
+      "properties": {
+        "name": "CSA Vittoria",
+        "category": "community-centre",
+        "url": "https://www.csavittoria.org/",
+        "opening_hours": "Tu-Fr 09:00-20:00",
+        "osmId": "way/495260894"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17717,
+          45.44593
+        ]
+      },
+      "properties": {
+        "name": "CSOA Cox18",
+        "category": "community-centre",
+        "url": "https://cox18.noblogs.org/",
+        "osmId": "node/11795366867"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.05632,
+          45.42707
+        ]
+      },
+      "properties": {
+        "name": "Dancedancedance",
+        "category": "community-centre",
+        "osmId": "way/334705441"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.25397,
+          45.52875
+        ]
+      },
+      "properties": {
+        "name": "Emergency Coordinamento Di Sesto San Giovanni",
+        "category": "community-centre",
+        "osmId": "node/12779112401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.28152,
+          45.40417
+        ]
+      },
+      "properties": {
+        "name": "Eterotopia - Spazio pubblico autogestito",
+        "category": "community-centre",
+        "osmId": "node/4262420700"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18899,
+          45.51972
+        ]
+      },
+      "properties": {
+        "name": "EUMM Ecomuseo Urbano Metropolitano Milano Nord",
+        "category": "community-centre",
+        "url": "https://www.eumm-nord.it/",
+        "osmId": "node/8677660199"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17554,
+          45.45239
+        ]
+      },
+      "properties": {
+        "name": "Fondazione Arnaldo Pomodoro",
+        "category": "community-centre",
+        "url": "https://www.fondazionearnaldopomodoro.it/",
+        "osmId": "node/12163116981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11844,
+          45.48841
+        ]
+      },
+      "properties": {
+        "name": "Fondazione Cascina Cotica",
+        "category": "community-centre",
+        "osmId": "node/12259495927"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2259,
+          45.46053
+        ]
+      },
+      "properties": {
+        "name": "Frigoriferi Milanesi",
+        "category": "community-centre",
+        "osmId": "node/13784688360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27189,
+          45.58384
+        ]
+      },
+      "properties": {
+        "name": "Galleria Civica",
+        "category": "community-centre",
+        "osmId": "node/2371151017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18203,
+          45.47076
+        ]
+      },
+      "properties": {
+        "name": "Galleria Gracis",
+        "category": "community-centre",
+        "url": "https://gracis.com/",
+        "opening_hours": "Mo 15:00-19:00; Tu-Fr 10:00-13:00,15:00-19:00",
+        "osmId": "node/3789123662"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27833,
+          45.49561
+        ]
+      },
+      "properties": {
+        "name": "GAS Segrate",
+        "category": "community-centre",
+        "osmId": "node/3927869378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19542,
+          45.45105
+        ]
+      },
+      "properties": {
+        "name": "Giogol'Ostello Spazio Culturale",
+        "category": "community-centre",
+        "osmId": "node/10169106868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22367,
+          45.45334
+        ]
+      },
+      "properties": {
+        "name": "Gruppo Anziani Molise",
+        "category": "community-centre",
+        "osmId": "node/13944832041"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20457,
+          45.45039
+        ]
+      },
+      "properties": {
+        "name": "Gruppo Archeologico Milanese",
+        "category": "community-centre",
+        "url": "https://archeomilanese.eu/",
+        "opening_hours": "Tu 16:00-19:30; Th 16:00-18:00",
+        "osmId": "node/13295423021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18365,
+          45.47274
+        ]
+      },
+      "properties": {
+        "name": "Gruppo Culturale Artisti Di Via Bagutta",
+        "category": "community-centre",
+        "osmId": "node/13333174654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16102,
+          45.51438
+        ]
+      },
+      "properties": {
+        "name": "Gruppo Fermodellistico Milanese",
+        "category": "community-centre",
+        "url": "http://www.gfm-online.com/",
+        "opening_hours": "21:00-24:00",
+        "osmId": "node/3406260724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1742,
+          45.40483
+        ]
+      },
+      "properties": {
+        "name": "GTA Gratosoglio Autogestita",
+        "category": "community-centre",
+        "url": "https://puntello.org/place/GTA%20-%20Gratosoglio%20Autogestita",
+        "osmId": "node/13359587101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.10685,
+          45.41251
+        ]
+      },
+      "properties": {
+        "name": "I Ragazzi della Gabana",
+        "category": "community-centre",
+        "osmId": "node/4513540113"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.30028,
+          45.55585
+        ]
+      },
+      "properties": {
+        "name": "IG (incontra giovani)",
+        "category": "community-centre",
+        "osmId": "way/410516046"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.10007,
+          45.4696
+        ]
+      },
+      "properties": {
+        "name": "Il Bersagliere A.S.D.V.",
+        "category": "community-centre",
+        "url": "http://www.ilbersagliereasdv.it/",
+        "osmId": "node/13240638000"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17162,
+          45.46553
+        ]
+      },
+      "properties": {
+        "name": "Institut Français Milano",
+        "category": "community-centre",
+        "url": "https://www.institutfrancais.it/milano",
+        "osmId": "node/5763639451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1633,
+          45.45489
+        ]
+      },
+      "properties": {
+        "name": "L'Artè",
+        "category": "community-centre",
+        "url": "https://www.laboratoriodellearti.org/",
+        "osmId": "node/13687305592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21829,
+          45.46366
+        ]
+      },
+      "properties": {
+        "name": "La casa delle note",
+        "category": "community-centre",
+        "url": "https://www.casadellenote.it/",
+        "osmId": "node/13317038239"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17505,
+          45.48524
+        ]
+      },
+      "properties": {
+        "name": "La Fabbrica del Vapore",
+        "category": "community-centre",
+        "url": "https://www.fabbricadelvapore.org/",
+        "opening_hours": "Mo-Su 08:00-19:30",
+        "osmId": "way/357794273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21793,
+          45.50186
+        ]
+      },
+      "properties": {
+        "name": "La Redazione Milano",
+        "category": "community-centre",
+        "opening_hours": "Mo-Th 08:30-00:00; Fr-Sa 08:30-01:00; Su 08:30-00:00",
+        "osmId": "node/12040028576"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17309,
+          45.52454
+        ]
+      },
+      "properties": {
+        "name": "Laboratorio Nuova Arte di Chiara Crepaldi",
+        "category": "community-centre",
+        "url": "http://chiaracrepaldi.it/",
+        "osmId": "node/14216225401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20766,
+          45.50143
+        ]
+      },
+      "properties": {
+        "name": "Leoncavallo Spazio Pubblico Autogestito",
+        "category": "community-centre",
+        "url": "https://www.leoncavallo.org/",
+        "osmId": "way/147012003"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.048,
+          45.41673
+        ]
+      },
+      "properties": {
+        "name": "Libera Casa",
+        "category": "community-centre",
+        "osmId": "way/432548552"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.24159,
+          45.47649
+        ]
+      },
+      "properties": {
+        "name": "LOCK - Laboratorio OCcupato Kasciavìt",
+        "category": "community-centre",
+        "url": "https://puntello.org/place/LOCK%20-%20Laboratorio%20Occupato%20Kasciav%C3%ACt",
+        "osmId": "node/11591344903"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.25387,
+          45.52923
+        ]
+      },
+      "properties": {
+        "name": "Luogo Comunitario",
+        "category": "community-centre",
+        "osmId": "node/12239714190"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18352,
+          45.44942
+        ]
+      },
+      "properties": {
+        "name": "M.A.C. Musica Arte Cultura",
+        "category": "community-centre",
+        "osmId": "node/1587037621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12921,
+          45.41933
+        ]
+      },
+      "properties": {
+        "name": "Magazzino CNGEI Buccinasco",
+        "category": "community-centre",
+        "url": "www.scoutbuccinasco.it",
+        "osmId": "node/13520375944"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20407,
+          45.47533
+        ]
+      },
+      "properties": {
+        "name": "Meet Digital Culture Center",
+        "category": "community-centre",
+        "url": "https://www.meetcenter.it/it/",
+        "osmId": "node/12163207112"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.24429,
+          45.43118
+        ]
+      },
+      "properties": {
+        "name": "Mondini",
+        "category": "community-centre",
+        "osmId": "node/11843419023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17722,
+          45.4499
+        ]
+      },
+      "properties": {
+        "name": "MUMI Ecomuseo",
+        "category": "community-centre",
+        "url": "https://www.mumi-ecomuseo.it/",
+        "osmId": "node/9346505559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.25204,
+          45.50621
+        ]
+      },
+      "properties": {
+        "name": "Mutuo Soccorso Milano",
+        "category": "community-centre",
+        "url": "https://www.mutuosoccorsomilano.it/",
+        "osmId": "node/12439603802"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23155,
+          45.50344
+        ]
+      },
+      "properties": {
+        "name": "NAMA Nuovo Anfiteatro Martesana",
+        "category": "community-centre",
+        "url": "https://anfiteatromartesana.org/",
+        "osmId": "node/12492582401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.03762,
+          45.40669
+        ]
+      },
+      "properties": {
+        "name": "Novella 73",
+        "category": "community-centre",
+        "osmId": "node/4526565959"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17716,
+          45.50005
+        ]
+      },
+      "properties": {
+        "name": "Nuovo Armenia",
+        "category": "community-centre",
+        "url": "https://www.nuovoarmenia.it/",
+        "osmId": "node/8724139266"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22197,
+          45.44793
+        ]
+      },
+      "properties": {
+        "name": "Opendot",
+        "category": "community-centre",
+        "url": "http://www.opendotlab.it/",
+        "opening_hours": "Mo-Fr 14:00-19:00; PH off",
+        "osmId": "node/3316533500"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.32442,
+          45.48041
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Beata Vergine Assuna Seggiano",
+        "category": "community-centre",
+        "osmId": "way/727697622"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.32714,
+          45.48845
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Beata Vergine Assuna Seggiano",
+        "category": "community-centre",
+        "osmId": "way/739867514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.10806,
+          45.41871
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Benedetto Sedicesimo",
+        "category": "community-centre",
+        "osmId": "way/400161716"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.35672,
+          45.51266
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Camporicco",
+        "category": "community-centre",
+        "osmId": "way/696845078"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17085,
+          45.54353
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Circolo Giovanile San Luigi",
+        "category": "community-centre",
+        "osmId": "way/96845237"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07667,
+          45.55609
+        ]
+      },
+      "properties": {
+        "name": "Oratorio dei Santi Domenico e Laura",
+        "category": "community-centre",
+        "osmId": "node/9238847995"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0345,
+          45.44569
+        ]
+      },
+      "properties": {
+        "name": "Oratorio dei Santi Fermo e Rustico",
+        "category": "community-centre",
+        "url": "https://www.parrocchiacusago.it/",
+        "osmId": "way/468337579"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.35844,
+          45.47389
+        ]
+      },
+      "properties": {
+        "name": "Oratorio di Lucino",
+        "category": "community-centre",
+        "osmId": "way/292213644"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20364,
+          45.35694
+        ]
+      },
+      "properties": {
+        "name": "Oratorio di Pieve Emanuele",
+        "category": "community-centre",
+        "osmId": "node/11288533268"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12756,
+          45.51431
+        ]
+      },
+      "properties": {
+        "name": "Oratorio di Sant'Agnese",
+        "category": "community-centre",
+        "osmId": "way/1044592808"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11966,
+          45.57455
+        ]
+      },
+      "properties": {
+        "name": "Oratorio di Senago",
+        "category": "community-centre",
+        "osmId": "way/252829619"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.28949,
+          45.5158
+        ]
+      },
+      "properties": {
+        "name": "Oratorio di Vimodrone",
+        "category": "community-centre",
+        "osmId": "way/161081265"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.343,
+          45.52911
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Divin Pianto",
+        "category": "community-centre",
+        "osmId": "way/352542180"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07698,
+          45.55004
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Don Giovanni Bosco",
+        "category": "community-centre",
+        "osmId": "way/986168667"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.29758,
+          45.55106
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Maria Bambina",
+        "category": "community-centre",
+        "osmId": "way/68392289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.33844,
+          45.46752
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Millepini",
+        "category": "community-centre",
+        "osmId": "way/290517151"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.32816,
+          45.51748
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Paolo VI",
+        "category": "community-centre",
+        "osmId": "way/359420838"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1483,
+          45.48136
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Parrocchia di Sant'Anna",
+        "category": "community-centre",
+        "osmId": "way/593500945"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20438,
+          45.4652
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Pier Giorgio Frassati",
+        "category": "community-centre",
+        "osmId": "node/4741101308"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11787,
+          45.58846
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Pier Giorgio Frassati",
+        "category": "community-centre",
+        "osmId": "node/9295891787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.28417,
+          45.55007
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Pier Giorgio Frassati",
+        "category": "community-centre",
+        "osmId": "way/71364054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22123,
+          45.54988
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Pio XI",
+        "category": "community-centre",
+        "osmId": "way/222022165"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22988,
+          45.54297
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Rondinella",
+        "category": "community-centre",
+        "osmId": "node/4679735058"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.33138,
+          45.52639
+        ]
+      },
+      "properties": {
+        "name": "Oratorio S.A.C.E.R.",
+        "category": "community-centre",
+        "osmId": "way/350558556"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.33108,
+          45.52624
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Sacer",
+        "category": "community-centre",
+        "osmId": "way/970839251"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.317,
+          45.43089
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Sacra Famiglia",
+        "category": "community-centre",
+        "osmId": "way/1093064306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14268,
+          45.59112
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Sacro Cuore di Gesù",
+        "category": "community-centre",
+        "url": "https://oscvillaggiogiovi.webnode.it/",
+        "osmId": "way/1024839203"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20071,
+          45.58791
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Carlo",
+        "category": "community-centre",
+        "osmId": "node/5817938024"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23698,
+          45.47014
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Carlo",
+        "category": "community-centre",
+        "osmId": "way/41434773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2269,
+          45.48933
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Carlo Casoretto",
+        "category": "community-centre",
+        "osmId": "way/1520630200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.35914,
+          45.51764
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Domenico Savio",
+        "category": "community-centre",
+        "osmId": "way/590962708"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11331,
+          45.5425
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Filippo Neri",
+        "category": "community-centre",
+        "osmId": "node/9415855489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08674,
+          45.56889
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giovanni",
+        "category": "community-centre",
+        "url": "https://sites.google.com/oratorigarbagnate.com/home/chi-siamo",
+        "opening_hours": "Tu-Su 16:00-19:00",
+        "osmId": "way/235607517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23391,
+          45.53166
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giovanni Battista",
+        "category": "community-centre",
+        "osmId": "way/326528652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0314,
+          45.53644
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giovanni Battista",
+        "category": "community-centre",
+        "osmId": "way/583672954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19314,
+          45.55623
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giovanni Bosco",
+        "category": "community-centre",
+        "osmId": "way/62232063"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.06812,
+          45.53109
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giovanni Bosco",
+        "category": "community-centre",
+        "osmId": "way/253894644"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13806,
+          45.55895
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giovanni Bosco",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 15:00-19:00; Sa 08:00-12:00,15:00-19:00; Su 09:00-12:00,14:30-17:00; Mo off",
+        "osmId": "way/464199219"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.37256,
+          45.49511
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giovanni Bosco",
+        "category": "community-centre",
+        "osmId": "way/562520158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11516,
+          45.52816
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giovanni Bosco",
+        "category": "community-centre",
+        "osmId": "way/886318235"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07412,
+          45.56876
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giuseppe",
+        "category": "community-centre",
+        "url": "https://sites.google.com/oratorigarbagnate.com/home/chi-siamo",
+        "opening_hours": "Tu-Su 16:00-19:00",
+        "osmId": "node/9347169048"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.04223,
+          45.55026
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giuseppe",
+        "category": "community-centre",
+        "osmId": "way/427876269"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.32597,
+          45.50137
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Giuseppe",
+        "category": "community-centre",
+        "osmId": "way/624671172"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0634,
+          45.42444
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Lorenzo",
+        "category": "community-centre",
+        "osmId": "way/434757007"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.29981,
+          45.427
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Luigi",
+        "category": "community-centre",
+        "osmId": "node/9874854925"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16763,
+          45.56973
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Luigi",
+        "category": "community-centre",
+        "osmId": "node/12542298949"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27141,
+          45.54651
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Luigi",
+        "category": "community-centre",
+        "osmId": "way/73919790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14237,
+          45.53385
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Luigi",
+        "category": "community-centre",
+        "osmId": "way/610922096"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1782,
+          45.55316
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Martino",
+        "category": "community-centre",
+        "osmId": "node/5398408772"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.06435,
+          45.54283
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Maurizio",
+        "category": "community-centre",
+        "osmId": "way/1023464266"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19431,
+          45.50166
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Paolo",
+        "category": "community-centre",
+        "opening_hours": "Mo-Tu,Th-Su 16:00-19:00",
+        "osmId": "node/13094517085"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.02463,
+          45.52915
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Paolo",
+        "category": "community-centre",
+        "osmId": "way/583682170"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19814,
+          45.50838
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Paolo VI",
+        "category": "community-centre",
+        "osmId": "way/39749399"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.05729,
+          45.53524
+        ]
+      },
+      "properties": {
+        "name": "Oratorio San Pietro",
+        "category": "community-centre",
+        "url": "https://www.treincammino.it/",
+        "osmId": "way/253900065"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.32989,
+          45.49978
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Sant'Andrea Pioltello",
+        "category": "community-centre",
+        "osmId": "way/227483375"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08519,
+          45.43384
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Sant'Ireneo",
+        "category": "community-centre",
+        "osmId": "way/496183349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17287,
+          45.4522
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Santa Maria al Naviglio",
+        "category": "community-centre",
+        "osmId": "node/5155498491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16846,
+          45.48646
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Santa Maria di Lourdes",
+        "category": "community-centre",
+        "osmId": "node/4781364995"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17583,
+          45.47962
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Santissima Trinità",
+        "category": "community-centre",
+        "osmId": "node/6017276135"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.04128,
+          45.49566
+        ]
+      },
+      "properties": {
+        "name": "Oratorio Vighignolo",
+        "category": "community-centre",
+        "osmId": "way/1035460369"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.30327,
+          45.49555
+        ]
+      },
+      "properties": {
+        "name": "PalaSegrate",
+        "category": "community-centre",
+        "osmId": "way/1047821806"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19402,
+          45.5004
+        ]
+      },
+      "properties": {
+        "name": "Pantagruele Teatro Delle Arti",
+        "category": "community-centre",
+        "url": "https://www.pantagrueleteatro.it/",
+        "osmId": "node/13140610637"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27596,
+          45.4705
+        ]
+      },
+      "properties": {
+        "name": "Parco esposizioni di Novegro",
+        "category": "community-centre",
+        "osmId": "way/352255233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.28466,
+          45.5195
+        ]
+      },
+      "properties": {
+        "name": "Parrocchia Dio Trinità D'Amore",
+        "category": "community-centre",
+        "osmId": "way/386678849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22347,
+          45.49762
+        ]
+      },
+      "properties": {
+        "name": "PCOfficina",
+        "category": "community-centre",
+        "url": "https://pcofficina.org/",
+        "osmId": "node/11825276195"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18997,
+          45.48655
+        ]
+      },
+      "properties": {
+        "name": "Pianoterra Lab",
+        "category": "community-centre",
+        "url": "https://pianoterralab.org/",
+        "osmId": "node/3473358170"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2199,
+          45.52198
+        ]
+      },
+      "properties": {
+        "name": "Pirelli HangarBicocca",
+        "category": "community-centre",
+        "url": "https://www.hangarbicocca.org/",
+        "opening_hours": "Th-Su 11:00-23:00",
+        "osmId": "way/182859287"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22979,
+          45.47712
+        ]
+      },
+      "properties": {
+        "name": "PoliRadio",
+        "category": "community-centre",
+        "url": "https://www.poliradio.it/",
+        "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:00-20:00",
+        "osmId": "node/6284640535"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18817,
+          45.46947
+        ]
+      },
+      "properties": {
+        "name": "Ponte Rosso Galleria",
+        "category": "community-centre",
+        "osmId": "node/13183393025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22979,
+          45.47717
+        ]
+      },
+      "properties": {
+        "name": "POuL",
+        "category": "community-centre",
+        "url": "https://poul.org/",
+        "opening_hours": "\"Opening hours vary based on voluntary presence of members. Typical opening hours and current open/closed status can be verified via https://bits.poul.org\"",
+        "osmId": "node/6284640534"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19165,
+          45.48704
+        ]
+      },
+      "properties": {
+        "name": "Progetto Integrazione",
+        "category": "community-centre",
+        "osmId": "node/13135642518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07164,
+          45.41872
+        ]
+      },
+      "properties": {
+        "name": "Punto Expo",
+        "category": "community-centre",
+        "osmId": "node/4269864755"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14028,
+          45.51868
+        ]
+      },
+      "properties": {
+        "name": "Punto Luce",
+        "category": "community-centre",
+        "osmId": "node/4075276397"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18804,
+          45.47362
+        ]
+      },
+      "properties": {
+        "name": "Punto No Profit",
+        "category": "community-centre",
+        "url": "https://www.centrosolidarietasanmarco.com/",
+        "osmId": "node/13183377673"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18817,
+          45.44893
+        ]
+      },
+      "properties": {
+        "name": "Rettoria San Ferdinando",
+        "category": "community-centre",
+        "url": "https://www.sanferdinando.org/",
+        "opening_hours": "Mo-Su 08:30-22:00",
+        "osmId": "way/135700974"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21392,
+          45.49732
+        ]
+      },
+      "properties": {
+        "name": "Rifugio Caritas Ambrosiana",
+        "category": "community-centre",
+        "opening_hours": "Tu,Th 09:00-17:00; Mo,Fr 09:00-15:00; We 09:00-13:00",
+        "osmId": "node/7112280578"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14032,
+          45.46701
+        ]
+      },
+      "properties": {
+        "name": "Rosetum",
+        "category": "community-centre",
+        "url": "https://rosetum.it/",
+        "osmId": "node/995613962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19146,
+          45.49902
+        ]
+      },
+      "properties": {
+        "name": "Sala d'arte Sever",
+        "category": "community-centre",
+        "osmId": "node/13177461559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19019,
+          45.46484
+        ]
+      },
+      "properties": {
+        "name": "Sala degli Orologi",
+        "category": "community-centre",
+        "url": "https://highlinegalleria.it/",
+        "opening_hours": "Tu-Su 10:00-18:00",
+        "osmId": "node/13507231238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0886,
+          45.44694
+        ]
+      },
+      "properties": {
+        "name": "Sala della Trasparenza",
+        "category": "community-centre",
+        "osmId": "way/201616714"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27449,
+          45.58176
+        ]
+      },
+      "properties": {
+        "name": "Sala Maddalena",
+        "category": "community-centre",
+        "url": "https://www.comune.monza.it/it/aree-tematiche/Cultura/Sale-e-Spazi-in-affitto/Sala-Maddalena/",
+        "osmId": "node/3924497025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21783,
+          45.50186
+        ]
+      },
+      "properties": {
+        "name": "Scomodo",
+        "category": "community-centre",
+        "url": "https://scomodo.org/",
+        "opening_hours": "Mo-Th 08:30-24:00, Su 10:00-24:00, Fr 08:30-02:00, Sa 10:00-02:00",
+        "osmId": "node/12040028575"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07607,
+          45.55625
+        ]
+      },
+      "properties": {
+        "name": "Sede delle Associazioni di Arese",
+        "category": "community-centre",
+        "url": "https://www.uniter-arese.it/cda/",
+        "osmId": "way/934277204"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22385,
+          45.49471
+        ]
+      },
+      "properties": {
+        "name": "Sede Scout CNGEI Gruppo Milano 10 \"Fenice\"",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/component/gruppi/10-decimo-gruppo",
+        "osmId": "node/11380135349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19172,
+          45.48679
+        ]
+      },
+      "properties": {
+        "name": "Sede Scout CNGEI Gruppo Milano 4 \"Azhdaha\"",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/component/gruppi/4-quarto-gruppo",
+        "osmId": "node/11380204737"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16372,
+          45.52071
+        ]
+      },
+      "properties": {
+        "name": "Sede Scout CNGEI Milano 2",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/component/gruppi/2-secondo-gruppo",
+        "osmId": "node/11869840764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17081,
+          45.40562
+        ]
+      },
+      "properties": {
+        "name": "Sede Scout CNGEI Milano 3",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/component/gruppi/3-terzo-gruppo",
+        "osmId": "node/11869840763"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14081,
+          45.51846
+        ]
+      },
+      "properties": {
+        "name": "Sede Scout CNGEI Milano 5",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/component/gruppi/5-quinto-gruppo",
+        "osmId": "node/11380204738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15816,
+          45.4444
+        ]
+      },
+      "properties": {
+        "name": "Sede Scout CNGEI Milano 6",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/component/gruppi/6-sesto-gruppo",
+        "osmId": "node/11380155945"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13474,
+          45.44789
+        ]
+      },
+      "properties": {
+        "name": "Sede Scout CNGEI Milano 7",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/component/gruppi/7-settimo-gruppo",
+        "osmId": "node/11869840762"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22278,
+          45.45957
+        ]
+      },
+      "properties": {
+        "name": "Sede Scout CNGEI Milano 8",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/component/gruppi/8-ottavo-gruppo",
+        "osmId": "node/11380204736"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17342,
+          45.4571
+        ]
+      },
+      "properties": {
+        "name": "SegniDisegni",
+        "category": "community-centre",
+        "url": "https://segnidisegni.org/",
+        "osmId": "node/10126022947"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13067,
+          45.42084
+        ]
+      },
+      "properties": {
+        "name": "Sezione scout CNGEI Buccinasco",
+        "category": "community-centre",
+        "url": "https://www.scoutbuccinasco.it/",
+        "osmId": "node/13502732942"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13568,
+          45.485
+        ]
+      },
+      "properties": {
+        "name": "Sezione Scout CNGEI di Milano \"Helene Spycher\" - Sede",
+        "category": "community-centre",
+        "url": "https://milano.cngei.it/",
+        "osmId": "node/12113270638"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.36071,
+          45.51557
+        ]
+      },
+      "properties": {
+        "name": "Social House",
+        "category": "community-centre",
+        "osmId": "way/545546100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19367,
+          45.46584
+        ]
+      },
+      "properties": {
+        "name": "Società del Giardino",
+        "category": "community-centre",
+        "osmId": "node/2971256064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14006,
+          45.51854
+        ]
+      },
+      "properties": {
+        "name": "Spazio Agorà",
+        "category": "community-centre",
+        "url": "https://spazioagoramilano.wordpress.com/",
+        "osmId": "node/4031008163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22348,
+          45.45711
+        ]
+      },
+      "properties": {
+        "name": "spazio artepassante",
+        "category": "community-centre",
+        "osmId": "node/3991462421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13478,
+          45.5177
+        ]
+      },
+      "properties": {
+        "name": "Spazio Baluardo",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/spaziobaluardo",
+        "osmId": "way/331478797"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23256,
+          45.49865
+        ]
+      },
+      "properties": {
+        "name": "Spazio Culturale SC3 Milano",
+        "category": "community-centre",
+        "url": "https://www.sc3milano.it/",
+        "osmId": "node/9170386213"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17984,
+          45.42898
+        ]
+      },
+      "properties": {
+        "name": "Spazio del Sole e della Luna",
+        "category": "community-centre",
+        "osmId": "node/13165722531"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.144,
+          45.48357
+        ]
+      },
+      "properties": {
+        "name": "Spazio di Mutuo Soccorso",
+        "category": "community-centre",
+        "url": "https://www.cantiere.org/sms",
+        "opening_hours": "Th 16:00-23:00+",
+        "osmId": "node/13289011801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.04513,
+          45.51961
+        ]
+      },
+      "properties": {
+        "name": "Spazio Mast",
+        "category": "community-centre",
+        "url": "https://progettomast.org/",
+        "opening_hours": "Mo-Th 10:00-19:00; Fr 10:00-00:00; Sa-Su off",
+        "osmId": "way/1028909017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0494,
+          45.50923
+        ]
+      },
+      "properties": {
+        "name": "Spazio MAST",
+        "category": "community-centre",
+        "opening_hours": "Mo-Th 09:00-18:30; Fr 09:00-23:00; Sa-Su off",
+        "osmId": "way/1481706452"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22422,
+          45.52872
+        ]
+      },
+      "properties": {
+        "name": "Spazio Mil",
+        "category": "community-centre",
+        "osmId": "node/6302328696"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26379,
+          45.40666
+        ]
+      },
+      "properties": {
+        "name": "Spazio Polifunzionale di via Parri",
+        "category": "community-centre",
+        "osmId": "way/154409631"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27628,
+          45.56147
+        ]
+      },
+      "properties": {
+        "name": "Spazio Rosmini",
+        "category": "community-centre",
+        "url": "https://spaziorosmini.it/",
+        "osmId": "way/231620672"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.24352,
+          45.4842
+        ]
+      },
+      "properties": {
+        "name": "Spazio Ventura XV",
+        "category": "community-centre",
+        "osmId": "node/6140103125"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11687,
+          45.45204
+        ]
+      },
+      "properties": {
+        "name": "Stamperia d'arte 74b",
+        "category": "community-centre",
+        "osmId": "node/12285760068"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21661,
+          45.49985
+        ]
+      },
+      "properties": {
+        "name": "Stazione Radio",
+        "category": "community-centre",
+        "url": "https://stazioneradio.eu/",
+        "osmId": "node/11535007867"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19262,
+          45.4852
+        ]
+      },
+      "properties": {
+        "name": "Stecca 3.0",
+        "category": "community-centre",
+        "url": "https://www.lastecca.org/",
+        "osmId": "node/9808405027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16364,
+          45.45104
+        ]
+      },
+      "properties": {
+        "name": "SuperstudioPiu",
+        "category": "community-centre",
+        "url": "https://www.superstudioevents.com/location/superstudio-piu/",
+        "osmId": "way/217352487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18874,
+          45.49159
+        ]
+      },
+      "properties": {
+        "name": "Teatro 7 Lab",
+        "category": "community-centre",
+        "url": "https://teatro-7.it/teatro-7-lab-milano/",
+        "osmId": "node/12122361760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2636,
+          45.40676
+        ]
+      },
+      "properties": {
+        "name": "Tempo per le Famiglie",
+        "category": "community-centre",
+        "url": "https://www.comune.sandonatomilanese.mi.it/servizi-educativi",
+        "opening_hours": "Mo-Fr 09:00-12:30",
+        "osmId": "node/9598049125"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2745,
+          45.57715
+        ]
+      },
+      "properties": {
+        "name": "Urban Center",
+        "category": "community-centre",
+        "osmId": "way/31141682"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19407,
+          45.55365
+        ]
+      },
+      "properties": {
+        "name": "Villa Bigatti",
+        "category": "community-centre",
+        "url": "https://fondoambiente.it/luoghi/la-bigatti-villino-storico-comunale",
+        "osmId": "way/84580096"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.24714,
+          45.50954
+        ]
+      },
+      "properties": {
+        "name": "Villa Pallavicini",
+        "category": "community-centre",
+        "url": "https://www.villapallavicini.org/",
+        "osmId": "way/95797118"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27209,
+          45.4161
+        ]
+      },
+      "properties": {
+        "name": "Yabboq",
+        "category": "community-centre",
+        "osmId": "way/154409680"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08286,
+          45.55362
+        ]
+      },
+      "properties": {
+        "name": "YoungDoIt",
+        "category": "community-centre",
+        "url": "https://www.youngdoit.it/",
+        "opening_hours": "Tu-Th 16:30-19:00;Fr 20:30-23:00;Sa 20:00-23:00",
+        "osmId": "way/1000272245"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1712,
+          45.42465
+        ]
+      },
+      "properties": {
+        "name": "ZAM - Zona Autonoma Milano",
+        "category": "community-centre",
+        "osmId": "node/11591344902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17831,
+          45.47021
+        ]
+      },
+      "properties": {
+        "name": "Archivio Storico Civico e Biblioteca Trivulziana",
+        "category": "library",
+        "url": "https://trivulziana.milanocastello.it/",
+        "opening_hours": "Mo-Fr 10:00-15:00",
+        "osmId": "node/9597550061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19542,
+          45.46009
+        ]
+      },
+      "properties": {
+        "name": "Archivio Storico dell'Ospedale Maggiore Policlinico Ca' Granda",
+        "category": "library",
+        "opening_hours": "Tu-Fr 17:00-22:00; Sa-Su 15:00-22:00",
+        "osmId": "node/5802450978"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07986,
+          45.54871
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca A. Alvino",
+        "category": "library",
+        "url": "https://anagrafe.iccu.sbn.it/isil/IT-MI0007",
+        "osmId": "node/9188515349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18605,
+          45.46362
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Ambrosiana",
+        "category": "library",
+        "url": "https://www.ambrosiana.it/chi-siamo/ambrosiana/biblioteca/",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/1422087106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16679,
+          45.50523
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Bovisa Candiani",
+        "category": "library",
+        "url": "https://www.biblio.polimi.it/sedi-e-orari/bbc-biblioteca",
+        "opening_hours": "Mo-Fr 08:30-20:45",
+        "osmId": "node/5996494669"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15715,
+          45.50321
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Bovisa La Masa",
+        "category": "library",
+        "url": "https://www.biblio.polimi.it/sedi-e-orari/bbl-biblioteca",
+        "opening_hours": "Mo-Su 08:00-21:00",
+        "osmId": "node/4425262905"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22681,
+          45.47953
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Campus Leonardo",
+        "category": "library",
+        "url": "https://www.biblio.polimi.it/sedi-e-orari/bcl-biblioteca",
+        "opening_hours": "Mo-Sa 08:00-23:45",
+        "osmId": "node/1149228717"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23918,
+          45.53467
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca centrale Pietro Lincoln Cadioli",
+        "category": "library",
+        "url": "http://webopac.csbno.net/library/Sesto-Centrale/",
+        "opening_hours": "Mo 15:00-19:00; Tu-Fr 09:30-19:00; Sa 09:00-13:00; Su off",
+        "osmId": "node/3328502444"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.30228,
+          45.5514
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica",
+        "category": "library",
+        "opening_hours": "Mo 09:00-12:30; Tu-Fr 09:00-12:30,14:00-19:00; Th 14:00-19:00; Sa 09:00-12:30,14:00-18:00",
+        "osmId": "node/4162206527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27248,
+          45.58387
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica - Monza",
+        "category": "library",
+        "osmId": "node/346350532"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18019,
+          45.54995
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica \"Ferruccio Maraspin\"",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Cusano-Milanino/",
+        "opening_hours": "Tu-Fr 09:00-12:00,14:00-19:00; Sa 10:00-13:00,14:00-18:00",
+        "osmId": "node/3427677827"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.33418,
+          45.52378
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica \"Lino Penati\"",
+        "category": "library",
+        "url": "http://www.comune.cernuscosulnaviglio.mi.it/biblioteca/",
+        "opening_hours": "Mo 14:00-18:00; Tu 09:00-19:00; We 10:30-19:00; Th-Fr 09:00-19:00; Sa 09:00-12:30,14:00-18:00",
+        "osmId": "node/1657448367"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17232,
+          45.54683
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica dei Ragazzi",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Cormano-Ragazzi-BI/",
+        "opening_hours": "Tu-Sa 14:30-18:30",
+        "osmId": "node/1558406760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22709,
+          45.59374
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica di Muggiò",
+        "category": "library",
+        "opening_hours": "Tu-Fr 09:00-12:30,14:15-18:15; Sa 09:00-12:30,14:15-17:15",
+        "osmId": "node/1400060822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.35158,
+          45.47473
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica di Rodano",
+        "category": "library",
+        "url": "https://www.cubinrete.it/rodano",
+        "osmId": "node/2939755982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14695,
+          45.3769
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica di Rozzano",
+        "category": "library",
+        "osmId": "node/1381577345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16632,
+          45.54719
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Civica Paolo Volontè",
+        "category": "library",
+        "url": "http://webopac.csbno.net/library/Cormano/",
+        "opening_hours": "Tu 14:30-19:30; We 09:30-12:30, 14:30-18:30; Th 14:30-19:30, 20:30-22:30; Fr 09:30-12:30, 14:30-18:30; Sa 14:30-18:30",
+        "osmId": "node/10006957074"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2235,
+          45.35984
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale",
+        "category": "library",
+        "opening_hours": "Mo 14:30-18:00; Tu 09:00-12:00, 14:00-19:00; We-Fr 09:00-12:00, 14:00-18:30; Sa 10:00-12:00",
+        "osmId": "node/1213063414"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13916,
+          45.56003
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale",
+        "category": "library",
+        "opening_hours": "Mo,We-Fr 14:30-19:00; Tu,Sa 09:00-13:00",
+        "osmId": "node/14203641901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22962,
+          45.40225
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale - Sede decentrata di Poasco",
+        "category": "library",
+        "url": "https://www.cubinrete.it/poasco",
+        "osmId": "node/9693549420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18906,
+          45.53691
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale \"Artemisia Gentileschi\"",
+        "category": "library",
+        "opening_hours": "Mo-Sa 09:00-13:00, 14:00-18:30",
+        "osmId": "node/1384387751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14615,
+          45.49139
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Accursio",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/accursio/",
+        "opening_hours": "Mo,We,Fr 14:00-19:00; Sa 10:00-14:00; Su off; Tu,Th 09:00-14:00",
+        "osmId": "node/1706369879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16738,
+          45.51661
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Affori",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/affori/",
+        "opening_hours": "Mo, We, Fr 14:00-19:00; Tu, Th 09:30-14:40; Sa 10:00-18:00",
+        "osmId": "node/1029671939"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.09038,
+          45.46335
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Baggio",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/baggio/",
+        "opening_hours": "Mo 14:30-19:00; Tu-Fr 09:00-19:00; Sa 10:00-18:00; Su off",
+        "osmId": "way/704377907"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.09047,
+          45.46297
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Baggio - Padiglione Esterno",
+        "category": "library",
+        "osmId": "way/1286690757"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22061,
+          45.45552
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Calvairate",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/calvairate",
+        "opening_hours": "Tu-Fr 09:00-19:00; Sa 10:00-18:00; Mo off",
+        "osmId": "way/246303907"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.05519,
+          45.486
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale Carlo Caronni",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Settimo/",
+        "osmId": "node/9540314012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17719,
+          45.52494
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Cassina Anna",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/cassinaanna/",
+        "opening_hours": "Mo, We, Fr 14:00-19:00; Tu, Th 09:30-14:30; Sa 10:00-14:00; Su off",
+        "osmId": "node/1706428187"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17388,
+          45.43041
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Chiesa Rossa",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/chiesarossa",
+        "opening_hours": "Tu-Fr 09:30-19:00; Sa 10:00-14:00; Su,Mo off",
+        "osmId": "node/1706435110"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08143,
+          45.57551
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale Corte Valenti",
+        "category": "library",
+        "url": "https://www.fondazioneperleggere.it/biblioteca-garbagnate-milanese/",
+        "opening_hours": "Mo 15:00-19:00; Tu-Fr 10:00-19:00; Sa 09:30-17:30; Su off",
+        "osmId": "node/1708302669"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.24016,
+          45.50027
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Crescenzago",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/crescenzago/",
+        "opening_hours": "Mo, We, Fr 14:00-19:00; Tu,Th 09:30-14:40; Sa 10:00-14:00; Su off",
+        "osmId": "way/95936083"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16853,
+          45.50377
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Dergano-Bovisa",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/dergano",
+        "opening_hours": "Tu, Th 09:30-14:30; We, Fr 14:00-19:00; Sa 10:00-14:00; Su-Mo off",
+        "osmId": "node/6296170146"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08214,
+          45.55717
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale di Arese",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Arese/",
+        "opening_hours": "Mo 14:00-19:15; Tu-Fr 09:00-19:15; Sa 09:00-18:15; Su 15:30-18:30",
+        "osmId": "node/8959477648"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13117,
+          45.40604
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale di Assago",
+        "category": "library",
+        "osmId": "node/11286190044"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12278,
+          45.42516
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale di Buccinasco",
+        "category": "library",
+        "osmId": "way/392920333"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11608,
+          45.43598
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale di Corsico",
+        "category": "library",
+        "osmId": "node/13667825702"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.03376,
+          45.44642
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale di Cusago",
+        "category": "library",
+        "osmId": "node/1341080862"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.03422,
+          45.40595
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale di Gaggiano",
+        "category": "library",
+        "osmId": "node/9884966683"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.36486,
+          45.42213
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale di Mediglia",
+        "category": "library",
+        "osmId": "node/12918660061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26882,
+          45.49248
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale di Milano 2 - Cascina Ovi",
+        "category": "library",
+        "url": "https://www.cubinrete.it/milano-2",
+        "osmId": "node/13190339876"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19821,
+          45.58885
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale di Nova Milanese",
+        "category": "library",
+        "osmId": "node/9917370359"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14222,
+          45.53001
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale di Novate Milanese",
+        "category": "library",
+        "url": "webopac.csbno.net/library/novate",
+        "opening_hours": "Mo 14:00-19:00; Tu-Sa 09:00-19:00; PH off",
+        "osmId": "node/6016439710"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17177,
+          45.43619
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Fra Cristoforo",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/fracristoforo",
+        "opening_hours": "Tu-Fr 09:00-19:00; Sa 10:00-18:00; Su, Mo off",
+        "osmId": "node/1706453763"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11952,
+          45.47403
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Harar",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/harar/",
+        "opening_hours": "We, Fr 14:00-19:00; Tu,Th 09:30-14:40; Sa 10:00-14:00; Mo, Su off",
+        "osmId": "way/290834286"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11543,
+          45.52623
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Il Quadrato",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Baranzate",
+        "opening_hours": "Mo-Fr 10:00-12:30,14:00-19:00; Sa 10:00-13:00; Su,PH off",
+        "osmId": "way/994080272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20061,
+          45.35255
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale Iqbal Masih",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-18:30; Sa 09:00-12:30; Su off",
+        "osmId": "node/3501039716"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13444,
+          45.44755
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Lorenteggio",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/lorenteggio/",
+        "opening_hours": "Mo, We, Fr 14:00-19:00; Tu, Th 09:30-14:30; Sa 10:00-14:00; Su off",
+        "osmId": "node/1706476775"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.02691,
+          45.50122
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale MT Bernasconi",
+        "category": "library",
+        "url": "https://bibliotechecornaredo.wordpress.com/",
+        "opening_hours": "Mo,We-Th 14:30-18:00; Tu 14:30-19:00; Fr 09:30-13:00,14:00-18:00; Sa 09:30-18:00; Su off",
+        "osmId": "node/2935130925"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1931,
+          45.51524
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Niguarda",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/niguarda/",
+        "opening_hours": "Mo 14:00-19:00; Tu-Fr 09:30-19:00; Sa 10:00-14:00",
+        "osmId": "node/253963523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21753,
+          45.44056
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Oglio",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/oglio",
+        "opening_hours": "Sa 10:00-14:00; Mo,We,Fr 14:00-19:00; Tu 09:00-19:00; Th 09:00-14:00; Su off",
+        "osmId": "node/441580397"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.06251,
+          45.42571
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale Ostilio Bego",
+        "category": "library",
+        "osmId": "node/3368541324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17503,
+          45.47445
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Parco Sempione",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/parco/",
+        "opening_hours": "Tu, Th 09:30-14:30; We, Fr 14:00-19:00; Sa 10:00-14:00; Su, Mo off",
+        "osmId": "way/736463069"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16328,
+          45.43133
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Sant'Ambrogio",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/santambrogio",
+        "opening_hours": "Tu, Th 09:30-14:30; Mo, We, Fr 14:00-19:00; Sa 10:00-14:00; Su off",
+        "osmId": "node/6769564346"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18305,
+          45.44492
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Tibaldi",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/tibaldi",
+        "opening_hours": "Sa 10:00-18:00; Mo 14:30-19:00; Tu-Fr 09:00-19:00; Su off",
+        "osmId": "node/6979315639"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20852,
+          45.47485
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Venezia",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/venezia/",
+        "opening_hours": "Mo, We, Fr 14:00-19:00; Tu, Th 09:30-14:30; Sa 10:00-14:00; Su off",
+        "osmId": "node/1706628527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1961,
+          45.45425
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Vigentina",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/vigentina",
+        "opening_hours": "Mo,We,Fr 14:00-19:00; Tu,Th 09:30-14:30; Sa,Su off",
+        "osmId": "node/1706630606"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.02807,
+          45.5335
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale Villa Burba",
+        "category": "library",
+        "opening_hours": "Mo-Th 08:45-18:45; Fr-Sa 08:45-18:00; Su off",
+        "osmId": "node/339255525"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.09101,
+          45.44678
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Villa Marazzi",
+        "category": "library",
+        "osmId": "node/4872173028"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.14757,
+          45.4993
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Villapizzone",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/villapizzone",
+        "opening_hours": "We, Fr 14:00-19:00; Th 09:00-14:00; Sa 10:00-14:00",
+        "osmId": "way/330823046"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19606,
+          45.49722
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale Zara",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/zara/",
+        "opening_hours": "Mo,Su off; Tu,Th 09:00-14:00; We,Fr 14:00-19:00; Sa 10:00-14:00",
+        "osmId": "node/253971926"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27276,
+          45.5834
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca dei Ragazzi",
+        "category": "library",
+        "osmId": "node/2371150994"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23088,
+          45.53702
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca dei Ragazzi",
+        "category": "library",
+        "opening_hours": "Mo 14:30-18:30; Tu-Fr 09:30-12:30,14:00-18:30; Sa 08:30-12:30",
+        "osmId": "node/2542305700"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23088,
+          45.53702
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca dei Ragazzi \"Virgilio Canzi\"",
+        "category": "library",
+        "url": "https://www.sestosg.net/infosumisura/studente/scheda/,3530",
+        "osmId": "way/247327150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20229,
+          45.47261
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Museo civico di storia naturale",
+        "category": "library",
+        "url": "https://museodistorianaturalemilano.it/il-museo/la-biblioteca",
+        "opening_hours": "Mo-Fr 10:00-12:30, 13:30-17:00; Sa-Su off",
+        "osmId": "node/4530910415"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19808,
+          45.47523
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Museo Civico di Storia Naturale",
+        "category": "library",
+        "url": "https://museodistorianaturalemilano.it/il-museo/la-biblioteca",
+        "osmId": "node/13709696404"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19922,
+          45.45734
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Polo Centrale di Medicina e Chirurgia",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/polocentrale/1883.html",
+        "opening_hours": "Mo-Fr 09:30-16:45",
+        "osmId": "node/9594400866"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23296,
+          45.52167
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Polo di Mediazione Interculturale e Comunicazione",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/medlin/1871.html",
+        "opening_hours": "Mo-Fr 09:00-18:00; Sa-Su off",
+        "osmId": "node/3447262298"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2434,
+          45.5722
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca della Fondazione del Collegio della Guastalla",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-16:00",
+        "osmId": "node/13443008056"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.07,
+          45.41601
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca delle Storie Infinite",
+        "category": "library",
+        "osmId": "way/435481980"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23239,
+          45.47634
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Biologia, Informatica, Chimica e Fisica",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/bicf/13453.html",
+        "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-14:00; PH off",
+        "osmId": "way/626290553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26379,
+          45.40669
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Certosa Marchetti-Notari",
+        "category": "library",
+        "url": "https://www.cubinrete.it/certosa",
+        "osmId": "node/1924408674"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27555,
+          45.5302
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Cologno Monzese",
+        "category": "library",
+        "osmId": "node/1864066646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.25395,
+          45.5288
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Di Comunità",
+        "category": "library",
+        "opening_hours": "Mo,Sa 10:00-12:00; Tu,Fr 16:00-18:00; We-Th 17:00-19:00; Su off",
+        "osmId": "node/12779112402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19446,
+          45.45932
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Filosofia",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/filosofia/1865.html",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/6411467454"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.03092,
+          45.51646
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Lucernate",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/rho-lucernate-2/",
+        "osmId": "node/9221208405"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15993,
+          45.43367
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Medicina del Polo San Paolo",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-19:30",
+        "osmId": "node/13796229242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.35149,
+          45.43524
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Pantigliate",
+        "category": "library",
+        "opening_hours": "Tu-Fr 15:30-18:30; Sa 09:30-13:00",
+        "osmId": "node/877208335"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.29498,
+          45.43162
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Peschiera Borromeo",
+        "category": "library",
+        "osmId": "way/193322088"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.32866,
+          45.49733
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Pioltello",
+        "category": "library",
+        "osmId": "node/1864082038"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.31264,
+          45.46415
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di San Bovio",
+        "category": "library",
+        "osmId": "node/2066423931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.28463,
+          45.39489
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di San Giuliano Milanese",
+        "category": "library",
+        "osmId": "node/2063942518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26906,
+          45.5639
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di San Rocco",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-12:30,14:30-19:00; Sa 09:00-12:30,14:30-18:00",
+        "osmId": "node/3899438855"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22736,
+          45.47542
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze Agrarie e Alimentari",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/agraria/14108.html",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/7191117562"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1938,
+          45.45934
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze della Storia e della Documentazione Storica",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/storia/2006.html",
+        "opening_hours": "Mo-Fr 09:30-17:00",
+        "osmId": "node/4215935003"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22949,
+          45.4741
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze della Terra Ardito Desio",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/sterra/1877.html",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/9595403896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.20036,
+          45.43135
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Storia dell'Arte, della Musica e dello Spettacolo",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/arte/1863.html",
+        "opening_hours": "Tu-Fr 09:00-18:00",
+        "osmId": "node/6448246793"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19473,
+          45.45955
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Studi giuridici e umanistici - Sala Centrale",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/bsgu/1864.html",
+        "opening_hours": "Mo-Fr 09:00-23:00; Sa 09:00-14:00",
+        "osmId": "node/4749120054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19356,
+          45.45976
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Studi giuridici e umanistici - Sala Common Law",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/bsgu/2090.html",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/4764090367"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19403,
+          45.45989
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Studi Giuridici e umanistici - Sala Crociera",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/bsgu/2090.html",
+        "opening_hours": "Mo-Fr 09:00-23:00",
+        "osmId": "node/4763842790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19448,
+          45.45968
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Studi giuridici e umanistici - Sala Sottocrociera",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/bsgu/2090.html",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "osmId": "node/4763850473"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19705,
+          45.47091
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Via Senato",
+        "category": "library",
+        "url": "https://www.bibliotecadiviasenato.it/",
+        "osmId": "node/2562152294"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18913,
+          45.46496
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Europea di Informazione e Cultura",
+        "category": "library",
+        "url": "https://www.beic.it/",
+        "osmId": "node/3207374438"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19291,
+          45.47543
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Francescana",
+        "category": "library",
+        "url": "https://www.bibliotecafrancescana.it/",
+        "opening_hours": "\"Solosu appuntamento\"",
+        "osmId": "node/4824578035"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11495,
+          45.49623
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Gallaratese",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/gallaratese/",
+        "opening_hours": "Mo 14:30-23:00; Tu-Fr 09:00-23:00; Sa 10:00-14:00; Su off",
+        "osmId": "node/1706464359"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1705,
+          45.3702
+        ]
+      },
+      "properties": {
+        "name": "BIblioteca Humanitas University",
+        "category": "library",
+        "osmId": "node/6489219983"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23585,
+          45.47649
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca ISU",
+        "category": "library",
+        "url": "https://consorziocidis.it/index.php?option=com_content&view=article&id=66&Itemid=68",
+        "opening_hours": "Mo-Fr 08:00-18:20; Sa-Su off",
+        "osmId": "node/2135496310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11854,
+          45.57602
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Italo Calvino Senago",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Senago/",
+        "opening_hours": "Tu-Sa 10:00-18:30",
+        "osmId": "node/2437089628"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23744,
+          45.47964
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Lambrate",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/lambrate",
+        "opening_hours": "Tu-Fr 09:00-19:00; Mo 14:30-19:00; Sa 10:00-18:00",
+        "osmId": "way/189508483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22756,
+          45.47385
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Matematica Giovanni Ricci",
+        "category": "library",
+        "url": "https://www.sba.unimi.it/Biblioteche/mat/3180.html",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/9595330712"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.25531,
+          45.58317
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Monza - Triante",
+        "category": "library",
+        "osmId": "node/346163428"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22216,
+          45.49502
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca multilingue LibroTrotter",
+        "category": "library",
+        "osmId": "node/12344793914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18911,
+          45.4721
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nazionale Braidense",
+        "category": "library",
+        "url": "http://www.braidense.it/",
+        "opening_hours": "Mo-Fr 09:30-17:00",
+        "osmId": "node/1029667847"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.03985,
+          45.52949
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popolare di Rho",
+        "category": "library",
+        "url": "http://bibliopop.iobloggo.com/;https://webopac.csbno.net/library/una-biblioteca-davvero-popolare/",
+        "opening_hours": "Mo-Tu,Th-Fr 15:00-19:00; We 09:30-12:30,15:00-19:00; Sa 09:30-12:30",
+        "osmId": "node/9927758840"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13048,
+          45.51563
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Quarto Oggiaro",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/quartooggiaro/",
+        "opening_hours": "Tu,Th 09:30-14:30; We,Fr 14:00-19:00; Sa 10:00-14:00; Su,Mo,PH off; Aug 14-28: off",
+        "osmId": "node/1708077126"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15211,
+          45.46502
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Sicilia",
+        "category": "library",
+        "url": "https://biblioteche.comune.milano.it/library/biblioteca-sicilia",
+        "opening_hours": "Mo, We, Fr 14:00-19:00; Tu,Th 09:30-14:40; Sa 10:00-14:00; Su off",
+        "osmId": "way/23947831"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19811,
+          45.46213
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Sormani",
+        "category": "library",
+        "url": "https://milano.biblioteche.it/library/sormani/",
+        "opening_hours": "Mo 14:30-19:30; Tu-Fr 09:30-19:30; Sa 10:00-18:00; Su off",
+        "osmId": "node/2584309484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.12784,
+          45.51261
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Ukraina Più Milano",
+        "category": "library",
+        "osmId": "node/14426663301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18864,
+          45.44858
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Università Bocconi",
+        "category": "library",
+        "url": "https://lib.unibocconi.it/",
+        "opening_hours": "08:30-24:00",
+        "osmId": "way/55740638"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.11775,
+          45.54237
+        ]
+      },
+      "properties": {
+        "name": "Biboll - Biblioteca Ada Negri",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Bollate/",
+        "opening_hours": "Mo-Fr 09:00-19:15; Sa 09:00-18:00; Su,PH off",
+        "osmId": "node/9472361706"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13315,
+          45.53106
+        ]
+      },
+      "properties": {
+        "name": "Casetta dei libri",
+        "category": "library",
+        "url": "webopac.csbno.net/home/le-casette-dei-libri",
+        "opening_hours": "24/7",
+        "osmId": "node/5862066533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.29296,
+          45.49088
+        ]
+      },
+      "properties": {
+        "name": "Centro Culturale Giuseppe Verdi",
+        "category": "library",
+        "osmId": "way/836621344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2647,
+          45.41509
+        ]
+      },
+      "properties": {
+        "name": "Emeroteca di Cascina Roma",
+        "category": "library",
+        "osmId": "node/9433424891"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23669,
+          45.53476
+        ]
+      },
+      "properties": {
+        "name": "Fondazione ISEC",
+        "category": "library",
+        "url": "https://www.fondazioneisec.it/index.php",
+        "osmId": "node/1540068948"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.04188,
+          45.52877
+        ]
+      },
+      "properties": {
+        "name": "Il CentRho",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Rho-CentRho/",
+        "osmId": "node/5123895814"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21402,
+          45.55858
+        ]
+      },
+      "properties": {
+        "name": "Il Pertini",
+        "category": "library",
+        "url": "http://www.ilpertini.it;https//webopac.csbno.net/library/Cinisello-Il-Pertini/",
+        "opening_hours": "Mo-Su 14:00-19:00; We-Fr 10:00-22:00",
+        "osmId": "way/309557344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.23994,
+          45.48454
+        ]
+      },
+      "properties": {
+        "name": "Libera Scuola Rudolf Steiner",
+        "category": "library",
+        "osmId": "node/4265052790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.1899,
+          45.47694
+        ]
+      },
+      "properties": {
+        "name": "Mediateca di Santa Teresa",
+        "category": "library",
+        "url": "http://www.mediabrera.it/index/index.php",
+        "opening_hours": "Mo-Fr 09:30-13:30; Tu,Th 09:30-18:10",
+        "osmId": "way/42206561"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22451,
+          45.50523
+        ]
+      },
+      "properties": {
+        "name": "Progetto Biblioteca Gorla",
+        "category": "library",
+        "opening_hours": "Mo-Fr 17:00-19:00; Su 10:30-12:30; Tu off; Th off",
+        "osmId": "way/368108326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.06711,
+          45.51798
+        ]
+      },
+      "properties": {
+        "name": "PuntoCerchiate",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Pero-Cerchiate-/",
+        "opening_hours": "Mo-Sa 16:00-19:00",
+        "osmId": "node/9221225039"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.08785,
+          45.51004
+        ]
+      },
+      "properties": {
+        "name": "PuntoPero",
+        "category": "library",
+        "url": "https://webopac.csbno.net/library/Pero-PuntoPero/",
+        "opening_hours": "Mo-Fr 10:00-20:00;Sa-Su 10:00-13:00",
+        "osmId": "node/5385706456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.15955,
+          45.56679
+        ]
+      },
+      "properties": {
+        "name": "Tilane Biblioteca",
+        "category": "library",
+        "osmId": "way/161460288"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16296,
+          45.50788
+        ]
+      },
+      "properties": {
+        "name": "IDEAS - Fablab",
+        "category": "makerspace",
+        "url": "https://www.ideas-bit-factory.it/",
+        "osmId": "node/5936974508"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.16313,
+          45.50766
+        ]
+      },
+      "properties": {
+        "name": "Makers Hub",
+        "category": "makerspace",
+        "url": "https://www.makershub.it/",
+        "osmId": "node/5936974507"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22979,
+          45.47717
+        ]
+      },
+      "properties": {
+        "name": "POuL",
+        "category": "makerspace",
+        "url": "https://poul.org/",
+        "osmId": "node/11275693996"
+      }
+    }
+  ]
+}

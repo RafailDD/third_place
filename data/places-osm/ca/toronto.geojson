@@ -1,0 +1,6093 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45395,
+          43.7242
+        ]
+      },
+      "properties": {
+        "name": "% Arabica",
+        "category": "cafe",
+        "url": "https://arabica.coffee/",
+        "opening_hours": "Mo-Sa 08:30-21:00; Su 10:30-19:00",
+        "osmId": "node/2018924094"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37778,
+          43.66017
+        ]
+      },
+      "properties": {
+        "name": "18 Feet",
+        "category": "cafe",
+        "url": "https://www.18feet.ca/",
+        "osmId": "node/13048879230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39668,
+          43.69988
+        ]
+      },
+      "properties": {
+        "name": "18feet Espresso Bar & The Cheong",
+        "category": "cafe",
+        "url": "https://www.18feet.ca/",
+        "osmId": "node/9722661997"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41294,
+          43.77032
+        ]
+      },
+      "properties": {
+        "name": "A Corner Cafe",
+        "category": "cafe",
+        "url": "http://www.acornercafe.ca/",
+        "osmId": "node/5594977293"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34977,
+          43.65817
+        ]
+      },
+      "properties": {
+        "name": "ALK",
+        "category": "cafe",
+        "url": "https://thealk.com/",
+        "opening_hours": "Fr-Mo 09:30-15:00;Tu-Th closed",
+        "osmId": "node/13294458793"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40349,
+          43.66291
+        ]
+      },
+      "properties": {
+        "name": "Almond Butterfly",
+        "category": "cafe",
+        "url": "https://www.almondbutterfly.com/",
+        "opening_hours": "Mo-Su 09:00-19:00",
+        "osmId": "node/752192433"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40043,
+          43.66715
+        ]
+      },
+      "properties": {
+        "name": "Alternity",
+        "category": "cafe",
+        "url": "https://www.alternity.ca/",
+        "osmId": "node/13117181662"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44664,
+          43.64046
+        ]
+      },
+      "properties": {
+        "name": "am bagel",
+        "category": "cafe",
+        "url": "https://www.ambagel.com/",
+        "opening_hours": "Mo off; Tu-Fr 08:00-15:00; Sa 09:00-16:00; Su 09:00-15:00",
+        "osmId": "node/6325961199"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43162,
+          43.72872
+        ]
+      },
+      "properties": {
+        "name": "Amazing Donuts",
+        "category": "cafe",
+        "url": "https://amazingdonuts.com/",
+        "opening_hours": "Mo-Th 07:30-16:00; Fr 07:30-13:00; Su 08:00-13:00",
+        "osmId": "node/7553017344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41074,
+          43.75929
+        ]
+      },
+      "properties": {
+        "name": "Another Land Coffee",
+        "category": "cafe",
+        "url": "https://www.anotherlandcoffee.ca/",
+        "osmId": "node/13913042984"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38362,
+          43.64219
+        ]
+      },
+      "properties": {
+        "name": "Aroma Espresso Bar",
+        "category": "cafe",
+        "url": "https://aromacafe.ca/",
+        "osmId": "node/491912606"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42035,
+          43.736
+        ]
+      },
+      "properties": {
+        "name": "Aroma Espresso Bar",
+        "category": "cafe",
+        "url": "https://www.aromacafe.ca/",
+        "opening_hours": "Mo-Su 08:00-18:00",
+        "osmId": "node/7559883060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37271,
+          43.64871
+        ]
+      },
+      "properties": {
+        "name": "Au Pain Doré Bakery",
+        "category": "cafe",
+        "url": "https://atelier.aupaindore.com/en/our-boutiques/#10156",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "osmId": "node/380041239"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45815,
+          43.67478
+        ]
+      },
+      "properties": {
+        "name": "Aunty Em's Deli & Coffee",
+        "category": "cafe",
+        "url": "https://sausagepartytoronto.com/pages/aunty-ems-deli-coffee",
+        "opening_hours": "We-Sa 09:00-17:00; Su 10:00-15:00",
+        "osmId": "node/11217986068"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41855,
+          43.68328
+        ]
+      },
+      "properties": {
+        "name": "Bakery Garden Café",
+        "category": "cafe",
+        "url": "https://bakerygardencafe.com/",
+        "opening_hours": "Mo-We 07:00-18:00; Th,Fr 07:00-19:00; Sa 08:00-18:00; Su 08:00-16:00",
+        "osmId": "node/710732554"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35912,
+          43.64976
+        ]
+      },
+      "properties": {
+        "name": "Balzac's Coffee",
+        "category": "cafe",
+        "url": "https://www.balzacs.com/locations/distillery-district/",
+        "osmId": "node/475881505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37915,
+          43.65776
+        ]
+      },
+      "properties": {
+        "name": "Balzac's Coffee",
+        "category": "cafe",
+        "url": "https://shop.balzacs.com/",
+        "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 08:30-18:00",
+        "osmId": "node/5708841324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43114,
+          43.66644
+        ]
+      },
+      "properties": {
+        "name": "Better Days Coffee & Donuts",
+        "category": "cafe",
+        "url": "https://betterdaysdonuts.ca/",
+        "opening_hours": "Tu-Su 08:00-16:00",
+        "osmId": "node/13832227957"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35729,
+          43.6615
+        ]
+      },
+      "properties": {
+        "name": "Bevy",
+        "category": "cafe",
+        "url": "https://www.bevy.space/",
+        "osmId": "node/11114404915"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4889,
+          43.61399
+        ]
+      },
+      "properties": {
+        "name": "Birds & Beans",
+        "category": "cafe",
+        "url": "https://www.birdsandbeans.ca/",
+        "osmId": "way/180683147"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43237,
+          43.65271
+        ]
+      },
+      "properties": {
+        "name": "Black Cat Espresso Bar",
+        "category": "cafe",
+        "url": "https://www.blackcatespressobar.com/",
+        "osmId": "node/6848957024"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39462,
+          43.70763
+        ]
+      },
+      "properties": {
+        "name": "BlackWolf Coffee",
+        "category": "cafe",
+        "url": "https://www.instagram.com/blackwolfcoffee_to",
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 08:00-20:00",
+        "osmId": "node/5697595584"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38496,
+          43.6655
+        ]
+      },
+      "properties": {
+        "name": "Bloom Cafe",
+        "category": "cafe",
+        "url": "https://thebloomcafe.ca/",
+        "opening_hours": "09:00-22:00",
+        "osmId": "node/12550219252"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42494,
+          43.66201
+        ]
+      },
+      "properties": {
+        "name": "Bloomer's",
+        "category": "cafe",
+        "url": "https://www.bloomersto.com/",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-20:00",
+        "osmId": "node/4802812392"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40602,
+          43.64668
+        ]
+      },
+      "properties": {
+        "name": "Bloomer's",
+        "category": "cafe",
+        "url": "https://www.bloomersto.com/",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-20:00",
+        "osmId": "node/6358218785"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2916,
+          43.75771
+        ]
+      },
+      "properties": {
+        "name": "Blue Cat Espresso",
+        "category": "cafe",
+        "url": "https://bluecatespresso.com/",
+        "opening_hours": "Mo-Su 08:00-21:00",
+        "osmId": "node/14024633901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4289,
+          43.64205
+        ]
+      },
+      "properties": {
+        "name": "Bom Dia",
+        "category": "cafe",
+        "url": "https://bomdia.to/",
+        "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 09:00-18:00",
+        "osmId": "node/9177367328"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4652,
+          43.66535
+        ]
+      },
+      "properties": {
+        "name": "Botham's",
+        "category": "cafe",
+        "url": "https://bothams.ca/",
+        "opening_hours": "Mo-Su 11:00-15:00, 16:00-22:00",
+        "osmId": "node/9441154267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3825,
+          43.63847
+        ]
+      },
+      "properties": {
+        "name": "Boxcar Social",
+        "category": "cafe",
+        "url": "https://www.boxcarsocial.ca/",
+        "osmId": "node/4358881074"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38377,
+          43.64903
+        ]
+      },
+      "properties": {
+        "name": "Bready",
+        "category": "cafe",
+        "url": "https://breadycafe.com/",
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 08:00-20:00",
+        "osmId": "node/547496827"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51955,
+          43.62289
+        ]
+      },
+      "properties": {
+        "name": "Buno Giorno Caffe & Panini",
+        "category": "cafe",
+        "url": "https://www.buongiornocaffe.ca/",
+        "opening_hours": "Mo-Fr 08:00-18:00; Su-Sa closed",
+        "osmId": "node/1995539438"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39258,
+          43.65607
+        ]
+      },
+      "properties": {
+        "name": "Butter & Blue",
+        "category": "cafe",
+        "url": "https://www.butterandblue.ca/",
+        "opening_hours": "Tu-Fr 09:00-17:00; Sa-Su 10:00-18:00",
+        "osmId": "node/11800697933"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36544,
+          43.65496
+        ]
+      },
+      "properties": {
+        "name": "Buvette Pacey",
+        "category": "cafe",
+        "url": "https://buvettepacey.com/",
+        "opening_hours": "We-Fr 08:00-19:00; Sa-Su 09:00-19:00",
+        "osmId": "node/12312133264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39261,
+          43.64752
+        ]
+      },
+      "properties": {
+        "name": "BYND Coffee Bar",
+        "category": "cafe",
+        "url": "https://byndcoffeebar.com/",
+        "osmId": "node/13882940707"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45659,
+          43.65529
+        ]
+      },
+      "properties": {
+        "name": "Cabin Fever Collective",
+        "category": "cafe",
+        "url": "http://www.cabinfevercollective.com/",
+        "opening_hours": "Mo-Su 07:00-19:00",
+        "osmId": "node/2858000537"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41172,
+          43.65582
+        ]
+      },
+      "properties": {
+        "name": "Cafe Belém",
+        "category": "cafe",
+        "url": "https://www.cafebelemto.ca/",
+        "opening_hours": "We-Mo 08:00-18:00",
+        "osmId": "node/5720795525"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41245,
+          43.70362
+        ]
+      },
+      "properties": {
+        "name": "Cafe de Flore",
+        "category": "cafe",
+        "url": "https://cafedeflorepatisserie.com/",
+        "opening_hours": "Mo-Fr 07:30-18:00; Sa-Su 08:00-17:30",
+        "osmId": "node/13208823601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.31904,
+          43.6727
+        ]
+      },
+      "properties": {
+        "name": "CAFE Dispensary",
+        "category": "cafe",
+        "url": "https://www.iamcafe.com/251-coxwell/",
+        "opening_hours": "Mo-Su 08:00-23:00",
+        "osmId": "node/5090693680"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42621,
+          43.64284
+        ]
+      },
+      "properties": {
+        "name": "CAFE GIGI",
+        "category": "cafe",
+        "url": "http://www.cafe-gigi.com/",
+        "opening_hours": "Mo-Su 08:00-17:00",
+        "osmId": "node/14112280701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41237,
+          43.68817
+        ]
+      },
+      "properties": {
+        "name": "Cafe Landwer",
+        "category": "cafe",
+        "url": "https://www.landwer.ca/",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "osmId": "node/1138447708"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37338,
+          43.70052
+        ]
+      },
+      "properties": {
+        "name": "4CATS Art Studio",
+        "category": "community-centre",
+        "url": "https://4catsleaside.com/",
+        "osmId": "node/1365097713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41298,
+          43.66857
+        ]
+      },
+      "properties": {
+        "name": "918 Bathurst",
+        "category": "community-centre",
+        "url": "https://918bathurst.com/",
+        "osmId": "way/241163484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28728,
+          43.69119
+        ]
+      },
+      "properties": {
+        "name": "AccessPoint Danforth",
+        "category": "community-centre",
+        "url": "https://accessalliance.ca/accesspoint",
+        "osmId": "way/328673846"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.54784,
+          43.60172
+        ]
+      },
+      "properties": {
+        "name": "Alderwood Centre",
+        "category": "community-centre",
+        "osmId": "way/34081981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39886,
+          43.65145
+        ]
+      },
+      "properties": {
+        "name": "Alexandra Park Community Centre",
+        "category": "community-centre",
+        "osmId": "node/262697482"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36216,
+          43.62653
+        ]
+      },
+      "properties": {
+        "name": "Algonquin Island Association Clubhouse",
+        "category": "community-centre",
+        "url": "https://www.algonquinislandassociation.ca/",
+        "osmId": "way/193043049"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4827,
+          43.70715
+        ]
+      },
+      "properties": {
+        "name": "Amesbury Community Centre",
+        "category": "community-centre",
+        "osmId": "way/124105158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.46568,
+          43.73256
+        ]
+      },
+      "properties": {
+        "name": "Ancaster Community Centre",
+        "category": "community-centre",
+        "osmId": "way/660368981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47403,
+          43.66121
+        ]
+      },
+      "properties": {
+        "name": "Annette Community Recreation Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/17/index.html",
+        "osmId": "node/2825552851"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3219,
+          43.66613
+        ]
+      },
+      "properties": {
+        "name": "Applegrove Community Complex",
+        "category": "community-centre",
+        "osmId": "node/442711824"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.30248,
+          43.74328
+        ]
+      },
+      "properties": {
+        "name": "Arab Community Centre of Toronto",
+        "category": "community-centre",
+        "osmId": "node/7751469214"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39962,
+          43.63522
+        ]
+      },
+      "properties": {
+        "name": "Arcadia",
+        "category": "community-centre",
+        "osmId": "node/499025787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32187,
+          43.76996
+        ]
+      },
+      "properties": {
+        "name": "Armenian Community Centre of Toronto",
+        "category": "community-centre",
+        "osmId": "way/662677420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42188,
+          43.73942
+        ]
+      },
+      "properties": {
+        "name": "Armour Heights Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "node/524128810"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35046,
+          43.65961
+        ]
+      },
+      "properties": {
+        "name": "Army Navy Air Force Veterans in Canada",
+        "category": "community-centre",
+        "url": "https://anavets.ca/",
+        "osmId": "way/300877309"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4176,
+          43.6469
+        ]
+      },
+      "properties": {
+        "name": "Artscape Youngplace",
+        "category": "community-centre",
+        "url": "https://www.youngplace.ca/",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "osmId": "way/741145980"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44652,
+          43.68736
+        ]
+      },
+      "properties": {
+        "name": "Associacao Migrante De Barcelos",
+        "category": "community-centre",
+        "url": "https://acapo.ca/",
+        "osmId": "way/662768887"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43166,
+          43.77594
+        ]
+      },
+      "properties": {
+        "name": "Azerbaijan House",
+        "category": "community-centre",
+        "url": "https://azerbaijanhouse.ca/",
+        "osmId": "node/13274274044"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29008,
+          43.67662
+        ]
+      },
+      "properties": {
+        "name": "Balmy Beach Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "node/2337571382"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36902,
+          43.74362
+        ]
+      },
+      "properties": {
+        "name": "Banbury Community Centre",
+        "category": "community-centre",
+        "opening_hours": "Mo-We 09:00-21:00",
+        "osmId": "node/299290520"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43216,
+          43.72083
+        ]
+      },
+      "properties": {
+        "name": "Barbara Frum Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2337575171"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44516,
+          43.7741
+        ]
+      },
+      "properties": {
+        "name": "Bathurst-Finch Hub",
+        "category": "community-centre",
+        "osmId": "way/661071508"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29856,
+          43.67405
+        ]
+      },
+      "properties": {
+        "name": "Beaches Recreation Centre",
+        "category": "community-centre",
+        "url": "toronto.ca",
+        "opening_hours": "Mo 09:00-21:00; Tu-Fr 09:00-21:30; Sa-Su 09:00-17:00",
+        "osmId": "way/28714091"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29744,
+          43.67046
+        ]
+      },
+      "properties": {
+        "name": "Beaches Sandbox",
+        "category": "community-centre",
+        "url": "https://www.beachessandbox.com/",
+        "osmId": "node/11053622856"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39979,
+          43.728
+        ]
+      },
+      "properties": {
+        "name": "Bedford Park Community Centre",
+        "category": "community-centre",
+        "osmId": "way/44166986"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34722,
+          43.7325
+        ]
+      },
+      "properties": {
+        "name": "Better Living Community Centre",
+        "category": "community-centre",
+        "osmId": "node/4334761065"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42031,
+          43.6624
+        ]
+      },
+      "properties": {
+        "name": "Bob Abate Community Centre",
+        "category": "community-centre",
+        "osmId": "way/4300595"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32275,
+          43.74591
+        ]
+      },
+      "properties": {
+        "name": "Broadlands Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/36250554"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.56558,
+          43.65687
+        ]
+      },
+      "properties": {
+        "name": "Burnhamthorpe-427 Community Centre",
+        "category": "community-centre",
+        "osmId": "node/12809513028"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51149,
+          43.68968
+        ]
+      },
+      "properties": {
+        "name": "Bush Teching Gathering Space",
+        "category": "community-centre",
+        "osmId": "node/12829191787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36953,
+          43.66651
+        ]
+      },
+      "properties": {
+        "name": "Cabbagetown Youth Centre",
+        "category": "community-centre",
+        "osmId": "way/251872400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35981,
+          43.71247
+        ]
+      },
+      "properties": {
+        "name": "Canadian Contemporary Scool of Art",
+        "category": "community-centre",
+        "url": "https://www.ccsa.art/",
+        "osmId": "node/13913825901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44237,
+          43.6975
+        ]
+      },
+      "properties": {
+        "name": "Canadian Korean Biddhists Association",
+        "category": "community-centre",
+        "osmId": "node/13717378010"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45501,
+          43.66472
+        ]
+      },
+      "properties": {
+        "name": "Casa Da Madeira Community Centre",
+        "category": "community-centre",
+        "url": "https://casadamadeira.ca/",
+        "osmId": "way/663312785"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43377,
+          43.6524
+        ]
+      },
+      "properties": {
+        "name": "Casa Dos Açores Do Ontario",
+        "category": "community-centre",
+        "osmId": "node/13927345787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3986,
+          43.65645
+        ]
+      },
+      "properties": {
+        "name": "Cecil Community Centre",
+        "category": "community-centre",
+        "osmId": "way/292084660"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3935,
+          43.70789
+        ]
+      },
+      "properties": {
+        "name": "Central Eglinton Community Centre",
+        "category": "community-centre",
+        "opening_hours": "Mo-Th 09:00-09:30; Fr 09:00-16:00; Sa 10:00-16:30",
+        "osmId": "node/1392107485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39564,
+          43.65736
+        ]
+      },
+      "properties": {
+        "name": "Centre For Inquiry Ontario",
+        "category": "community-centre",
+        "osmId": "node/1113689372"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40248,
+          43.64656
+        ]
+      },
+      "properties": {
+        "name": "Centre francophone",
+        "category": "community-centre",
+        "url": "https://www.centrefranco.org/",
+        "osmId": "node/11394102144"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38432,
+          43.6613
+        ]
+      },
+      "properties": {
+        "name": "Centre Francophone",
+        "category": "community-centre",
+        "osmId": "node/748721417"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39735,
+          43.70105
+        ]
+      },
+      "properties": {
+        "name": "Chabad Lubavitch on the East Side",
+        "category": "community-centre",
+        "osmId": "node/1405153186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42089,
+          43.68282
+        ]
+      },
+      "properties": {
+        "name": "Chabad of Midtown Community Centre",
+        "category": "community-centre",
+        "url": "https://www.chabadmt.com/",
+        "osmId": "node/5010477060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38174,
+          43.73922
+        ]
+      },
+      "properties": {
+        "name": "Chabad on Bayview Centre for Jewish Life",
+        "category": "community-centre",
+        "osmId": "node/7751476174"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5116,
+          43.72397
+        ]
+      },
+      "properties": {
+        "name": "Chalkfarm Community Centre",
+        "category": "community-centre",
+        "osmId": "way/180471233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40018,
+          43.65258
+        ]
+      },
+      "properties": {
+        "name": "Chao Chow Association of Ontario",
+        "category": "community-centre",
+        "osmId": "node/13971482561"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39563,
+          43.65357
+        ]
+      },
+      "properties": {
+        "name": "Chinese Freemasons & Dart Coon Club",
+        "category": "community-centre",
+        "osmId": "node/13971407114"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41974,
+          43.66829
+        ]
+      },
+      "properties": {
+        "name": "Christie Street Baptist Church",
+        "category": "community-centre",
+        "osmId": "node/60796378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45656,
+          43.71288
+        ]
+      },
+      "properties": {
+        "name": "Columbus Centre",
+        "category": "community-centre",
+        "osmId": "way/43806817"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29914,
+          43.68208
+        ]
+      },
+      "properties": {
+        "name": "Community Centre 55",
+        "category": "community-centre",
+        "url": "https://www.centre55.com/",
+        "osmId": "way/1330831498"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.46734,
+          43.66555
+        ]
+      },
+      "properties": {
+        "name": "Community Junction",
+        "category": "community-centre",
+        "osmId": "node/6491357329"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.31871,
+          43.68424
+        ]
+      },
+      "properties": {
+        "name": "Create Art Studio",
+        "category": "community-centre",
+        "osmId": "node/12996234429"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43196,
+          43.64167
+        ]
+      },
+      "properties": {
+        "name": "Creating Together EarlyON Child and Family Centre",
+        "category": "community-centre",
+        "url": "https://creatingtogetherparkdale.com/",
+        "osmId": "node/6481876626"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34568,
+          43.66682
+        ]
+      },
+      "properties": {
+        "name": "Creative Arts Studio",
+        "category": "community-centre",
+        "url": "https://creativeworks-studio.ca/",
+        "osmId": "node/13275652332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43554,
+          43.65787
+        ]
+      },
+      "properties": {
+        "name": "Croatian Catholic Center",
+        "category": "community-centre",
+        "osmId": "node/14271291596"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36194,
+          43.66011
+        ]
+      },
+      "properties": {
+        "name": "Daniels Spectrum",
+        "category": "community-centre",
+        "osmId": "node/2898358868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48888,
+          43.67023
+        ]
+      },
+      "properties": {
+        "name": "David Appleton Community Centre",
+        "category": "community-centre",
+        "osmId": "way/43808440"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.33182,
+          43.71806
+        ]
+      },
+      "properties": {
+        "name": "Dennis R Timbrell Resource Centre",
+        "category": "community-centre",
+        "osmId": "node/2592050160"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37193,
+          43.6637
+        ]
+      },
+      "properties": {
+        "name": "Dixon Hall",
+        "category": "community-centre",
+        "url": "https://dixonhall.org/",
+        "osmId": "way/55037592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37197,
+          43.66388
+        ]
+      },
+      "properties": {
+        "name": "Dixon Hall",
+        "category": "community-centre",
+        "url": "https://dixonhall.org/",
+        "osmId": "way/184505763"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.26165,
+          43.73266
+        ]
+      },
+      "properties": {
+        "name": "Don Montgomery Community Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/712/index.html",
+        "osmId": "way/43805760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45149,
+          43.6981
+        ]
+      },
+      "properties": {
+        "name": "Dufferin Social Club",
+        "category": "community-centre",
+        "osmId": "node/14271367775"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43382,
+          43.75458
+        ]
+      },
+      "properties": {
+        "name": "Earl Bales Park Community Centre",
+        "category": "community-centre",
+        "osmId": "way/67131456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32112,
+          43.68638
+        ]
+      },
+      "properties": {
+        "name": "Earl Beatty Community Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/36/index.html",
+        "osmId": "node/875011057"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44928,
+          43.67235
+        ]
+      },
+      "properties": {
+        "name": "Earlscourt Park Youth Centre",
+        "category": "community-centre",
+        "osmId": "way/43805948"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32833,
+          43.69123
+        ]
+      },
+      "properties": {
+        "name": "East York Civic Centre",
+        "category": "community-centre",
+        "osmId": "way/25420653"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34925,
+          43.69178
+        ]
+      },
+      "properties": {
+        "name": "East York Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/43804680"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.33982,
+          43.67503
+        ]
+      },
+      "properties": {
+        "name": "Eastview Neighbourhood Community Centre",
+        "category": "community-centre",
+        "url": "https://www.eastviewcentre.com/",
+        "osmId": "way/78386113"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51669,
+          43.6707
+        ]
+      },
+      "properties": {
+        "name": "Edgehill House",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=428&title=Edgehill-House",
+        "osmId": "way/657697862"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42635,
+          43.77698
+        ]
+      },
+      "properties": {
+        "name": "Edithvale Community Centre",
+        "category": "community-centre",
+        "osmId": "way/228860623"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29935,
+          43.76067
+        ]
+      },
+      "properties": {
+        "name": "Ellesmere Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/662144725"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37567,
+          43.76839
+        ]
+      },
+      "properties": {
+        "name": "Ethennonnhawahstihnen’ Community Recreation Centre & Library",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/city-government/planning-development/construction-new-facilities/new-parks-facilities/bessarion-community-centre/",
+        "osmId": "way/758409408"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.26748,
+          43.75153
+        ]
+      },
+      "properties": {
+        "name": "Ethiopian Communion Center",
+        "category": "community-centre",
+        "osmId": "node/12474496224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.54674,
+          43.60109
+        ]
+      },
+      "properties": {
+        "name": "Etobicoke Services for Seniors",
+        "category": "community-centre",
+        "osmId": "way/272837895"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.50383,
+          43.71663
+        ]
+      },
+      "properties": {
+        "name": "Failstaff Community Centre",
+        "category": "community-centre",
+        "osmId": "way/79672224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51925,
+          43.63954
+        ]
+      },
+      "properties": {
+        "name": "Fairfield Seniors' Centre",
+        "category": "community-centre",
+        "osmId": "way/59252646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.31525,
+          43.67661
+        ]
+      },
+      "properties": {
+        "name": "Fairmount Park Community Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/308/index.html",
+        "osmId": "node/8639212413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4534,
+          43.66112
+        ]
+      },
+      "properties": {
+        "name": "Fly on the Wall Gallery",
+        "category": "community-centre",
+        "osmId": "node/13206011505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.53797,
+          43.60364
+        ]
+      },
+      "properties": {
+        "name": "Franklin Horner Community Centre",
+        "category": "community-centre",
+        "url": "https://www.franklinhorner.org/",
+        "osmId": "way/79577982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38255,
+          43.65747
+        ]
+      },
+      "properties": {
+        "name": "Fraternal Order Of Eagles : Maple Leaf Aerie 2311",
+        "category": "community-centre",
+        "url": "https://www.eagles2311.ca/",
+        "osmId": "way/261789373"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45405,
+          43.66183
+        ]
+      },
+      "properties": {
+        "name": "George Chuvalo Neighbourhood Centre",
+        "category": "community-centre",
+        "url": "https://www.conccommunity.org/",
+        "osmId": "node/11897779474"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45597,
+          43.70881
+        ]
+      },
+      "properties": {
+        "name": "Glen Long Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2390115575"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36258,
+          43.6563
+        ]
+      },
+      "properties": {
+        "name": "Good Shephard Ministries",
+        "category": "community-centre",
+        "url": "https://goodshepherd.ca/",
+        "osmId": "way/195221364"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49066,
+          43.75188
+        ]
+      },
+      "properties": {
+        "name": "Grandravine Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/66975076"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49663,
+          43.61597
+        ]
+      },
+      "properties": {
+        "name": "Griggs Manor",
+        "category": "community-centre",
+        "osmId": "way/43804548"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35143,
+          43.6778
+        ]
+      },
+      "properties": {
+        "name": "Hellenic Cultural Centre",
+        "category": "community-centre",
+        "osmId": "node/13953080603"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41597,
+          43.67953
+        ]
+      },
+      "properties": {
+        "name": "Hillcrest Community Centre",
+        "category": "community-centre",
+        "osmId": "node/410951154"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43465,
+          43.63892
+        ]
+      },
+      "properties": {
+        "name": "Holy Family Community Centre",
+        "category": "community-centre",
+        "osmId": "way/335007684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42329,
+          43.64195
+        ]
+      },
+      "properties": {
+        "name": "InterAccess",
+        "category": "community-centre",
+        "url": "https://www.interaccess.org/",
+        "osmId": "node/13667895821"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45588,
+          43.7616
+        ]
+      },
+      "properties": {
+        "name": "Irving W Chapley Community Centre",
+        "category": "community-centre",
+        "osmId": "way/36781767"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4806,
+          43.66948
+        ]
+      },
+      "properties": {
+        "name": "Islamic Social Services and Resources",
+        "category": "community-centre",
+        "osmId": "node/12996545652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.53002,
+          43.6476
+        ]
+      },
+      "properties": {
+        "name": "Islington Seniors Centre",
+        "category": "community-centre",
+        "url": "https://www.islingtonseniors.ca/",
+        "osmId": "node/5160913167"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.27101,
+          43.7423
+        ]
+      },
+      "properties": {
+        "name": "Jack Goodlad Community Centre",
+        "category": "community-centre",
+        "osmId": "way/661275509"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36377,
+          43.65007
+        ]
+      },
+      "properties": {
+        "name": "Jamii",
+        "category": "community-centre",
+        "osmId": "node/13111703314"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.50193,
+          43.69856
+        ]
+      },
+      "properties": {
+        "name": "Jane Street Hub",
+        "category": "community-centre",
+        "osmId": "way/57385291"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.33497,
+          43.72643
+        ]
+      },
+      "properties": {
+        "name": "Japanese Canadian Cultural Centre",
+        "category": "community-centre",
+        "url": "https://jccc.on.ca/",
+        "opening_hours": "Mo-Su 09:00-23:00; PH off",
+        "osmId": "node/3397227846"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34304,
+          43.70325
+        ]
+      },
+      "properties": {
+        "name": "Jenner Jean-Marie Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "node/6607523330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41313,
+          43.77377
+        ]
+      },
+      "properties": {
+        "name": "Jewish Russian Community Centre of Willowdale",
+        "category": "community-centre",
+        "url": "https://www.jrccwillowdale.org/",
+        "osmId": "way/583760714"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34531,
+          43.6604
+        ]
+      },
+      "properties": {
+        "name": "Jimmie Simpson Recreation Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/58/index.html",
+        "opening_hours": "Mo,We,Fr 07:00-22:00; Tu,Th 09:00-22:00; Sa,Su 09:00-17:00",
+        "osmId": "way/43007417"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37037,
+          43.65546
+        ]
+      },
+      "properties": {
+        "name": "John Innes Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/1005469090"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45145,
+          43.67536
+        ]
+      },
+      "properties": {
+        "name": "Joseph J. Piccininni Community Centre",
+        "category": "community-centre",
+        "osmId": "way/43804172"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4287,
+          43.71622
+        ]
+      },
+      "properties": {
+        "name": "Joseph Tanenbaum Centre for Jewish Learning",
+        "category": "community-centre",
+        "osmId": "way/263504760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43316,
+          43.64092
+        ]
+      },
+      "properties": {
+        "name": "Kababayan Multicultural Centre",
+        "category": "community-centre",
+        "url": "https://www.kababayan.org/",
+        "osmId": "node/14313565345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5166,
+          43.59474
+        ]
+      },
+      "properties": {
+        "name": "Ken Cox Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2160397047"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41747,
+          43.64689
+        ]
+      },
+      "properties": {
+        "name": "Koffler Gallery",
+        "category": "community-centre",
+        "osmId": "node/2359498693"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41888,
+          43.66311
+        ]
+      },
+      "properties": {
+        "name": "Korean Comprehensive Welfare Centre",
+        "category": "community-centre",
+        "osmId": "node/26002423"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48912,
+          43.61452
+        ]
+      },
+      "properties": {
+        "name": "Lakeshore Arts",
+        "category": "community-centre",
+        "url": "https://www.lakeshorearts.ca/",
+        "osmId": "node/3392770192"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47115,
+          43.72988
+        ]
+      },
+      "properties": {
+        "name": "Lao Community Centre",
+        "category": "community-centre",
+        "osmId": "node/6545539544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3189,
+          43.72543
+        ]
+      },
+      "properties": {
+        "name": "Latvian Canadian Cultural Centre",
+        "category": "community-centre",
+        "url": "https://latviancentre.org/",
+        "osmId": "way/43806454"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44224,
+          43.71803
+        ]
+      },
+      "properties": {
+        "name": "Lawrence Heights Community Centre",
+        "category": "community-centre",
+        "osmId": "way/43804455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38631,
+          43.65503
+        ]
+      },
+      "properties": {
+        "name": "Lee's Benevolent Association of Ontario",
+        "category": "community-centre",
+        "url": "https://leesofcanada.com/",
+        "osmId": "node/6791739685"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38438,
+          43.65544
+        ]
+      },
+      "properties": {
+        "name": "Lem Si Ho Tong",
+        "category": "community-centre",
+        "url": "https://www.lshttoronto.ca/",
+        "osmId": "node/13239967896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32395,
+          43.7111
+        ]
+      },
+      "properties": {
+        "name": "Linkwood Village Recreational Centre",
+        "category": "community-centre",
+        "osmId": "node/2352941161"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32232,
+          43.77596
+        ]
+      },
+      "properties": {
+        "name": "Lol Art School",
+        "category": "community-centre",
+        "url": "https://www.lolart.ca/",
+        "osmId": "node/4110681323"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.54031,
+          43.59274
+        ]
+      },
+      "properties": {
+        "name": "Loyal Order of the Moose",
+        "category": "community-centre",
+        "osmId": "node/2152792900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47826,
+          43.66996
+        ]
+      },
+      "properties": {
+        "name": "Luso Canadian Charitable Society",
+        "category": "community-centre",
+        "osmId": "node/12996507649"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29978,
+          43.68716
+        ]
+      },
+      "properties": {
+        "name": "Main Square Community Centre",
+        "category": "community-centre",
+        "osmId": "way/372762716"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43315,
+          43.6474
+        ]
+      },
+      "properties": {
+        "name": "Mary McCormick Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/23297010"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43327,
+          43.64073
+        ]
+      },
+      "properties": {
+        "name": "Masaryk-Cowan Community Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/89/index.html",
+        "osmId": "node/903716296"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.33957,
+          43.66789
+        ]
+      },
+      "properties": {
+        "name": "Matty Eckler Community Recreation Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/234/index.html",
+        "osmId": "way/43804197"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28043,
+          43.7476
+        ]
+      },
+      "properties": {
+        "name": "McGregor Park Community Centre",
+        "category": "community-centre",
+        "osmId": "way/43811692"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41442,
+          43.76605
+        ]
+      },
+      "properties": {
+        "name": "Meridian Arts Centre",
+        "category": "community-centre",
+        "osmId": "way/25033703"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40403,
+          43.6662
+        ]
+      },
+      "properties": {
+        "name": "Miles Nadal Jewish Community Centre",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 06:00-22:00; Sa 07:00-19:00; Su 07:00-22:00",
+        "osmId": "way/8103399"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47012,
+          43.75029
+        ]
+      },
+      "properties": {
+        "name": "Military Family Resource Centre Toronto",
+        "category": "community-centre",
+        "osmId": "way/199508030"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40841,
+          43.77455
+        ]
+      },
+      "properties": {
+        "name": "Mitchell Field Community Centre",
+        "category": "community-centre",
+        "osmId": "way/18963872"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37378,
+          43.6607
+        ]
+      },
+      "properties": {
+        "name": "Miziwe Biik Aboriginal Employment and Training",
+        "category": "community-centre",
+        "osmId": "node/281361694"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4535,
+          43.67523
+        ]
+      },
+      "properties": {
+        "name": "MUSE Arts Creative Labs",
+        "category": "community-centre",
+        "osmId": "node/4939314098"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32907,
+          43.72626
+        ]
+      },
+      "properties": {
+        "name": "Noor Cultural Centre",
+        "category": "community-centre",
+        "osmId": "way/43812284"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40474,
+          43.70595
+        ]
+      },
+      "properties": {
+        "name": "North Toronto Memorial Community Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/189/index.html",
+        "opening_hours": "Mo-Fr 06:45-21:45; Sa-Su 08:30-21:00",
+        "osmId": "way/42474462"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44719,
+          43.71734
+        ]
+      },
+      "properties": {
+        "name": "North York Community Centre",
+        "category": "community-centre",
+        "osmId": "node/6538318445"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.448,
+          43.72319
+        ]
+      },
+      "properties": {
+        "name": "North York Community House",
+        "category": "community-centre",
+        "osmId": "node/13115427655"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49371,
+          43.69384
+        ]
+      },
+      "properties": {
+        "name": "North York Harvest Food Bank",
+        "category": "community-centre",
+        "url": "https://northyorkharvest.com/",
+        "osmId": "node/5462951923"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.50012,
+          43.74558
+        ]
+      },
+      "properties": {
+        "name": "Northwood Community Centre",
+        "category": "community-centre",
+        "osmId": "way/62257865"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.30178,
+          43.71766
+        ]
+      },
+      "properties": {
+        "name": "O'Connor Community Centre",
+        "category": "community-centre",
+        "osmId": "way/43805714"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28409,
+          43.69494
+        ]
+      },
+      "properties": {
+        "name": "Oakridge Community Centre",
+        "category": "community-centre",
+        "osmId": "node/6605847737"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34991,
+          43.64587
+        ]
+      },
+      "properties": {
+        "name": "Old Fire Hall 30",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3861",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "way/494886782"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3738,
+          43.64357
+        ]
+      },
+      "properties": {
+        "name": "One Yonge Community Recreation Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/data/parks/prd/facilities/complex/3732/index.html",
+        "osmId": "node/12075894704"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.46683,
+          43.66554
+        ]
+      },
+      "properties": {
+        "name": "Ontario Early Years Centre",
+        "category": "community-centre",
+        "osmId": "node/6491357333"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2609,
+          43.71607
+        ]
+      },
+      "properties": {
+        "name": "Orange Hall",
+        "category": "community-centre",
+        "osmId": "node/12968478947"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3514,
+          43.78176
+        ]
+      },
+      "properties": {
+        "name": "Oriole Community Centre",
+        "category": "community-centre",
+        "osmId": "way/28590883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34773,
+          43.66631
+        ]
+      },
+      "properties": {
+        "name": "Paint Cabin",
+        "category": "community-centre",
+        "osmId": "node/14498027681"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44041,
+          43.63962
+        ]
+      },
+      "properties": {
+        "name": "Parkdale Activity-Recreation Centre",
+        "category": "community-centre",
+        "url": "https://parc.on.ca/",
+        "osmId": "way/531973411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34459,
+          43.77288
+        ]
+      },
+      "properties": {
+        "name": "Parkway Forest Community Centre",
+        "category": "community-centre",
+        "osmId": "node/5048628123"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.54831,
+          43.67345
+        ]
+      },
+      "properties": {
+        "name": "Plast Huculak Centre",
+        "category": "community-centre",
+        "url": "https://www.plast.ca/toronto",
+        "osmId": "way/56893931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32636,
+          43.71357
+        ]
+      },
+      "properties": {
+        "name": "Playground Paradise",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/311/knowledgebase/kb/docs/articles/parks,-forestry-and-recreation/community-recreation/playground-paradise.html",
+        "osmId": "way/43807025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51532,
+          43.59348
+        ]
+      },
+      "properties": {
+        "name": "Power House Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/33403903"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44156,
+          43.76284
+        ]
+      },
+      "properties": {
+        "name": "Prosserman JCC",
+        "category": "community-centre",
+        "osmId": "node/560654487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34766,
+          43.65924
+        ]
+      },
+      "properties": {
+        "name": "Ralph Thornton Community Center",
+        "category": "community-centre",
+        "url": "https://www.ralphthornton.org/",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "node/13176108161"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36157,
+          43.65814
+        ]
+      },
+      "properties": {
+        "name": "Regent Park Community Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3502",
+        "opening_hours": "Mo-Fr 07:30-22:00; Sa 09:00-23:00; Su 10:00-18:00",
+        "osmId": "way/300590094"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44362,
+          43.66893
+        ]
+      },
+      "properties": {
+        "name": "Rehearsal Factory",
+        "category": "community-centre",
+        "url": "https://rehearsalfactory.com/",
+        "opening_hours": "Mo-Su 12:00-00:00",
+        "osmId": "node/9276390317"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32552,
+          43.67175
+        ]
+      },
+      "properties": {
+        "name": "Riverdale Hub",
+        "category": "community-centre",
+        "osmId": "node/14497841350"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49273,
+          43.7292
+        ]
+      },
+      "properties": {
+        "name": "Roding Community Centre",
+        "category": "community-centre",
+        "osmId": "way/660034019"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37251,
+          43.67017
+        ]
+      },
+      "properties": {
+        "name": "Rose Avenue Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2538075518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38038,
+          43.67856
+        ]
+      },
+      "properties": {
+        "name": "Rosedale-Moore Park Community Association",
+        "category": "community-centre",
+        "osmId": "way/431327545"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.54518,
+          43.59099
+        ]
+      },
+      "properties": {
+        "name": "Royal Canadian Legion",
+        "category": "community-centre",
+        "osmId": "way/79573204"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49287,
+          43.66543
+        ]
+      },
+      "properties": {
+        "name": "Royal Canadian Legion",
+        "category": "community-centre",
+        "osmId": "way/139058230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43916,
+          43.63425
+        ]
+      },
+      "properties": {
+        "name": "Royal Canadian Legion - Branch 344",
+        "category": "community-centre",
+        "osmId": "way/43805610"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41105,
+          43.76471
+        ]
+      },
+      "properties": {
+        "name": "Royal Canadian Legion Branch 66",
+        "category": "community-centre",
+        "url": "https://rcl66.com/",
+        "osmId": "way/239332945"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.26692,
+          43.68996
+        ]
+      },
+      "properties": {
+        "name": "Royal Canadian Legion Hall",
+        "category": "community-centre",
+        "osmId": "way/660980567"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34961,
+          43.69258
+        ]
+      },
+      "properties": {
+        "name": "Royal Canadian Legion Hall",
+        "category": "community-centre",
+        "osmId": "way/804388717"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4049,
+          43.65179
+        ]
+      },
+      "properties": {
+        "name": "Scadding Court Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2380383766"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.30147,
+          43.69157
+        ]
+      },
+      "properties": {
+        "name": "Secord Community Centre",
+        "category": "community-centre",
+        "url": "http://www1.toronto.ca/parks/prd/facilities/complex/325/",
+        "osmId": "node/279962593"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41751,
+          43.64712
+        ]
+      },
+      "properties": {
+        "name": "Small World Music Centre",
+        "category": "community-centre",
+        "url": "https://smallworldmusic.com/",
+        "osmId": "node/10721713017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42837,
+          43.66125
+        ]
+      },
+      "properties": {
+        "name": "Spun Studio",
+        "category": "community-centre",
+        "osmId": "node/6344006138"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41574,
+          43.6714
+        ]
+      },
+      "properties": {
+        "name": "St. Alban's Boys and Girls Club",
+        "category": "community-centre",
+        "osmId": "way/307652398"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44849,
+          43.64413
+        ]
+      },
+      "properties": {
+        "name": "St. Casimir's Parish Youth Center",
+        "category": "community-centre",
+        "osmId": "way/546915163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3734,
+          43.66765
+        ]
+      },
+      "properties": {
+        "name": "St. James Town Community Corner",
+        "category": "community-centre",
+        "osmId": "node/3306925573"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36523,
+          43.64965
+        ]
+      },
+      "properties": {
+        "name": "St. Lawrence Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "node/2765967431"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36495,
+          43.64977
+        ]
+      },
+      "properties": {
+        "name": "St. Lawrence Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/132647588"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40223,
+          43.66195
+        ]
+      },
+      "properties": {
+        "name": "St. Volodymyr Institute",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "way/22788770"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35556,
+          43.62888
+        ]
+      },
+      "properties": {
+        "name": "Sunshine Centre for Seniors",
+        "category": "community-centre",
+        "osmId": "way/615682921"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47688,
+          43.64412
+        ]
+      },
+      "properties": {
+        "name": "Swansea Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "node/557775094"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47784,
+          43.64761
+        ]
+      },
+      "properties": {
+        "name": "Swansea Town Hall",
+        "category": "community-centre",
+        "osmId": "way/43886277"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.46845,
+          43.69183
+        ]
+      },
+      "properties": {
+        "name": "Syme Woolner Neighbourhood & Family Centre",
+        "category": "community-centre",
+        "osmId": "node/11582745978"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.30948,
+          43.68786
+        ]
+      },
+      "properties": {
+        "name": "Terry Fox Recreation Centre",
+        "category": "community-centre",
+        "osmId": "node/6212113612"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44274,
+          43.6589
+        ]
+      },
+      "properties": {
+        "name": "Tesoc Multicultural Settlement Services",
+        "category": "community-centre",
+        "url": "https://www.tesoc.org/",
+        "opening_hours": "Mo-Fr 09:00-14:45; Sa-Su off",
+        "osmId": "node/11120792039"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38089,
+          43.66651
+        ]
+      },
+      "properties": {
+        "name": "The 519",
+        "category": "community-centre",
+        "url": "https://www.the519.org/",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "osmId": "way/59339126"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39421,
+          43.6967
+        ]
+      },
+      "properties": {
+        "name": "The Al Green Gallery / Green Family Companies",
+        "category": "community-centre",
+        "osmId": "node/747356053"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51582,
+          43.59766
+        ]
+      },
+      "properties": {
+        "name": "The Assembly Hall",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/cultural-centres-galleries/assembly-hall/",
+        "osmId": "way/34894838"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39708,
+          43.66566
+        ]
+      },
+      "properties": {
+        "name": "The Buttery",
+        "category": "community-centre",
+        "osmId": "node/333553042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36609,
+          43.65904
+        ]
+      },
+      "properties": {
+        "name": "The Citadel Ross Centre for Dance",
+        "category": "community-centre",
+        "url": "https://www.citadelcie.com/the-building/",
+        "osmId": "way/195212101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.55606,
+          43.63195
+        ]
+      },
+      "properties": {
+        "name": "The Cloverdale Common",
+        "category": "community-centre",
+        "osmId": "node/6310339971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35473,
+          43.67716
+        ]
+      },
+      "properties": {
+        "name": "The Danforth Art Studio",
+        "category": "community-centre",
+        "osmId": "node/12173849698"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44178,
+          43.76416
+        ]
+      },
+      "properties": {
+        "name": "The Family Resource Centre",
+        "category": "community-centre",
+        "osmId": "node/6800040904"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36917,
+          43.6678
+        ]
+      },
+      "properties": {
+        "name": "The Filipino Centre Toronto",
+        "category": "community-centre",
+        "url": "https://www.filipinocentretoronto.com/",
+        "osmId": "node/4015549341"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42208,
+          43.64327
+        ]
+      },
+      "properties": {
+        "name": "The Great Hall",
+        "category": "community-centre",
+        "osmId": "way/539240455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39875,
+          43.63942
+        ]
+      },
+      "properties": {
+        "name": "The Ground Floor: Jumblies Theatre",
+        "category": "community-centre",
+        "osmId": "node/3481715670"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.30238,
+          43.72675
+        ]
+      },
+      "properties": {
+        "name": "The Hub",
+        "category": "community-centre",
+        "url": "https://www.workingwomencc.org/",
+        "osmId": "node/3308700308"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36454,
+          43.6851
+        ]
+      },
+      "properties": {
+        "name": "The Kilns",
+        "category": "community-centre",
+        "osmId": "node/5973488561"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40505,
+          43.66816
+        ]
+      },
+      "properties": {
+        "name": "The Native Canadian Centre of Toronto",
+        "category": "community-centre",
+        "url": "https://ncct.on.ca/",
+        "osmId": "node/2344860719"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38203,
+          43.63841
+        ]
+      },
+      "properties": {
+        "name": "The Power Plant",
+        "category": "community-centre",
+        "osmId": "way/35893777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40682,
+          43.64595
+        ]
+      },
+      "properties": {
+        "name": "The Practice Room",
+        "category": "community-centre",
+        "osmId": "node/3529095623"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5186,
+          43.62893
+        ]
+      },
+      "properties": {
+        "name": "The Royal Canadian Legion Branch 210",
+        "category": "community-centre",
+        "osmId": "way/657951652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3881,
+          43.70374
+        ]
+      },
+      "properties": {
+        "name": "The Toronto Camera Club",
+        "category": "community-centre",
+        "url": "https://torontocameraclub.com/",
+        "osmId": "node/1439930553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39139,
+          43.65201
+        ]
+      },
+      "properties": {
+        "name": "The University Settlement Recreation Centre",
+        "category": "community-centre",
+        "url": "https://www.universitysettlement.ca/",
+        "osmId": "way/43810877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38062,
+          43.66562
+        ]
+      },
+      "properties": {
+        "name": "The Village Centre",
+        "category": "community-centre",
+        "url": "https://www.churchwellesleyvillage.ca/",
+        "osmId": "node/5739204921"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36715,
+          43.65906
+        ]
+      },
+      "properties": {
+        "name": "Thunder Woman Healing Lodge Society",
+        "category": "community-centre",
+        "url": "https://twhls.ca/",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/13125179954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39337,
+          43.652
+        ]
+      },
+      "properties": {
+        "name": "Toronto Chinese Baptist Church Senior Citizen Centre",
+        "category": "community-centre",
+        "osmId": "node/1358239179"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36613,
+          43.65928
+        ]
+      },
+      "properties": {
+        "name": "Toronto Council Fire Native Cultural Centre",
+        "category": "community-centre",
+        "url": "https://www.councilfire.ca/",
+        "osmId": "node/5110834810"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3662,
+          43.65919
+        ]
+      },
+      "properties": {
+        "name": "Toronto Council Fire Native Cultural Centre",
+        "category": "community-centre",
+        "url": "https://www.councilfire.ca/",
+        "osmId": "way/195212100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3621,
+          43.66421
+        ]
+      },
+      "properties": {
+        "name": "Toronto Kiwanis Boys & Girls Clubs",
+        "category": "community-centre",
+        "osmId": "node/281921393"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37734,
+          43.65563
+        ]
+      },
+      "properties": {
+        "name": "Toronto Met Catholics",
+        "category": "community-centre",
+        "url": "https://www.torontometcatholics.ca/",
+        "osmId": "node/11423544972"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36729,
+          43.7056
+        ]
+      },
+      "properties": {
+        "name": "Trace Manes Centennial Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/28693392"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41486,
+          43.64628
+        ]
+      },
+      "properties": {
+        "name": "Trinity Community Recreation Centre",
+        "category": "community-centre",
+        "osmId": "way/261804942"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44071,
+          43.69271
+        ]
+      },
+      "properties": {
+        "name": "Unison Health & Community Services",
+        "category": "community-centre",
+        "osmId": "node/2711767699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44452,
+          43.65407
+        ]
+      },
+      "properties": {
+        "name": "Unit 2",
+        "category": "community-centre",
+        "url": "https://unit2.club/",
+        "osmId": "node/14062743738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49489,
+          43.6894
+        ]
+      },
+      "properties": {
+        "name": "Urban Arts",
+        "category": "community-centre",
+        "osmId": "node/6342147284"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.31559,
+          43.72316
+        ]
+      },
+      "properties": {
+        "name": "Victoria Village Arena",
+        "category": "community-centre",
+        "osmId": "way/43804707"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5471,
+          43.60503
+        ]
+      },
+      "properties": {
+        "name": "Vien Phật Hoc Jam Tse Cho Ling Dharma Center",
+        "category": "community-centre",
+        "osmId": "node/2153426035"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41046,
+          43.65128
+        ]
+      },
+      "properties": {
+        "name": "Vietnamese Cambodian Laotian Community Services Organization",
+        "category": "community-centre",
+        "osmId": "node/3796227795"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.50039,
+          43.60199
+        ]
+      },
+      "properties": {
+        "name": "Village Mosaic",
+        "category": "community-centre",
+        "url": "https://csj-to.ca/What_we_do/village-mosaic.php",
+        "osmId": "node/1907123248"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28033,
+          43.7147
+        ]
+      },
+      "properties": {
+        "name": "Warden Hilltop Community Centre",
+        "category": "community-centre",
+        "osmId": "way/223970594"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35524,
+          43.63096
+        ]
+      },
+      "properties": {
+        "name": "Wards Island Association Little Clubhouse",
+        "category": "community-centre",
+        "osmId": "way/442943455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3974,
+          43.63604
+        ]
+      },
+      "properties": {
+        "name": "Waterfront Neighbourhood Centre",
+        "category": "community-centre",
+        "osmId": "node/2691230432"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37473,
+          43.66784
+        ]
+      },
+      "properties": {
+        "name": "Wellesley Community Centre",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "node/577450656"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42589,
+          43.65343
+        ]
+      },
+      "properties": {
+        "name": "West End YMCA",
+        "category": "community-centre",
+        "osmId": "way/463350345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28468,
+          43.70128
+        ]
+      },
+      "properties": {
+        "name": "West Scarborough Neighbourhood Community Centre",
+        "category": "community-centre",
+        "osmId": "way/33043124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.52004,
+          43.70142
+        ]
+      },
+      "properties": {
+        "name": "Weston King Neighbourhood Centre",
+        "category": "community-centre",
+        "osmId": "node/2351602388"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39615,
+          43.657
+        ]
+      },
+      "properties": {
+        "name": "Wildseed Centre for Art & Activism",
+        "category": "community-centre",
+        "url": "https://www.wildseedcentre.com/",
+        "osmId": "node/13197074413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39627,
+          43.66934
+        ]
+      },
+      "properties": {
+        "name": "Women's Art Association",
+        "category": "community-centre",
+        "url": "https://womensartofcanada.ca/",
+        "osmId": "way/122198733"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34394,
+          43.65994
+        ]
+      },
+      "properties": {
+        "name": "Wood Green Community Centre",
+        "category": "community-centre",
+        "osmId": "way/711145218"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43331,
+          43.66011
+        ]
+      },
+      "properties": {
+        "name": "Working Women Community Centre",
+        "category": "community-centre",
+        "osmId": "node/12922298501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43965,
+          43.6506
+        ]
+      },
+      "properties": {
+        "name": "XPACE Cultural Centre",
+        "category": "community-centre",
+        "opening_hours": "Tu-Sa 12:00-18:00",
+        "osmId": "node/3395092043"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38677,
+          43.76571
+        ]
+      },
+      "properties": {
+        "name": "YMCA",
+        "category": "community-centre",
+        "osmId": "way/66969421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45945,
+          43.6645
+        ]
+      },
+      "properties": {
+        "name": "YMCA",
+        "category": "community-centre",
+        "osmId": "way/435892410"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48195,
+          43.68772
+        ]
+      },
+      "properties": {
+        "name": "York Recreation Centre",
+        "category": "community-centre",
+        "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=3501",
+        "opening_hours": "Mo-Fr 07:00-22:00, Sa-Su 07:00-20:00",
+        "osmId": "way/436911931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51574,
+          43.70047
+        ]
+      },
+      "properties": {
+        "name": "York West Active Living Centre",
+        "category": "community-centre",
+        "osmId": "node/6341020710"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.52327,
+          43.70244
+        ]
+      },
+      "properties": {
+        "name": "York Weston Community Services Centre",
+        "category": "community-centre",
+        "osmId": "node/368123827"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3959,
+          43.67252
+        ]
+      },
+      "properties": {
+        "name": "Yorkville Jewish Centre",
+        "category": "community-centre",
+        "url": "https://yorkvillejewishcentre.com/",
+        "osmId": "node/14167944259"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39885,
+          43.6557
+        ]
+      },
+      "properties": {
+        "name": "YSM Evergreen Centre",
+        "category": "community-centre",
+        "osmId": "node/11803489364"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.23187,
+          43.72618
+        ]
+      },
+      "properties": {
+        "name": "YWCA Toronto Employment Centre (Kingston Rd)",
+        "category": "community-centre",
+        "osmId": "node/14056520461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39803,
+          43.6615
+        ]
+      },
+      "properties": {
+        "name": "A. D. Allen Chemistry Library",
+        "category": "library",
+        "url": "https://library.utoronto.ca/library/chemistry",
+        "osmId": "node/13767367041"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38043,
+          43.71018
+        ]
+      },
+      "properties": {
+        "name": "Ankara Library",
+        "category": "library",
+        "osmId": "node/7620448400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39433,
+          43.66577
+        ]
+      },
+      "properties": {
+        "name": "Bora Laskin Law Library",
+        "category": "library",
+        "osmId": "way/12000627"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39655,
+          43.66171
+        ]
+      },
+      "properties": {
+        "name": "Caven Library",
+        "category": "library",
+        "url": "https://knox.utoronto.ca/caven-library/",
+        "osmId": "node/13736277877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39921,
+          43.66449
+        ]
+      },
+      "properties": {
+        "name": "Cheng Yu Tung East Asian Library",
+        "category": "library",
+        "url": "https://east.library.utoronto.ca/",
+        "opening_hours": "Mo-Fr 11:00-17:00",
+        "osmId": "node/13143153970"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39005,
+          43.65337
+        ]
+      },
+      "properties": {
+        "name": "Dorothy H. Hoover Library",
+        "category": "library",
+        "url": "https://www.ocadu.ca/library.htm",
+        "osmId": "node/2345304440"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39129,
+          43.66632
+        ]
+      },
+      "properties": {
+        "name": "E. J. Pratt Library",
+        "category": "library",
+        "url": "https://library.vicu.utoronto.ca/",
+        "opening_hours": "Mo-We 09:00-23:45; Th-Fr 09:00-16:45; Sa-Su off",
+        "osmId": "way/8111900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39967,
+          43.66047
+        ]
+      },
+      "properties": {
+        "name": "Earth Sciences Library (Noranda)",
+        "category": "library",
+        "url": "https://library.utoronto.ca/library/earth",
+        "opening_hours": "Mo-Th 09:00-21:00; Fr 09:00-18:00; Sa-Su off",
+        "osmId": "node/12800818250"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3927,
+          43.66658
+        ]
+      },
+      "properties": {
+        "name": "Emmanuel College Library - Victoria University",
+        "category": "library",
+        "url": "https://library.vicu.utoronto.ca/emmanuel/",
+        "opening_hours": "Mo-Th 09:00-21:00; Fr 09:00-17:00; Sa 13:00-17:00; Su off",
+        "osmId": "node/2143284305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39498,
+          43.66017
+        ]
+      },
+      "properties": {
+        "name": "Engineering & Computer Science Library",
+        "category": "library",
+        "url": "https://engineering.library.utoronto.ca/",
+        "opening_hours": "Mo-Th 09:00-21:00; Fr 09:00-18:00; Sa 10:00-17:00; PH off",
+        "osmId": "node/938166471"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37616,
+          43.72723
+        ]
+      },
+      "properties": {
+        "name": "Frost Library",
+        "category": "library",
+        "osmId": "way/43805159"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38553,
+          43.65183
+        ]
+      },
+      "properties": {
+        "name": "Great Library",
+        "category": "library",
+        "url": "https://lso.ca/about-lso/great-library",
+        "osmId": "node/5983699313"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39479,
+          43.66361
+        ]
+      },
+      "properties": {
+        "name": "Hart House Library",
+        "category": "library",
+        "osmId": "node/2143434330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38951,
+          43.66485
+        ]
+      },
+      "properties": {
+        "name": "John M. Kelly Library - St. Michael’s College",
+        "category": "library",
+        "url": "https://library.stmikes.utoronto.ca/",
+        "opening_hours": "Mo-Fr 08:30-16:30; Sa-Su off",
+        "osmId": "way/8027952"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39643,
+          43.66507
+        ]
+      },
+      "properties": {
+        "name": "John W. Graham Library",
+        "category": "library",
+        "url": "https://trinity.utoronto.ca/library/",
+        "opening_hours": "Mo-Th 08:30-23:45; Fr 08:30-19:45; Sa 09:15-19:45; Su 13:15-23:45",
+        "osmId": "way/1217925388"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44976,
+          43.6659
+        ]
+      },
+      "properties": {
+        "name": "Junction Triangle",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/junctiontriangle/",
+        "osmId": "node/13092799325"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38055,
+          43.65791
+        ]
+      },
+      "properties": {
+        "name": "Library Building",
+        "category": "library",
+        "osmId": "way/23447362"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39944,
+          43.66458
+        ]
+      },
+      "properties": {
+        "name": "Map & Data Library",
+        "category": "library",
+        "osmId": "node/3733276159"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39741,
+          43.65962
+        ]
+      },
+      "properties": {
+        "name": "Mathematical Sciences Library",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/13403045090"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3985,
+          43.6651
+        ]
+      },
+      "properties": {
+        "name": "Milt Harris Library",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-23:00; Sa 09:00-22:00; Su 10:00-22:00",
+        "osmId": "node/1153342892"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3947,
+          43.66687
+        ]
+      },
+      "properties": {
+        "name": "Music Library",
+        "category": "library",
+        "url": "https://library.utoronto.ca/library/music",
+        "osmId": "node/13465075328"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40016,
+          43.66179
+        ]
+      },
+      "properties": {
+        "name": "New College Library (Ivey)",
+        "category": "library",
+        "url": "https://newcollege.utoronto.ca/academics/library/",
+        "opening_hours": "Mo-Th 09:00-17:00; Fr-Su off",
+        "osmId": "node/766976287"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39858,
+          43.66831
+        ]
+      },
+      "properties": {
+        "name": "OISE Library",
+        "category": "library",
+        "osmId": "node/862559309"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40614,
+          43.65353
+        ]
+      },
+      "properties": {
+        "name": "Paul B. Helliwell Patient & Family Library",
+        "category": "library",
+        "opening_hours": "Mo-Th 08:30-16:30; Fr 08:30-16:00",
+        "osmId": "node/9915229472"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39014,
+          43.6639
+        ]
+      },
+      "properties": {
+        "name": "Regis College Library",
+        "category": "library",
+        "osmId": "node/760747792"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39958,
+          43.66439
+        ]
+      },
+      "properties": {
+        "name": "Robarts Library",
+        "category": "library",
+        "url": "https://library.utoronto.ca/library/robarts",
+        "opening_hours": "Mo-Fr 08:30-23:00; Sa 09:00-22:00; Su 10:00-22:00",
+        "osmId": "way/7991747"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38398,
+          43.66814
+        ]
+      },
+      "properties": {
+        "name": "The ArQuives",
+        "category": "library",
+        "url": "https://arquives.ca/",
+        "opening_hours": "Tu-Th 18:30-21:00; Fr 13:00-17:00",
+        "osmId": "node/6205162531"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39898,
+          43.66407
+        ]
+      },
+      "properties": {
+        "name": "Thomas Fisher Rare Book Library",
+        "category": "library",
+        "osmId": "way/9916090"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2693,
+          43.70805
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Albert Campbell",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB03",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 13:30-17:00",
+        "osmId": "way/409614958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.54737,
+          43.6016
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Alderwood",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB020",
+        "opening_hours": "Mo 10:00-20:30; Tu,We,Fr 10:00-18:00; Th 12:30-20:30; Sa 09:00-17:00",
+        "osmId": "node/2160319554"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48576,
+          43.70646
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Amesbury Park",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB021",
+        "osmId": "way/43804577"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.46637,
+          43.66328
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Annette Street",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB022",
+        "opening_hours": "Su 12:00-17:00; Mo-Th 09:00-20:30; Fr-Sa 09:00-17:00",
+        "osmId": "way/225520135"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42171,
+          43.73927
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Armour Heights",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB023",
+        "osmId": "node/544671711"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43218,
+          43.72078
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Barbara Frum",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB05",
+        "osmId": "way/155157720"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2985,
+          43.6701
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Beaches",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB025",
+        "opening_hours": "Mo-Th 09:00-20:30; Fr-Sa 09:00-17:00; Su 13:30-17:00",
+        "osmId": "way/114900396"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51132,
+          43.7216
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Black Creek",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB027",
+        "osmId": "node/6355537431"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43412,
+          43.6599
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Bloor/Gladstone",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB06",
+        "osmId": "way/225299611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51429,
+          43.6474
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Brentwood",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB07",
+        "osmId": "way/260682038"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32589,
+          43.75954
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Brookbanks",
+        "category": "library",
+        "url": "https://tpl.ca/locations/BB/",
+        "opening_hours": "Mo 10:00-20:30; Tu,Th 12:30-20:30; We,Fr 10:00-18:00; Sa 09:00-17:00; Su 12:00-17:00",
+        "osmId": "way/160406306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44958,
+          43.77298
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Centennial",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB031",
+        "osmId": "way/120758351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38323,
+          43.65313
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - City Hall",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/cityhall/",
+        "opening_hours": "Mo-Th 09:00-20:30; Fr-Sa 09:00-17:00; Su 12:00-17:00; PH off",
+        "osmId": "node/2478475864"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.23048,
+          43.7256
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Cliffcrest",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB033",
+        "osmId": "node/2536973513"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42012,
+          43.65519
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - College/Shaw",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB034",
+        "opening_hours": "Mo 10:00-20:30; Tu 12:30-20:30; We 10:00-18:00; Th 12:30-20:30; Fr 10:00-18:00; Sa 09:00-17:00; Su 12:00-17:00",
+        "osmId": "way/680916221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3214,
+          43.68364
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Danforth/Coxwell",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB035",
+        "osmId": "way/57198812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49145,
+          43.66548
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Daniel G. Hill",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB055",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 12:00-17:00",
+        "osmId": "way/138155410"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4284,
+          43.67453
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Davenport",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB036",
+        "osmId": "way/790239991"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29725,
+          43.70122
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Dawes Road",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB037",
+        "osmId": "node/279677537"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39244,
+          43.68873
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Deer Park",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB038",
+        "opening_hours": "Mo-Th 09:00-20:30; Fr-Sa 09:00-17:00; Su off",
+        "osmId": "way/60510544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34736,
+          43.73668
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Don Mills",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB09",
+        "osmId": "way/32623919"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48204,
+          43.7288
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Downsview",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB039",
+        "osmId": "way/188117081"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44238,
+          43.67697
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Dufferin/St. Clair",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB040",
+        "osmId": "way/246237480"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5591,
+          43.64613
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Eatonville",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB041",
+        "opening_hours": "Mo-Fr 09:00-20:30",
+        "osmId": "way/33378615"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29934,
+          43.72328
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Eglinton Square",
+        "category": "library",
+        "url": "https://tpl.ca/locations/ES/",
+        "opening_hours": "Mo-Th 09:00-20:30; Fr-Sa 09:00-17:00; Su 12:00-17:00; PH off",
+        "osmId": "node/2074755121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47235,
+          43.68628
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Evelyn Gregory",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB044",
+        "osmId": "way/245518897"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3467,
+          43.77906
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Fairview",
+        "category": "library",
+        "url": "https://tpl.ca/locations/FV/",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 12:00-17:00",
+        "osmId": "way/662539924"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.33152,
+          43.71803
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Flemingdon Park",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB045",
+        "osmId": "node/3519724300"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42063,
+          43.70237
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Forest Hill",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB046",
+        "osmId": "node/1219703142"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40034,
+          43.63923
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Fort York",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB140",
+        "opening_hours": "Mo-Th 09:00-20:30; Fr, Sa 09:00-17:00; Su 13:30-17:00",
+        "osmId": "way/229485043"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32209,
+          43.67247
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Gerrard/Ashdale",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB047",
+        "osmId": "node/658419968"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44896,
+          43.64512
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - High Park",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB049",
+        "opening_hours": "Mo-Th 09:00-20:30; Fr-Sa 09:00-17:00; Su off",
+        "osmId": "way/437089196"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49125,
+          43.63029
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Humber Bay",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB052",
+        "osmId": "way/246245147"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51008,
+          43.74
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Jane/Sheppard",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB056",
+        "osmId": "way/278028787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.33453,
+          43.66597
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Jones",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB057",
+        "osmId": "way/306467593"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.27043,
+          43.73227
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Kennedy/Eglinton",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB138",
+        "osmId": "node/874496269"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36761,
+          43.7065
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Leaside",
+        "category": "library",
+        "url": "https://tpl.ca/locations/LE/",
+        "opening_hours": "Mo-Su",
+        "osmId": "way/43808635"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39837,
+          43.65796
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Lillian H. Smith",
+        "category": "library",
+        "url": "https://tpl.ca/locations/LS/",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 12:00-17:00",
+        "osmId": "way/58868549"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40174,
+          43.72482
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Locke",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB060",
+        "osmId": "way/43806248"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.53148,
+          43.59531
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Long Branch",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB061",
+        "opening_hours": "Tu 12:30-20:30; We 10:00-18:00; Th 12:30-20:30; Fr 10:00-18:00; Sa 09:00-17:00",
+        "osmId": "way/139204812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29944,
+          43.68342
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Main Street",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB062",
+        "opening_hours": "Mo-Th 09:00-20:30, Fr-Sa 09:00-17:00, Su off",
+        "osmId": "node/1565428920"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44728,
+          43.6961
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Maria A. Shchuka",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB013",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 13:30-17:00",
+        "osmId": "way/107772366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.31136,
+          43.75735
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Maryvale",
+        "category": "library",
+        "url": "https://tpl.ca/locations/MRV/",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 12:00-17:00; PH off",
+        "osmId": "node/2892352944"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28091,
+          43.74797
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - McGregor Park",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB064",
+        "osmId": "node/6201241949"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49373,
+          43.61481
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Mimico Centennial",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB065",
+        "opening_hours": "Tu-We 12:30-20:30; Th-Fr 10:00-18:00; Sa 09:00-17:00",
+        "osmId": "way/101224382"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48822,
+          43.68662
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Mount Dennis",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB067",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 00:00-17:00",
+        "osmId": "way/305625750"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3882,
+          43.70393
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Mount Pleasant",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB068",
+        "osmId": "node/1302306758"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5096,
+          43.59905
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - New Toronto",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB069",
+        "osmId": "node/2159618485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4148,
+          43.76813
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - North York Central Library",
+        "category": "library",
+        "url": "https://tpl.ca/locations/LE/",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 12:00-17:00",
+        "osmId": "node/349203862"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40007,
+          43.70838
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Northern District",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB014",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 13:30-17:00",
+        "osmId": "node/291954268"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43813,
+          43.68657
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Oakwood Village",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB071",
+        "osmId": "way/398846829"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41417,
+          43.66509
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Palmerston",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB072",
+        "osmId": "way/246237144"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34455,
+          43.67858
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Pape/Danforth",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB015",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 13:30-17:00",
+        "osmId": "node/647621883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43262,
+          43.64114
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Parkdale",
+        "category": "library",
+        "url": "https://tpl.ca/locations/PK/",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 12:00-17:00",
+        "osmId": "way/161508111"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36795,
+          43.66183
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Parliament Street",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB074",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 13:30-17:00",
+        "osmId": "way/184503739"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34754,
+          43.65914
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Queen/Saulter",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB078",
+        "opening_hours": "Tu 12:30-20:30, We 10:00-18:00, Th 12:30-20:30, Fr 10:00-18:00, Sa 09:00-17:00",
+        "osmId": "way/796670791"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.54117,
+          43.6834
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Richview",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB016",
+        "opening_hours": "Mo-Fr 09:00-20:30, Sa 09:00-17:00; Su off",
+        "osmId": "way/56758961"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35317,
+          43.66577
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Riverdale",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB080",
+        "osmId": "way/33030174"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47392,
+          43.65198
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Runnymede",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB081",
+        "osmId": "way/213917634"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32969,
+          43.69216
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - S. Walter Stewart",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB017",
+        "osmId": "way/43805391"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40546,
+          43.6521
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Sanderson",
+        "category": "library",
+        "url": "https://tpl.ca/locations/SA/",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00; Su 12:00-17:00; PH off",
+        "osmId": "node/54965547"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40464,
+          43.66767
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Spadina Road",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB086",
+        "opening_hours": "Mo 10:00-20:30; Tu,Th 12:30-20:30; We,Fr 10:00-18:00; Sa 09:00-17:00; Su 12:00-17:00",
+        "osmId": "way/204346848"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.46059,
+          43.67425
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - St. Clair/Silverthorn",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB082",
+        "osmId": "node/2535697014"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37426,
+          43.66738
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - St. James Town",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB083",
+        "opening_hours": "Tu,Th 12:30-20:30; Mo,Fr 10:00-18:00; Sa 10:00-17:00",
+        "osmId": "node/380027517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36845,
+          43.64996
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - St. Lawrence",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB084",
+        "osmId": "node/380040875"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.47787,
+          43.6476
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Swansea Memorial",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB088",
+        "osmId": "node/557784661"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2713,
+          43.68782
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Taylor Memorial",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB089",
+        "osmId": "way/660980750"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34259,
+          43.70295
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Thorncliffe",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB090",
+        "osmId": "node/277139349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.34942,
+          43.69162
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Todmorden Room",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB091",
+        "osmId": "node/392146011"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.31291,
+          43.73601
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Victoria Village",
+        "category": "library",
+        "url": "https://tpl.ca/locations/VV/",
+        "opening_hours": "Mo 10:00-20:30; Tu,Th 12:30-20:30; We-Fr 10:00-18:00; Sa 09:00-17:00; Su 12:00-17:00; PH off",
+        "osmId": "way/30926375"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.52057,
+          43.70179
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Weston",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB093",
+        "osmId": "way/248608496"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.41759,
+          43.68221
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Wychwood",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/wychwood/",
+        "opening_hours": "Mo-Th 09:00-20:30; Fr-Sa 09:00-17:00",
+        "osmId": "way/106976143"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38865,
+          43.67199
+        ]
+      },
+      "properties": {
+        "name": "Toronto Public Library - Yorkville",
+        "category": "library",
+        "url": "https://www.torontopubliclibrary.ca/detail.jsp?R=LIB097",
+        "opening_hours": "Mo-Th 09:00-20:30; Fr-Sa 09:00-17:00; Su off",
+        "osmId": "way/98231532"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38666,
+          43.67186
+        ]
+      },
+      "properties": {
+        "name": "Toronto Reference Library",
+        "category": "library",
+        "url": "https://tpl.ca/locations/TRL/",
+        "opening_hours": "Sep-Jun: Mo-Th 09:30-20:30; Fr 09:30-17:30; Sa 09:00-17:00; Su 13:30-17:00; Jul-Aug: Mo-Fr 09:30-20:30; Fr 09:30-17:30; Sa 09:00-17:00",
+        "osmId": "way/28156063"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4041,
+          43.65688
+        ]
+      },
+      "properties": {
+        "name": "Toronto Seed Library",
+        "category": "library",
+        "osmId": "node/8534472642"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39508,
+          43.66272
+        ]
+      },
+      "properties": {
+        "name": "University College Library",
+        "category": "library",
+        "osmId": "node/344352917"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38721,
+          43.65601
+        ]
+      },
+      "properties": {
+        "name": "University of Toronto Dentistry Library",
+        "category": "library",
+        "osmId": "node/3108416942"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38902,
+          43.65545
+        ]
+      },
+      "properties": {
+        "name": "University of Toronto Department of Family and Community Medicine",
+        "category": "library",
+        "url": "https://dfcm.utoronto.ca/",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/12769309069"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36561,
+          43.6441
+        ]
+      },
+      "properties": {
+        "name": "Waterfront Library Learning Commons",
+        "category": "library",
+        "osmId": "node/4482456190"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4228,
+          43.67552
+        ]
+      },
+      "properties": {
+        "name": "Action Potential Lab",
+        "category": "makerspace",
+        "url": "https://www.actionpotentiallab.ca/",
+        "osmId": "node/12688706230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.38236,
+          43.65571
+        ]
+      },
+      "properties": {
+        "name": "DesignWITH",
+        "category": "makerspace",
+        "osmId": "node/12250692310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45833,
+          43.67438
+        ]
+      },
+      "properties": {
+        "name": "Hacklab.TO",
+        "category": "makerspace",
+        "url": "https://hacklab.to/",
+        "opening_hours": "Tu 18:00-23:00",
+        "osmId": "node/6761993664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.31898,
+          43.67258
+        ]
+      },
+      "properties": {
+        "name": "Mischief Makers",
+        "category": "makerspace",
+        "url": "https://www.mischiefmakers.ca/",
+        "osmId": "node/13232176141"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.32727,
+          43.67119
+        ]
+      },
+      "properties": {
+        "name": "MyMakerSpace",
+        "category": "makerspace",
+        "url": "http://mymakerspace.ca/",
+        "osmId": "node/5615327967"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40343,
+          43.66539
+        ]
+      },
+      "properties": {
+        "name": "Queer Computer Club",
+        "category": "makerspace",
+        "url": "https://queercomputerclub.ca/",
+        "osmId": "node/12143109816"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42609,
+          43.66135
+        ]
+      },
+      "properties": {
+        "name": "Site3 Colaboratory",
+        "category": "makerspace",
+        "url": "https://site3.ca/",
+        "osmId": "way/256089501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43245,
+          43.66058
+        ]
+      },
+      "properties": {
+        "name": "The Maker Bean Café",
+        "category": "makerspace",
+        "url": "https://themakerbean.com/",
+        "opening_hours": "Su 10:00-17:00; Mo-Fr 08:00-18:00; Sa 08:30-18:00",
+        "osmId": "node/6064372694"
+      }
+    }
+  ]
+}

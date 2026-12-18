@@ -1,0 +1,5482 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3806,
+          43.29166
+        ]
+      },
+      "properties": {
+        "name": "101",
+        "category": "cafe",
+        "opening_hours": "Mo-Fr 07:30-18:00",
+        "osmId": "node/8475740471"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36885,
+          43.29714
+        ]
+      },
+      "properties": {
+        "name": "7VB",
+        "category": "cafe",
+        "url": "https://www.7vbcafe.fr/",
+        "opening_hours": "Mo-Sa 10:30-18:00",
+        "osmId": "node/7682985239"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39505,
+          43.28588
+        ]
+      },
+      "properties": {
+        "name": "Bar du Téléphone",
+        "category": "cafe",
+        "url": "https://www.yelp.fr/biz/bar-du-t%C3%A9l%C3%A9phone-marseille-2",
+        "osmId": "way/68967242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37869,
+          43.28912
+        ]
+      },
+      "properties": {
+        "name": "Barbotyne",
+        "category": "cafe",
+        "url": "https://barbotyne.fr/",
+        "opening_hours": "Tu-Fr 14:00-21:30; Sa 11:00-21:30; Su 11:00-19:00",
+        "osmId": "node/13514037501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38954,
+          43.30209
+        ]
+      },
+      "properties": {
+        "name": "Bella Gioia Club",
+        "category": "cafe",
+        "url": "https://www.bellagioiaclub.fr/concept/",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "osmId": "node/2459834257"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39419,
+          43.29479
+        ]
+      },
+      "properties": {
+        "name": "Bloomdrops",
+        "category": "cafe",
+        "url": "https://www.bloomdrops.fr/",
+        "osmId": "node/8072021975"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39046,
+          43.29699
+        ]
+      },
+      "properties": {
+        "name": "Brûlerie Moka",
+        "category": "cafe",
+        "url": "https://brulerie-moka.com/",
+        "opening_hours": "Mo-Sa 08:30-17:00; Su 09:00-14:00",
+        "osmId": "node/9979364917"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38044,
+          43.28817
+        ]
+      },
+      "properties": {
+        "name": "Café Hôtel Edmond",
+        "category": "cafe",
+        "url": "https://www.hoteledmondrostand.com/",
+        "opening_hours": "Mo-Su 07:00-19:00",
+        "osmId": "node/3636748080"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37478,
+          43.29169
+        ]
+      },
+      "properties": {
+        "name": "Café Lauca / La boutchica",
+        "category": "cafe",
+        "url": "cafelauca.fr",
+        "osmId": "node/9266400467"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37713,
+          43.29383
+        ]
+      },
+      "properties": {
+        "name": "Café Lulli",
+        "category": "cafe",
+        "url": "https://www.lulli-sur-la-toile.com/toutes-nos-boutiques-mode/le-cafe-lulli-marseille",
+        "osmId": "node/14000607505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38116,
+          43.28449
+        ]
+      },
+      "properties": {
+        "name": "Café-galerie Nucleus",
+        "category": "cafe",
+        "url": "http://www.nucleus-asso.fr/",
+        "osmId": "node/4535326289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37774,
+          43.30531
+        ]
+      },
+      "properties": {
+        "name": "Caféteria du C.R.O.U.S.",
+        "category": "cafe",
+        "url": "https://www.crous-aix-marseille.fr/restaurant/cafeteria-saint-charles/",
+        "opening_hours": "Mo-Fr 07:30-16:30",
+        "osmId": "way/68943391"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.47763,
+          43.29499
+        ]
+      },
+      "properties": {
+        "name": "Columbus Café & Co",
+        "category": "cafe",
+        "url": "https://www.columbuscafe.com/boutique/marseillegeant-casino-la-valentine/",
+        "opening_hours": "Mo-Sa 08:00-20:00",
+        "osmId": "node/5265778668"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36734,
+          43.29602
+        ]
+      },
+      "properties": {
+        "name": "Damdy's",
+        "category": "cafe",
+        "url": "http://www.damdys.fr/",
+        "osmId": "node/5041268922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39091,
+          43.30272
+        ]
+      },
+      "properties": {
+        "name": "Éclectique - le jardin",
+        "category": "cafe",
+        "url": "https://eclectique-le-jardin.com/fr",
+        "opening_hours": "Sa-Su 12:30-19:00; Mo-Fr 10:00-19:00",
+        "osmId": "node/11513710469"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37877,
+          43.29021
+        ]
+      },
+      "properties": {
+        "name": "Green Bear Coffee",
+        "category": "cafe",
+        "url": "https://greenbearcoffee.com/",
+        "opening_hours": "Mo-Sa 10:00-18:00",
+        "osmId": "node/4535626297"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38078,
+          43.30137
+        ]
+      },
+      "properties": {
+        "name": "L'écomotive",
+        "category": "cafe",
+        "url": "https://www.instagram.com/cafelecomotive",
+        "opening_hours": "Mo-Fr 08:30-19:00; Sa-Su 09:30-18:00",
+        "osmId": "node/2368671376"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37613,
+          43.29393
+        ]
+      },
+      "properties": {
+        "name": "La Bakery By Deïa",
+        "category": "cafe",
+        "url": "https://www.facebook.com/deiacoffeekitchen/",
+        "opening_hours": "Mo-Su 09:00-16:00",
+        "osmId": "node/2115086366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39677,
+          43.29572
+        ]
+      },
+      "properties": {
+        "name": "La Beer'Ocratie",
+        "category": "cafe",
+        "url": "https://www.labeerocratie.com/",
+        "osmId": "node/1290701107"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3819,
+          43.26107
+        ]
+      },
+      "properties": {
+        "name": "La Buvette du Lac",
+        "category": "cafe",
+        "url": "https://www.buvettedulac.fr/",
+        "osmId": "node/2368671618"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38278,
+          43.29476
+        ]
+      },
+      "properties": {
+        "name": "La Mûrisserie",
+        "category": "cafe",
+        "url": "https://lamurisserie.fr/",
+        "osmId": "node/14214595908"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36718,
+          43.29089
+        ]
+      },
+      "properties": {
+        "name": "La Pépite",
+        "category": "cafe",
+        "url": "https://www.labolapepite.com/",
+        "opening_hours": "Mo-Sa 10:30-19:00",
+        "osmId": "node/11494722628"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36949,
+          43.29786
+        ]
+      },
+      "properties": {
+        "name": "La Pépite",
+        "category": "cafe",
+        "url": "https://www.labolapepite.com/",
+        "opening_hours": "Tu-Sa 10:00-18:00; Mo,Su 10:30-17:00",
+        "osmId": "node/11502889647"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39061,
+          43.30983
+        ]
+      },
+      "properties": {
+        "name": "La Salle des Machines",
+        "category": "cafe",
+        "url": "https://www.lafriche.org/la-friche/lieux/la-salle-des-machines/",
+        "opening_hours": "Mo 08:30-18:00; Tu-Fr 08:30-19:00; Sa-Su 11:00-19:00",
+        "osmId": "node/3761373554"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37386,
+          43.29633
+        ]
+      },
+      "properties": {
+        "name": "La Samaritaine",
+        "category": "cafe",
+        "url": "https://www.la-samaritaine-marseille.fr/",
+        "osmId": "node/1005302996"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38458,
+          43.29428
+        ]
+      },
+      "properties": {
+        "name": "lala café",
+        "category": "cafe",
+        "url": "https://www.instagram.com/lalacafemarseille",
+        "opening_hours": "Tu-Sa 09:00-18:30; Su-Mo 10:00-18:30",
+        "osmId": "node/13343065901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38528,
+          43.29258
+        ]
+      },
+      "properties": {
+        "name": "Le café en bois",
+        "category": "cafe",
+        "url": "https://cafeenbois.eatbu.com/",
+        "osmId": "node/2016402299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37643,
+          43.29054
+        ]
+      },
+      "properties": {
+        "name": "Le chaperon rouge",
+        "category": "cafe",
+        "url": "https://lechaperonrouge.pub/",
+        "osmId": "node/14473151914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3674,
+          43.29695
+        ]
+      },
+      "properties": {
+        "name": "Maison Charlie",
+        "category": "cafe",
+        "url": "https://maisoncharlie.fr/",
+        "opening_hours": "Tu-Sa 08:00-18:00",
+        "osmId": "node/5552062259"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3785,
+          43.2891
+        ]
+      },
+      "properties": {
+        "name": "Minoofi Bakery",
+        "category": "cafe",
+        "url": "https://www.minoofi.fr/",
+        "opening_hours": "Mo-Sa 10:30-19:00",
+        "osmId": "node/5051252223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3881,
+          43.28812
+        ]
+      },
+      "properties": {
+        "name": "Mo:stera",
+        "category": "cafe",
+        "url": "https://bio.site/mostera",
+        "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:30-18:00; Su 10:00-18:00",
+        "osmId": "node/13566022301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37847,
+          43.29582
+        ]
+      },
+      "properties": {
+        "name": "Pétrin Couchette",
+        "category": "cafe",
+        "url": "https://www.petrincouchette.com/",
+        "osmId": "node/9976606402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3901,
+          43.30259
+        ]
+      },
+      "properties": {
+        "name": "Pollux",
+        "category": "cafe",
+        "url": "https://www.instagram.com/cafe.pollux/",
+        "osmId": "node/12526185076"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.34723,
+          43.36334
+        ]
+      },
+      "properties": {
+        "name": "Starbucks",
+        "category": "cafe",
+        "url": "https://www.starbucks.fr/",
+        "osmId": "node/3634336620"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37956,
+          43.29194
+        ]
+      },
+      "properties": {
+        "name": "Starbucks",
+        "category": "cafe",
+        "url": "https://www.starbucks.fr/store-locator/17886-184826",
+        "opening_hours": "Mo-Sa 08:00-19:30; Su 10:00-17:00",
+        "osmId": "node/4272918076"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3728,
+          43.29765
+        ]
+      },
+      "properties": {
+        "name": "Starbucks",
+        "category": "cafe",
+        "url": "https://www.starbucks.fr/store-locator/1753-143004",
+        "opening_hours": "Mo-Sa 08:00-19:30; Su 08:30-19:30",
+        "osmId": "node/5193941530"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36531,
+          43.30633
+        ]
+      },
+      "properties": {
+        "name": "Starbucks",
+        "category": "cafe",
+        "url": "https://www.starbucks.fr/store-locator/22076-151787",
+        "opening_hours": "Mo-Su 09:45-20:00",
+        "osmId": "node/11596108958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37989,
+          43.30276
+        ]
+      },
+      "properties": {
+        "name": "Starbucks",
+        "category": "cafe",
+        "url": "https://www.starbucks.fr/store-locator/59925-293352",
+        "opening_hours": "Mo-Su 06:00-18:30",
+        "osmId": "way/417097044"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37933,
+          43.30205
+        ]
+      },
+      "properties": {
+        "name": "Twali",
+        "category": "cafe",
+        "url": "https://www.twalimarseille.fr/",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "osmId": "node/3594277010"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35984,
+          43.27559
+        ]
+      },
+      "properties": {
+        "name": "Zia Concetta",
+        "category": "cafe",
+        "url": "https://www.ziaconcetta.com/",
+        "opening_hours": "Mo-Su 08:00-19:00",
+        "osmId": "node/12368451001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35911,
+          43.28676
+        ]
+      },
+      "properties": {
+        "name": "Agora Guy Hermier",
+        "category": "community-centre",
+        "osmId": "node/14287630044"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40258,
+          43.32919
+        ]
+      },
+      "properties": {
+        "name": "ALSH ( Accueil Loisir sans Hébergement) Font Obscure",
+        "category": "community-centre",
+        "osmId": "way/69666755"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36279,
+          43.33347
+        ]
+      },
+      "properties": {
+        "name": "Archaos Pôle national du cirque",
+        "category": "community-centre",
+        "url": "https://www.archaos.fr/fr",
+        "osmId": "way/159867591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42334,
+          43.34087
+        ]
+      },
+      "properties": {
+        "name": "Artothèque Antonin Artaud",
+        "category": "community-centre",
+        "url": "http://www.artothequeantoninarthaud.fr/",
+        "opening_hours": "Mo-Tu, Th 08:00-11:30, 12:00-17:00; We, Fr 08:00-12:00",
+        "osmId": "node/4540288990"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.33013,
+          43.36104
+        ]
+      },
+      "properties": {
+        "name": "Association Musicale Sainte-Cécile",
+        "category": "community-centre",
+        "osmId": "way/69614009"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3132,
+          43.36115
+        ]
+      },
+      "properties": {
+        "name": "association RiO",
+        "category": "community-centre",
+        "url": "https://sites.google.com/view/association-rio",
+        "opening_hours": "Fr 10:00-13:00; Sa 10:00-13:00",
+        "osmId": "node/9463606639"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.45753,
+          43.2965
+        ]
+      },
+      "properties": {
+        "name": "Association socio-culturelle de la Rouguière",
+        "category": "community-centre",
+        "osmId": "node/3948064081"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37196,
+          43.2931
+        ]
+      },
+      "properties": {
+        "name": "Cabinet des Curiosités",
+        "category": "community-centre",
+        "osmId": "node/7614763085"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38257,
+          43.30876
+        ]
+      },
+      "properties": {
+        "name": "CAL de la Busserade",
+        "category": "community-centre",
+        "osmId": "node/2130920285"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3691,
+          43.31652
+        ]
+      },
+      "properties": {
+        "name": "CAL waldeck Rousseau",
+        "category": "community-centre",
+        "osmId": "node/12989654681"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43434,
+          43.31426
+        ]
+      },
+      "properties": {
+        "name": "Campagne Le Manier",
+        "category": "community-centre",
+        "url": "https://www.petitsfreresdespauvres.fr/nos-implantations/les-petits-freres-des-pauvres-de-marseille-2-1",
+        "osmId": "way/1054374721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3542,
+          43.37191
+        ]
+      },
+      "properties": {
+        "name": "CAP15",
+        "category": "community-centre",
+        "osmId": "node/12420537390"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41693,
+          43.3252
+        ]
+      },
+      "properties": {
+        "name": "Centre aéré Le Ginestet",
+        "category": "community-centre",
+        "osmId": "way/369241273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4911,
+          43.33206
+        ]
+      },
+      "properties": {
+        "name": "Centre aéré Saint-Éxupéry",
+        "category": "community-centre",
+        "osmId": "way/507333495"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3995,
+          43.31694
+        ]
+      },
+      "properties": {
+        "name": "Centre chorégraphique - Ballets de Provence",
+        "category": "community-centre",
+        "osmId": "node/1639383288"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4262,
+          43.32787
+        ]
+      },
+      "properties": {
+        "name": "Centre Culturel de la Rose",
+        "category": "community-centre",
+        "osmId": "way/112849485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42593,
+          43.32573
+        ]
+      },
+      "properties": {
+        "name": "Centre culturel Frais Vallon",
+        "category": "community-centre",
+        "osmId": "way/112824260"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39394,
+          43.30233
+        ]
+      },
+      "properties": {
+        "name": "Centre culturel Le Local",
+        "category": "community-centre",
+        "osmId": "way/67697004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39568,
+          43.28471
+        ]
+      },
+      "properties": {
+        "name": "Centre culturel Menpenti",
+        "category": "community-centre",
+        "osmId": "way/195870915"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40058,
+          43.26282
+        ]
+      },
+      "properties": {
+        "name": "Centre Culturel Sévigné",
+        "category": "community-centre",
+        "osmId": "node/12778912868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38722,
+          43.31637
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation Bon Secours",
+        "category": "community-centre",
+        "osmId": "way/738223386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35142,
+          43.28191
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation de Malmousque",
+        "category": "community-centre",
+        "osmId": "node/2176830936"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36851,
+          43.28021
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation du Roucas Blanc",
+        "category": "community-centre",
+        "url": "https://marseille1-7.fr/culture-et-loisirs/animation/",
+        "osmId": "node/1378878218"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.30631,
+          43.36356
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation Estaque-Riaux",
+        "category": "community-centre",
+        "osmId": "node/4789889592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37273,
+          43.31205
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation et de loisirs de Fonscolombes",
+        "category": "community-centre",
+        "osmId": "node/1727569650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36519,
+          43.29688
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation et de loisirs Les Martégales",
+        "category": "community-centre",
+        "osmId": "way/178605515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3767,
+          43.31438
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation et de loisures Saint-Mauront",
+        "category": "community-centre",
+        "osmId": "way/68941019"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41527,
+          43.35194
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation La Batarelle",
+        "category": "community-centre",
+        "osmId": "way/69662517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38426,
+          43.3252
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation La Marine Bleue",
+        "category": "community-centre",
+        "osmId": "way/69659225"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.44089,
+          43.32216
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation La Maurelle",
+        "category": "community-centre",
+        "osmId": "way/112831921"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40683,
+          43.33727
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation Le Merlan",
+        "category": "community-centre",
+        "osmId": "node/4225435020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42021,
+          43.33072
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation Pelabon",
+        "category": "community-centre",
+        "osmId": "way/1563196448"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4082,
+          43.32602
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation Saint-Just-Bellevue",
+        "category": "community-centre",
+        "osmId": "way/112820134"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41866,
+          43.34425
+        ]
+      },
+      "properties": {
+        "name": "Centre d'animation Saint-Mitre",
+        "category": "community-centre",
+        "osmId": "way/112816676"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.44161,
+          43.35151
+        ]
+      },
+      "properties": {
+        "name": "Centre de Culture Provençale",
+        "category": "community-centre",
+        "url": "http://www.roudelet-felibren.com/",
+        "osmId": "way/112825513"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41026,
+          43.2567
+        ]
+      },
+      "properties": {
+        "name": "Centre de Hatha Yoga",
+        "category": "community-centre",
+        "opening_hours": "Mo-Sa 00:00-24:00",
+        "osmId": "node/7978774905"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40354,
+          43.26492
+        ]
+      },
+      "properties": {
+        "name": "Centre de Loisirs Coin Joli",
+        "category": "community-centre",
+        "url": "https://asso.alternaweb.org/apis/centre-de-loisirs-coin-joli/",
+        "osmId": "node/10615058904"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43432,
+          43.29154
+        ]
+      },
+      "properties": {
+        "name": "Centre de loisirs du CESEM",
+        "category": "community-centre",
+        "osmId": "way/386629551"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35395,
+          43.28528
+        ]
+      },
+      "properties": {
+        "name": "Centre de Loisirs Vallon des Auffes",
+        "category": "community-centre",
+        "osmId": "way/925261632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3777,
+          43.28729
+        ]
+      },
+      "properties": {
+        "name": "Centre Edmond Fleg",
+        "category": "community-centre",
+        "url": "https://centrefleg.com/",
+        "osmId": "node/1438825635"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39662,
+          43.30244
+        ]
+      },
+      "properties": {
+        "name": "Centre Fissiaux",
+        "category": "community-centre",
+        "url": "https://www.animation-marseille.ifac.asso.fr/spip.php?rubrique54",
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa 14:00-17:00",
+        "osmId": "node/2499494871"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36746,
+          43.30031
+        ]
+      },
+      "properties": {
+        "name": "Centre international de poésie Marseille",
+        "category": "community-centre",
+        "url": "http://www.cipmarseille.com/",
+        "opening_hours": "Tu-Sa 12:00-19:00",
+        "osmId": "node/4945719801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3706,
+          43.30298
+        ]
+      },
+      "properties": {
+        "name": "Centre international de recherche sur le verre et les arts plastiques",
+        "category": "community-centre",
+        "url": "https://www.cirva.fr/",
+        "osmId": "way/67716086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37169,
+          43.29807
+        ]
+      },
+      "properties": {
+        "name": "Centre LGBTQIA+ Marseille",
+        "category": "community-centre",
+        "url": "https://centrelgbtqiamarseille.org/",
+        "opening_hours": "We-Sa 14:00-23:00",
+        "osmId": "node/11414119815"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37712,
+          43.28874
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation",
+        "category": "community-centre",
+        "opening_hours": "Tu 13:00-15:15; We 08:30-12:30,13:30-15:15; Th 08:30-12:15",
+        "osmId": "node/6087621051"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41039,
+          43.30726
+        ]
+      },
+      "properties": {
+        "name": "Centre municipal d'animation Beausoleil",
+        "category": "community-centre",
+        "osmId": "way/68974745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38286,
+          43.28429
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Castellane",
+        "category": "community-centre",
+        "osmId": "node/9513084182"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40118,
+          43.3063
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Chartreux",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-12:00,13:30-17:00",
+        "osmId": "node/6170637573"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39284,
+          43.29219
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Conception",
+        "category": "community-centre",
+        "osmId": "node/2001426366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43673,
+          43.3166
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation de Beaumont",
+        "category": "community-centre",
+        "osmId": "node/10101430875"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.48077,
+          43.28519
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation de La Barasse",
+        "category": "community-centre",
+        "osmId": "way/206849299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4347,
+          43.29714
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation de la Grande Bastide Cazaulx",
+        "category": "community-centre",
+        "osmId": "way/940018847"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39977,
+          43.31397
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation des Chutes Lavie",
+        "category": "community-centre",
+        "osmId": "way/908439259"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38136,
+          43.28413
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Falque",
+        "category": "community-centre",
+        "url": "https://mairie-marseille6-8.fr/",
+        "osmId": "node/9507205224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40386,
+          43.31273
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Fédération",
+        "category": "community-centre",
+        "osmId": "way/898538341"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43467,
+          43.30561
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation La Rosière",
+        "category": "community-centre",
+        "osmId": "way/693196077"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36758,
+          43.28857
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Les Lices",
+        "category": "community-centre",
+        "osmId": "node/7944284474"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39908,
+          43.29427
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Méridien",
+        "category": "community-centre",
+        "osmId": "node/9570996745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38716,
+          43.28772
+        ]
+      },
+      "properties": {
+        "name": "Centre municipal d'animation Michel Lévy",
+        "category": "community-centre",
+        "opening_hours": "\"en fonction des activités\"",
+        "osmId": "node/11387429018"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42154,
+          43.31841
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Montolivet",
+        "category": "community-centre",
+        "url": "https://marseille1112.fr/lieux/cma-montolivet",
+        "osmId": "way/1376500784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41801,
+          43.30286
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal d'Animation Saint-Barnabé",
+        "category": "community-centre",
+        "osmId": "way/158105339"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.46877,
+          43.28589
+        ]
+      },
+      "properties": {
+        "name": "Centre municipal d'animation Saint-Marcel",
+        "category": "community-centre",
+        "osmId": "node/7925474914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39975,
+          43.29503
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal de Resources Madon",
+        "category": "community-centre",
+        "osmId": "node/9570996742"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40799,
+          43.29233
+        ]
+      },
+      "properties": {
+        "name": "Centre municipal Jeanne d'Arc-Antoine Scelzo",
+        "category": "community-centre",
+        "osmId": "way/1318346594"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37093,
+          43.23499
+        ]
+      },
+      "properties": {
+        "name": "Centre municipal Pastré",
+        "category": "community-centre",
+        "osmId": "way/1227402302"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36643,
+          43.27589
+        ]
+      },
+      "properties": {
+        "name": "Centre Notre-Dame du Roucas",
+        "category": "community-centre",
+        "osmId": "way/70064580"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35729,
+          43.34924
+        ]
+      },
+      "properties": {
+        "name": "Centre Populaire d'Enseignemen",
+        "category": "community-centre",
+        "url": "http://www.cpe.asso.fr/",
+        "osmId": "way/159910404"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.45612,
+          43.28707
+        ]
+      },
+      "properties": {
+        "name": "Centre social - Maison pour tous Vallée de l'Huveaune",
+        "category": "community-centre",
+        "url": "https://laligue13.fr/centre-social-mpt-vallee-de-l-huveaune",
+        "osmId": "way/168615301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39418,
+          43.33056
+        ]
+      },
+      "properties": {
+        "name": "Centre social Agora",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-12:00,14:00-18:00",
+        "osmId": "way/182730186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42859,
+          43.29117
+        ]
+      },
+      "properties": {
+        "name": "Centre social Air Bel",
+        "category": "community-centre",
+        "url": "https://www.csairbel.com/",
+        "osmId": "way/157733484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36707,
+          43.29916
+        ]
+      },
+      "properties": {
+        "name": "Centre social Baussenque",
+        "category": "community-centre",
+        "url": "https://www.asso-baussenque.fr/",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "way/67716630"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37656,
+          43.30126
+        ]
+      },
+      "properties": {
+        "name": "Centre Social Bernard du Bois-Velten",
+        "category": "community-centre",
+        "url": "http://www.ccocl13.fr/index.php?page=cco-bernard-du-bois",
+        "osmId": "way/67708942"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43098,
+          43.32354
+        ]
+      },
+      "properties": {
+        "name": "Centre social Bois Lemaître",
+        "category": "community-centre",
+        "url": "http://www.centres-sociaux-partenariat13.fr/content/centre-social-bois-lemaitre",
+        "osmId": "node/10077603896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36275,
+          43.38423
+        ]
+      },
+      "properties": {
+        "name": "Centre social Bourrely-Perrin",
+        "category": "community-centre",
+        "osmId": "way/159863716"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42895,
+          43.32606
+        ]
+      },
+      "properties": {
+        "name": "Centre social de Frais Vallon",
+        "category": "community-centre",
+        "url": "http://www.centresocialfraisvallon.org/",
+        "osmId": "node/2925762976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40985,
+          43.28013
+        ]
+      },
+      "properties": {
+        "name": "Centre social de la Capelette",
+        "category": "community-centre",
+        "url": "https://cscapelette.over-blog.fr/",
+        "osmId": "way/154598977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.50234,
+          43.28146
+        ]
+      },
+      "properties": {
+        "name": "Centre social des Escourtines",
+        "category": "community-centre",
+        "osmId": "way/157617598"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36032,
+          43.35625
+        ]
+      },
+      "properties": {
+        "name": "Centre social et culturel Del Rio",
+        "category": "community-centre",
+        "osmId": "way/159892224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3234,
+          43.36206
+        ]
+      },
+      "properties": {
+        "name": "Centre social et culturel du Bassin de Séon",
+        "category": "community-centre",
+        "osmId": "way/339299439"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3416,
+          43.3665
+        ]
+      },
+      "properties": {
+        "name": "Centre social et culturel La Castellane",
+        "category": "community-centre",
+        "osmId": "way/159864415"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42762,
+          43.33124
+        ]
+      },
+      "properties": {
+        "name": "Centre social et culturel La Garde",
+        "category": "community-centre",
+        "url": "https://cslagarde13.net/",
+        "osmId": "node/3779480019"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43549,
+          43.33407
+        ]
+      },
+      "properties": {
+        "name": "Centre social et culturel Val Pan Bégudes",
+        "category": "community-centre",
+        "osmId": "way/112850549"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40753,
+          43.32399
+        ]
+      },
+      "properties": {
+        "name": "Centre Social Germaine Tillon",
+        "category": "community-centre",
+        "osmId": "way/1148268191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36456,
+          43.38251
+        ]
+      },
+      "properties": {
+        "name": "Centre social Kalliste-La Granière",
+        "category": "community-centre",
+        "osmId": "way/159864178"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39791,
+          43.24634
+        ]
+      },
+      "properties": {
+        "name": "Centre social Les Hauts de Mazargues",
+        "category": "community-centre",
+        "osmId": "way/153573407"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35229,
+          43.3476
+        ]
+      },
+      "properties": {
+        "name": "Centre social Les Musardises",
+        "category": "community-centre",
+        "osmId": "way/159910211"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40989,
+          43.32628
+        ]
+      },
+      "properties": {
+        "name": "Centre social Malpassé",
+        "category": "community-centre",
+        "opening_hours": "Mo,We-Fr 09:00-12:00, Mo-Fr 14:00-18:00",
+        "osmId": "way/112820243"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41081,
+          43.33319
+        ]
+      },
+      "properties": {
+        "name": "Centre social Malpassé site des Lilas",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-12:00, 14:00-18:00",
+        "osmId": "node/4213819209"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.45842,
+          43.29618
+        ]
+      },
+      "properties": {
+        "name": "Centre social Rouguière",
+        "category": "community-centre",
+        "url": "http://centresocialrouguiere.com/",
+        "osmId": "node/3948064084"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38372,
+          43.32351
+        ]
+      },
+      "properties": {
+        "name": "Centre social Saint-Gabriel",
+        "category": "community-centre",
+        "url": "http://www.centresocial-stgabriel.org/",
+        "osmId": "way/69667666"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37958,
+          43.34925
+        ]
+      },
+      "properties": {
+        "name": "Centre social Saint-Jospeh Fontainieu",
+        "category": "community-centre",
+        "url": "https://www.laligue13.fr/centre-social-saint-joseph-fontainieu",
+        "osmId": "way/766717469"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40005,
+          43.32509
+        ]
+      },
+      "properties": {
+        "name": "Centre social Saint-Just Solitude",
+        "category": "community-centre",
+        "url": "https://www.centresocialsaintjust.com/",
+        "osmId": "node/4379191634"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37391,
+          43.31756
+        ]
+      },
+      "properties": {
+        "name": "Centre social Saint-Mauront Bellevue",
+        "category": "community-centre",
+        "osmId": "node/4189901042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37457,
+          43.31507
+        ]
+      },
+      "properties": {
+        "name": "Centre social Saint-Mauront National",
+        "category": "community-centre",
+        "url": "https://www.leolagrange-mptsaintmauront.org/",
+        "osmId": "way/413391001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3937,
+          43.33818
+        ]
+      },
+      "properties": {
+        "name": "Centre social Sainte-Marthe - La Paternelle",
+        "category": "community-centre",
+        "url": "http://www.ccocl13.fr/index.php?page=centre-social-ste-marthe",
+        "osmId": "way/69668218"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43797,
+          43.29741
+        ]
+      },
+      "properties": {
+        "name": "Centre social SNCF La Grande Bastide Cazaulx",
+        "category": "community-centre",
+        "osmId": "node/8601906902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4246,
+          43.24464
+        ]
+      },
+      "properties": {
+        "name": "Centre Social Valmante Redon",
+        "category": "community-centre",
+        "osmId": "node/9900645087"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38776,
+          43.26562
+        ]
+      },
+      "properties": {
+        "name": "Centre socio-culturel Saint-Giniez Milan",
+        "category": "community-centre",
+        "osmId": "node/9992459212"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41386,
+          43.31965
+        ]
+      },
+      "properties": {
+        "name": "Centre Socio-éducatif du Barrry",
+        "category": "community-centre",
+        "url": "http://www.gan-mordekhai.com/",
+        "osmId": "way/340424587"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39074,
+          43.23857
+        ]
+      },
+      "properties": {
+        "name": "Centre socioculturel Roy d'Espagne",
+        "category": "community-centre",
+        "osmId": "way/154406539"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40754,
+          43.33914
+        ]
+      },
+      "properties": {
+        "name": "Cercle de l'Indépendance du Merlan Village",
+        "category": "community-centre",
+        "osmId": "way/69637894"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.44551,
+          43.31124
+        ]
+      },
+      "properties": {
+        "name": "Cercle Saint-Julien",
+        "category": "community-centre",
+        "url": "http://cerclestjulien.unblog.fr/",
+        "osmId": "way/704627335"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.46787,
+          43.28436
+        ]
+      },
+      "properties": {
+        "name": "Château de Forbin",
+        "category": "community-centre",
+        "url": "https://www.chateaudeforbin.com/",
+        "osmId": "way/157617674"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39236,
+          43.34301
+        ]
+      },
+      "properties": {
+        "name": "Château Ricard",
+        "category": "community-centre",
+        "osmId": "way/584357574"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.34796,
+          43.36884
+        ]
+      },
+      "properties": {
+        "name": "Cité de la curiosité",
+        "category": "community-centre",
+        "osmId": "node/2323100775"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37563,
+          43.30151
+        ]
+      },
+      "properties": {
+        "name": "Cité de la Musique",
+        "category": "community-centre",
+        "url": "https://www.citemusique-marseille.com/",
+        "osmId": "way/67708526"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.45197,
+          43.33631
+        ]
+      },
+      "properties": {
+        "name": "Club des Séniors",
+        "category": "community-centre",
+        "osmId": "node/6742439518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43909,
+          43.35233
+        ]
+      },
+      "properties": {
+        "name": "Club entraide séniors Château-Gombert",
+        "category": "community-centre",
+        "osmId": "way/112814681"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43353,
+          43.32347
+        ]
+      },
+      "properties": {
+        "name": "Club Séniors Bois Lemaître",
+        "category": "community-centre",
+        "osmId": "node/10101430838"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43366,
+          43.3234
+        ]
+      },
+      "properties": {
+        "name": "Club Séniors sportif et culturel Bois Lemaître",
+        "category": "community-centre",
+        "osmId": "node/10101430837"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.52077,
+          43.30181
+        ]
+      },
+      "properties": {
+        "name": "Club socio-éducatif et du troisième âge d'Éoures",
+        "category": "community-centre",
+        "osmId": "way/157781259"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35023,
+          43.28584
+        ]
+      },
+      "properties": {
+        "name": "CMA Cabanon du Vallon des Auffes",
+        "category": "community-centre",
+        "osmId": "node/8587061917"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39451,
+          43.316
+        ]
+      },
+      "properties": {
+        "name": "CMA Les Platanes",
+        "category": "community-centre",
+        "osmId": "way/233104678"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38072,
+          43.2941
+        ]
+      },
+      "properties": {
+        "name": "Collectif Vélos en Ville",
+        "category": "community-centre",
+        "url": "https://www.velosenville.org/",
+        "osmId": "node/1371017780"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42782,
+          43.25683
+        ]
+      },
+      "properties": {
+        "name": "Comité d'Intérêts de Quartier de La Panouse",
+        "category": "community-centre",
+        "osmId": "node/11361337973"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.34056,
+          43.36498
+        ]
+      },
+      "properties": {
+        "name": "Complexe Culturel et Sportif Nasser Oussedik",
+        "category": "community-centre",
+        "osmId": "way/328018350"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38273,
+          43.31385
+        ]
+      },
+      "properties": {
+        "name": "Comptoir de la Victorine",
+        "category": "community-centre",
+        "osmId": "way/68950758"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36704,
+          43.29996
+        ]
+      },
+      "properties": {
+        "name": "Cour de la Major",
+        "category": "community-centre",
+        "url": "http://lacydon.wifeo.com/",
+        "osmId": "way/217280710"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38743,
+          43.30999
+        ]
+      },
+      "properties": {
+        "name": "Couvent Levat",
+        "category": "community-centre",
+        "url": "https://www.atelier-juxtapoz.fr/lecouventlevat",
+        "osmId": "way/68936060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.34249,
+          43.35627
+        ]
+      },
+      "properties": {
+        "name": "CRISA",
+        "category": "community-centre",
+        "osmId": "way/69626165"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38038,
+          43.29479
+        ]
+      },
+      "properties": {
+        "name": "Daki Ling",
+        "category": "community-centre",
+        "url": "https://www.dakiling.com/",
+        "osmId": "node/1496704063"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38096,
+          43.29411
+        ]
+      },
+      "properties": {
+        "name": "DUNE",
+        "category": "community-centre",
+        "url": "http://www.lemillepattes.net/",
+        "osmId": "node/1505681616"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.44013,
+          43.29975
+        ]
+      },
+      "properties": {
+        "name": "École de Théâtre et de Chant",
+        "category": "community-centre",
+        "osmId": "node/8601906886"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38746,
+          43.34515
+        ]
+      },
+      "properties": {
+        "name": "Ensemble Artistique Tour Sainte De Deux Choses Lune",
+        "category": "community-centre",
+        "osmId": "way/1170342077"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38659,
+          43.29116
+        ]
+      },
+      "properties": {
+        "name": "Entente Notre-Dame du Mont",
+        "category": "community-centre",
+        "url": "http://entente.ndm.pagesperso-orange.fr/",
+        "osmId": "node/3825935650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40693,
+          43.26845
+        ]
+      },
+      "properties": {
+        "name": "ES13",
+        "category": "community-centre",
+        "url": "https://www.es13.com/",
+        "osmId": "node/13462227193"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38042,
+          43.30106
+        ]
+      },
+      "properties": {
+        "name": "Espace Cézanne",
+        "category": "community-centre",
+        "osmId": "node/997568726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36567,
+          43.38593
+        ]
+      },
+      "properties": {
+        "name": "Espace citoyen",
+        "category": "community-centre",
+        "osmId": "way/202710029"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4772,
+          43.35139
+        ]
+      },
+      "properties": {
+        "name": "Espace Culturel et Sportif Robert Ollive",
+        "category": "community-centre",
+        "osmId": "way/72768824"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35577,
+          43.37236
+        ]
+      },
+      "properties": {
+        "name": "Espace Forme",
+        "category": "community-centre",
+        "osmId": "node/9581654686"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36253,
+          43.39102
+        ]
+      },
+      "properties": {
+        "name": "Espace Jean Ferrat",
+        "category": "community-centre",
+        "osmId": "way/258074237"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38343,
+          43.29431
+        ]
+      },
+      "properties": {
+        "name": "Espace Julien",
+        "category": "community-centre",
+        "url": "https://www.espace-julien.com/",
+        "osmId": "node/1085404477"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3973,
+          43.29128
+        ]
+      },
+      "properties": {
+        "name": "Espace municipal d'animationCrillon",
+        "category": "community-centre",
+        "osmId": "node/8100383790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40221,
+          43.29515
+        ]
+      },
+      "properties": {
+        "name": "Espace senior Jean Martin",
+        "category": "community-centre",
+        "osmId": "node/12199413987"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42735,
+          43.2818
+        ]
+      },
+      "properties": {
+        "name": "Espace séniors Florian",
+        "category": "community-centre",
+        "osmId": "way/154601573"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38275,
+          43.30321
+        ]
+      },
+      "properties": {
+        "name": "Espace Voltaire",
+        "category": "community-centre",
+        "osmId": "node/2078857590"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37898,
+          43.26309
+        ]
+      },
+      "properties": {
+        "name": "Foyer Français-Libanais",
+        "category": "community-centre",
+        "osmId": "node/14021856971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.51669,
+          43.27855
+        ]
+      },
+      "properties": {
+        "name": "Foyer Loisirs Charles Grisoni",
+        "category": "community-centre",
+        "osmId": "node/7656061607"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39004,
+          43.3105
+        ]
+      },
+      "properties": {
+        "name": "Friche de la Belle de Mai",
+        "category": "community-centre",
+        "url": "https://www.lafriche.org/",
+        "osmId": "way/68949586"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39027,
+          43.31107
+        ]
+      },
+      "properties": {
+        "name": "Gmem",
+        "category": "community-centre",
+        "url": "https://gmem.org/",
+        "osmId": "way/495902993"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38797,
+          43.30038
+        ]
+      },
+      "properties": {
+        "name": "Gouache",
+        "category": "community-centre",
+        "osmId": "node/4463345817"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42971,
+          43.34365
+        ]
+      },
+      "properties": {
+        "name": "Groupe Saint-Éloi de Château-Gombert",
+        "category": "community-centre",
+        "url": "https://www.saint-eloi-chateau-gombert.com/",
+        "osmId": "way/1121194704"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38439,
+          43.29133
+        ]
+      },
+      "properties": {
+        "name": "Guitares Nomades",
+        "category": "community-centre",
+        "url": "http://www.guitaresnomades.com/",
+        "osmId": "node/1883487954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40111,
+          43.30616
+        ]
+      },
+      "properties": {
+        "name": "Hang'art",
+        "category": "community-centre",
+        "osmId": "node/6170637574"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43854,
+          43.34129
+        ]
+      },
+      "properties": {
+        "name": "Hang'art",
+        "category": "community-centre",
+        "osmId": "node/13648230308"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.32039,
+          43.36285
+        ]
+      },
+      "properties": {
+        "name": "Harmonie de L'Estaque",
+        "category": "community-centre",
+        "url": "http://www.harmonie-estaque-asso.com/",
+        "osmId": "way/69632818"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39055,
+          43.2889
+        ]
+      },
+      "properties": {
+        "name": "Institut culturel Italien",
+        "category": "community-centre",
+        "osmId": "way/258099982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36997,
+          43.32151
+        ]
+      },
+      "properties": {
+        "name": "Jeanne Barret",
+        "category": "community-centre",
+        "url": "https://www.jeannebarret.com/",
+        "osmId": "node/14133780101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37774,
+          43.3121
+        ]
+      },
+      "properties": {
+        "name": "KLAP - Maison pour la Danse",
+        "category": "community-centre",
+        "url": "https://www.kelemenis.fr/",
+        "osmId": "node/1480595686"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40797,
+          43.26801
+        ]
+      },
+      "properties": {
+        "name": "L'Atelier des Arts",
+        "category": "community-centre",
+        "url": "https://marseille9-10.fr/culture/#atelier",
+        "osmId": "way/153537015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38456,
+          43.2945
+        ]
+      },
+      "properties": {
+        "name": "L'Ekonature",
+        "category": "community-centre",
+        "osmId": "node/9929575750"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37875,
+          43.29555
+        ]
+      },
+      "properties": {
+        "name": "L'éolienne",
+        "category": "community-centre",
+        "url": "https://leolienne-marseille.fr/",
+        "osmId": "node/1319273238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38127,
+          43.28577
+        ]
+      },
+      "properties": {
+        "name": "L'Imprimerie",
+        "category": "community-centre",
+        "osmId": "node/13720465062"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36428,
+          43.35236
+        ]
+      },
+      "properties": {
+        "name": "La Cité des Arts de la Rue",
+        "category": "community-centre",
+        "url": "https://www.lacitedesartsdelarue.net/",
+        "osmId": "way/53794027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37652,
+          43.30087
+        ]
+      },
+      "properties": {
+        "name": "La Compagnie",
+        "category": "community-centre",
+        "url": "https://www.la-compagnie.org/",
+        "osmId": "node/4458114738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3828,
+          43.29288
+        ]
+      },
+      "properties": {
+        "name": "La Dar",
+        "category": "community-centre",
+        "url": "https://la-dar.org/",
+        "osmId": "node/1496704064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41179,
+          43.266
+        ]
+      },
+      "properties": {
+        "name": "La Fabrik",
+        "category": "community-centre",
+        "osmId": "node/8162425505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38747,
+          43.31455
+        ]
+      },
+      "properties": {
+        "name": "La Fraternité",
+        "category": "community-centre",
+        "url": "https://secretariatsocialccr.org/fraternite-de-la-belle-de-mai/",
+        "osmId": "node/13136414034"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35353,
+          43.37017
+        ]
+      },
+      "properties": {
+        "name": "La Gare Franche - Cosmos Kolej",
+        "category": "community-centre",
+        "osmId": "way/171888328"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3287,
+          43.36041
+        ]
+      },
+      "properties": {
+        "name": "La Machine Pneumatique",
+        "category": "community-centre",
+        "url": "https://www.machinepneumatique.fr/",
+        "osmId": "way/69633560"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39241,
+          43.31165
+        ]
+      },
+      "properties": {
+        "name": "La Marelle, résidences d'auteurs",
+        "category": "community-centre",
+        "url": "https://www.la-marelle.org/",
+        "osmId": "node/3384393966"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.51807,
+          43.2778
+        ]
+      },
+      "properties": {
+        "name": "La Massabielle",
+        "category": "community-centre",
+        "osmId": "way/154766748"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5351,
+          43.29571
+        ]
+      },
+      "properties": {
+        "name": "LA PAILLOTE",
+        "category": "community-centre",
+        "osmId": "node/14383694131"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.31313,
+          43.36108
+        ]
+      },
+      "properties": {
+        "name": "La Palette Estaquéenne",
+        "category": "community-centre",
+        "osmId": "node/4591323689"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36815,
+          43.3146
+        ]
+      },
+      "properties": {
+        "name": "La Plateforme_",
+        "category": "community-centre",
+        "url": "https://laplateforme.io/",
+        "osmId": "way/67715340"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4124,
+          43.26707
+        ]
+      },
+      "properties": {
+        "name": "Le GR1",
+        "category": "community-centre",
+        "url": "https://yeswecamp.org/le-gr1/",
+        "opening_hours": "Tu-Fr 11:00-18:30",
+        "osmId": "node/7923121021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5121,
+          43.28785
+        ]
+      },
+      "properties": {
+        "name": "Le Grain de la Vallée",
+        "category": "community-centre",
+        "osmId": "node/11782963574"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38697,
+          43.29367
+        ]
+      },
+      "properties": {
+        "name": "Le Nain Jaune",
+        "category": "community-centre",
+        "osmId": "node/991811850"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41746,
+          43.27639
+        ]
+      },
+      "properties": {
+        "name": "Le P’tit camaïeu",
+        "category": "community-centre",
+        "url": "http://www.leptitcamaieu.org/",
+        "osmId": "way/828153395"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37868,
+          43.2925
+        ]
+      },
+      "properties": {
+        "name": "Le Parvis du protestantisme",
+        "category": "community-centre",
+        "url": "http://www.parvisprotestantisme.fr/",
+        "osmId": "node/2387724532"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37959,
+          43.31877
+        ]
+      },
+      "properties": {
+        "name": "Le Pôle 164",
+        "category": "community-centre",
+        "osmId": "node/14409937695"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35449,
+          43.3459
+        ]
+      },
+      "properties": {
+        "name": "Le Rocher Oasis des Cités",
+        "category": "community-centre",
+        "osmId": "node/7632525401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38393,
+          43.29444
+        ]
+      },
+      "properties": {
+        "name": "Le Tipi",
+        "category": "community-centre",
+        "url": "http://www.letipi.org/",
+        "osmId": "node/2023762032"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36941,
+          43.30313
+        ]
+      },
+      "properties": {
+        "name": "Les Ateliers de l'Image",
+        "category": "community-centre",
+        "url": "https://www.ateliers-image.fr/",
+        "opening_hours": "Tu-Fr 12:00-18:00; Sa-Su 10:00-18:00",
+        "osmId": "node/4535378098"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.30862,
+          43.36166
+        ]
+      },
+      "properties": {
+        "name": "Les Compagnons du SAGA",
+        "category": "community-centre",
+        "url": "https://lescompagnonsdusaga.org/",
+        "opening_hours": "We,Fr 10:00-12:00",
+        "osmId": "way/69619730"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3816,
+          43.2744
+        ]
+      },
+      "properties": {
+        "name": "Les Iris",
+        "category": "community-centre",
+        "url": "https://www.iris-ojja.fr/",
+        "osmId": "way/562520928"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38133,
+          43.29411
+        ]
+      },
+      "properties": {
+        "name": "Lieu ressources de la rue d'Aubagne",
+        "category": "community-centre",
+        "osmId": "way/1573748940"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.51239,
+          43.28156
+        ]
+      },
+      "properties": {
+        "name": "M.A.S.C.",
+        "category": "community-centre",
+        "osmId": "node/7498322242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.33326,
+          43.35881
+        ]
+      },
+      "properties": {
+        "name": "Mairie - Maison municipale d'arrondissements Saint-Henri",
+        "category": "community-centre",
+        "osmId": "node/8090803235"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38389,
+          43.29997
+        ]
+      },
+      "properties": {
+        "name": "Maison Arménienne de la Jeunesse et de la Culture",
+        "category": "community-centre",
+        "url": "https://www.majc-marseille.fr/",
+        "osmId": "node/6232999962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41055,
+          43.32954
+        ]
+      },
+      "properties": {
+        "name": "Maison Bernadette",
+        "category": "community-centre",
+        "url": "http://www.massabielle.asso.fr/",
+        "osmId": "way/335356965"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38327,
+          43.29166
+        ]
+      },
+      "properties": {
+        "name": "Maison de l’architecture et de la ville Provence Alpes Côte d’Azur",
+        "category": "community-centre",
+        "url": "https://www.ma-lereseau.org/paca/",
+        "osmId": "node/1793145015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.33142,
+          43.35703
+        ]
+      },
+      "properties": {
+        "name": "Maison de la petite enfance",
+        "category": "community-centre",
+        "osmId": "way/221315940"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38224,
+          43.29131
+        ]
+      },
+      "properties": {
+        "name": "Maison de la Philo",
+        "category": "community-centre",
+        "osmId": "node/8475740460"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37484,
+          43.30004
+        ]
+      },
+      "properties": {
+        "name": "Maison de Provence de la Jeunesse et des Sports",
+        "category": "community-centre",
+        "osmId": "node/5690872773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.551,
+          43.28122
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier Château Blanc",
+        "category": "community-centre",
+        "osmId": "way/92591039"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.44273,
+          43.35188
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier Château-Gombert",
+        "category": "community-centre",
+        "osmId": "way/112840266"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40357,
+          43.22998
+        ]
+      },
+      "properties": {
+        "name": "Maison de Quartier de la Cayolle",
+        "category": "community-centre",
+        "osmId": "way/454624200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40324,
+          43.28446
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier de La Timone",
+        "category": "community-centre",
+        "osmId": "way/154582831"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.55222,
+          43.28852
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier de La Tourtelle",
+        "category": "community-centre",
+        "osmId": "way/92598771"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42908,
+          43.23901
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier de Luminy",
+        "category": "community-centre",
+        "osmId": "way/1364236959"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40118,
+          43.24905
+        ]
+      },
+      "properties": {
+        "name": "Maison de Quartier de Mazargues",
+        "category": "community-centre",
+        "osmId": "node/6465294009"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42345,
+          43.26992
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier de Saint-Tronc",
+        "category": "community-centre",
+        "osmId": "way/154594755"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41439,
+          43.25762
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier du Cabot",
+        "category": "community-centre",
+        "osmId": "way/153534669"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42806,
+          43.28184
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier Florida",
+        "category": "community-centre",
+        "osmId": "way/154596242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42651,
+          43.28002
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier La Rénette",
+        "category": "community-centre",
+        "osmId": "way/594595308"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40334,
+          43.26119
+        ]
+      },
+      "properties": {
+        "name": "Maison de quartier Le Trioulet",
+        "category": "community-centre",
+        "osmId": "way/153534465"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42588,
+          43.24611
+        ]
+      },
+      "properties": {
+        "name": "Maison de Quartier Redon Marie 9-10e",
+        "category": "community-centre",
+        "url": "https://www.marseille9-10.fr/animation/maisons-de-quartier-240.html",
+        "osmId": "way/153542762"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38169,
+          43.29818
+        ]
+      },
+      "properties": {
+        "name": "Maison des associations",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 08:30-19:30; Sa 10:00-18:00",
+        "osmId": "way/67708434"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43274,
+          43.28711
+        ]
+      },
+      "properties": {
+        "name": "Maison des associations sportives",
+        "category": "community-centre",
+        "osmId": "way/157734801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39884,
+          43.29852
+        ]
+      },
+      "properties": {
+        "name": "Maison des Hellènes",
+        "category": "community-centre",
+        "url": "http://unionhellenique.free.fr/",
+        "osmId": "node/7829025627"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36398,
+          43.40138
+        ]
+      },
+      "properties": {
+        "name": "Maison des Jeunes et de la Culture",
+        "category": "community-centre",
+        "osmId": "way/100687812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35358,
+          43.28809
+        ]
+      },
+      "properties": {
+        "name": "Maison des Jeux",
+        "category": "community-centre",
+        "osmId": "node/8587061862"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40631,
+          43.27934
+        ]
+      },
+      "properties": {
+        "name": "maison du bel âge capelette",
+        "category": "community-centre",
+        "osmId": "node/14429480120"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37422,
+          43.28233
+        ]
+      },
+      "properties": {
+        "name": "Maison du Peuple",
+        "category": "community-centre",
+        "osmId": "node/7621890278"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35869,
+          43.34676
+        ]
+      },
+      "properties": {
+        "name": "Maison du Peuple",
+        "category": "community-centre",
+        "osmId": "way/159907008"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39261,
+          43.29126
+        ]
+      },
+      "properties": {
+        "name": "Maison du Peuple de Marseille",
+        "category": "community-centre",
+        "osmId": "way/68974756"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.32124,
+          43.36236
+        ]
+      },
+      "properties": {
+        "name": "Maison municipale d'arrondissement Estaque Gare",
+        "category": "community-centre",
+        "osmId": "way/69631618"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36686,
+          43.35259
+        ]
+      },
+      "properties": {
+        "name": "Maison municipale d'arrondissement Les Aygalades",
+        "category": "community-centre",
+        "osmId": "way/97713181"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36748,
+          43.32464
+        ]
+      },
+      "properties": {
+        "name": "Maison Municipale d'arrondissement Les Crottes",
+        "category": "community-centre",
+        "osmId": "way/159889468"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.34618,
+          43.3715
+        ]
+      },
+      "properties": {
+        "name": "Maison Municipale d'Arrondissement Verduron Bas",
+        "category": "community-centre",
+        "osmId": "way/159863879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3579,
+          43.3487
+        ]
+      },
+      "properties": {
+        "name": "Maison Municipale d'Arrondissements Saint-Louis",
+        "category": "community-centre",
+        "osmId": "way/256720537"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38923,
+          43.29874
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous - Centre Social Tivoli",
+        "category": "community-centre",
+        "url": "https://www.animation-marseille.ifac.asso.fr/spip.php?rubrique58",
+        "opening_hours": "Mo-Fr 07:30-18:30",
+        "osmId": "way/68970466"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43319,
+          43.33646
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous / Centre Social Croix-Rouge Château Gombert",
+        "category": "community-centre",
+        "osmId": "way/112808390"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38724,
+          43.24615
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous Bonneveine",
+        "category": "community-centre",
+        "osmId": "way/268306294"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38577,
+          43.31257
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous Centre Social Belle de Mai",
+        "category": "community-centre",
+        "osmId": "way/68950002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.44836,
+          43.30008
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous Centre Social Les Caillols",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa 14:00-17:00",
+        "osmId": "way/158120609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35684,
+          43.34328
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous Centre social Saint-Louis",
+        "category": "community-centre",
+        "url": "https://leolagrange-mptsaintlouis.org/",
+        "osmId": "way/159907789"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39322,
+          43.29413
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous Chave Conception",
+        "category": "community-centre",
+        "osmId": "node/2001426370"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36944,
+          43.29008
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous Corderie",
+        "category": "community-centre",
+        "osmId": "node/2666771868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5128,
+          43.30311
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous des Camoins",
+        "category": "community-centre",
+        "osmId": "node/6419095116"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35358,
+          43.36906
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous Grand Saint-Antoine Plan d'Aou",
+        "category": "community-centre",
+        "osmId": "way/159863017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38331,
+          43.29456
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous Julien",
+        "category": "community-centre",
+        "url": "https://www.ifac.asso.fr/Maison-pour-tous-Centre-Social,208",
+        "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-17:00",
+        "osmId": "node/1653249124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37539,
+          43.30784
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous Kléber",
+        "category": "community-centre",
+        "url": "http://www.laligue13.fr/kleber",
+        "osmId": "way/68940721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36744,
+          43.3546
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous L'Olivier Bleu",
+        "category": "community-centre",
+        "osmId": "way/1366024632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40935,
+          43.2964
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous La Blancarde",
+        "category": "community-centre",
+        "osmId": "way/158160875"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43918,
+          43.32021
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous La Maurelle Frais-Vallon",
+        "category": "community-centre",
+        "osmId": "way/158145353"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40932,
+          43.27365
+        ]
+      },
+      "properties": {
+        "name": "Maison pour tous La Pauline",
+        "category": "community-centre",
+        "osmId": "way/65445320"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.46387,
+          43.31508
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous Les Trois-Lucs",
+        "category": "community-centre",
+        "osmId": "way/279504111"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36704,
+          43.30042
+        ]
+      },
+      "properties": {
+        "name": "Maison pour Tous Panier-Évêché",
+        "category": "community-centre",
+        "osmId": "way/178665838"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4593,
+          43.29738
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous Rouguière - Libérateurs - Comtes",
+        "category": "community-centre",
+        "osmId": "node/11964352235"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41895,
+          43.30289
+        ]
+      },
+      "properties": {
+        "name": "Maison Pour Tous Saint-Barnabé",
+        "category": "community-centre",
+        "osmId": "way/158107126"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39173,
+          43.29323
+        ]
+      },
+      "properties": {
+        "name": "Makeda",
+        "category": "community-centre",
+        "osmId": "node/13484696501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39621,
+          43.26145
+        ]
+      },
+      "properties": {
+        "name": "MAMO",
+        "category": "community-centre",
+        "url": "https://mamo.fr/",
+        "osmId": "node/2982723023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38552,
+          43.29683
+        ]
+      },
+      "properties": {
+        "name": "Manifesten",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/manifesten",
+        "opening_hours": "Tu 17:00-21:00; We 15:00-21:00; Th-Fr 17:00-21:00; Sa 11:00-20:00",
+        "osmId": "node/4502522895"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38654,
+          43.29355
+        ]
+      },
+      "properties": {
+        "name": "Marhaban",
+        "category": "community-centre",
+        "url": "https://www.association-marhaban.org/",
+        "osmId": "node/2044146300"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35907,
+          43.28675
+        ]
+      },
+      "properties": {
+        "name": "Mars'Impact",
+        "category": "community-centre",
+        "url": "https://les-ateliers-ecocitoyens.fr/marsimpact/",
+        "osmId": "node/14287657205"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38514,
+          43.2945
+        ]
+      },
+      "properties": {
+        "name": "Marseille Trop Puissant",
+        "category": "community-centre",
+        "osmId": "node/1034064306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39035,
+          43.31019
+        ]
+      },
+      "properties": {
+        "name": "Medialab",
+        "category": "community-centre",
+        "url": "https://www.snzn.org/",
+        "osmId": "node/2978125380"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40038,
+          43.33442
+        ]
+      },
+      "properties": {
+        "name": "Médiation Numérique",
+        "category": "community-centre",
+        "url": "https://passansnous13.org/",
+        "osmId": "node/6960106809"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3835,
+          43.28884
+        ]
+      },
+      "properties": {
+        "name": "Mesclun",
+        "category": "community-centre",
+        "osmId": "way/69141502"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.46479,
+          43.34283
+        ]
+      },
+      "properties": {
+        "name": "MJC Plan-de-Cuques",
+        "category": "community-centre",
+        "osmId": "way/158352572"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38016,
+          43.37284
+        ]
+      },
+      "properties": {
+        "name": "MJC Vallon des Peyrards",
+        "category": "community-centre",
+        "osmId": "way/100687784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3424,
+          43.35617
+        ]
+      },
+      "properties": {
+        "name": "MMA de Saint-André",
+        "category": "community-centre",
+        "osmId": "way/69631445"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36323,
+          43.33458
+        ]
+      },
+      "properties": {
+        "name": "MMA Denis Papin",
+        "category": "community-centre",
+        "osmId": "way/245442553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38054,
+          43.31468
+        ]
+      },
+      "properties": {
+        "name": "Œuvre de jeunesse Paul Hava",
+        "category": "community-centre",
+        "url": "http://paulhava.free.fr/",
+        "osmId": "way/417800415"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3886,
+          43.29803
+        ]
+      },
+      "properties": {
+        "name": "Œuvre de la jeunesse Jean-Joseph Allemand",
+        "category": "community-centre",
+        "url": "http://www.ojja.com/pages-stsa/Accueil.html",
+        "osmId": "way/235493637"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38787,
+          43.29445
+        ]
+      },
+      "properties": {
+        "name": "Ostau dau País Marselhés",
+        "category": "community-centre",
+        "url": "http://www.ostau.net/",
+        "osmId": "node/6042457046"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38067,
+          43.31944
+        ]
+      },
+      "properties": {
+        "name": "Pôle 163",
+        "category": "community-centre",
+        "url": "https://www.pole164.com/",
+        "osmId": "node/6912375920"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.30687,
+          43.36393
+        ]
+      },
+      "properties": {
+        "name": "Pôle Instrumental Contemporain",
+        "category": "community-centre",
+        "osmId": "way/69639962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36814,
+          43.29887
+        ]
+      },
+      "properties": {
+        "name": "Roll'Studio",
+        "category": "community-centre",
+        "url": "https://rollstudio.fr/",
+        "osmId": "node/7123086853"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38877,
+          43.29373
+        ]
+      },
+      "properties": {
+        "name": "Rond-Point Projects",
+        "category": "community-centre",
+        "url": "http://www.rondpointprojects.org/",
+        "opening_hours": "Th-Sa 14:00-19:00",
+        "osmId": "node/4535338289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.51997,
+          43.28341
+        ]
+      },
+      "properties": {
+        "name": "Salle des Fêtes Espace de l'Huveaune",
+        "category": "community-centre",
+        "osmId": "way/154759970"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37591,
+          43.29155
+        ]
+      },
+      "properties": {
+        "name": "Salle Musicatreize",
+        "category": "community-centre",
+        "osmId": "node/11747961872"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.46303,
+          43.28528
+        ]
+      },
+      "properties": {
+        "name": "Salle polyvalente",
+        "category": "community-centre",
+        "osmId": "way/157627819"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.46182,
+          43.34751
+        ]
+      },
+      "properties": {
+        "name": "Salle polyvalente du Clocheton",
+        "category": "community-centre",
+        "osmId": "way/158354890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39013,
+          43.31128
+        ]
+      },
+      "properties": {
+        "name": "Salle SEITA",
+        "category": "community-centre",
+        "osmId": "way/293776009"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38476,
+          43.30123
+        ]
+      },
+      "properties": {
+        "name": "SAMSAH Antonin Artaud",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/8457803517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38346,
+          43.3015
+        ]
+      },
+      "properties": {
+        "name": "Solarium",
+        "category": "community-centre",
+        "osmId": "node/13667147071"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38497,
+          43.2935
+        ]
+      },
+      "properties": {
+        "name": "Soleil Levant",
+        "category": "community-centre",
+        "url": "http://assosoleil.free.fr/",
+        "osmId": "node/2038029592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38291,
+          43.29928
+        ]
+      },
+      "properties": {
+        "name": "Studio Fotokino",
+        "category": "community-centre",
+        "url": "https://www.fotokino.org/",
+        "opening_hours": "We-Su 14:00-18:30",
+        "osmId": "node/4540263889"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36775,
+          43.30153
+        ]
+      },
+      "properties": {
+        "name": "Tilt",
+        "category": "community-centre",
+        "url": "https://www.cinetilt.org/",
+        "osmId": "node/2351905399"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.48575,
+          43.33887
+        ]
+      },
+      "properties": {
+        "name": "Usine Électrique",
+        "category": "community-centre",
+        "osmId": "way/429616750"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36952,
+          43.29994
+        ]
+      },
+      "properties": {
+        "name": "Vidéochroniques",
+        "category": "community-centre",
+        "url": "https://www.videochroniques.org/",
+        "opening_hours": "Tu-Sa 14:00-18:00",
+        "osmId": "node/4535378191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41047,
+          43.25667
+        ]
+      },
+      "properties": {
+        "name": "yoga",
+        "category": "community-centre",
+        "opening_hours": "Mo-Sa 00:00-24:00",
+        "osmId": "node/7978774989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36949,
+          43.31215
+        ]
+      },
+      "properties": {
+        "name": "Archives et bibliothèque départementales Gaston Defferre",
+        "category": "library",
+        "osmId": "way/68941860"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37669,
+          43.29897
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de l'Alcazar",
+        "category": "library",
+        "url": "https://www.bmvr.marseille.fr/",
+        "opening_hours": "We,Fr,Sa 10:00-19:00; Tu,Th 13:00-19:00",
+        "osmId": "node/395241034"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36749,
+          43.30041
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Centre international de poésie",
+        "category": "library",
+        "opening_hours": "We-Sa 13:00-19:00",
+        "osmId": "node/4945720200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39888,
+          43.33056
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Merlan",
+        "category": "library",
+        "url": "https://www.bmvr.marseille.fr/",
+        "osmId": "node/1920263029"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37534,
+          43.29794
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Musée d'Histoire de Marseille",
+        "category": "library",
+        "opening_hours": "Tu-Su 10:00-18:00",
+        "osmId": "node/2811308902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43974,
+          43.22752
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Étudiante de Luminy",
+        "category": "library",
+        "url": "https://www.facebook.com/bel.bel.1213",
+        "opening_hours": "Tu 18:00-22:00; We 18:00-22:00; Su 18:00-22:00",
+        "osmId": "way/306440933"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.48218,
+          43.33555
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Municipale Bernard Monge",
+        "category": "library",
+        "opening_hours": "Tu-We 13:30-18:00; We-Th,Sa 10:00-12:00; Th,Sa 13:30-17:00",
+        "osmId": "node/10139425610"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38833,
+          43.24906
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de Bonneveine",
+        "category": "library",
+        "url": "https://www.bmvr.marseille.fr/",
+        "osmId": "way/154482815"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3842,
+          43.28561
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de Castellane",
+        "category": "library",
+        "url": "https://www.bmvr.marseille.fr/",
+        "opening_hours": "Mo, Tu, Th 13:00-18:00; We, Fr 10:00-18:00",
+        "osmId": "way/422075675"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43422,
+          43.29426
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de la Grognarde",
+        "category": "library",
+        "url": "https://www.bmvr.marseille.fr/",
+        "osmId": "node/1817578399"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3428,
+          43.35756
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de Saint-André",
+        "category": "library",
+        "url": "https://www.bmvr.marseille.fr/",
+        "osmId": "way/1340091234"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39626,
+          43.30231
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale des Cinq Avenues",
+        "category": "library",
+        "url": "https://bibliotheques.marseille.fr/",
+        "opening_hours": "Tu,Th,Fr 13:00-18:00; We,Sa 10:00-13:00,14:00-18:00",
+        "osmId": "node/2499494870"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36748,
+          43.29889
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale du Panier",
+        "category": "library",
+        "url": "https://www.bmvr.marseille.fr/",
+        "osmId": "node/2131063503"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39545,
+          43.28488
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque O.C.B",
+        "category": "library",
+        "osmId": "node/2062802639"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37892,
+          43.30232
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque universitaire Bernard du Bois",
+        "category": "library",
+        "url": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-bernard-bois",
+        "osmId": "node/5690849889"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38275,
+          43.29756
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Universitaire Canebière",
+        "category": "library",
+        "url": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-canebiere",
+        "opening_hours": "Mo-Fr 08:30-18:30",
+        "osmId": "node/12387278678"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.44104,
+          43.22951
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Universitaire de Luminy",
+        "category": "library",
+        "url": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-luminy",
+        "opening_hours": "Sep-Jun Mo-Fr 08:00-19:00; PH off",
+        "osmId": "node/5942639699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40243,
+          43.28884
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Universitaire de Médecine",
+        "category": "library",
+        "osmId": "node/11037395031"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40156,
+          43.28711
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Universitaire de Pharmacie",
+        "category": "library",
+        "osmId": "node/11037395030"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.41095,
+          43.33863
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque universitaire de Saint-Jérôme",
+        "category": "library",
+        "url": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-saint-jeromeinspe-de-marseille",
+        "opening_hours": "Mo-Fr 08:00-19:00; PH, SH off",
+        "osmId": "way/112846527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38638,
+          43.2614
+        ]
+      },
+      "properties": {
+        "name": "CDI",
+        "category": "library",
+        "osmId": "way/154562026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43863,
+          43.34043
+        ]
+      },
+      "properties": {
+        "name": "Centre de documentation de l'École Centrale Méditerranée",
+        "category": "library",
+        "opening_hours": "Mo-Th 09:00-18:00; Fr 09:00-17:00",
+        "osmId": "node/13648212416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36758,
+          43.30073
+        ]
+      },
+      "properties": {
+        "name": "Centre de documentation en Sciences Sociales",
+        "category": "library",
+        "url": "https://www.ehess.fr/fr/centre-documentation-en-sciences-sociales-vieille-charit%C3%A9",
+        "opening_hours": "Mo-Fr 10:00-18:00; Aug off",
+        "osmId": "node/4945720202"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38776,
+          43.30027
+        ]
+      },
+      "properties": {
+        "name": "Centre International de Recherches sur l'Anarchisme",
+        "category": "library",
+        "url": "https://www.cira-marseille.info/",
+        "opening_hours": "Mo, We 15:00-18:30; Fr 10:00-16:00",
+        "osmId": "node/1684753968"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37712,
+          43.30454
+        ]
+      },
+      "properties": {
+        "name": "Centre Régional de Formation aux Carrières des Bibliothèques",
+        "category": "library",
+        "url": "https://crfcb.univ-amu.fr/",
+        "opening_hours": "Mo-Fr 13:30-17:30",
+        "osmId": "node/4083001390"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38819,
+          43.29084
+        ]
+      },
+      "properties": {
+        "name": "DATA médiathèque - fanzinothèque",
+        "category": "library",
+        "osmId": "node/4241580477"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35064,
+          43.37008
+        ]
+      },
+      "properties": {
+        "name": "Espace lecture du Plan d'Aou",
+        "category": "library",
+        "osmId": "way/189725745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37802,
+          43.29713
+        ]
+      },
+      "properties": {
+        "name": "Grande librairie internationale de Marseille",
+        "category": "library",
+        "url": "https://www.grandelibrairie.com/",
+        "opening_hours": "Tu-Sa 10:00-22:00; Su 10:00-19:00",
+        "osmId": "node/11787025172"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.386,
+          43.30984
+        ]
+      },
+      "properties": {
+        "name": "Le Kiosque",
+        "category": "library",
+        "url": "https://kiosque13.noblogs.org/",
+        "osmId": "node/3363883932"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38891,
+          43.24943
+        ]
+      },
+      "properties": {
+        "name": "Médiathèque de Bonneveine (DVD/CD)",
+        "category": "library",
+        "osmId": "way/154482825"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.46078,
+          43.34729
+        ]
+      },
+      "properties": {
+        "name": "Médiathèque Frédéric Mistral",
+        "category": "library",
+        "osmId": "way/158354961"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36918,
+          43.40102
+        ]
+      },
+      "properties": {
+        "name": "Médiathèque Jòrgi Reboul",
+        "category": "library",
+        "osmId": "node/4282349289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.51715,
+          43.27866
+        ]
+      },
+      "properties": {
+        "name": "Médiathèque Pablo Neruda",
+        "category": "library",
+        "osmId": "way/154748213"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.35214,
+          43.36863
+        ]
+      },
+      "properties": {
+        "name": "Médiathèque Salim-Hatubou",
+        "category": "library",
+        "osmId": "way/846159047"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.37535,
+          43.30112
+        ]
+      },
+      "properties": {
+        "name": "Mémoire des sexualités",
+        "category": "library",
+        "url": "https://www.memoire-sexualites.org/",
+        "opening_hours": "Sur rendez-vous, ou pendant les permanences d'accueil",
+        "osmId": "way/67703563"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38903,
+          43.30105
+        ]
+      },
+      "properties": {
+        "name": "Mille Bâbords",
+        "category": "library",
+        "url": "https://www.millebabords.org/",
+        "opening_hours": "Mo 15:00-18:00; Th[2,4] 15:00-18:00",
+        "osmId": "node/4475981220"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.40797,
+          43.29246
+        ]
+      },
+      "properties": {
+        "name": "OCB",
+        "category": "library",
+        "url": "https://mabibliothequeocb.fr/",
+        "osmId": "node/12201233951"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.42365,
+          43.31813
+        ]
+      },
+      "properties": {
+        "name": "OCB Montolivet",
+        "category": "library",
+        "url": "https://mabibliothequeocb.fr/",
+        "opening_hours": "Tu-We 16:00-18:00; Sa 09:30-11:30",
+        "osmId": "node/7409995349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3816,
+          43.26945
+        ]
+      },
+      "properties": {
+        "name": "Office central des bibliothèques",
+        "category": "library",
+        "opening_hours": "Mo 15:00-18:00; We 10:00-12:00,15:00-18:00; Fr 10:00-12:00; Sa 08:00-12:00",
+        "osmId": "node/3123841264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38816,
+          43.30048
+        ]
+      },
+      "properties": {
+        "name": "Pôle Info Musique",
+        "category": "library",
+        "osmId": "node/4463345818"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.43853,
+          43.34117
+        ]
+      },
+      "properties": {
+        "name": "FabLab Marseille",
+        "category": "makerspace",
+        "url": "https://fablab.asso.centrale-marseille.fr/",
+        "osmId": "node/3354469716"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.36577,
+          43.32651
+        ]
+      },
+      "properties": {
+        "name": "ICI Marseille",
+        "category": "makerspace",
+        "url": "https://makeici.org/location-ateliers/marseille/",
+        "osmId": "way/159863985"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39238,
+          43.33753
+        ]
+      },
+      "properties": {
+        "name": "L'Épopée",
+        "category": "makerspace",
+        "url": "https://www.epopee-village.com/",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/13283260455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.38084,
+          43.29697
+        ]
+      },
+      "properties": {
+        "name": "La Fabulerie",
+        "category": "makerspace",
+        "url": "https://lafabulerie.com/",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/2954416757"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.39037,
+          43.3104
+        ]
+      },
+      "properties": {
+        "name": "Lieu de Fabrication Ouvert",
+        "category": "makerspace",
+        "url": "https://lfofablab.org/",
+        "osmId": "node/2852638455"
+      }
+    }
+  ]
+}

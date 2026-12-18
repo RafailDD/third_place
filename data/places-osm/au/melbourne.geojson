@@ -1,0 +1,862 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95921,
+          -37.81849
+        ]
+      },
+      "properties": {
+        "name": "@ Cafe 45",
+        "category": "cafe",
+        "url": "https://cafe45william.com/",
+        "opening_hours": "Mo-Fr 06:30-16:00; Sa 07:30-15:00; Su off",
+        "osmId": "node/617439485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97202,
+          -37.80964
+        ]
+      },
+      "properties": {
+        "name": "Anda",
+        "category": "cafe",
+        "url": "https://www.andacafe.com.au/",
+        "opening_hours": "Mo-Fr 06:00-15:00; Sa-Su off",
+        "osmId": "node/6806674795"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96499,
+          -37.8156
+        ]
+      },
+      "properties": {
+        "name": "Attakai",
+        "category": "cafe",
+        "url": "https://attakai.com.au/",
+        "osmId": "node/13523334197"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9594,
+          -37.81513
+        ]
+      },
+      "properties": {
+        "name": "B&B'guette Cafe",
+        "category": "cafe",
+        "url": "https://www.bbaguette.com.au/",
+        "osmId": "node/4271393510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96326,
+          -37.81525
+        ]
+      },
+      "properties": {
+        "name": "Bearded Brothers Coffee",
+        "category": "cafe",
+        "url": "https://beardedbrothersespresso.com/",
+        "osmId": "node/6800693287"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96422,
+          -37.81522
+        ]
+      },
+      "properties": {
+        "name": "Bench Coffee Co.",
+        "category": "cafe",
+        "url": "http://benchcoffee.co/",
+        "opening_hours": "Mo-Fr 08:00-16:00; Sa-Su 08:30-17:00",
+        "osmId": "node/13992188984"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97937,
+          -37.84891
+        ]
+      },
+      "properties": {
+        "name": "BENCH COFFEE CO. St Kilda Rd",
+        "category": "cafe",
+        "url": "https://benchcoffee.co/",
+        "osmId": "node/12957269301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97071,
+          -37.81011
+        ]
+      },
+      "properties": {
+        "name": "Bobby's Coffee & Bagels",
+        "category": "cafe",
+        "url": "https://www.bobbyscoffee.com.au/",
+        "osmId": "node/12882680645"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9702,
+          -37.81619
+        ]
+      },
+      "properties": {
+        "name": "Bowery to Williamsburg",
+        "category": "cafe",
+        "url": "https://www.bowerytowilliamsburg.com.au/",
+        "opening_hours": "Mo-Fr 07:30-14:30; Sa-Su 08:30-14:30",
+        "osmId": "node/4312017190"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96209,
+          -37.81351
+        ]
+      },
+      "properties": {
+        "name": "Brother Baba Budan",
+        "category": "cafe",
+        "url": "https://sevenseeds.com.au/pages/brother-baba-budan",
+        "opening_hours": "Mo-We 07:00-17:00; Th-Sa 07:00-18:00",
+        "osmId": "node/1112462421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96334,
+          -37.816
+        ]
+      },
+      "properties": {
+        "name": "Cafe Azu",
+        "category": "cafe",
+        "url": "https://cafeazu.com.au/",
+        "osmId": "node/3712862375"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97768,
+          -37.84335
+        ]
+      },
+      "properties": {
+        "name": "Cafe Safi",
+        "category": "cafe",
+        "url": "https://www.cafesafi.com.au/",
+        "opening_hours": "Mo-Fr 06:00-17:00",
+        "osmId": "node/4489047790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95723,
+          -37.81137
+        ]
+      },
+      "properties": {
+        "name": "Cafenatics",
+        "category": "cafe",
+        "url": "https://www.cafemelbourne.com.au/locations/414-latrobe-st",
+        "osmId": "node/2530153191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96762,
+          -37.81414
+        ]
+      },
+      "properties": {
+        "name": "Cafenatics",
+        "category": "cafe",
+        "url": "https://www.cafenatics.com.au/",
+        "osmId": "node/4976357658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96242,
+          -37.81386
+        ]
+      },
+      "properties": {
+        "name": "Cartel Coffee Roasters Melbourne",
+        "category": "cafe",
+        "url": "https://www.coffeecartel.com.au/",
+        "opening_hours": "Mo-Fr 07:00-16:00; Sa 08:00-15:30",
+        "osmId": "way/270522825"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95572,
+          -37.82004
+        ]
+      },
+      "properties": {
+        "name": "Cherry & Twigs Cafe",
+        "category": "cafe",
+        "url": "https://cherryandtwigs.com.au/",
+        "opening_hours": "Mo-Fr 06:30-14:30; Sa-Su 07:30-14:00",
+        "osmId": "node/4677281000"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95387,
+          -37.81787
+        ]
+      },
+      "properties": {
+        "name": "Code Black Coffee",
+        "category": "cafe",
+        "url": "https://codeblackcoffee.com.au/",
+        "opening_hours": "Mo-Fr 07:00-17:00; Sa-Su 08:00-16:00",
+        "osmId": "node/11133479238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96721,
+          -37.81812
+        ]
+      },
+      "properties": {
+        "name": "Coffee HQ",
+        "category": "cafe",
+        "url": "http://coffeehq.com.au/",
+        "osmId": "node/706916611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96157,
+          -37.81453
+        ]
+      },
+      "properties": {
+        "name": "Corner & Bench",
+        "category": "cafe",
+        "url": "https://www.cornerandbench.com/",
+        "opening_hours": "Mo-Fr 07:30-15:00; Sa 08:00-14:00; Su off",
+        "osmId": "node/614492382"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96614,
+          -37.81678
+        ]
+      },
+      "properties": {
+        "name": "Dukes Coffee Roasters",
+        "category": "cafe",
+        "url": "https://www.dukescoffee.com.au/",
+        "opening_hours": "Mo-Fr 07:00-16:30; Sa 08:00-17:00; Su off",
+        "osmId": "node/3276141235"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95779,
+          -37.8166
+        ]
+      },
+      "properties": {
+        "name": "Famish'd",
+        "category": "cafe",
+        "url": "http://famishd.com.au/",
+        "osmId": "node/2687983457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96311,
+          -37.81349
+        ]
+      },
+      "properties": {
+        "name": "Federal Coffee Palace",
+        "category": "cafe",
+        "url": "https://www.federalcoffee.com.au/",
+        "osmId": "node/13893164971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96414,
+          -37.81072
+        ]
+      },
+      "properties": {
+        "name": "Gong Cha",
+        "category": "cafe",
+        "url": "https://gongchatea.com.au/",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "osmId": "node/11104138609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95248,
+          -37.8145
+        ]
+      },
+      "properties": {
+        "name": "Gong Cha",
+        "category": "cafe",
+        "url": "https://gongchatea.com.au/store-finder/",
+        "opening_hours": "11:00-22:00",
+        "osmId": "node/14111610345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95661,
+          -37.82009
+        ]
+      },
+      "properties": {
+        "name": "Hardware Societe",
+        "category": "cafe",
+        "url": "https://hardwaresociete.com/",
+        "osmId": "node/6424366485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96418,
+          -37.81081
+        ]
+      },
+      "properties": {
+        "name": "Hikari Life",
+        "category": "cafe",
+        "url": "http://hikarilife.com.au/",
+        "opening_hours": "Mo-Fr 08:30-16:00; Sa-Su 09:00-17:00",
+        "osmId": "node/2490526574"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96302,
+          -37.81004
+        ]
+      },
+      "properties": {
+        "name": "Hudson Coffee",
+        "category": "cafe",
+        "url": "https://www.hudsonscoffee.com.au/",
+        "osmId": "node/4302888739"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95646,
+          -37.81976
+        ]
+      },
+      "properties": {
+        "name": "Hunters' Roots",
+        "category": "cafe",
+        "url": "https://www.huntersroots.com/",
+        "osmId": "node/8537078518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96326,
+          -37.8154
+        ]
+      },
+      "properties": {
+        "name": "Industry Beans",
+        "category": "cafe",
+        "url": "https://industrybeans.com/pages/little-collins-cafe",
+        "opening_hours": "Mo-Fr 07:00-16:00; Sa-Su 08:00-15:30",
+        "osmId": "node/13826992064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96251,
+          -37.81793
+        ]
+      },
+      "properties": {
+        "name": "Kenny’s",
+        "category": "cafe",
+        "url": "http://www.kennysbakerycafe.com.au/",
+        "opening_hours": "Mo-Fr 06:00-16:30",
+        "osmId": "node/13305355756"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97072,
+          -37.80995
+        ]
+      },
+      "properties": {
+        "name": "Kenny's Bakery & Cafe",
+        "category": "cafe",
+        "url": "http://www.kennysbakerycafe.com.au/",
+        "opening_hours": "Mo-Fr 06:30-16:30",
+        "osmId": "node/726966568"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96151,
+          -37.8139
+        ]
+      },
+      "properties": {
+        "name": "La Petite Crêperie",
+        "category": "cafe",
+        "url": "https://www.lapetitecreperie.com.au/",
+        "osmId": "node/4757419322"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96245,
+          -37.81547
+        ]
+      },
+      "properties": {
+        "name": "Le Yeahllow",
+        "category": "cafe",
+        "url": "https://www.leyeahllow.comau/",
+        "opening_hours": "Mo-Sa 07:00-18:30",
+        "osmId": "node/11397035344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97271,
+          -37.81545
+        ]
+      },
+      "properties": {
+        "name": "Little Bang Espresso",
+        "category": "cafe",
+        "url": "https://www.littlebangespresso.com.au/",
+        "osmId": "node/13591949902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96334,
+          -37.80793
+        ]
+      },
+      "properties": {
+        "name": "Little Bang Espresso",
+        "category": "cafe",
+        "url": "https://www.littlebangespresso.com.au/",
+        "opening_hours": "Mo-Th 07:00-16:00; Fr 07:00-15:00",
+        "osmId": "node/13681204294"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9717,
+          -37.81052
+        ]
+      },
+      "properties": {
+        "name": "Little Gordon",
+        "category": "cafe",
+        "url": "https://littlegordon.com.au/",
+        "osmId": "node/2217874589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95579,
+          -37.81881
+        ]
+      },
+      "properties": {
+        "name": "Little Sparrow",
+        "category": "cafe",
+        "url": "https://littlesparrow.com/",
+        "opening_hours": "Mo-Fr 06:00-15:30",
+        "osmId": "node/13048074544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96136,
+          -37.81373
+        ]
+      },
+      "properties": {
+        "name": "Maker",
+        "category": "cafe",
+        "url": "https://makercoffee.com.au/",
+        "opening_hours": "Mo-Fr 07:00-16:00; Sa-Su 08:00-16:00",
+        "osmId": "node/10711265206"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96173,
+          -37.80914
+        ]
+      },
+      "properties": {
+        "name": "Marche Board Game Cafe",
+        "category": "cafe",
+        "url": "https://mbgcafe.com.au/",
+        "opening_hours": "We, Th 17:30-21:30; Fr, Sa 17:30-23:00; Su 12:30-15:30, 17:30-20:00",
+        "osmId": "node/11301253941"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95796,
+          -37.80628
+        ]
+      },
+      "properties": {
+        "name": "Market Lane Coffee",
+        "category": "cafe",
+        "url": "https://marketlane.com.au/",
+        "opening_hours": "Mo-Th 07:00-16:00; Fr-Sa 07:00-17:00; Su 08:00-17:00",
+        "osmId": "node/6642218184"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97329,
+          -37.83514
+        ]
+      },
+      "properties": {
+        "name": "Alan Roberts International Medical Graduates Support & Advisory Services (ARIMGSAS)",
+        "category": "community-centre",
+        "url": "https://www.arimgsas.com.au/",
+        "opening_hours": "Mo-Fr 08:30-16:30; Sa-Su 09:00-17:00",
+        "osmId": "node/4774537628"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97252,
+          -37.82291
+        ]
+      },
+      "properties": {
+        "name": "Camp Sovereignty",
+        "category": "community-centre",
+        "url": "https://en.wikipedia.org/wiki/Camp_Sovereignty",
+        "osmId": "node/12751702402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96056,
+          -37.80676
+        ]
+      },
+      "properties": {
+        "name": "Drill Hall (for Praying Jum'ah)",
+        "category": "community-centre",
+        "opening_hours": "Fr 12:00-14:00",
+        "osmId": "node/5640995221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.98233,
+          -37.85291
+        ]
+      },
+      "properties": {
+        "name": "Jewish Care Victoria",
+        "category": "community-centre",
+        "osmId": "way/1027531654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96019,
+          -37.80674
+        ]
+      },
+      "properties": {
+        "name": "Multicultural Hub",
+        "category": "community-centre",
+        "url": "https://www.melbourne.vic.gov.au/community/hubs-bookable-spaces/multicultural-hub/Pages/multicultural-hub.aspx",
+        "osmId": "node/11357513909"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.97086,
+          -37.83048
+        ]
+      },
+      "properties": {
+        "name": "Christian Science Reading Room",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-16:30; We 19:00-20:00; Sa 10:00-12:00",
+        "osmId": "node/582730921"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9659,
+          -37.81695
+        ]
+      },
+      "properties": {
+        "name": "City Library",
+        "category": "library",
+        "url": "https://www.melbourne.vic.gov.au/",
+        "opening_hours": "Mo-Th 08:00-20:00; Fr 08:00-18:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "osmId": "node/338857834"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95834,
+          -37.81418
+        ]
+      },
+      "properties": {
+        "name": "Law Library Victoria",
+        "category": "library",
+        "osmId": "node/13108482020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95687,
+          -37.81561
+        ]
+      },
+      "properties": {
+        "name": "Legal Aid public law library",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/11839662324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95842,
+          -37.80772
+        ]
+      },
+      "properties": {
+        "name": "narrm ngarrgu Library and Family Services",
+        "category": "library",
+        "url": "https://www.melbourne.vic.gov.au/narrm-ngarrgu-library-and-family-services",
+        "opening_hours": "Mo-Th 10:00-19:00; Fr 10:00-18:00; Sa 10:00-16:00; Su 12:00-16:00",
+        "osmId": "node/11357475523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96394,
+          -37.80816
+        ]
+      },
+      "properties": {
+        "name": "RMIT Swanston Library",
+        "category": "library",
+        "url": "https://www.rmit.edu.au/library/borrowing-and-collections",
+        "osmId": "node/291209938"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.96549,
+          -37.8097
+        ]
+      },
+      "properties": {
+        "name": "State Library Victoria",
+        "category": "library",
+        "url": "https://www.slv.vic.gov.au/",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "osmId": "way/22820458"
+      }
+    }
+  ]
+}

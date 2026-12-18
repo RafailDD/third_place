@@ -1,0 +1,5522 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48394,
+          41.88795
+        ]
+      },
+      "properties": {
+        "name": "075",
+        "category": "cafe",
+        "url": "https://www.075roma.com/",
+        "opening_hours": "Mo-Su 11:00-02:00",
+        "osmId": "node/3217327590"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55778,
+          41.86029
+        ]
+      },
+      "properties": {
+        "name": "Al Solito Posto Lounge bar",
+        "category": "cafe",
+        "url": "https://www.facebook.com/Al-solito-posto-364229430598424",
+        "osmId": "node/4630717658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4658,
+          41.93691
+        ]
+      },
+      "properties": {
+        "name": "Amoroma",
+        "category": "cafe",
+        "url": "https://amoroma.it/",
+        "osmId": "node/4471160635"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47085,
+          41.89042
+        ]
+      },
+      "properties": {
+        "name": "Antico Caffé del Moro",
+        "category": "cafe",
+        "url": "www.anticocaffedelmoro.net",
+        "osmId": "node/3140117950"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49817,
+          41.90066
+        ]
+      },
+      "properties": {
+        "name": "Apotheke Cocktail Bar",
+        "category": "cafe",
+        "url": "https://www.welcomepiramhotel.com/it/cocktail-bar-roma",
+        "osmId": "node/4855745021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52328,
+          41.84995
+        ]
+      },
+      "properties": {
+        "name": "Appia Antica Caffè",
+        "category": "cafe",
+        "url": "https://www.appiaanticacaffe.it/",
+        "opening_hours": "Tu-Fr 08:00-20:00; Sa-Su 08:00-20:30",
+        "osmId": "way/158010954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49453,
+          41.89686
+        ]
+      },
+      "properties": {
+        "name": "Aromaticus",
+        "category": "cafe",
+        "url": "https://www.aromaticus-roma.com/",
+        "opening_hours": "Tu-Su 11:00-21:30",
+        "osmId": "node/5987022885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47647,
+          41.90854
+        ]
+      },
+      "properties": {
+        "name": "Art Beer",
+        "category": "cafe",
+        "url": "https://www.artbeerroma.it/",
+        "osmId": "node/6781569004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36915,
+          41.91594
+        ]
+      },
+      "properties": {
+        "name": "B & B ROXY BAR SNC DI BERTO LUCA",
+        "category": "cafe",
+        "url": "https://www.impresaitalia.info/ik00329581/b-e-b-roxy-bar-snc-di-berto-luca-e-valentina/roma.aspx",
+        "opening_hours": "Su-Sa 05:45-20:00",
+        "osmId": "node/10581112499"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51326,
+          41.92348
+        ]
+      },
+      "properties": {
+        "name": "Bakery House",
+        "category": "cafe",
+        "url": "www.bakeryhouse.it",
+        "osmId": "node/1641666406"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4675,
+          41.86165
+        ]
+      },
+      "properties": {
+        "name": "Bar Carbonetti",
+        "category": "cafe",
+        "url": "https://m.facebook.com/BarBrunacci/",
+        "opening_hours": "Mo-Su 06:00-20:00",
+        "osmId": "node/10574346376"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48755,
+          41.86971
+        ]
+      },
+      "properties": {
+        "name": "Bar Dany",
+        "category": "cafe",
+        "url": "https://bar-dany-bar.business.site/",
+        "osmId": "node/8734344816"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47066,
+          41.89942
+        ]
+      },
+      "properties": {
+        "name": "Bar del Fico",
+        "category": "cafe",
+        "url": "https://www.bardelficoroma.com/",
+        "osmId": "node/2274115573"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4695,
+          41.89903
+        ]
+      },
+      "properties": {
+        "name": "Bar l'Orologio",
+        "category": "cafe",
+        "url": "https://bar-lorologio.business.site/",
+        "opening_hours": "Mo-Sa 06:00-22:00",
+        "osmId": "node/9693046219"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36723,
+          41.92254
+        ]
+      },
+      "properties": {
+        "name": "Bar pasticceria Al Ventitre",
+        "category": "cafe",
+        "url": "https://www.pasticceriabaralventitre.it/",
+        "osmId": "node/2906119022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56876,
+          41.88968
+        ]
+      },
+      "properties": {
+        "name": "Bar Pasticceria L'Orchidea",
+        "category": "cafe",
+        "url": "https://www.barorchidea.it/",
+        "osmId": "node/13094681158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.60177,
+          41.80433
+        ]
+      },
+      "properties": {
+        "name": "Bar Pasticceria Rinaldi",
+        "category": "cafe",
+        "url": "http://www.pasticceriarinaldi.it/",
+        "opening_hours": "Mo-Sa 09:00-13:00, 15:30-18:00",
+        "osmId": "node/10307209109"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47002,
+          41.89704
+        ]
+      },
+      "properties": {
+        "name": "Barnum cafe",
+        "category": "cafe",
+        "url": "https://barnumroma.com/",
+        "opening_hours": "Mo-Su 08:00-15:30",
+        "osmId": "node/4359128194"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.59952,
+          41.85907
+        ]
+      },
+      "properties": {
+        "name": "Berardo Caffè",
+        "category": "cafe",
+        "url": "https://www.berardocaffe.it/home_ita.htm",
+        "osmId": "node/8714534596"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47885,
+          41.89527
+        ]
+      },
+      "properties": {
+        "name": "Bibliothe",
+        "category": "cafe",
+        "url": "https://www.bibliothe.blogspot.it/",
+        "osmId": "node/2012371794"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47196,
+          41.88583
+        ]
+      },
+      "properties": {
+        "name": "Big Mama",
+        "category": "cafe",
+        "url": "http://www.bigmama.it/",
+        "osmId": "node/1395115169"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45477,
+          41.90593
+        ]
+      },
+      "properties": {
+        "name": "Bistròt La Pigna",
+        "category": "cafe",
+        "url": "https://m.museivaticani.va/content/museivaticani-mobile/it/organizza-visita/servizi-per-i-visitatori/ristorazione/caffe-la-pigna.html",
+        "osmId": "way/1016871040"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48272,
+          41.90053
+        ]
+      },
+      "properties": {
+        "name": "Blue Ice",
+        "category": "cafe",
+        "url": "https://blueiceitalia.com/",
+        "osmId": "node/4928547924"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53187,
+          41.87698
+        ]
+      },
+      "properties": {
+        "name": "Blue Room",
+        "category": "cafe",
+        "url": "https://www.blueroomcafe.it/",
+        "osmId": "node/6696635308"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.44958,
+          41.87373
+        ]
+      },
+      "properties": {
+        "name": "Bottega Ioli & Matteucci",
+        "category": "cafe",
+        "url": "https://www.bim.srl/",
+        "opening_hours": "Tu-Su 07:30-13:00,15:30-19:30",
+        "osmId": "way/527264551"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52986,
+          41.88792
+        ]
+      },
+      "properties": {
+        "name": "Bottiglieria Pigneto",
+        "category": "cafe",
+        "url": "https://www.bottiglieriapigneto.it/",
+        "opening_hours": "Mo-Su 08:00-01:30",
+        "osmId": "node/2459494684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48534,
+          41.80731
+        ]
+      },
+      "properties": {
+        "name": "C-House Coffee Shop",
+        "category": "cafe",
+        "url": "https://www.chouseitalia.com/",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "way/1132719807"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49431,
+          41.8894
+        ]
+      },
+      "properties": {
+        "name": "Cafè Cafè",
+        "category": "cafe",
+        "url": "https://www.cafecafebistrot.it/",
+        "osmId": "node/1147386908"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45679,
+          41.88193
+        ]
+      },
+      "properties": {
+        "name": "Caffè 104",
+        "category": "cafe",
+        "url": "https://www.caffe104.it/",
+        "opening_hours": "Mo-Su 06:30-21:00",
+        "osmId": "node/8579493620"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50163,
+          41.91721
+        ]
+      },
+      "properties": {
+        "name": "Caffè Chamonix",
+        "category": "cafe",
+        "url": "caffechamonix.it",
+        "opening_hours": "Mo-Sa 05:30-20:30",
+        "osmId": "node/5411116072"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56893,
+          41.94411
+        ]
+      },
+      "properties": {
+        "name": "Caffè del parco",
+        "category": "cafe",
+        "url": "https://caffedelparco.roma.it/",
+        "opening_hours": "24/7",
+        "osmId": "node/12294211888"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45412,
+          41.90795
+        ]
+      },
+      "properties": {
+        "name": "Caffè delle Commari",
+        "category": "cafe",
+        "url": "https://www.caffedellecommari.it/",
+        "osmId": "node/12165598301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48043,
+          41.89755
+        ]
+      },
+      "properties": {
+        "name": "Caffè Doria",
+        "category": "cafe",
+        "url": "https://www.caffedoria.it/",
+        "osmId": "node/4464465298"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.60028,
+          41.83702
+        ]
+      },
+      "properties": {
+        "name": "Caffé Haiti",
+        "category": "cafe",
+        "url": "https://www.caffehaitiroma.it/it/",
+        "osmId": "node/2168580021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48021,
+          41.87107
+        ]
+      },
+      "properties": {
+        "name": "Caffè Letterario",
+        "category": "cafe",
+        "url": "https://caffeletterarioroma.it/",
+        "osmId": "node/5393594564"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.42528,
+          41.9239
+        ]
+      },
+      "properties": {
+        "name": "Caffè Van Gogh",
+        "category": "cafe",
+        "url": "https://m.facebook.com/vangoghcaffe/?ref=page_internal&mt_nav=1",
+        "opening_hours": "Mo-Su 06:00-23:00",
+        "osmId": "node/6612973677"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48561,
+          41.80799
+        ]
+      },
+      "properties": {
+        "name": "Caffè Vergnano",
+        "category": "cafe",
+        "url": "https://www.caffevergnano.com/",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "osmId": "way/1132719789"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51489,
+          41.89855
+        ]
+      },
+      "properties": {
+        "name": "Caffè Villa Mercede",
+        "category": "cafe",
+        "url": "https://caffevillamercede.netlify.app/",
+        "opening_hours": "Mo-Su 06:00-21:30",
+        "osmId": "node/12823541273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47167,
+          41.90016
+        ]
+      },
+      "properties": {
+        "name": "Caffetteria del Chiostro del Bramante",
+        "category": "cafe",
+        "url": "https://chiostrodelbramante.it/caffetteria-en/",
+        "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 10:00-20:00",
+        "osmId": "node/5739931623"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.44699,
+          41.90579
+        ]
+      },
+      "properties": {
+        "name": "Caffettino \"il Bar Che Non C’era\"",
+        "category": "cafe",
+        "url": "https://www.facebook.com/CAFFETTINO",
+        "opening_hours": "Mo-Sa 06:30-21:00",
+        "osmId": "node/10853534244"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56323,
+          41.88683
+        ]
+      },
+      "properties": {
+        "name": "100celle aperte",
+        "category": "community-centre",
+        "url": "https://100celleaperte.wordpress.com/",
+        "osmId": "node/11772119432"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46952,
+          41.8946
+        ]
+      },
+      "properties": {
+        "name": "Accademia d'Ungheria in Roma",
+        "category": "community-centre",
+        "url": "https://culture.hu/it/roma",
+        "osmId": "node/7211212502"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47402,
+          41.91668
+        ]
+      },
+      "properties": {
+        "name": "Accademia Filarmonica Romana",
+        "category": "community-centre",
+        "osmId": "node/1727046749"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51912,
+          41.91671
+        ]
+      },
+      "properties": {
+        "name": "Accademia Tedesca Roma - Villa Massimo",
+        "category": "community-centre",
+        "osmId": "node/2860950967"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46599,
+          41.89457
+        ]
+      },
+      "properties": {
+        "name": "Accoglienza del Buon Pastore",
+        "category": "community-centre",
+        "osmId": "node/13452530783"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4687,
+          41.85798
+        ]
+      },
+      "properties": {
+        "name": "Acrobax",
+        "category": "community-centre",
+        "url": "https://acrobax.org/",
+        "osmId": "node/2687356401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51463,
+          41.89612
+        ]
+      },
+      "properties": {
+        "name": "Al Muretto",
+        "category": "community-centre",
+        "osmId": "node/12825995419"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.60456,
+          41.86
+        ]
+      },
+      "properties": {
+        "name": "Anemos Arts",
+        "category": "community-centre",
+        "url": "http://anemosarts.com/",
+        "osmId": "node/2612132895"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.60005,
+          41.83721
+        ]
+      },
+      "properties": {
+        "name": "Arancio e blu",
+        "category": "community-centre",
+        "url": "https://www.arancioeblu.com/",
+        "osmId": "way/211435385"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56188,
+          41.91295
+        ]
+      },
+      "properties": {
+        "name": "ARCI Circolo Concetto Marchesi",
+        "category": "community-centre",
+        "osmId": "node/9555235150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.54157,
+          41.87817
+        ]
+      },
+      "properties": {
+        "name": "Arena Aurora",
+        "category": "community-centre",
+        "osmId": "node/11160395545"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47517,
+          41.92906
+        ]
+      },
+      "properties": {
+        "name": "Auditorium Parco della Musica Ennio Morricone",
+        "category": "community-centre",
+        "url": "https://www.auditorium.com/",
+        "opening_hours": "Oct-Mar: Mo-Sa 11:00-18:00, Su,PH 10:00-18:00; Apr-Oct: Mo-Sa 11:00-20:00, Su,PH 10:00-20:00",
+        "osmId": "way/1466703738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56667,
+          41.87897
+        ]
+      },
+      "properties": {
+        "name": "B.A.M.",
+        "category": "community-centre",
+        "osmId": "way/305318384"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52896,
+          41.9323
+        ]
+      },
+      "properties": {
+        "name": "Bencivenga occupato",
+        "category": "community-centre",
+        "osmId": "node/11017696864"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.54073,
+          41.93691
+        ]
+      },
+      "properties": {
+        "name": "Brancaleone",
+        "category": "community-centre",
+        "osmId": "way/375816719"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43653,
+          41.84293
+        ]
+      },
+      "properties": {
+        "name": "C.S.O. Ricomincio dal faro",
+        "category": "community-centre",
+        "osmId": "node/1745057197"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53565,
+          41.89299
+        ]
+      },
+      "properties": {
+        "name": "C.S.O.A. eXSnia Viscosa",
+        "category": "community-centre",
+        "osmId": "way/60781365"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53536,
+          41.89313
+        ]
+      },
+      "properties": {
+        "name": "C.S.O.A. eXSnia Viscosa",
+        "category": "community-centre",
+        "osmId": "way/224493492"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48719,
+          41.86198
+        ]
+      },
+      "properties": {
+        "name": "C.S.O.A. La Strada",
+        "category": "community-centre",
+        "url": "https://www.csoalastrada.it/",
+        "osmId": "way/77683597"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47949,
+          41.86429
+        ]
+      },
+      "properties": {
+        "name": "Cagne Sciolte",
+        "category": "community-centre",
+        "url": "https://cagnesciolte.noblogs.org/",
+        "osmId": "node/12778328298"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53238,
+          41.88964
+        ]
+      },
+      "properties": {
+        "name": "Cambiapiano",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 10:00-13:00,16:00-19:00",
+        "osmId": "node/5870614526"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49369,
+          41.87333
+        ]
+      },
+      "properties": {
+        "name": "Casa del Jazz",
+        "category": "community-centre",
+        "url": "https://www.casadeljazz.com/",
+        "osmId": "way/77153698"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4949,
+          41.87348
+        ]
+      },
+      "properties": {
+        "name": "Casa del Jazz",
+        "category": "community-centre",
+        "osmId": "way/117366918"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50581,
+          41.89101
+        ]
+      },
+      "properties": {
+        "name": "Casa del Municipio",
+        "category": "community-centre",
+        "osmId": "node/11169108200"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50289,
+          41.89771
+        ]
+      },
+      "properties": {
+        "name": "Casa dell'Architettura",
+        "category": "community-centre",
+        "url": "https://acquarioromano.it/",
+        "osmId": "way/23502331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55081,
+          41.87789
+        ]
+      },
+      "properties": {
+        "name": "Casa della cultura e dello sport Silvio di Francia",
+        "category": "community-centre",
+        "osmId": "way/988518289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47444,
+          41.87479
+        ]
+      },
+      "properties": {
+        "name": "Casa della Pace",
+        "category": "community-centre",
+        "url": "http://www.casadellapaceroma.it/",
+        "osmId": "node/8797916304"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46593,
+          41.89472
+        ]
+      },
+      "properties": {
+        "name": "casa delle donne",
+        "category": "community-centre",
+        "osmId": "node/3269725975"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56301,
+          41.93333
+        ]
+      },
+      "properties": {
+        "name": "Casale Alba 2",
+        "category": "community-centre",
+        "url": "https://www.casalealba2.org/",
+        "osmId": "way/397319825"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55571,
+          41.88229
+        ]
+      },
+      "properties": {
+        "name": "Casale Garibaldi",
+        "category": "community-centre",
+        "osmId": "way/224856463"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.66097,
+          41.90942
+        ]
+      },
+      "properties": {
+        "name": "Casale Rosso",
+        "category": "community-centre",
+        "osmId": "way/233997226"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58276,
+          41.8719
+        ]
+      },
+      "properties": {
+        "name": "Casilino Sky Park",
+        "category": "community-centre",
+        "osmId": "node/12181799462"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50994,
+          41.9138
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani",
+        "category": "community-centre",
+        "osmId": "node/13500781638"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55181,
+          41.89462
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani",
+        "category": "community-centre",
+        "osmId": "way/82724536"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45951,
+          41.91777
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani",
+        "category": "community-centre",
+        "osmId": "way/208244688"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56809,
+          41.88346
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani",
+        "category": "community-centre",
+        "osmId": "way/304571849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.59441,
+          41.85179
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani",
+        "category": "community-centre",
+        "osmId": "way/424014357"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5537,
+          41.89439
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani",
+        "category": "community-centre",
+        "osmId": "way/929168752"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58152,
+          41.93928
+        ]
+      },
+      "properties": {
+        "name": "Centro Anziani",
+        "category": "community-centre",
+        "osmId": "node/1993133826"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55388,
+          41.83725
+        ]
+      },
+      "properties": {
+        "name": "Centro Anziani",
+        "category": "community-centre",
+        "osmId": "way/1237723097"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53806,
+          41.88538
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani Casa delle culture e delle generazioni",
+        "category": "community-centre",
+        "osmId": "way/509933743"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5286,
+          41.88773
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani De Magistris",
+        "category": "community-centre",
+        "osmId": "way/989321067"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.66295,
+          41.90912
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani Nuova Ponte di Nona",
+        "category": "community-centre",
+        "opening_hours": "Mo-Sa 09:00-17:00; PH,Su off",
+        "osmId": "way/164585161"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43806,
+          41.85056
+        ]
+      },
+      "properties": {
+        "name": "Centro Anziani Parrocchietta",
+        "category": "community-centre",
+        "osmId": "node/8097149475"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51469,
+          41.8861
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani San Giovanni",
+        "category": "community-centre",
+        "osmId": "node/4488138601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5413,
+          41.87402
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani Teresa Frassinelli",
+        "category": "community-centre",
+        "osmId": "way/994001217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43923,
+          41.77498
+        ]
+      },
+      "properties": {
+        "name": "Centro Anziani Tor de' Cenci",
+        "category": "community-centre",
+        "osmId": "way/672881213"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46624,
+          41.85475
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani Vasca Navale",
+        "category": "community-centre",
+        "osmId": "node/9210361884"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52179,
+          41.92568
+        ]
+      },
+      "properties": {
+        "name": "Centro anziani Villa Leopardi",
+        "category": "community-centre",
+        "osmId": "way/361948109"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53901,
+          41.91042
+        ]
+      },
+      "properties": {
+        "name": "Centro Culturale \"Gabriella Ferri\"",
+        "category": "community-centre",
+        "osmId": "way/222427886"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46917,
+          41.81231
+        ]
+      },
+      "properties": {
+        "name": "Centro culturale Elsa Morante",
+        "category": "community-centre",
+        "osmId": "way/570326519"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5846,
+          41.93766
+        ]
+      },
+      "properties": {
+        "name": "Centro culturale San Basilio \"Aldo Fabrizi\"",
+        "category": "community-centre",
+        "url": "http://www.centroaldofabrizi.roma.it/",
+        "osmId": "way/192688917"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55994,
+          41.9333
+        ]
+      },
+      "properties": {
+        "name": "Centro di Cultura Ecologica",
+        "category": "community-centre",
+        "osmId": "node/4001145479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4953,
+          41.89862
+        ]
+      },
+      "properties": {
+        "name": "Centro Giovanile Mater Boni Consilii in Santa Pudenziana",
+        "category": "community-centre",
+        "osmId": "node/4198379642"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53764,
+          41.92635
+        ]
+      },
+      "properties": {
+        "name": "Centro Romano di Fotografia e Cinema",
+        "category": "community-centre",
+        "url": "https://centroromanodifotografia.com/",
+        "opening_hours": "Mo 09:30-16:30; Tu 09:30-22:00; We 09:30-16:30; Th 09:30-22:00; Fr 09:30-16:30",
+        "osmId": "node/7141015840"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45905,
+          41.90169
+        ]
+      },
+      "properties": {
+        "name": "Centro San Lorenzo",
+        "category": "community-centre",
+        "url": "http://www.centrosanlorenzo.com/",
+        "opening_hours": "Mo-Fr 11:00-19:00",
+        "osmId": "way/276412668"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55224,
+          41.859
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale Anziani",
+        "category": "community-centre",
+        "osmId": "node/3673160215"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50395,
+          41.83554
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale Anziani \"Granai di Nerva\"",
+        "category": "community-centre",
+        "osmId": "node/4824560497"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55313,
+          41.90896
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale Anziani Casal Bruciato",
+        "category": "community-centre",
+        "osmId": "node/3239148488"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55689,
+          41.86309
+        ]
+      },
+      "properties": {
+        "name": "Centro sociale anziani La Torretta",
+        "category": "community-centre",
+        "url": "http://csalatorretta.blogspot.it/",
+        "osmId": "node/11037058544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51448,
+          41.97417
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale Anziani Santa Felicita",
+        "category": "community-centre",
+        "osmId": "way/526148834"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58167,
+          41.93918
+        ]
+      },
+      "properties": {
+        "name": "Centro Sociale anziani Va circoscrizione",
+        "category": "community-centre",
+        "osmId": "way/192688913"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47466,
+          41.87447
+        ]
+      },
+      "properties": {
+        "name": "Centro socio-culturale Ararat",
+        "category": "community-centre",
+        "url": "http://ararat-roma.blogspot.com/",
+        "osmId": "node/8734681074"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51422,
+          41.89534
+        ]
+      },
+      "properties": {
+        "name": "Cina in Italia",
+        "category": "community-centre",
+        "url": "https://cinainitalia.com/",
+        "osmId": "node/9612625638"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47671,
+          41.85441
+        ]
+      },
+      "properties": {
+        "name": "Circolo di Cultura Omosessuale Mario Mieli",
+        "category": "community-centre",
+        "url": "https://www.mariomieli.org/",
+        "osmId": "node/13016021647"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45165,
+          41.90913
+        ]
+      },
+      "properties": {
+        "name": "Circolo Ricreativo Caracciolo",
+        "category": "community-centre",
+        "osmId": "way/243309747"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45154,
+          41.90909
+        ]
+      },
+      "properties": {
+        "name": "Circolo Ricreativo Caracciolo",
+        "category": "community-centre",
+        "osmId": "way/243309748"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48027,
+          41.85409
+        ]
+      },
+      "properties": {
+        "name": "Città dell'Utopia",
+        "category": "community-centre",
+        "url": "https://www.lacittadellutopia.org/",
+        "osmId": "way/32944333"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47972,
+          41.87274
+        ]
+      },
+      "properties": {
+        "name": "Città Equosolidale",
+        "category": "community-centre",
+        "url": "https://www.santegidio.org/pageID/30160/langID/it/ECOSOLIDARIET%C3%80.html",
+        "osmId": "way/146742153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55631,
+          41.9623
+        ]
+      },
+      "properties": {
+        "name": "Collina del Barbagianni",
+        "category": "community-centre",
+        "url": "https://comunitaefamiglia.org/luoghi/comunita-di-famiglie-2/colli-del-barbagianni",
+        "osmId": "node/7544794115"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49237,
+          41.89636
+        ]
+      },
+      "properties": {
+        "name": "Comunità ellenica di Roma e del Lazio",
+        "category": "community-centre",
+        "url": "https://comunitaellenicaromalazio.it/",
+        "osmId": "node/12174641080"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.57377,
+          41.86139
+        ]
+      },
+      "properties": {
+        "name": "Corto Circuito",
+        "category": "community-centre",
+        "osmId": "node/12636263802"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.63649,
+          41.9349
+        ]
+      },
+      "properties": {
+        "name": "CRM - Centro Ricerche Musicali",
+        "category": "community-centre",
+        "url": "https://www.crm-music.it/",
+        "osmId": "node/8392323984"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56924,
+          41.89235
+        ]
+      },
+      "properties": {
+        "name": "CSOA Forte Prenestino",
+        "category": "community-centre",
+        "url": "https://forteprenestino.net/",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "osmId": "node/251876420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55012,
+          41.85678
+        ]
+      },
+      "properties": {
+        "name": "CSOA Spartaco",
+        "category": "community-centre",
+        "osmId": "way/161489650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.44598,
+          41.78786
+        ]
+      },
+      "properties": {
+        "name": "CSOAT Auro e Marco",
+        "category": "community-centre",
+        "osmId": "node/12655945026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53117,
+          41.94873
+        ]
+      },
+      "properties": {
+        "name": "Defrag",
+        "category": "community-centre",
+        "url": "https://associazionedefrag.com/",
+        "osmId": "node/7003769651"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51846,
+          41.89983
+        ]
+      },
+      "properties": {
+        "name": "ESC Atelier",
+        "category": "community-centre",
+        "osmId": "way/99690324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48281,
+          41.8966
+        ]
+      },
+      "properties": {
+        "name": "Esperienza Europa",
+        "category": "community-centre",
+        "url": "https://visiting.europarl.europa.eu/it/visitor-offer/other-locations/europa-experience/rome",
+        "opening_hours": "Mo-Fr 10:00-19:00; Sa, Su 12:00-18:00",
+        "osmId": "node/3517484221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43649,
+          41.90271
+        ]
+      },
+      "properties": {
+        "name": "Ex 51",
+        "category": "community-centre",
+        "osmId": "node/1214263933"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49951,
+          41.90446
+        ]
+      },
+      "properties": {
+        "name": "Ex-Cinema Volturno",
+        "category": "community-centre",
+        "osmId": "node/383407978"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.40211,
+          41.91065
+        ]
+      },
+      "properties": {
+        "name": "FORO 753",
+        "category": "community-centre",
+        "osmId": "node/5251890383"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53948,
+          41.87973
+        ]
+      },
+      "properties": {
+        "name": "Fortezza Est",
+        "category": "community-centre",
+        "osmId": "node/9801345228"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4786,
+          41.91897
+        ]
+      },
+      "properties": {
+        "name": "Forum Austriaco di Cultura",
+        "category": "community-centre",
+        "url": "https://www.austriacult.roma.it/",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "way/361161025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51307,
+          41.89591
+        ]
+      },
+      "properties": {
+        "name": "GAP",
+        "category": "community-centre",
+        "osmId": "node/6783645289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55609,
+          41.9185
+        ]
+      },
+      "properties": {
+        "name": "Gruppo Scout Agesci Roma 89",
+        "category": "community-centre",
+        "url": "https://www.roma89.it/",
+        "osmId": "node/7632564434"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.42822,
+          41.97528
+        ]
+      },
+      "properties": {
+        "name": "Gruppo Scout FSE Roma 20",
+        "category": "community-centre",
+        "osmId": "node/896912744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41295,
+          41.85009
+        ]
+      },
+      "properties": {
+        "name": "Il Mitreo - Arte contemporanea",
+        "category": "community-centre",
+        "url": "https://www.mitreoiside.com/",
+        "osmId": "node/7658165072"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4746,
+          41.90015
+        ]
+      },
+      "properties": {
+        "name": "Institut français - Centre Saint-Louis",
+        "category": "community-centre",
+        "osmId": "node/13913987330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47106,
+          41.89474
+        ]
+      },
+      "properties": {
+        "name": "Institut Français Italia",
+        "category": "community-centre",
+        "url": "https://www.institutfrancais.it/roma",
+        "osmId": "node/5763673455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51211,
+          41.87475
+        ]
+      },
+      "properties": {
+        "name": "Istituto Gesù Sacerdote",
+        "category": "community-centre",
+        "url": "https://www.gesusacerdote.org/",
+        "osmId": "node/13297314285"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47924,
+          41.91868
+        ]
+      },
+      "properties": {
+        "name": "Istituto Giapponese di Cultura",
+        "category": "community-centre",
+        "osmId": "way/36972535"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47468,
+          41.90183
+        ]
+      },
+      "properties": {
+        "name": "Istituto Portoghese di Sant'Antonio",
+        "category": "community-centre",
+        "url": "http://www.ipsar.org/",
+        "osmId": "way/130714826"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51211,
+          41.87482
+        ]
+      },
+      "properties": {
+        "name": "Istituto Santa Famiglia",
+        "category": "community-centre",
+        "osmId": "node/13297314280"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47637,
+          41.81349
+        ]
+      },
+      "properties": {
+        "name": "L38 Squat",
+        "category": "community-centre",
+        "url": "https://l38squat.noblogs.org/",
+        "osmId": "node/11030048219"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47648,
+          41.81327
+        ]
+      },
+      "properties": {
+        "name": "L38 Squat",
+        "category": "community-centre",
+        "url": "https://l38squat.noblogs.org/",
+        "osmId": "node/12813692927"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43704,
+          41.86243
+        ]
+      },
+      "properties": {
+        "name": "La casa del parco – Valle dei Casali",
+        "category": "community-centre",
+        "osmId": "node/4297742539"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5522,
+          41.89318
+        ]
+      },
+      "properties": {
+        "name": "La Comune Prenestina",
+        "category": "community-centre",
+        "osmId": "node/14022651047"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55921,
+          41.87833
+        ]
+      },
+      "properties": {
+        "name": "Laboratorio Sociale Autogestito Centocelle",
+        "category": "community-centre",
+        "url": "http://www.lsa100celle.org/",
+        "osmId": "node/9157432710"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53834,
+          41.89805
+        ]
+      },
+      "properties": {
+        "name": "Magazzini Popolari Casalbertone - MPC",
+        "category": "community-centre",
+        "osmId": "node/9408880675"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.54021,
+          41.87929
+        ]
+      },
+      "properties": {
+        "name": "Magma",
+        "category": "community-centre",
+        "osmId": "node/12161565657"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47309,
+          41.87616
+        ]
+      },
+      "properties": {
+        "name": "Mattatoio",
+        "category": "community-centre",
+        "url": "https://www.mattatoioroma.it/",
+        "osmId": "node/3218242360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51924,
+          41.86822
+        ]
+      },
+      "properties": {
+        "name": "meta",
+        "category": "community-centre",
+        "osmId": "node/2430098375"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53295,
+          41.89105
+        ]
+      },
+      "properties": {
+        "name": "Metro Core",
+        "category": "community-centre",
+        "osmId": "node/13672039501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53298,
+          41.89098
+        ]
+      },
+      "properties": {
+        "name": "Metro Core Circolo ARCI",
+        "category": "community-centre",
+        "url": "https://linktr.ee/metrocore",
+        "osmId": "node/13634510101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50708,
+          41.89083
+        ]
+      },
+      "properties": {
+        "name": "Metropolitano Urban Center Roma",
+        "category": "community-centre",
+        "url": "https://www.romaurbancenter.it/",
+        "opening_hours": "Tu-Su 10:00-19:00; Mo off",
+        "osmId": "node/13380472743"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6093,
+          41.91522
+        ]
+      },
+      "properties": {
+        "name": "Officina Municipale di Roma",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "osmId": "way/554707413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45145,
+          41.93838
+        ]
+      },
+      "properties": {
+        "name": "Officine Farneto",
+        "category": "community-centre",
+        "url": "https://www.officinefarneto.it/",
+        "osmId": "way/310496948"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48093,
+          41.86471
+        ]
+      },
+      "properties": {
+        "name": "Officine Fotografiche",
+        "category": "community-centre",
+        "url": "http://www.officinefotografiche.org/",
+        "osmId": "node/3106146429"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46634,
+          41.89739
+        ]
+      },
+      "properties": {
+        "name": "Oratorio del Gonfalone",
+        "category": "community-centre",
+        "url": "https://www.oratoriogonfalone.eu/",
+        "osmId": "way/127942179"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.36703,
+          41.92654
+        ]
+      },
+      "properties": {
+        "name": "Oratorio di S. Gabriele dell'Addolorata",
+        "category": "community-centre",
+        "osmId": "way/331952881"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41805,
+          41.94196
+        ]
+      },
+      "properties": {
+        "name": "Park of kids",
+        "category": "community-centre",
+        "osmId": "node/5416668549"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39327,
+          41.90679
+        ]
+      },
+      "properties": {
+        "name": "Polo Culturale Montespaccato",
+        "category": "community-centre",
+        "osmId": "node/11887066496"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46832,
+          41.87942
+        ]
+      },
+      "properties": {
+        "name": "Porta Portese",
+        "category": "community-centre",
+        "opening_hours": "Su 06:00-14:00",
+        "osmId": "node/7865951785"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53931,
+          41.89871
+        ]
+      },
+      "properties": {
+        "name": "postO",
+        "category": "community-centre",
+        "url": "https://postocentroculturale.wordpress.com/",
+        "opening_hours": "Mo-Fr 10:00-19:00",
+        "osmId": "node/11908513442"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.61727,
+          41.83032
+        ]
+      },
+      "properties": {
+        "name": "Residenza per anziani",
+        "category": "community-centre",
+        "osmId": "node/4704917630"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48254,
+          41.88906
+        ]
+      },
+      "properties": {
+        "name": "Rhinoceros",
+        "category": "community-centre",
+        "url": "https://www.rhinocerosroma.com/",
+        "osmId": "node/13708984102"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47771,
+          41.89339
+        ]
+      },
+      "properties": {
+        "name": "Rialto",
+        "category": "community-centre",
+        "osmId": "node/3242620877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53954,
+          41.89692
+        ]
+      },
+      "properties": {
+        "name": "Roma Smistamento",
+        "category": "community-centre",
+        "url": "https://spazio-smistamento.twmfactory.it/",
+        "opening_hours": "Mo, We, Fr 10:30-18:30",
+        "osmId": "node/12797722215"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48001,
+          41.89261
+        ]
+      },
+      "properties": {
+        "name": "Sala Santa Rita",
+        "category": "community-centre",
+        "osmId": "way/123530472"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47881,
+          41.90797
+        ]
+      },
+      "properties": {
+        "name": "Scula Arti Ornamentali",
+        "category": "community-centre",
+        "osmId": "node/12043233056"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53366,
+          41.88107
+        ]
+      },
+      "properties": {
+        "name": "Snodo Mandrione",
+        "category": "community-centre",
+        "url": "https://www.snodomandrione.net/home/",
+        "osmId": "node/10108047384"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48906,
+          41.85765
+        ]
+      },
+      "properties": {
+        "name": "SO Space",
+        "category": "community-centre",
+        "osmId": "node/7541813413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53027,
+          41.88812
+        ]
+      },
+      "properties": {
+        "name": "Sparwasser",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 19:00-02:00",
+        "osmId": "node/9134844853"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49025,
+          41.86505
+        ]
+      },
+      "properties": {
+        "name": "Spazio Anarchico 19 Luglio",
+        "category": "community-centre",
+        "osmId": "node/1775040128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52384,
+          41.87049
+        ]
+      },
+      "properties": {
+        "name": "Spazio dell'anima",
+        "category": "community-centre",
+        "url": "http://www.bottegafilosofica.it/",
+        "osmId": "node/1355684029"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53928,
+          41.89215
+        ]
+      },
+      "properties": {
+        "name": "Spazio Diamante",
+        "category": "community-centre",
+        "osmId": "node/4660196067"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5429,
+          41.88365
+        ]
+      },
+      "properties": {
+        "name": "Spazio Impero",
+        "category": "community-centre",
+        "url": "https://eventionstage.com/",
+        "osmId": "way/335133675"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.54339,
+          41.87488
+        ]
+      },
+      "properties": {
+        "name": "Spazio Recherche",
+        "category": "community-centre",
+        "osmId": "node/9838347437"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51109,
+          41.89062
+        ]
+      },
+      "properties": {
+        "name": "Spin Time",
+        "category": "community-centre",
+        "osmId": "node/10723549094"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53484,
+          41.9035
+        ]
+      },
+      "properties": {
+        "name": "Strike",
+        "category": "community-centre",
+        "osmId": "node/13351801664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50031,
+          41.91233
+        ]
+      },
+      "properties": {
+        "name": "Tavola Rotonda",
+        "category": "community-centre",
+        "url": "https://www.tavolarotonda.org/",
+        "osmId": "node/1602352449"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51536,
+          41.87008
+        ]
+      },
+      "properties": {
+        "name": "Teatro a vista",
+        "category": "community-centre",
+        "url": "https://www.teatroavista.com/",
+        "osmId": "node/5239420129"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.59968,
+          41.87378
+        ]
+      },
+      "properties": {
+        "name": "Torre Maura occupata",
+        "category": "community-centre",
+        "osmId": "node/11017718742"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47236,
+          41.87356
+        ]
+      },
+      "properties": {
+        "name": "Villaggio Globale",
+        "category": "community-centre",
+        "osmId": "node/8734681072"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53126,
+          41.89108
+        ]
+      },
+      "properties": {
+        "name": "Vivèro - luogo di quartiere",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/viveroluogodiquartiere",
+        "osmId": "node/10696835777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46578,
+          41.88895
+        ]
+      },
+      "properties": {
+        "name": "Academia de España",
+        "category": "library",
+        "osmId": "node/257351135"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48244,
+          41.90401
+        ]
+      },
+      "properties": {
+        "name": "Anglo American Bookshop",
+        "category": "library",
+        "opening_hours": "Mo-Sa 11:00-19:00",
+        "osmId": "node/8592503119"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45777,
+          41.901
+        ]
+      },
+      "properties": {
+        "name": "Archivum Generale Augustinianum",
+        "category": "library",
+        "osmId": "node/8243087376"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4359,
+          41.90876
+        ]
+      },
+      "properties": {
+        "name": "Aula Studio Casa del Popolo",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "osmId": "node/13767458731"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47336,
+          41.87553
+        ]
+      },
+      "properties": {
+        "name": "Aula studio La Pelanda",
+        "category": "library",
+        "url": "https://www.mattatoioroma.it/pagine/aula-studio-la-pelanda",
+        "opening_hours": "Mo-Su 09:30-19:30",
+        "osmId": "node/12263035831"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50319,
+          41.91347
+        ]
+      },
+      "properties": {
+        "name": "Aula studio MACRO",
+        "category": "library",
+        "url": "https://www.museomacro.it/pagine/aule-studio",
+        "opening_hours": "Tu-Fr 12:00-19:00; Sa-Su 10:00-19:00; Mo, PH off",
+        "osmId": "node/12561205708"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47462,
+          41.93003
+        ]
+      },
+      "properties": {
+        "name": "Aula studio Mattia Nicholas Liguori",
+        "category": "library",
+        "opening_hours": "Oct-May: Mo-Sa 11:00-18:00; Su,PH 10:00-18:00; Jun-Sep: Mo-Sa 11:00-20:00; Su,PH 10:00-20:00",
+        "osmId": "way/1009285088"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5429,
+          41.8806
+        ]
+      },
+      "properties": {
+        "name": "Aula studio Torpignattara",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Aula%20Studio%20Torpignattara/RMBV2",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "osmId": "way/332108931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45305,
+          41.90952
+        ]
+      },
+      "properties": {
+        "name": "Aula studio Trionfale",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-18:00; Sa,Su 10:00-14:00",
+        "osmId": "node/12235156772"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47535,
+          41.89891
+        ]
+      },
+      "properties": {
+        "name": "Bibilioteca Lelio Basso",
+        "category": "library",
+        "url": "https://www.fondazionebasso.it/",
+        "opening_hours": "Mo-Fr 09:00-17:30",
+        "osmId": "node/8996198017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53028,
+          41.88937
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Anarchica L'IDEA",
+        "category": "library",
+        "url": "https://www.inventati.org/biblidea/",
+        "osmId": "node/2006536230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47455,
+          41.90064
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Angelica",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-18:30; Sa 08:30-13:30",
+        "osmId": "node/1421865246"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51589,
+          41.90233
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Angelo Monteverdi per gli studi filologici, linguistici e letterari (BAM)",
+        "category": "library",
+        "url": "https://web.uniroma1.it/sbs/biblioteche/RMS-IR-01",
+        "osmId": "node/6249896764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46092,
+          41.91394
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Antonino De Stefano",
+        "category": "library",
+        "url": "https://www.corteconti.it/Home/Attivita/Biblioteca",
+        "osmId": "node/13623405136"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45496,
+          41.90475
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Apostolica Vaticana",
+        "category": "library",
+        "url": "https://www.vaticanlibrary.va/",
+        "opening_hours": "Mo-Fr 09:00-17:20",
+        "osmId": "node/11032168277"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.62849,
+          41.85274
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Area Giuridica",
+        "category": "library",
+        "url": "http://juris.biblio.uniroma2.it/",
+        "opening_hours": "Mo-Fr 09:00-20:00",
+        "osmId": "node/9347789639"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.458,
+          41.90058
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Augustinianum",
+        "category": "library",
+        "url": "http://biblioteca.patristicum.org/",
+        "osmId": "node/8245660419"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50356,
+          41.88555
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Beato Pio IX",
+        "category": "library",
+        "url": "https://www.pul.va/biblioteca/",
+        "osmId": "way/620092375"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.59252,
+          41.85207
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Casa dei Bimbi",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Casa%20dei%20Bimbi/RMBL3",
+        "opening_hours": "Mo-Th 09:00-19:00; We, Fr 09:00-14:00; PH off",
+        "osmId": "way/473803684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47936,
+          41.89862
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Casanatense",
+        "category": "library",
+        "url": "https://casanatense.cultura.gov.it/",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa 8:00-13:30",
+        "osmId": "node/2139261441"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47312,
+          41.89322
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Centrale Ragazzi",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Centrale%20Ragazzi/RMBBR",
+        "opening_hours": "Tu,Th 10:00-18:00; PH off",
+        "osmId": "node/1411729011"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6461,
+          41.94275
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale \"Fabrizio Orlandi\"",
+        "category": "library",
+        "osmId": "node/11032034591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.44026,
+          41.78528
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale Pier Paolo Pasolini",
+        "category": "library",
+        "osmId": "way/172087975"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.39342,
+          41.90667
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Cornelia",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Cornelia/RMBT2",
+        "opening_hours": "Mo-Th 09:00-19:00; Fr-Sa 09:00-13:00; PH off",
+        "osmId": "node/11285722852"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4807,
+          41.88969
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Centro di studi per la storia dell'architettura",
+        "category": "library",
+        "url": "http://www.cssar-casadeicrescenzi.it/biblioteca/",
+        "osmId": "node/10928759813"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51705,
+          41.90264
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Biologia ambientale",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSBV",
+        "osmId": "node/3403638909"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51664,
+          41.90424
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Biologia e biotecnologie Charles Darwin",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSBU",
+        "osmId": "node/6249727167"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51689,
+          41.89643
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Biologia e biotecnologie Charles Darwin - Via dei Sardi",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/Biologia%20e%20biotecnologie%20Charles%20Darwin%20-%20sala%20lettura%20Via%20dei%20Sardi/640?locale=eng",
+        "opening_hours": "Mo-Fr 08:30-18:30",
+        "osmId": "node/11042173169"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49696,
+          41.91412
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Comunicazione e ricerca sociale",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSSO",
+        "osmId": "node/6249230922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5189,
+          41.9056
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Diritto ed economia delle attività produttive",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS23",
+        "osmId": "node/9028324974"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51939,
+          41.90594
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Economia e diritto Federico Caffè",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSEP",
+        "osmId": "node/6249230923"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51366,
+          41.90319
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Fisica",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSFI",
+        "osmId": "node/3403652151"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51594,
+          41.90273
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Lettere e culture moderne (Sede principale Scienze documentarie)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS1K",
+        "osmId": "node/8996204796"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52013,
+          41.9062
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Management Antonio Renzi",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSTI",
+        "osmId": "node/9028501311"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5153,
+          41.90146
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Matematica \"Guido Castelnuovo\"",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS45",
+        "osmId": "node/4604602040"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51941,
+          41.90586
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Metodi e modelli per l'economia il territorio e la finanza",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSGE",
+        "osmId": "node/9028461859"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51273,
+          41.90276
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Sanità pubblica e malattie infettive Vittorio Del Vecchio (Sede principale Igiene, Microbiologia e Parassitologia)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS40",
+        "osmId": "node/6251215883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51562,
+          41.90237
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze dell'antichità - Sede Filologia classica e bizantina",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$5L02",
+        "osmId": "node/6251137230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5159,
+          41.90203
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze dell'antichità - Sede Storia e topografia antica",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$5L03",
+        "osmId": "node/6251124823"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51579,
+          41.90201
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze dell'antichità (Sede principale Archeologia)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS5L",
+        "osmId": "node/6251124822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51401,
+          41.90389
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze della terra",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSST",
+        "osmId": "node/6249241945"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51846,
+          41.90672
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze di base e applicate per l'ingegneria",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSMV",
+        "osmId": "node/11716955350"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5152,
+          41.90437
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze politiche (Sede principale Scienze politiche)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSSP",
+        "osmId": "node/6249933077"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51482,
+          41.90494
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze sociali ed economiche - sede Sociologia",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$TE02",
+        "osmId": "node/9028603434"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51526,
+          41.90428
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze sociali ed economiche (Sede principale Economia)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSTE",
+        "osmId": "node/9028614484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51747,
+          41.90501
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze statistiche - sede Studi sociali",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$6402",
+        "osmId": "node/2491636047"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51535,
+          41.90402
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento di Scienze statistiche (Sede principale Statistica)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS64",
+        "osmId": "node/6249230924"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51237,
+          41.90784
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Dipartimento Materno infantile e scienze urologiche (Sede principale Pediatria)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS18",
+        "osmId": "node/8996155833"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4575,
+          41.93762
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Ministero degli affari esteri",
+        "category": "library",
+        "url": "https://www.esteri.it/mae/it/servizi/uapsds/biblioteca.html",
+        "osmId": "node/4936115898"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48658,
+          41.91522
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Museo Pietro Canonica",
+        "category": "library",
+        "url": "https://www.museocanonica.it/it/servizi_scientifici/biblioteca",
+        "osmId": "node/13666326398"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46673,
+          41.89309
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca dell'Accademia Nazionale dei Lincei e Corsiniana",
+        "category": "library",
+        "osmId": "node/4604602042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50929,
+          41.91421
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca dell'Accademia nazionale delle Scienze",
+        "category": "library",
+        "url": "https://www.accademiaxl.it/archivi-e-biblioteca/biblioteca/",
+        "osmId": "node/12561205721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.60369,
+          41.85294
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca dell'Area scientifico-tecnologica",
+        "category": "library",
+        "url": "https://web.uniroma2.it/it/percorso/biblioteca_area_scientifico_tecnologica",
+        "opening_hours": "Mo-Fr 09:00-22:30; Sa, Su 10:00-20:00",
+        "osmId": "node/5639957561"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47727,
+          41.89453
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca dell'Istituto dell'Enciclopedia Italiana",
+        "category": "library",
+        "osmId": "node/4604602041"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48198,
+          41.88772
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca dell'Ufficio di Statistica",
+        "category": "library",
+        "opening_hours": "Mo 9:00-13:30; We 9:00-13:30; Th 9:00-13:30, 14:30-17:30",
+        "osmId": "node/3357511815"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47846,
+          41.89902
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca della Camera dei deputati",
+        "category": "library",
+        "url": "https://biblioteca.camera.it/",
+        "osmId": "node/2632239837"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50814,
+          41.89101
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca della Città metropolitana di Roma Capitale",
+        "category": "library",
+        "url": "http://biblioteca-provinciale.provincia.roma.it/",
+        "osmId": "node/9227665911"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46813,
+          41.98191
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca della Facoltà di Medicina e psicologia Ernesto Valentini - sede Medicina ospedale S. Andrea",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$5302",
+        "osmId": "node/9031563016"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51628,
+          41.89627
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca della Facoltà di Medicina e Psicologia Ernesto Valentini - sede Psicologia",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/Biblioteca%20della%20Facolt%C3%A0%20di%20Medicina%20e%20psicologia%20Ernesto%20Valentini%20(Sede%20principale%20Psicologia)/RMS53?locale=eng",
+        "opening_hours": "Mo-Th 09:00-15:50; Fr 09:00-13:30",
+        "osmId": "node/6251236672"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46998,
+          41.89499
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca della Pontificia Università della Santa Croce",
+        "category": "library",
+        "osmId": "way/525109737"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49432,
+          41.88426
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca della Società geografica italiana",
+        "category": "library",
+        "osmId": "node/3310964446"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48175,
+          41.89635
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Archeologia e Storia dell'Arte",
+        "category": "library",
+        "url": "http://www.archeologica.librari.beniculturali.it/",
+        "osmId": "node/1391511097"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48509,
+          41.89981
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Archeologia e Storia dell'Arte",
+        "category": "library",
+        "osmId": "node/11263818910"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47214,
+          41.87505
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Area delle Arti - Sezione Architettura \"Enrico Mattiello\"",
+        "category": "library",
+        "url": "https://sba.uniroma3.it/biblioteche/biblioteca-di-area-delle-arti/sedi-e-orari/sezione-architettura-enrico-mattiello/",
+        "osmId": "node/4775004330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51646,
+          41.9016
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Chimica Gabriello Illuminati",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSCH",
+        "osmId": "node/6249744148"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51924,
+          41.9057
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Economia Enrico Barone",
+        "category": "library",
+        "url": "https://web.uniroma1.it/sbs/biblioteche/RMS-EC-01",
+        "osmId": "node/6243963519"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51754,
+          41.91868
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Filosofia",
+        "category": "library",
+        "url": "https://bibliofilosofia.web.uniroma1.it/",
+        "osmId": "node/6251089905"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49326,
+          41.8931
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Ingegneria civile, meccanica e aerospaziale G. Boaga",
+        "category": "library",
+        "url": "https://ici.web.uniroma1.it/it/biblioteca-di-ingegneria-civile-meccanica-e-aerospaziale-bicma-g-boaga",
+        "osmId": "node/6251333335"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49302,
+          41.89326
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Ingegneria dell'informazione, elettronica e telecomunicazioni",
+        "category": "library",
+        "osmId": "node/6251369570"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49305,
+          41.89323
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Ingegneria meccanica e aerospaziale - sede principale",
+        "category": "library",
+        "url": "https://www.dima.uniroma1.it/dima/strutture/biblioteca",
+        "osmId": "node/6251346678"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52084,
+          41.89648
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Lingue e Letterature Straniere Moderne",
+        "category": "library",
+        "url": "https://web.uniroma1.it/bibliotecalingue/",
+        "osmId": "node/6249884030"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51778,
+          41.89917
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze dell'antichità - Sede Paletnologia",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/Scienze%20dell%27antichit%C3%A0%20-%20Sede%20Paletnologia/RMS$5L04",
+        "osmId": "node/6251146146"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5147,
+          41.90368
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - Centro Studi Giuridici Italo-Cinese",
+        "category": "library",
+        "osmId": "node/6251414188"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51551,
+          41.90367
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - sede Diritto comparato",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$3405",
+        "osmId": "node/11698079572"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51551,
+          41.90367
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - sede Diritto Internazionale",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$3401",
+        "osmId": "node/11697981876"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51538,
+          41.90394
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - sede Diritto penale",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$3402",
+        "osmId": "node/11697989407"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51303,
+          41.90122
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - sede Diritto privato",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$3408",
+        "osmId": "node/11698104934"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51521,
+          41.90426
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - sede Diritto processuale civile",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$3403",
+        "osmId": "node/11697982025"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5154,
+          41.90399
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - sede Diritto pubblico",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$3409",
+        "osmId": "node/11698112089"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51526,
+          41.90411
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di scienze giuridiche - sede Economia e finanza",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/RMS$3410",
+        "osmId": "node/11698354657"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51495,
+          41.90394
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - Sede Filosofia del Diritto",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS34",
+        "osmId": "node/11697879065"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51549,
+          41.90371
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di Scienze giuridiche - sede Storia del diritto italiano Francesco Calasso",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$3406",
+        "osmId": "node/11697962489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47826,
+          41.89397
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca di storia moderna e contemporanea",
+        "category": "library",
+        "osmId": "node/4003367544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51961,
+          41.96068
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Don Bosco",
+        "category": "library",
+        "url": "http://biblioteca.unisal.it/",
+        "osmId": "node/3057114233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53093,
+          41.94705
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Ennio Flaiano",
+        "category": "library",
+        "osmId": "node/574960609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47789,
+          41.87696
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Enzo Tortora",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Enzo%20Tortora/RMBA3",
+        "opening_hours": "Mo 09:00-13:00, 15:00-19:00; Tu-Fr 09:00-19:00; Sa 09:00-13:00; PH off",
+        "osmId": "node/11258089869"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49872,
+          41.91309
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Europea",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/biblioteca-europea/RMBA1",
+        "opening_hours": "Mo-Tu, Th 09:00-19:00; We, Fr 09:00-15:00",
+        "osmId": "node/2776851179"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56008,
+          41.93339
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Fabrizio Giovenale",
+        "category": "library",
+        "osmId": "node/4001144520"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50067,
+          41.86804
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Fabrizio Giucca",
+        "category": "library",
+        "opening_hours": "Tu-We 09:30-13:30,14:00-16:30;Fr 09:30-13:30",
+        "osmId": "way/372967310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48056,
+          41.91887
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Facoltà di Architettura - Università Sapienza",
+        "category": "library",
+        "url": "https://web.uniroma1.it/bca/",
+        "osmId": "node/3403813976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47094,
+          41.92343
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Flaminia",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/biblioteca-flaminia/RMBB3",
+        "osmId": "node/1783562925"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41448,
+          41.91818
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Franco Basaglia",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Franco%20Basaglia/RMBU1",
+        "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00; PH off",
+        "osmId": "node/5469321122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48585,
+          41.99576
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Galline Bianche",
+        "category": "library",
+        "osmId": "way/414500953"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58923,
+          41.88122
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Gianni Rodari",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Gianni%20Rodari/RMBG1",
+        "opening_hours": "Mo-Fr 09:00-16:00; Sa, PH off",
+        "osmId": "node/10228778482"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45196,
+          41.91107
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Giordano Bruno",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/giordano-bruno/RMBS1",
+        "opening_hours": "Tu-Th 09:00-19:00; Fr 09:00-15:00; Sa 09:00-13:00",
+        "osmId": "way/298641953"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48905,
+          41.89762
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca giuridica Pietro De Vecchis",
+        "category": "library",
+        "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/servizi-biblioteca/index.html",
+        "osmId": "node/9921057655"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52423,
+          41.88891
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Goffredo Mameli",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/biblioteca-goffredo-mameli/RMBF1",
+        "opening_hours": "Mo 13:00-19:00; Tu-Th 09:00-19:00; Fr 09:00-15:00; Sa 09:00-13:00; PH off",
+        "osmId": "node/2665121471"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46523,
+          41.86223
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Guglielmo Marconi",
+        "category": "library",
+        "opening_hours": "Mo 14:00-19:00; Tu-Fr 10:00-19:00; Sa 10:00-14:00; PH off",
+        "osmId": "way/243991646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49425,
+          41.89369
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Ingegneria astronautica, elettrica ed energetica - sede Ingegneria elettrica",
+        "category": "library",
+        "url": "https://diaee.web.uniroma1.it/it/biblioteche/biblioteca-diaee",
+        "osmId": "node/6251333336"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50997,
+          41.908
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Interdipartimentale di Fisiopatologia cardiocircolatoria, Anestesiologia e Chirurgia generale \"Paride Stefanini\"",
+        "category": "library",
+        "opening_hours": "Mo-Th 08:00-15:50; Fr 08:00-14:00",
+        "osmId": "node/10978320044"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51336,
+          41.90863
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Medicina - sala lettura",
+        "category": "library",
+        "osmId": "node/11697911285"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5122,
+          41.90675
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Medicina - sede F. Ghilarducci",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$PS02",
+        "osmId": "node/6251263784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51336,
+          41.90843
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Medicina - sede Odontostomatologia",
+        "category": "library",
+        "osmId": "node/6251160198"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50907,
+          41.90872
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Medicina - sede Organi di senso",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$PS03",
+        "osmId": "node/11681912900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51641,
+          41.90454
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Medicina - sede Psichiatria e psicologia clinica",
+        "category": "library",
+        "url": "https://web.uniroma1.it/bibliobim/home",
+        "osmId": "node/9167481453"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51289,
+          41.90416
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Medicina (Sede principale Neurologia)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSPS",
+        "osmId": "node/11681506347"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51395,
+          41.90478
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Interdipartimentale di Medicina sperimentale e medicina molecolare - sede Storia della Medicina",
+        "category": "library",
+        "url": "https://web.uniroma1.it/sbs/biblioteche/RMS-M3-04",
+        "osmId": "node/6251303455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51546,
+          41.90623
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Scienze biomediche Bartolomeo Eustachi - sede Anatomia umana",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$MI02",
+        "osmId": "node/9028714031"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51289,
+          41.9019
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Scienze biomediche Bartolomeo Eustachi - sede Apparato locomotore",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$MI04",
+        "osmId": "node/9028682713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51871,
+          41.90301
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Scienze biomediche Bartolomeo Eustachi - sede Medicina legale C. Gerin",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$MI03",
+        "osmId": "node/9028709661"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51806,
+          41.90607
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca interdipartimentale di Scienze biomediche Bartolomeo Eustachi (Sede principale Istologia)",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMSMI",
+        "osmId": "node/6251236671"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51459,
+          41.90128
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Interdipartimentale Giordano Giacomello di Scienze chimico-farmaceutiche fisiologiche e farmacologiche",
+        "category": "library",
+        "url": "https://web.uniroma1.it/sbs/biblioteche/RMS-BF-01",
+        "osmId": "node/6251215882"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46827,
+          41.81588
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca ISPRA",
+        "category": "library",
+        "opening_hours": "Mo-Th 09:00-13:00,14:00-16:00; Fr 09:00-13:00,14:00-15:30",
+        "osmId": "node/3834367792"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52066,
+          41.89645
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Istituto italiano di Studi orientali ISO",
+        "category": "library",
+        "url": "https://web.uniroma1.it/bibiso/",
+        "osmId": "node/6249884029"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48607,
+          41.85692
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Joyce Lussu",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Joyce%20Lussu/RMBM2",
+        "opening_hours": "Mo off; Tu-Fr 09:00-19:00; Sa 09:00-13:00; PH off",
+        "osmId": "node/11272491095"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46924,
+          41.81221
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Laurentina",
+        "category": "library",
+        "osmId": "node/11262183397"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.57389,
+          41.86785
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Livio Maitan",
+        "category": "library",
+        "url": "https://liviomaitan.wordpress.com/la-biblioteca-livio-maitan/",
+        "opening_hours": "Mo, Th 15:00-19:00; We 09:30-13:30",
+        "osmId": "node/12725805801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51669,
+          41.9218
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca LUISS",
+        "category": "library",
+        "url": "https://biblioteca.luiss.it/",
+        "opening_hours": "Mo-Su 08:30-21:00; PH off",
+        "osmId": "node/2113817623"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47586,
+          41.89838
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Magistrale Laziale \"Giorgio Gabrielli\"",
+        "category": "library",
+        "osmId": "node/6251557897"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50788,
+          41.90567
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca medica statale",
+        "category": "library",
+        "url": "https://www.bibliotecamedicastatale.beniculturali.it/",
+        "opening_hours": "Mo-Th 08:30-19:00; Fr 08:30-14:30; Sa,Su,PH off",
+        "osmId": "node/4936115897"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51176,
+          41.88591
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nelson Mandela",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/biblioteca-nelson-mandela/RMBI1",
+        "opening_hours": "Mo-Th 09:00-19:00; Fr 09:00-14:00; Sa 09:00-13:00; PH off",
+        "osmId": "node/1437052589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48864,
+          41.8974
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Paolo Baffi",
+        "category": "library",
+        "url": "https://www.bancaditalia.it/servizi-cittadino/servizi/servizi-biblioteca/index.html",
+        "osmId": "node/9921057654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56611,
+          41.89841
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Penazzato",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Penazzato/RMBF2",
+        "opening_hours": "Mo,We,Fr 09:00-15:00; Tu,Th 09:00-19:00; Sa, PH off",
+        "osmId": "node/11153282386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.60035,
+          41.80288
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pier Paolo Pasolini",
+        "category": "library",
+        "url": "http://sistema-bibliotecario.provincia.roma.it/content/biblioteca-comunale-ciampino",
+        "opening_hours": "Tu-Fr 09:30-13:30, 14:30-18:30; Sa 09:30-13:30",
+        "osmId": "node/2611978847"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47505,
+          41.9143
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Quaroni",
+        "category": "library",
+        "url": "https://web.uniroma1.it/sbs/biblioteche/RMS-PT-01",
+        "osmId": "node/6249852855"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.57602,
+          41.89126
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Quarticciolo",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/teatro-biblioteca-quarticciolo/RMBG2",
+        "osmId": "node/10229019105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58351,
+          41.84406
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Raffaello",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Raffaello/RMBL1",
+        "opening_hours": "Mo,We,Fr 09:00-14:00; Tu,Th 09:00-19:00; Sa[1,3] 09:00-13:00; Su,PH off",
+        "osmId": "way/442741392"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.41403,
+          41.8501
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Renato Nicolini",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/biblioteca-renato-nicolini/RMBQ2",
+        "opening_hours": "Mo,We,Fr 08:00-14:00; Tu,Th 09:00-19:00; Sa 09:00-13:00; PH off",
+        "osmId": "node/6605263652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.57802,
+          41.86528
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Rugantino",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Rugantino/RMBH1",
+        "opening_hours": "Mo,We,Fr 09:00-15:00; Tu,Th 13:00-19:00; Sa,PH off",
+        "osmId": "way/442902587"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51545,
+          41.90374
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Scienze giuridiche - sede Diritto romano",
+        "category": "library",
+        "url": "https://opac.uniroma1.it/SebinaOpacRMS/library/RMS$3407",
+        "osmId": "node/11698053409"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.49468,
+          41.93701
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca sportiva nazionale",
+        "category": "library",
+        "url": "https://scuoladellosport.sportesalute.eu/scuoladellosport/biblioteca-e-risorse-editoriali/biblioteca-sportiva-nazionale.html",
+        "opening_hours": "Tu-Th 09:30-13:00, 13:30-16:30",
+        "osmId": "way/1164230489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51582,
+          41.90245
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Storia Antropologia Religioni Arte Spettacolo - Sede Storia",
+        "category": "library",
+        "url": "https://web.uniroma1.it/sbs/biblioteche/RMS-SS-01",
+        "osmId": "node/6249230925"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51617,
+          41.90239
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Storia Antropologia Religioni Arte Spettacolo - Sede Storia dell'arte",
+        "category": "library",
+        "url": "https://web.uniroma1.it/sbs/biblioteche/RMS-66-01",
+        "osmId": "node/6249230926"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51421,
+          41.8992
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Tullio De Mauro",
+        "category": "library",
+        "opening_hours": "Mo 13:00-19:00; Tu-Th 09:00-19:00; Fr 09:00-15:00; Sa 09:00-13:00",
+        "osmId": "way/82628753"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56543,
+          41.91375
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Vaccheria Nardi",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Vaccheria%20Nardi/RMBE1",
+        "opening_hours": "Mo,We,Th 09:00-19:00; Tu,Fr 09:00-15:00; Sa 09:00-13:00; PH off",
+        "osmId": "node/11265052621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43721,
+          41.90496
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Valle Aurelia",
+        "category": "library",
+        "osmId": "node/1316154491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46872,
+          41.89831
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Vallicelliana",
+        "category": "library",
+        "osmId": "node/4604602043"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52173,
+          41.92659
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Villa Leopardi",
+        "category": "library",
+        "osmId": "way/157894074"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47072,
+          41.89501
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de l'École française de Rome",
+        "category": "library",
+        "url": "https://www.efrome.it/bibliotheque",
+        "osmId": "node/9988040070"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4611,
+          41.86468
+        ]
+      },
+      "properties": {
+        "name": "Biblopoint Cardarelli",
+        "category": "library",
+        "url": "http://biblopointcardarelli.it/",
+        "opening_hours": "Tu, Th 11:00-13:00; We 15:00-18:00",
+        "osmId": "node/11748351569"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4252,
+          41.91046
+        ]
+      },
+      "properties": {
+        "name": "Casa del Parco",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Casa%20del%20Parco/RMBU2",
+        "opening_hours": "Tu-Fr 09:00-18:30; Sa 10:00-17:00; PH off",
+        "osmId": "node/575189823"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46868,
+          41.89906
+        ]
+      },
+      "properties": {
+        "name": "Casa delle Letterature",
+        "category": "library",
+        "url": "https://www.bibliotechediroma.it/opac/library/Biblioteca%20Casa%20delle%20Letterature/RMBA7",
+        "opening_hours": "Mo,Fr 10:00-18:00; Tu-Th 10:00-19:00; Sa,PH off",
+        "osmId": "node/1398590272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58482,
+          41.93766
+        ]
+      },
+      "properties": {
+        "name": "Centro culturale Aldo Fabrizi",
+        "category": "library",
+        "osmId": "node/2277510477"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.54605,
+          41.97029
+        ]
+      },
+      "properties": {
+        "name": "Centro Genealogico Familysearch",
+        "category": "library",
+        "osmId": "node/12533326778"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51025,
+          41.91497
+        ]
+      },
+      "properties": {
+        "name": "Centro Ricerca e Documentazione Arti Visive",
+        "category": "library",
+        "url": "https://www.sovraintendenzaroma.it/per_approfondire/centri_di_documentazione/centro_di_ricerca_e_documentazione_arti_visive",
+        "osmId": "node/12561205709"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47163,
+          41.88494
+        ]
+      },
+      "properties": {
+        "name": "Cinema Troisi Aula Studio",
+        "category": "library",
+        "url": "https://cinematroisi.it/aula-studio/",
+        "opening_hours": "24/7",
+        "osmId": "node/13765804343"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51543,
+          41.89516
+        ]
+      },
+      "properties": {
+        "name": "Circolo Speleologico Romano - Biblioteca",
+        "category": "library",
+        "osmId": "node/2392823307"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46277,
+          41.88588
+        ]
+      },
+      "properties": {
+        "name": "Evans' Hall Library",
+        "category": "library",
+        "osmId": "node/13504711836"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.54111,
+          41.87878
+        ]
+      },
+      "properties": {
+        "name": "FBM Fondazione Bertugno-Moulinier",
+        "category": "library",
+        "url": "https://fondazione-bm.org/",
+        "osmId": "node/11657407105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50641,
+          41.92288
+        ]
+      },
+      "properties": {
+        "name": "Fondazione Gramsci Onlus",
+        "category": "library",
+        "url": "https://www.fondazionegramsci.org/",
+        "osmId": "node/9087775518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46037,
+          41.92075
+        ]
+      },
+      "properties": {
+        "name": "Fondo Andrea Camilleri",
+        "category": "library",
+        "url": "https://www.fondoandreacamilleri.it/",
+        "osmId": "node/12790254618"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53042,
+          41.91034
+        ]
+      },
+      "properties": {
+        "name": "Giunti al Punto",
+        "category": "library",
+        "osmId": "node/13609411145"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.42897,
+          41.89073
+        ]
+      },
+      "properties": {
+        "name": "Historische Bibliothek",
+        "category": "library",
+        "osmId": "node/9209318809"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47454,
+          41.90015
+        ]
+      },
+      "properties": {
+        "name": "Institut français - Centre Saint-Louis",
+        "category": "library",
+        "osmId": "node/13913986490"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46481,
+          41.88316
+        ]
+      },
+      "properties": {
+        "name": "Istituto Italiano di Studi Germanici",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/3738946861"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47493,
+          41.90074
+        ]
+      },
+      "properties": {
+        "name": "Libreria",
+        "category": "library",
+        "osmId": "node/13397466701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51713,
+          41.9074
+        ]
+      },
+      "properties": {
+        "name": "Libreria Degli Studenti",
+        "category": "library",
+        "osmId": "node/11299703621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55653,
+          41.89322
+        ]
+      },
+      "properties": {
+        "name": "Libreria Errante",
+        "category": "library",
+        "opening_hours": "Su-Th 10:00-01:00; Fr-Sa 10:00-02:00",
+        "osmId": "node/5488564606"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.53672,
+          41.89445
+        ]
+      },
+      "properties": {
+        "name": "Mediateca delle Terre",
+        "category": "library",
+        "osmId": "node/9312523090"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48551,
+          41.86309
+        ]
+      },
+      "properties": {
+        "name": "Moby Dick",
+        "category": "library",
+        "osmId": "node/4693310145"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.55159,
+          41.94091
+        ]
+      },
+      "properties": {
+        "name": "Nomentana Libri",
+        "category": "library",
+        "osmId": "node/5983433425"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4879,
+          41.91931
+        ]
+      },
+      "properties": {
+        "name": "PIM Centrale",
+        "category": "library",
+        "osmId": "node/13460781321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51339,
+          41.90132
+        ]
+      },
+      "properties": {
+        "name": "Sala studio h24",
+        "category": "library",
+        "url": "https://www.uniroma1.it/it/pagina/sale-studio-h24",
+        "opening_hours": "24/7",
+        "osmId": "node/10711935387"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51389,
+          41.90532
+        ]
+      },
+      "properties": {
+        "name": "Sala studio H24",
+        "category": "library",
+        "opening_hours": "24/7",
+        "osmId": "node/10980877379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46867,
+          41.85146
+        ]
+      },
+      "properties": {
+        "name": "TiConZeroLibri",
+        "category": "library",
+        "osmId": "node/4437875951"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46517,
+          41.89409
+        ]
+      },
+      "properties": {
+        "name": "Zalib - Circolo Arci",
+        "category": "library",
+        "url": "https://www.libreriazalib.com/",
+        "opening_hours": "Mo-Su 10:00-02:00",
+        "osmId": "node/10013121237"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.56848,
+          41.89229
+        ]
+      },
+      "properties": {
+        "name": "AvANa",
+        "category": "makerspace",
+        "url": "https://avana.forteprenestino.net/",
+        "opening_hours": "We 20:00-00:00",
+        "osmId": "node/12139618975"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.47914,
+          41.86785
+        ]
+      },
+      "properties": {
+        "name": "Fablab Ostiense",
+        "category": "makerspace",
+        "osmId": "node/13136266434"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.52668,
+          41.88835
+        ]
+      },
+      "properties": {
+        "name": "Famo Cose",
+        "category": "makerspace",
+        "url": "https://famocose.it/",
+        "osmId": "node/3890801856"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58223,
+          41.87204
+        ]
+      },
+      "properties": {
+        "name": "Fusolab 2.0",
+        "category": "makerspace",
+        "url": "https://www.fusolab.net/",
+        "osmId": "node/2198906100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46985,
+          41.85576
+        ]
+      },
+      "properties": {
+        "name": "LUG Roma Tre",
+        "category": "makerspace",
+        "url": "https://www.lugroma3.org/",
+        "osmId": "node/3549691224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.46926,
+          41.85547
+        ]
+      },
+      "properties": {
+        "name": "MUG Roma Tre",
+        "category": "makerspace",
+        "url": "http://muglab.uniroma3.it/",
+        "osmId": "node/3633973823"
+      }
+    }
+  ]
+}

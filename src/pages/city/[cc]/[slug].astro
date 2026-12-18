@@ -3,23 +3,27 @@ import type { GetStaticPaths } from "astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import LinksPanel from "../../../components/LinksPanel.astro";
 import PlacesMap from "../../../components/PlacesMap.astro";
-import { loadCuratedCityFiles } from "../../../lib/cities";
+import { loadCuratedCityFiles, loadOsmPlaces } from "../../../lib/cities";
+import { dedupeOsmPlaces } from "../../../lib/places";
 import type { City } from "../../../lib/schemas";
 
 export const getStaticPaths: GetStaticPaths = () => {
   return loadCuratedCityFiles().map((f) => ({
     params: { cc: f.cc, slug: f.slug },
-    props: { city: f.city },
+    props: { city: f.city, cc: f.cc, slug: f.slug },
   }));
 };
 
 interface Props {
   city: City;
+  cc: string;
+  slug: string;
 }
 
-const { city } = Astro.props;
+const { city, cc, slug } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const verified = city.links[0]?.verified ?? city.places[0]?.verified ?? "—";
+const osmPlaces = dedupeOsmPlaces(city.places, loadOsmPlaces(cc, slug));
 ---
 
 <BaseLayout title={`${city.name} — Third Places`} description={`Third places and local event agendas in ${city.name}.`}>
@@ -28,7 +32,7 @@ const verified = city.links[0]?.verified ?? city.places[0]?.verified ?? "—";
       <div>
         <p class="city-back"><a href={`${base}`}>← Back to the world map</a></p>
         <h1>{city.name}</h1>
-        <p class="city-sub">{city.country} · {city.links.length} links · {city.places.length} places · last verified {verified}</p>
+        <p class="city-sub">{city.country} · {city.links.length} links · {city.places.length + osmPlaces.length} places · last verified {verified}</p>
       </div>
       <button id="share-btn" class="share-btn" type="button" aria-label="Share this city page">
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">
@@ -56,11 +60,11 @@ const verified = city.links[0]?.verified ?? city.places[0]?.verified ?? "—";
 
       <section class="city-section places-section" aria-labelledby="places-heading">
         <h2 id="places-heading">
-          Places map <span class="places-count" id="places-count">{city.places.length} of {city.places.length}</span>
+          Places map <span class="places-count" id="places-count">{city.places.length + osmPlaces.length} of {city.places.length + osmPlaces.length}</span>
         </h2>
         {
-          city.places.length > 0 ? (
-            <PlacesMap places={city.places} cityLat={city.lat} cityLon={city.lon} />
+          city.places.length + osmPlaces.length > 0 ? (
+            <PlacesMap places={city.places} osmPlaces={osmPlaces} cityLat={city.lat} cityLon={city.lon} />
           ) : (
             <p>No places curated for {city.name} yet.</p>
           )

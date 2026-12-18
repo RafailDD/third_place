@@ -1,0 +1,1949 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95154,
+          40.63044
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/3738892557"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96402,
+          40.60656
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/5272260506"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9583,
+          40.61916
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/5525521918"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9485,
+          40.63182
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/6045745551"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95319,
+          40.60348
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/6053759634"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94597,
+          40.63914
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/6893513885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96155,
+          40.61124
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "opening_hours": "Mo-Su 06:00-00:00",
+        "osmId": "node/6897851310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9747,
+          40.60544
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "opening_hours": "Mo-Su 06:00-00:00",
+        "osmId": "node/7580029416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.97039,
+          40.60189
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "opening_hours": "Mo-Su 06:00-00:00",
+        "osmId": "node/7633318502"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95808,
+          40.60059
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/7645669185"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.99054,
+          40.60918
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/7855959604"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9592,
+          40.59391
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "opening_hours": "Mo-Su 06:00-24:00",
+        "osmId": "node/8529776745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96417,
+          40.60038
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/8914110749"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95468,
+          40.59637
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/9035771602"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.97051,
+          40.607
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/9187770835"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96777,
+          40.6136
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "opening_hours": "Tu-Su 06:00-00:00; Mo 08:00-00:00",
+        "osmId": "node/9559952643"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.98758,
+          40.65721
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "opening_hours": "24/7",
+        "osmId": "node/9574579217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95733,
+          40.58169
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "opening_hours": "Mo-Su 06:00-00:00",
+        "osmId": "node/10127598224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95436,
+          40.61826
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/11051454567"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95243,
+          40.60707
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/11051499514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96295,
+          40.63272
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/11659338169"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.93628,
+          40.63915
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/11998491914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.97177,
+          40.60924
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/12925529223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.92453,
+          40.7231
+        ]
+      },
+      "properties": {
+        "name": "4all",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "opening_hours": "Mo-Su 09:00-00:00",
+        "osmId": "node/13171643466"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94736,
+          40.68109
+        ]
+      },
+      "properties": {
+        "name": "4All",
+        "category": "cafe",
+        "url": "https://sites.google.com/view/4allefkarpia/",
+        "opening_hours": "Mo-Su 06:00-00:00",
+        "osmId": "node/1489450157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95079,
+          40.63683
+        ]
+      },
+      "properties": {
+        "name": "4all Convenience Store",
+        "category": "cafe",
+        "url": "https://4allstores.gr/",
+        "osmId": "node/12287538309"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95185,
+          40.57325
+        ]
+      },
+      "properties": {
+        "name": "Aperito",
+        "category": "cafe",
+        "url": "https://www.facebook.com/Aperito.Cafe.Wine.Bar",
+        "opening_hours": "Mo-Su 10:00-03:00",
+        "osmId": "node/12009163192"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96179,
+          40.61689
+        ]
+      },
+      "properties": {
+        "name": "Ataraxia - Antistress Specialty Coffee",
+        "category": "cafe",
+        "url": "https://www.instagram.com/ataraxia_skg/",
+        "osmId": "node/12747542795"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94919,
+          40.62997
+        ]
+      },
+      "properties": {
+        "name": "BARAKA",
+        "category": "cafe",
+        "url": "https://baraka-thessaloniki.gr/cafe",
+        "opening_hours": "Mo-Fr 09:00-00:00; Sa-Su 09:00-00:30",
+        "osmId": "node/13250490456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96101,
+          40.60728
+        ]
+      },
+      "properties": {
+        "name": "BaristART",
+        "category": "cafe",
+        "url": "https://baristart.cafe/",
+        "osmId": "node/8959630787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96177,
+          40.58758
+        ]
+      },
+      "properties": {
+        "name": "Caffeine",
+        "category": "cafe",
+        "url": "https://www.caffeinestores.gr/katastimata/caffeine-kalamiarias/",
+        "osmId": "node/1761029249"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.93568,
+          40.6398
+        ]
+      },
+      "properties": {
+        "name": "Caffeine",
+        "category": "cafe",
+        "url": "https://www.caffeinestores.gr/katastimata/plateia-dimokratias/",
+        "osmId": "node/12438810312"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96492,
+          40.63745
+        ]
+      },
+      "properties": {
+        "name": "Cedar Κέδρινος Λόφος",
+        "category": "cafe",
+        "url": "https://www.facebook.com/profile.php?id=100083337144731",
+        "opening_hours": "Mo-Su 10:00-03:00",
+        "osmId": "way/162696118"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.93255,
+          40.68126
+        ]
+      },
+      "properties": {
+        "name": "Cofee Guide",
+        "category": "cafe",
+        "url": "https://renecoffee.gr/",
+        "opening_hours": "Mo-Sa 07:00-17:00",
+        "osmId": "node/12880907843"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.97212,
+          40.60204
+        ]
+      },
+      "properties": {
+        "name": "Coffee Island",
+        "category": "cafe",
+        "url": "https://www.coffeeisland.gr/",
+        "osmId": "node/4576898702"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95147,
+          40.58381
+        ]
+      },
+      "properties": {
+        "name": "Coffee Island",
+        "category": "cafe",
+        "url": "https://www.coffeeisland.gr/",
+        "opening_hours": "Mo-Sa 07:00-20:45",
+        "osmId": "node/4885807106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96231,
+          40.59612
+        ]
+      },
+      "properties": {
+        "name": "Coffee Island",
+        "category": "cafe",
+        "url": "https://www.coffeeisland.gr/",
+        "osmId": "node/7645609250"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95184,
+          40.59865
+        ]
+      },
+      "properties": {
+        "name": "Coffee Island",
+        "category": "cafe",
+        "url": "https://www.coffeeisland.gr/",
+        "osmId": "node/7645773012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95714,
+          40.60015
+        ]
+      },
+      "properties": {
+        "name": "Coffee Island",
+        "category": "cafe",
+        "url": "https://www.coffeeisland.gr/",
+        "osmId": "node/8583858479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95922,
+          40.60488
+        ]
+      },
+      "properties": {
+        "name": "Coffee Island",
+        "category": "cafe",
+        "url": "https://www.coffeeisland.gr/",
+        "osmId": "node/8610250150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.93556,
+          40.651
+        ]
+      },
+      "properties": {
+        "name": "3η ΥΠΕ Μακεδονίας - IKA",
+        "category": "community-centre",
+        "osmId": "node/5260325021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.937,
+          40.63853
+        ]
+      },
+      "properties": {
+        "name": "Alkyone Refugee Day Centre",
+        "category": "community-centre",
+        "osmId": "node/5790213360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96768,
+          40.62831
+        ]
+      },
+      "properties": {
+        "name": "C.B.A.",
+        "category": "community-centre",
+        "url": "http://cba.com.gr/",
+        "osmId": "node/3528782797"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.89467,
+          40.66967
+        ]
+      },
+      "properties": {
+        "name": "Department of Town Planning and Building Services",
+        "category": "community-centre",
+        "osmId": "node/5237880472"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.98557,
+          40.59631
+        ]
+      },
+      "properties": {
+        "name": "GreekLUG",
+        "category": "community-centre",
+        "url": "https://www.greeklug.gr/",
+        "opening_hours": "We 19:00-21:30; Sa 18:30-21:30; PH off",
+        "osmId": "way/331334432"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95134,
+          40.6346
+        ]
+      },
+      "properties": {
+        "name": "Infolibre",
+        "category": "community-centre",
+        "url": "https://infolibre.gr/",
+        "osmId": "node/9081038787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95091,
+          40.63347
+        ]
+      },
+      "properties": {
+        "name": "No Pasaran",
+        "category": "community-centre",
+        "osmId": "node/11348055813"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95129,
+          40.59528
+        ]
+      },
+      "properties": {
+        "name": "OK!Thess",
+        "category": "community-centre",
+        "osmId": "node/5148962421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94493,
+          40.58214
+        ]
+      },
+      "properties": {
+        "name": "USAR HELLAS",
+        "category": "community-centre",
+        "osmId": "node/12550979700"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9109,
+          40.65586
+        ]
+      },
+      "properties": {
+        "name": "Α' ΚΑΠΗ",
+        "category": "community-centre",
+        "osmId": "way/186637071"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96117,
+          40.56707
+        ]
+      },
+      "properties": {
+        "name": "ΑΓΡΟΤΙΚΟ ΠΑΝΤΟΠΩΛΕΙΟ ΚΑΛΑΜΑΡΙΑΣ",
+        "category": "community-centre",
+        "osmId": "node/13724595752"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9525,
+          40.63978
+        ]
+      },
+      "properties": {
+        "name": "Ανοιχτή Συνέλευση Αγώνα Άνω Πόλης",
+        "category": "community-centre",
+        "url": "https://anopoli.espivblogs.net/",
+        "osmId": "node/1282041461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96823,
+          40.5876
+        ]
+      },
+      "properties": {
+        "name": "Β' ΚΑΠΗ",
+        "category": "community-centre",
+        "osmId": "node/6347647807"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95332,
+          40.59724
+        ]
+      },
+      "properties": {
+        "name": "Βαφοπούλειο Πνευματικό Κέντρο",
+        "category": "community-centre",
+        "osmId": "way/307449406"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95208,
+          40.60481
+        ]
+      },
+      "properties": {
+        "name": "Βίλλα Αχμέτ Καπαντζή",
+        "category": "community-centre",
+        "osmId": "way/27445351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96016,
+          40.63957
+        ]
+      },
+      "properties": {
+        "name": "Γ' ΚΑΠΗ Αγίου Παύλου",
+        "category": "community-centre",
+        "osmId": "node/6053784097"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95684,
+          40.62118
+        ]
+      },
+      "properties": {
+        "name": "Γαλλικό Ινστιτούτο Θεσσαλονίκης",
+        "category": "community-centre",
+        "url": "https://www.ift.gr/",
+        "osmId": "way/423485853"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.92652,
+          40.67265
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Επιχείρηση \"Ιρις\"",
+        "category": "community-centre",
+        "osmId": "way/566314998"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.10237,
+          40.60778
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Κοινότητα Χορτιάτη",
+        "category": "community-centre",
+        "url": "https://pilea-hortiatis.gr/dimotiki-koinotita-chortiati/",
+        "osmId": "way/987581029"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.93913,
+          40.63698
+        ]
+      },
+      "properties": {
+        "name": "Ελληνική MENSA",
+        "category": "community-centre",
+        "url": "https://www.mensa.org.gr/",
+        "osmId": "node/11239600436"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.03516,
+          40.58766
+        ]
+      },
+      "properties": {
+        "name": "Ένωση Πόντιων Πανοράματος",
+        "category": "community-centre",
+        "osmId": "way/986556578"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96322,
+          40.58868
+        ]
+      },
+      "properties": {
+        "name": "Ένωση Σκακιστών Θεσσαλονίκης",
+        "category": "community-centre",
+        "osmId": "node/6347647803"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.98821,
+          40.60287
+        ]
+      },
+      "properties": {
+        "name": "Η Πύλη",
+        "category": "community-centre",
+        "osmId": "node/2814523472"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.93549,
+          40.65216
+        ]
+      },
+      "properties": {
+        "name": "Ήλιος",
+        "category": "community-centre",
+        "osmId": "way/680393903"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95263,
+          40.61032
+        ]
+      },
+      "properties": {
+        "name": "Ινστιτούτο Γκαίτε Θεσσαλονίκης",
+        "category": "community-centre",
+        "url": "https://www.goethe.de/thessaloniki",
+        "osmId": "node/776991684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96197,
+          40.61573
+        ]
+      },
+      "properties": {
+        "name": "Ιστορικό Αρχείο μακεδονίας",
+        "category": "community-centre",
+        "osmId": "node/13037125565"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8946,
+          40.66967
+        ]
+      },
+      "properties": {
+        "name": "Κ.Ε.Π. Ελευθερίου - Κορδελιού -Ευόσμου",
+        "category": "community-centre",
+        "osmId": "node/5179736829"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.98824,
+          40.60999
+        ]
+      },
+      "properties": {
+        "name": "ΚΑΠΗ (Κέντρα Ανοιχτής Προστασίας Ηλικιωμένων)",
+        "category": "community-centre",
+        "osmId": "node/6255815299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.85878,
+          40.68754
+        ]
+      },
+      "properties": {
+        "name": "ΚΑΠΗ Διαβατών",
+        "category": "community-centre",
+        "osmId": "node/6398486350"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.03665,
+          40.58974
+        ]
+      },
+      "properties": {
+        "name": "ΚΑΠΗ Πανοράματος",
+        "category": "community-centre",
+        "osmId": "node/5653687233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.01909,
+          40.55052
+        ]
+      },
+      "properties": {
+        "name": "ΚΔΑΠ - ΜΕΑ αγκαλιά-ζω",
+        "category": "community-centre",
+        "osmId": "node/12107037520"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.90152,
+          40.66195
+        ]
+      },
+      "properties": {
+        "name": "Κέντρο Κοινωνικής Στήριξης Δήμου Ευόσμου",
+        "category": "community-centre",
+        "osmId": "way/541380726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.97236,
+          40.61567
+        ]
+      },
+      "properties": {
+        "name": "Κέντρο Πολιτισμού Δήμου Θεσσαλονίκης",
+        "category": "community-centre",
+        "osmId": "way/68640504"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.90143,
+          40.6619
+        ]
+      },
+      "properties": {
+        "name": "Κοινωνικές Υπηρεσίες Δήμου Κορδελιού - Ευόσμου",
+        "category": "community-centre",
+        "osmId": "node/12167876101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94079,
+          40.63903
+        ]
+      },
+      "properties": {
+        "name": "Κοινωνικό Κέντρο Ovradera",
+        "category": "community-centre",
+        "osmId": "node/9225494458"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96667,
+          40.60497
+        ]
+      },
+      "properties": {
+        "name": "Κοινωνικός Σύλλογος Κατοίκων Χαριλαόυ",
+        "category": "community-centre",
+        "osmId": "node/6693599846"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.93774,
+          40.6377
+        ]
+      },
+      "properties": {
+        "name": "Κρατικό Ωδείο Θεσσαλονίκης",
+        "category": "community-centre",
+        "osmId": "way/23189953"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95991,
+          40.58975
+        ]
+      },
+      "properties": {
+        "name": "Λυρικός Μικρός Πλανήτης",
+        "category": "community-centre",
+        "url": "https://www.lyrikos.gr/",
+        "osmId": "node/5921328781"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94056,
+          40.63515
+        ]
+      },
+      "properties": {
+        "name": "Μικρόπολις",
+        "category": "community-centre",
+        "url": "https://micropolis-socialspace.blogspot.com/",
+        "osmId": "node/1258961974"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.931,
+          40.65812
+        ]
+      },
+      "properties": {
+        "name": "Μονή Λαζαριστών",
+        "category": "community-centre",
+        "osmId": "way/260933783"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.952,
+          40.60484
+        ]
+      },
+      "properties": {
+        "name": "Μορφωτικό Ίδρυμα Εθνικής Τραπέζης",
+        "category": "community-centre",
+        "osmId": "way/27445346"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96109,
+          40.56709
+        ]
+      },
+      "properties": {
+        "name": "Μπουμπουλίνα",
+        "category": "community-centre",
+        "osmId": "way/976305486"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.91164,
+          40.66079
+        ]
+      },
+      "properties": {
+        "name": "Νόστος",
+        "category": "community-centre",
+        "osmId": "node/12999001632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9007,
+          40.67531
+        ]
+      },
+      "properties": {
+        "name": "Πήγασος",
+        "category": "community-centre",
+        "osmId": "node/13688230878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.85921,
+          40.68821
+        ]
+      },
+      "properties": {
+        "name": "Πνευματικό Κέντρο Ενορίας",
+        "category": "community-centre",
+        "osmId": "way/338453243"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.03593,
+          40.58535
+        ]
+      },
+      "properties": {
+        "name": "Πολιτιστικό Κέντρο Πανοράματος",
+        "category": "community-centre",
+        "url": "https://pilea-hortiatis.gr/congress-panorama/",
+        "osmId": "way/986526739"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96271,
+          40.5895
+        ]
+      },
+      "properties": {
+        "name": "Πολιτιστικός Εξωραϊστικός Σύλλογος Κηφισιάς",
+        "category": "community-centre",
+        "osmId": "node/6347647793"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.00678,
+          40.72073
+        ]
+      },
+      "properties": {
+        "name": "Πολιτιστικός Σύλλογος Λαγυνών",
+        "category": "community-centre",
+        "osmId": "node/8004379007"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.91951,
+          40.656
+        ]
+      },
+      "properties": {
+        "name": "Στέκι Νεολαία",
+        "category": "community-centre",
+        "osmId": "node/6070512488"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95467,
+          40.56999
+        ]
+      },
+      "properties": {
+        "name": "Σύλλογος \"Η Αγία Παρασκευή\"",
+        "category": "community-centre",
+        "url": "http://politistikosneaskrinis.blogspot.com/",
+        "osmId": "way/976220861"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.89876,
+          40.67046
+        ]
+      },
+      "properties": {
+        "name": "Σύλλογος Σαρακατσάνων Ελευθερίου Κορδελιού Ευόσμου ο Σταυραετος",
+        "category": "community-centre",
+        "osmId": "node/1911284868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96434,
+          40.61671
+        ]
+      },
+      "properties": {
+        "name": "Φάμπρικα Υφανέτ",
+        "category": "community-centre",
+        "url": "https://yfanet.espivblogs.net/",
+        "opening_hours": "Tu 20:00+",
+        "osmId": "way/104217230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95489,
+          40.62008
+        ]
+      },
+      "properties": {
+        "name": "Ansrew's Corner",
+        "category": "library",
+        "osmId": "node/13635122190"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.92324,
+          40.65452
+        ]
+      },
+      "properties": {
+        "name": "Αριστοτέλειος Δημοτική Βιβλιοθήκη",
+        "category": "library",
+        "osmId": "way/178145102"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.80252,
+          40.65798
+        ]
+      },
+      "properties": {
+        "name": "Βιβλιοθήκη & Κέντρο Πληροφόρησης - Διεθνές Πανεπιστήμιο Ελλάδος (Σίνδος)",
+        "category": "library",
+        "url": "https://www.lib.teithe.gr/",
+        "opening_hours": "Mo-Fr 08:00-15:00",
+        "osmId": "node/7206032592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.92592,
+          40.64504
+        ]
+      },
+      "properties": {
+        "name": "Βιβλιοθήκη Σταθμού",
+        "category": "library",
+        "url": "https://thessaloniki.gr/locations/%CE%B2%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7-%CF%83%CF%84%CE%B1%CE%B8%CE%BC%CE%BF%CF%8D/",
+        "opening_hours": "Mo-Fr 08:00-20:30",
+        "osmId": "node/10704929715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96373,
+          40.6169
+        ]
+      },
+      "properties": {
+        "name": "Βιβλιοθήκη Φάμπρικα Υφανέτ",
+        "category": "library",
+        "opening_hours": "Fr 18:00-21:00",
+        "osmId": "node/1202494544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95544,
+          40.63203
+        ]
+      },
+      "properties": {
+        "name": "Βιβλιοθήκη Φιλοσοφικής Σχολής",
+        "category": "library",
+        "osmId": "way/110348835"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.97357,
+          40.56905
+        ]
+      },
+      "properties": {
+        "name": "Βιβλιοθήκη Φοίνικα",
+        "category": "library",
+        "osmId": "node/1759938409"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95021,
+          40.63295
+        ]
+      },
+      "properties": {
+        "name": "Βιβλιοπωλείο Αγιορειτικής Εστίας",
+        "category": "library",
+        "url": "https://www.agioritikiestia.gr/en/library/catalog",
+        "opening_hours": "Mo,We 09:00-16:00; Tu,Th,Fr 09:00-20:00; Sa 09:00-14:00",
+        "osmId": "node/4660924489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9453,
+          40.57786
+        ]
+      },
+      "properties": {
+        "name": "Δαήδειος Παιδική Βιβλιοθήκη",
+        "category": "library",
+        "osmId": "node/1759998359"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95517,
+          40.58377
+        ]
+      },
+      "properties": {
+        "name": "Δανιηλίδειος Παιδική Βιβλιοθήκη",
+        "category": "library",
+        "osmId": "node/1764229122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96894,
+          40.62017
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη 'Ιωάννης Διαμαντής'",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-20:00",
+        "osmId": "node/2947523049"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.80682,
+          40.67218
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη \"Χαρ. Λυσαρίδης\"",
+        "category": "library",
+        "osmId": "node/1758336487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.97306,
+          40.60189
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη (Χαριλάου)",
+        "category": "library",
+        "osmId": "node/2276987870"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95286,
+          40.63996
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη Άνω Πόλης",
+        "category": "library",
+        "osmId": "node/11144586603"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.98001,
+          40.60839
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη Κάτω Τούμπας - \"Γιώργος Ιωάννου\"",
+        "category": "library",
+        "url": "https://thessaloniki.gr/locations/%CE%B2%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7-%CE%BA%CE%AC%CF%84%CF%89-%CF%84%CE%BF%CF%8D%CE%BC%CF%80%CE%B1%CF%82/",
+        "osmId": "node/2943519103"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94252,
+          40.65487
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη Νεάπολης",
+        "category": "library",
+        "osmId": "way/162128052"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95838,
+          40.64647
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη Νεάπολης - Συκεών",
+        "category": "library",
+        "osmId": "node/1632380721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.03756,
+          40.58987
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη Πανοράματος",
+        "category": "library",
+        "url": "https://pilea-hortiatis.gr/dimotiki-vivliothiki-panoramatos/",
+        "opening_hours": "Mo-Fr 08:00-20:00",
+        "osmId": "way/560184765"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95067,
+          40.66487
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη Πολίχνης",
+        "category": "library",
+        "osmId": "node/1489036195"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.93609,
+          40.66491
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Βιβλιοθήκη Σταυρούπολης",
+        "category": "library",
+        "osmId": "node/1488961224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95069,
+          40.5851
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Κεντρική Βιβλιοθήκη",
+        "category": "library",
+        "osmId": "node/1760006899"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9658,
+          40.5736
+        ]
+      },
+      "properties": {
+        "name": "Δημοτική Παιδική Βιβλιοθήκη Καλαμαριάς και Κέντρο Συμβουλευτικής για Παιδιά και Εφήβους",
+        "category": "library",
+        "osmId": "node/10098442918"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.98873,
+          40.57143
+        ]
+      },
+      "properties": {
+        "name": "Κεντρική Βιβλιοθήκη «Δημήτριος και Αλίκη Περρωτή»",
+        "category": "library",
+        "url": "https://library.afs.edu.gr/%CF%83%CF%87%CE%B5%CF%84%CE%B9%CE%BA%CE%AC-%CE%BC%CE%B5-%CF%84%CE%B7-%CE%B2%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7-%CE%BA%CE%B5%CE%BD%CF%84%CF%81%CE%B9%CE%BA%CE%AE-%CE%B2%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%",
+        "opening_hours": "Mo-Fr 07:30-15:30",
+        "osmId": "way/971955638"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95191,
+          40.62991
+        ]
+      },
+      "properties": {
+        "name": "Κεντρική Δημοτική Βιβλιοθήκη Θεσσαλονίκης",
+        "category": "library",
+        "osmId": "way/30293963"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95801,
+          40.60109
+        ]
+      },
+      "properties": {
+        "name": "ΛΕΞΕΙΣ @ ΙΣΤΟΡΙΕΣ",
+        "category": "library",
+        "osmId": "node/13037161977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94731,
+          40.5902
+        ]
+      },
+      "properties": {
+        "name": "Παιδική Βιβλιοθήκη",
+        "category": "library",
+        "osmId": "node/1759976366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.96118,
+          40.58901
+        ]
+      },
+      "properties": {
+        "name": "Παιδική Βιβλιοθήκη Κηφισίας",
+        "category": "library",
+        "osmId": "node/1764229132"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.98264,
+          40.61276
+        ]
+      },
+      "properties": {
+        "name": "Περιφερειακή Βιβλιοθήκη Άνω Τούμπας",
+        "category": "library",
+        "osmId": "node/1201058314"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.89598,
+          40.66765
+        ]
+      },
+      "properties": {
+        "name": "Πολιτιστικό Κέντρο \"Μελίνα Μερκούρη\"",
+        "category": "library",
+        "osmId": "way/659921022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94343,
+          40.64208
+        ]
+      },
+      "properties": {
+        "name": "Πρότυπη Σχολική Βιβλιοθήκη",
+        "category": "library",
+        "osmId": "way/158697658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94064,
+          40.63746
+        ]
+      },
+      "properties": {
+        "name": "Lambda Space",
+        "category": "makerspace",
+        "url": "https://lambdaspace.gr/",
+        "osmId": "node/4703628609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95127,
+          40.63646
+        ]
+      },
+      "properties": {
+        "name": "SpaceTime",
+        "category": "makerspace",
+        "url": "https://spacetime.community/",
+        "osmId": "node/12214238130"
+      }
+    }
+  ]
+}

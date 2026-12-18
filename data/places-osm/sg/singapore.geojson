@@ -1,0 +1,4641 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85196,
+          1.30292
+        ]
+      },
+      "properties": {
+        "name": "(Working Title)",
+        "category": "cafe",
+        "url": "https://www.lowercase.sg/",
+        "opening_hours": "Mo-Sa 09:30-22:00; Su 09:00-15:00",
+        "osmId": "node/4066561924"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8594,
+          1.30105
+        ]
+      },
+      "properties": {
+        "name": "% Arabica",
+        "category": "cafe",
+        "url": "https://arabica.coffee/",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "osmId": "node/6366491485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8595,
+          1.30098
+        ]
+      },
+      "properties": {
+        "name": "% Arabica",
+        "category": "cafe",
+        "url": "https://arabica.coffee/",
+        "opening_hours": "Mo-Su 08:30-20:00",
+        "osmId": "node/7951594658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89174,
+          1.32477
+        ]
+      },
+      "properties": {
+        "name": "20grams Roastery & Coffee Bar",
+        "category": "cafe",
+        "url": "https://20gramscoffeeroastery.com/",
+        "opening_hours": "Tu-Fr 08:30-16:00; Sa,Su 09:30-17:00",
+        "osmId": "node/7899660765"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84381,
+          1.27807
+        ]
+      },
+      "properties": {
+        "name": "5 The Moments Cafe",
+        "category": "cafe",
+        "url": "http://www.5themoments.com/",
+        "opening_hours": "Su-Th 12:00-23:00; Fr,Sa 12:00-23:30",
+        "osmId": "node/3759784409"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83628,
+          1.30142
+        ]
+      },
+      "properties": {
+        "name": "Ah Chew Desserts",
+        "category": "cafe",
+        "url": "https://www.ahchewdesserts.com/",
+        "opening_hours": "Mo-Su 11:30-23:30",
+        "osmId": "node/11917937543"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85175,
+          1.30189
+        ]
+      },
+      "properties": {
+        "name": "Alchemy",
+        "category": "cafe",
+        "url": "https://shake.coffee/",
+        "opening_hours": "Mo-Fr 08:30-18:00",
+        "osmId": "node/8900325553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85238,
+          1.27678
+        ]
+      },
+      "properties": {
+        "name": "Anglo Indian Cafe & Bar",
+        "category": "cafe",
+        "url": "https://www.angloindian.com.sg/",
+        "osmId": "node/8596287051"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.80434,
+          1.31581
+        ]
+      },
+      "properties": {
+        "name": "Anteroom Coffee Brewers",
+        "category": "cafe",
+        "url": "https://anteroomcoffeebrewers.com/",
+        "osmId": "node/6480254490"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8499,
+          1.30276
+        ]
+      },
+      "properties": {
+        "name": "Apartment",
+        "category": "cafe",
+        "url": "https://apartmentcoffee.co/",
+        "opening_hours": "Sa-Th 10:00-18:00",
+        "osmId": "node/10208839168"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8508,
+          1.27837
+        ]
+      },
+      "properties": {
+        "name": "Artisan Boulangerie Co",
+        "category": "cafe",
+        "url": "https://artisanbakery.com.sg/",
+        "osmId": "node/3812412509"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85485,
+          1.29602
+        ]
+      },
+      "properties": {
+        "name": "Ask Coffee Roastery",
+        "category": "cafe",
+        "url": "https://akusukakopi.com/",
+        "opening_hours": "Mo-Fr 08:00-16:30; Sa-Su,PH 10:00-16:30",
+        "osmId": "node/13152194769"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8388,
+          1.29236
+        ]
+      },
+      "properties": {
+        "name": "ÁTIPICO",
+        "category": "cafe",
+        "url": "https://www.newbahru.com/discover-atipico",
+        "opening_hours": "Mo-Su 09:00-18:00",
+        "osmId": "node/6780606074"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94846,
+          1.37356
+        ]
+      },
+      "properties": {
+        "name": "AtTea",
+        "category": "cafe",
+        "url": "https://www.attea1987.com.sg/",
+        "opening_hours": "Mo-Su 11:00-22:00",
+        "osmId": "node/12143316837"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.92431,
+          1.32093
+        ]
+      },
+      "properties": {
+        "name": "baker & cook",
+        "category": "cafe",
+        "url": "https://www.bakerandcook.biz/",
+        "opening_hours": "Mo-Su 07:30-22:00",
+        "osmId": "node/3876295088"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.76813,
+          1.33639
+        ]
+      },
+      "properties": {
+        "name": "Baker & Cook",
+        "category": "cafe",
+        "url": "https://www.bakerandcook.biz/blogs/locations/coming-soon-1",
+        "opening_hours": "Mo-Su 07:30-21:30",
+        "osmId": "node/3819333549"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79677,
+          1.3239
+        ]
+      },
+      "properties": {
+        "name": "Baker & Cook",
+        "category": "cafe",
+        "url": "https://www.bakerandcook.biz/",
+        "opening_hours": "07:30-22:00",
+        "osmId": "node/4538844762"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86439,
+          1.31224
+        ]
+      },
+      "properties": {
+        "name": "Banchong Cafe",
+        "category": "cafe",
+        "url": "https://www.banchong.sg/",
+        "opening_hours": "Mo-Fr 08:30-18:00; PH off",
+        "osmId": "node/9621280533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85988,
+          1.31134
+        ]
+      },
+      "properties": {
+        "name": "Black Fairy Coffee",
+        "category": "cafe",
+        "url": "https://www.blackfairycoffee.com/",
+        "opening_hours": "Su-Th 09:00-22:00;Fr-Sa 09:00-00:00",
+        "osmId": "node/7184158722"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84323,
+          1.27697
+        ]
+      },
+      "properties": {
+        "name": "Blue Mist Cafe",
+        "category": "cafe",
+        "url": "http://www.facebook.com/BLUEMISTCafe",
+        "osmId": "node/3759784388"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9494,
+          1.37257
+        ]
+      },
+      "properties": {
+        "name": "Boost Juice",
+        "category": "cafe",
+        "url": "https://www.boostjuicebars.com.sg/",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "osmId": "node/12143316829"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86098,
+          1.31126
+        ]
+      },
+      "properties": {
+        "name": "Brawn & Brains Coffee",
+        "category": "cafe",
+        "url": "https://www.brawnandbrains.sg/",
+        "opening_hours": "Mo-Tu,Th-Fr 09:30-17:30; We off; Sa-Su,PH 09:00-18:00",
+        "osmId": "node/11945048525"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90736,
+          1.30742
+        ]
+      },
+      "properties": {
+        "name": "Brawns & Brains",
+        "category": "cafe",
+        "url": "https://www.brawnandbrains.sg/",
+        "opening_hours": "Mo-Tu,Th-Fr 07:30-17:30; We off; Sa-Su,PH 07:30-18:00",
+        "osmId": "node/10992282621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8416,
+          1.28
+        ]
+      },
+      "properties": {
+        "name": "Bread & Hearth Artisinal Bakery Cafe",
+        "category": "cafe",
+        "url": "http://breadandhearth.com/",
+        "osmId": "node/3756864117"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.95234,
+          1.34974
+        ]
+      },
+      "properties": {
+        "name": "Brewprint Coffee",
+        "category": "cafe",
+        "url": "https://take.app/brewprintcoffee/",
+        "opening_hours": "Mo-Su 07:00-17:00",
+        "osmId": "node/12353493400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81448,
+          1.32253
+        ]
+      },
+      "properties": {
+        "name": "brill.",
+        "category": "cafe",
+        "url": "https://brill.com.sg/",
+        "opening_hours": "Mo-Su 07:30-16:30",
+        "osmId": "node/10280576593"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85403,
+          1.31463
+        ]
+      },
+      "properties": {
+        "name": "Brunches Cafe",
+        "category": "cafe",
+        "url": "https://brunches.sg/",
+        "osmId": "node/5686676022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85715,
+          1.29791
+        ]
+      },
+      "properties": {
+        "name": "Bullock Cart Coffee",
+        "category": "cafe",
+        "url": "https://www.bullockcart.coffee/",
+        "opening_hours": "Mo-Fr 07:30-16:30; Sa-Su 09:00-15:30",
+        "osmId": "node/12879174925"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.76416,
+          1.36768
+        ]
+      },
+      "properties": {
+        "name": "Cafe 4 You",
+        "category": "cafe",
+        "url": "https://cafe4you.com.sg/",
+        "opening_hours": "Mo-Su 07:30-22:00",
+        "osmId": "node/13476587365"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84427,
+          1.27802
+        ]
+      },
+      "properties": {
+        "name": "Cafe Mary Grace",
+        "category": "cafe",
+        "url": "https://marygracecafe.sg/",
+        "opening_hours": "Tu-Su 09:00-18:00",
+        "osmId": "node/13685988601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85239,
+          1.30153
+        ]
+      },
+      "properties": {
+        "name": "Cafe Monochrome",
+        "category": "cafe",
+        "url": "https://www.cafemonochrome.sg/",
+        "opening_hours": "Tu-Su 10:00-21:00",
+        "osmId": "node/12232184767"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84416,
+          1.28239
+        ]
+      },
+      "properties": {
+        "name": "Café Monochrome",
+        "category": "cafe",
+        "url": "https://www.cafemonochrome.sg/",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "osmId": "node/11374776669"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79618,
+          1.3107
+        ]
+      },
+      "properties": {
+        "name": "Cafe O",
+        "category": "cafe",
+        "url": "https://www.souprestaurant.com.sg/",
+        "opening_hours": "Mo-Su 07:30-20:00",
+        "osmId": "node/6522305036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85342,
+          1.28254
+        ]
+      },
+      "properties": {
+        "name": "Caffe Fernet",
+        "category": "cafe",
+        "url": "https://www.caffefernet.sg/",
+        "opening_hours": "Mo-Th 12:00-24:00; Fr 12:00-02:00;Sa 12:00-02:00;Su 11:00-17:00",
+        "osmId": "node/6565793357"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85787,
+          1.29894
+        ]
+      },
+      "properties": {
+        "name": "Caligraph Coffee",
+        "category": "cafe",
+        "url": "https://www.calligraphcoffee.com/",
+        "opening_hours": "Mo-Fr 07:30-17:00; Sa-Su 09:00-18:00",
+        "osmId": "node/12556292374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.82013,
+          1.25626
+        ]
+      },
+      "properties": {
+        "name": "Central Hong Kong Café",
+        "category": "cafe",
+        "url": "https://www.centralhkcafe.com.sg/",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "osmId": "node/7291439332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.82267,
+          1.26496
+        ]
+      },
+      "properties": {
+        "name": "Central Hong Kong Café",
+        "category": "cafe",
+        "url": "https://www.centralhkcafe.com.sg/",
+        "opening_hours": "Mo-Fr 10:30-22:00; Sa,Su,PH 10:30-22:00",
+        "osmId": "node/9396011699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85712,
+          1.30162
+        ]
+      },
+      "properties": {
+        "name": "Chagee",
+        "category": "cafe",
+        "url": "https://www.chagee.com.sg/",
+        "osmId": "node/12486727560"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83441,
+          1.2842
+        ]
+      },
+      "properties": {
+        "name": "Chapter 55",
+        "category": "cafe",
+        "url": "https://www.facebook.com/chapter55",
+        "opening_hours": "Mo-Su 11:30-23:00",
+        "osmId": "node/4729378191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85289,
+          1.29993
+        ]
+      },
+      "properties": {
+        "name": "Cheerful Goat Cafe",
+        "category": "cafe",
+        "url": "https://www.cheerfulgoat.com/",
+        "osmId": "node/12627925902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88839,
+          1.37531
+        ]
+      },
+      "properties": {
+        "name": "Acacia @ Sengkang South",
+        "category": "community-centre",
+        "osmId": "node/8548286642"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91111,
+          1.31497
+        ]
+      },
+      "properties": {
+        "name": "Académie of Stars",
+        "category": "community-centre",
+        "url": "http://www.academieofstars.com/",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "osmId": "way/451946785"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91108,
+          1.31511
+        ]
+      },
+      "properties": {
+        "name": "Académie of Stars",
+        "category": "community-centre",
+        "url": "http://www.academieofstars.com/",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "osmId": "way/451946811"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91119,
+          1.31484
+        ]
+      },
+      "properties": {
+        "name": "Académie of Stars",
+        "category": "community-centre",
+        "url": "http://www.academieofstars.com/",
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "osmId": "way/451946814"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79225,
+          1.4275
+        ]
+      },
+      "properties": {
+        "name": "ACE The Place CC",
+        "category": "community-centre",
+        "osmId": "way/453478299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85137,
+          1.29138
+        ]
+      },
+      "properties": {
+        "name": "Adelphi Family & Youth Centre",
+        "category": "community-centre",
+        "osmId": "node/8527380224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87093,
+          1.31274
+        ]
+      },
+      "properties": {
+        "name": "Adventist Active Centre",
+        "category": "community-centre",
+        "osmId": "node/6390841598"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.861,
+          1.3027
+        ]
+      },
+      "properties": {
+        "name": "Aliwal Arts Centre",
+        "category": "community-centre",
+        "osmId": "way/190944927"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86114,
+          1.30248
+        ]
+      },
+      "properties": {
+        "name": "Aliwal Arts Centre",
+        "category": "community-centre",
+        "osmId": "way/190945113"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88967,
+          1.35488
+        ]
+      },
+      "properties": {
+        "name": "Aljunied Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2990751442"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83713,
+          1.31414
+        ]
+      },
+      "properties": {
+        "name": "Alliance Française De Singapour",
+        "category": "community-centre",
+        "osmId": "way/372138412"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84902,
+          1.37178
+        ]
+      },
+      "properties": {
+        "name": "AMK 3G Centre",
+        "category": "community-centre",
+        "osmId": "way/153581955"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88666,
+          1.39707
+        ]
+      },
+      "properties": {
+        "name": "Anchorvale Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367531"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84085,
+          1.36668
+        ]
+      },
+      "properties": {
+        "name": "Ang Mo Kio Community Centre",
+        "category": "community-centre",
+        "osmId": "way/117227120"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8822,
+          1.37051
+        ]
+      },
+      "properties": {
+        "name": "Ang Mo Kio-Hougang Rainforrest Centre",
+        "category": "community-centre",
+        "osmId": "node/11012000799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88958,
+          1.37755
+        ]
+      },
+      "properties": {
+        "name": "Angsana RC @ Sengkang South",
+        "category": "community-centre",
+        "osmId": "node/8548247960"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90636,
+          1.31761
+        ]
+      },
+      "properties": {
+        "name": "Aura Gallery",
+        "category": "community-centre",
+        "osmId": "node/7637545467"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74756,
+          1.32092
+        ]
+      },
+      "properties": {
+        "name": "Ayer Rajah Community Centre",
+        "category": "community-centre",
+        "osmId": "way/265150725"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.93607,
+          1.32429
+        ]
+      },
+      "properties": {
+        "name": "Bedok Community Centre",
+        "category": "community-centre",
+        "osmId": "way/295367532"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88866,
+          1.37241
+        ]
+      },
+      "properties": {
+        "name": "Bedok Reservoir - Punggol Vale RC",
+        "category": "community-centre",
+        "osmId": "node/9931656615"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89687,
+          1.3753
+        ]
+      },
+      "properties": {
+        "name": "Bedok Reservoir Punggol Harmony RC",
+        "category": "community-centre",
+        "osmId": "node/6813925385"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89129,
+          1.37339
+        ]
+      },
+      "properties": {
+        "name": "Bedok Reservoir-Punggol Crest Residents' Committee",
+        "category": "community-centre",
+        "osmId": "node/10036337914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89426,
+          1.37445
+        ]
+      },
+      "properties": {
+        "name": "Bedok Reservoir-Punggol Heights",
+        "category": "community-centre",
+        "osmId": "node/11015790580"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8959,
+          1.3982
+        ]
+      },
+      "properties": {
+        "name": "Bethesda Care Senior Activity Centre",
+        "category": "community-centre",
+        "osmId": "node/10065636166"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8719,
+          1.3391
+        ]
+      },
+      "properties": {
+        "name": "Bidadari Community Club",
+        "category": "community-centre",
+        "osmId": "node/10891405953"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85071,
+          1.34975
+        ]
+      },
+      "properties": {
+        "name": "Bishan Community Centre",
+        "category": "community-centre",
+        "osmId": "way/104487843"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8506,
+          1.34984
+        ]
+      },
+      "properties": {
+        "name": "Bishan Community Centre",
+        "category": "community-centre",
+        "osmId": "way/542426238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84553,
+          1.3586
+        ]
+      },
+      "properties": {
+        "name": "Bishan North Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2990751443"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.71136,
+          1.3484
+        ]
+      },
+      "properties": {
+        "name": "Boon Lay Community Centre",
+        "category": "community-centre",
+        "osmId": "way/96701095"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.71208,
+          1.35101
+        ]
+      },
+      "properties": {
+        "name": "Boon Lay View RC",
+        "category": "community-centre",
+        "url": "http://www.facebook.com/OneBoonLay",
+        "osmId": "node/5883298742"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86752,
+          1.35294
+        ]
+      },
+      "properties": {
+        "name": "Braddell Heights Zone F RC",
+        "category": "community-centre",
+        "osmId": "node/7889897875"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89261,
+          1.38227
+        ]
+      },
+      "properties": {
+        "name": "Buangkok Community Centre",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 10:00-18:00; PH closed",
+        "osmId": "node/11019796429"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87819,
+          1.31255
+        ]
+      },
+      "properties": {
+        "name": "Buddhist Art Centre",
+        "category": "community-centre",
+        "osmId": "node/4689499461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74757,
+          1.35013
+        ]
+      },
+      "properties": {
+        "name": "Bukit Batok Community Club",
+        "category": "community-centre",
+        "osmId": "way/162387757"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.75834,
+          1.34892
+        ]
+      },
+      "properties": {
+        "name": "Bukit Batok East Community Club",
+        "category": "community-centre",
+        "osmId": "way/162173818"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74724,
+          1.3438
+        ]
+      },
+      "properties": {
+        "name": "Bukit Batok Zone 11 Residents Network",
+        "category": "community-centre",
+        "osmId": "node/9996492116"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.75274,
+          1.364
+        ]
+      },
+      "properties": {
+        "name": "Bukit Gombak Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2990751444"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.75133,
+          1.35867
+        ]
+      },
+      "properties": {
+        "name": "Bukit Gombak Neighbourhood Centre",
+        "category": "community-centre",
+        "osmId": "node/4712281131"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81556,
+          1.28422
+        ]
+      },
+      "properties": {
+        "name": "Bukit Merah Community Hub",
+        "category": "community-centre",
+        "osmId": "way/172099531"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77065,
+          1.37647
+        ]
+      },
+      "properties": {
+        "name": "Bukit Panjang Community Club",
+        "category": "community-centre",
+        "osmId": "way/233027327"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79265,
+          1.30918
+        ]
+      },
+      "properties": {
+        "name": "Buona Vista Community Club",
+        "category": "community-centre",
+        "osmId": "way/171191715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81961,
+          1.44507
+        ]
+      },
+      "properties": {
+        "name": "Canberra Community Club",
+        "category": "community-centre",
+        "osmId": "way/48953897"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.76872,
+          1.30969
+        ]
+      },
+      "properties": {
+        "name": "Casa Clementi Residents' Committee",
+        "category": "community-centre",
+        "osmId": "node/2491836852"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84953,
+          1.37195
+        ]
+      },
+      "properties": {
+        "name": "Cheng San Community Club",
+        "category": "community-centre",
+        "osmId": "way/153581954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77692,
+          1.33062
+        ]
+      },
+      "properties": {
+        "name": "Children's Aid Society \"Melrose\"",
+        "category": "community-centre",
+        "osmId": "way/546143612"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85196,
+          1.29817
+        ]
+      },
+      "properties": {
+        "name": "China Cultural Centre",
+        "category": "community-centre",
+        "url": "https://cccsingapore.org/",
+        "opening_hours": "Tu-Su 11:00-17:30",
+        "osmId": "way/173000485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.75176,
+          1.38117
+        ]
+      },
+      "properties": {
+        "name": "Chua Chu Kang Community Club",
+        "category": "community-centre",
+        "osmId": "way/233022891"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74345,
+          1.33942
+        ]
+      },
+      "properties": {
+        "name": "Community Center",
+        "category": "community-centre",
+        "osmId": "node/10001010471"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8929,
+          1.38547
+        ]
+      },
+      "properties": {
+        "name": "Compassvale Ancilla Residents' Committee",
+        "category": "community-centre",
+        "osmId": "node/10036274324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89463,
+          1.38281
+        ]
+      },
+      "properties": {
+        "name": "Compassvale Aspella",
+        "category": "community-centre",
+        "osmId": "node/11019796418"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89647,
+          1.39795
+        ]
+      },
+      "properties": {
+        "name": "Compassvale Cape Residents' Network",
+        "category": "community-centre",
+        "osmId": "node/8481691713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90001,
+          1.39206
+        ]
+      },
+      "properties": {
+        "name": "Compassvale Haven Residents' Committee",
+        "category": "community-centre",
+        "osmId": "node/9887277744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89455,
+          1.39018
+        ]
+      },
+      "properties": {
+        "name": "Compassvale Mast Residents' Network",
+        "category": "community-centre",
+        "osmId": "node/9877771268"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89974,
+          1.38748
+        ]
+      },
+      "properties": {
+        "name": "Compassvale Vista Residents' Committee",
+        "category": "community-centre",
+        "osmId": "node/9924564350"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.78348,
+          1.30242
+        ]
+      },
+      "properties": {
+        "name": "Dover Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2990751449"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81466,
+          1.28639
+        ]
+      },
+      "properties": {
+        "name": "Enabling Village",
+        "category": "community-centre",
+        "url": "https://enablingvillage.sg/",
+        "osmId": "way/172100588"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91525,
+          1.33251
+        ]
+      },
+      "properties": {
+        "name": "Eunos Community Club",
+        "category": "community-centre",
+        "osmId": "way/271391146"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.93665,
+          1.33075
+        ]
+      },
+      "properties": {
+        "name": "Fengshan Community Club",
+        "category": "community-centre",
+        "osmId": "way/116778229"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90024,
+          1.38943
+        ]
+      },
+      "properties": {
+        "name": "Fu Hui Link",
+        "category": "community-centre",
+        "osmId": "way/397188675"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.775,
+          1.42952
+        ]
+      },
+      "properties": {
+        "name": "Fuchun Community Club",
+        "category": "community-centre",
+        "osmId": "way/189380112"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89099,
+          1.33201
+        ]
+      },
+      "properties": {
+        "name": "Games Garage",
+        "category": "community-centre",
+        "url": "https://gamesgaragesg.wix.com/games-garage",
+        "osmId": "node/3403272179"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.69883,
+          1.34867
+        ]
+      },
+      "properties": {
+        "name": "Gek Poh Ville Community Club",
+        "category": "community-centre",
+        "osmId": "way/95939466"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89699,
+          1.31662
+        ]
+      },
+      "properties": {
+        "name": "Geylang Serai Community Club",
+        "category": "community-centre",
+        "osmId": "node/7125564915"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89781,
+          1.31099
+        ]
+      },
+      "properties": {
+        "name": "Geylang Serai Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367535"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87255,
+          1.31562
+        ]
+      },
+      "properties": {
+        "name": "Geylang West Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367536"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89133,
+          1.37784
+        ]
+      },
+      "properties": {
+        "name": "Glory Centre Community Services Association",
+        "category": "community-centre",
+        "osmId": "node/8548247952"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88073,
+          1.31384
+        ]
+      },
+      "properties": {
+        "name": "HCSA Community Services",
+        "category": "community-centre",
+        "osmId": "way/475898130"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.82334,
+          1.28594
+        ]
+      },
+      "properties": {
+        "name": "Henderson Community Club",
+        "category": "community-centre",
+        "osmId": "way/172111885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.76427,
+          1.36197
+        ]
+      },
+      "properties": {
+        "name": "Hillview Community Club",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "osmId": "way/432515093"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94032,
+          1.35352
+        ]
+      },
+      "properties": {
+        "name": "HomeTeamNS",
+        "category": "community-centre",
+        "osmId": "node/5813931521"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8486,
+          1.32888
+        ]
+      },
+      "properties": {
+        "name": "HomeTeamNS-JOM Balestier Clubhouse",
+        "category": "community-centre",
+        "osmId": "way/271791489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74947,
+          1.35918
+        ]
+      },
+      "properties": {
+        "name": "Hong Kah North Community Club",
+        "category": "community-centre",
+        "osmId": "way/163785428"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88329,
+          1.35148
+        ]
+      },
+      "properties": {
+        "name": "Hougang Block 145",
+        "category": "community-centre",
+        "osmId": "way/139655131"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89252,
+          1.36476
+        ]
+      },
+      "properties": {
+        "name": "Hougang Community Club",
+        "category": "community-centre",
+        "osmId": "way/105599122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85284,
+          1.30012
+        ]
+      },
+      "properties": {
+        "name": "Hsinghai Art Association",
+        "category": "community-centre",
+        "osmId": "node/2502368762"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87393,
+          1.37376
+        ]
+      },
+      "properties": {
+        "name": "Hwi Yoh Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2990751450"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85699,
+          1.30904
+        ]
+      },
+      "properties": {
+        "name": "Inspired Arts",
+        "category": "community-centre",
+        "url": "https://www.inspiredartssg.com/",
+        "osmId": "node/11563386248"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86168,
+          1.30778
+        ]
+      },
+      "properties": {
+        "name": "Jalan Besar Community Club",
+        "category": "community-centre",
+        "osmId": "way/541955527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.72543,
+          1.35048
+        ]
+      },
+      "properties": {
+        "name": "Jurong Green Community Club",
+        "category": "community-centre",
+        "osmId": "way/108165708"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.71819,
+          1.34851
+        ]
+      },
+      "properties": {
+        "name": "Jurong Spring Community Centre",
+        "category": "community-centre",
+        "osmId": "way/265159500"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90382,
+          1.30533
+        ]
+      },
+      "properties": {
+        "name": "Juz Art Studio",
+        "category": "community-centre",
+        "osmId": "node/4702487305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.92684,
+          1.3334
+        ]
+      },
+      "properties": {
+        "name": "Kaki Bukit Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86234,
+          1.31801
+        ]
+      },
+      "properties": {
+        "name": "Kallang Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367633"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86357,
+          1.30283
+        ]
+      },
+      "properties": {
+        "name": "Kampong Glam Community Club",
+        "category": "community-centre",
+        "osmId": "way/190945729"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91324,
+          1.32151
+        ]
+      },
+      "properties": {
+        "name": "Kampong Kembangan Community Club",
+        "category": "community-centre",
+        "osmId": "way/1346368010"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90074,
+          1.31786
+        ]
+      },
+      "properties": {
+        "name": "Kampong Ubi Community Centre",
+        "category": "community-centre",
+        "osmId": "way/308900478"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8007,
+          1.43975
+        ]
+      },
+      "properties": {
+        "name": "Kampung Admiralty",
+        "category": "community-centre",
+        "osmId": "way/505212759"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.93231,
+          1.32672
+        ]
+      },
+      "properties": {
+        "name": "Kampung Chai Chee Community Club",
+        "category": "community-centre",
+        "osmId": "node/5239383692"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88468,
+          1.30056
+        ]
+      },
+      "properties": {
+        "name": "Katong Community Centre",
+        "category": "community-centre",
+        "osmId": "way/430994977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74496,
+          1.38409
+        ]
+      },
+      "properties": {
+        "name": "Keat Hong Community Club",
+        "category": "community-centre",
+        "osmId": "way/390023257"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83759,
+          1.37301
+        ]
+      },
+      "properties": {
+        "name": "Kebun Baru Community Club",
+        "category": "community-centre",
+        "osmId": "way/169225666"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8504,
+          1.34873
+        ]
+      },
+      "properties": {
+        "name": "Kidney Dialysis Foundation Bishan Centre",
+        "category": "community-centre",
+        "osmId": "node/8520114117"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83078,
+          1.28953
+        ]
+      },
+      "properties": {
+        "name": "Kim Seng Community Club",
+        "category": "community-centre",
+        "osmId": "way/172363467"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86985,
+          1.32411
+        ]
+      },
+      "properties": {
+        "name": "Kolam Ayer Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367639"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84301,
+          1.28116
+        ]
+      },
+      "properties": {
+        "name": "Kreta Ayer Community Club",
+        "category": "community-centre",
+        "osmId": "node/8107468931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88221,
+          1.34377
+        ]
+      },
+      "properties": {
+        "name": "Lee Kong Chian Hall",
+        "category": "community-centre",
+        "osmId": "way/453259605"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81454,
+          1.28967
+        ]
+      },
+      "properties": {
+        "name": "Leng Kee Community Centre",
+        "category": "community-centre",
+        "osmId": "way/172244438"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74318,
+          1.35066
+        ]
+      },
+      "properties": {
+        "name": "Lhorna",
+        "category": "community-centre",
+        "osmId": "node/10739915406"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88823,
+          1.38987
+        ]
+      },
+      "properties": {
+        "name": "Life Community",
+        "category": "community-centre",
+        "osmId": "node/10142723342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88538,
+          1.32297
+        ]
+      },
+      "properties": {
+        "name": "Life Edu Services",
+        "category": "community-centre",
+        "osmId": "node/4750883621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88462,
+          1.32351
+        ]
+      },
+      "properties": {
+        "name": "MacPherson Community Club",
+        "category": "community-centre",
+        "osmId": "way/205818556"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86187,
+          1.30974
+        ]
+      },
+      "properties": {
+        "name": "Makespace Singapore",
+        "category": "community-centre",
+        "url": "https://makespace.sg/",
+        "osmId": "node/1565963296"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85853,
+          1.28233
+        ]
+      },
+      "properties": {
+        "name": "Marina Bay Sands Expo and Convention Centre",
+        "category": "community-centre",
+        "osmId": "node/3390540476"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91227,
+          1.30369
+        ]
+      },
+      "properties": {
+        "name": "Marine Crescent Ville Residents Committee",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/MCVResidentsCommittee/",
+        "opening_hours": "Su-Tu 09:00-11:30,14:00-17:00; Th-Fr 14:00-17:00,19:00-21:00; We,Sa closed",
+        "osmId": "node/7885787328"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9095,
+          1.3049
+        ]
+      },
+      "properties": {
+        "name": "Marine Parade Community Club",
+        "category": "community-centre",
+        "osmId": "node/2990751452"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77362,
+          1.44062
+        ]
+      },
+      "properties": {
+        "name": "Marsiling Community Club",
+        "category": "community-centre",
+        "osmId": "way/154249621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84145,
+          1.3615
+        ]
+      },
+      "properties": {
+        "name": "Marymount Community Club",
+        "category": "community-centre",
+        "url": "https://www.onepa.sg/",
+        "opening_hours": "10:00-18:00",
+        "osmId": "way/725367433"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8944,
+          1.39349
+        ]
+      },
+      "properties": {
+        "name": "Morning Star Sengkang",
+        "category": "community-centre",
+        "osmId": "node/8482240481"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88679,
+          1.30934
+        ]
+      },
+      "properties": {
+        "name": "Mountbatten Community Club",
+        "category": "community-centre",
+        "osmId": "way/882665992"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88457,
+          1.3697
+        ]
+      },
+      "properties": {
+        "name": "MWS Covenant Family Service Centre Hougang",
+        "category": "community-centre",
+        "osmId": "node/8548481853"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85828,
+          1.31565
+        ]
+      },
+      "properties": {
+        "name": "Myanmar Culture Society",
+        "category": "community-centre",
+        "osmId": "node/4745267775"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84676,
+          1.42439
+        ]
+      },
+      "properties": {
+        "name": "N4 Courtyard",
+        "category": "community-centre",
+        "osmId": "way/1392539057"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.69244,
+          1.34242
+        ]
+      },
+      "properties": {
+        "name": "Nanyang Community Club",
+        "category": "community-centre",
+        "osmId": "way/256160613"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85353,
+          1.29878
+        ]
+      },
+      "properties": {
+        "name": "National Design Centre",
+        "category": "community-centre",
+        "osmId": "node/3390536563"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83631,
+          1.4278
+        ]
+      },
+      "properties": {
+        "name": "Nee Soon Central Community Centre",
+        "category": "community-centre",
+        "osmId": "node/4993715936"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8386,
+          1.43074
+        ]
+      },
+      "properties": {
+        "name": "Nee Soon East Community Club",
+        "category": "community-centre",
+        "osmId": "way/173724934"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83486,
+          1.41516
+        ]
+      },
+      "properties": {
+        "name": "Nee Soon South CC",
+        "category": "community-centre",
+        "osmId": "way/1323371317"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.80421,
+          1.27447
+        ]
+      },
+      "properties": {
+        "name": "NTU Centre for Contemporary Art Singapore",
+        "category": "community-centre",
+        "url": "https://ntu.ccasingapore.org/",
+        "opening_hours": "Tu-Su, PH 12:00-19:00; Th 12:00-21:00",
+        "osmId": "way/351313175"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90529,
+          1.40888
+        ]
+      },
+      "properties": {
+        "name": "One Punggol Community Club",
+        "category": "community-centre",
+        "osmId": "node/10130781902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85341,
+          1.30508
+        ]
+      },
+      "properties": {
+        "name": "Paint Blush",
+        "category": "community-centre",
+        "osmId": "node/5451469965"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85137,
+          1.35052
+        ]
+      },
+      "properties": {
+        "name": "Parkinson Society Singapore",
+        "category": "community-centre",
+        "osmId": "node/8499503074"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94268,
+          1.37839
+        ]
+      },
+      "properties": {
+        "name": "Pasir Ris Elias Community Club",
+        "category": "community-centre",
+        "osmId": "way/170732420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88631,
+          1.35774
+        ]
+      },
+      "properties": {
+        "name": "Paya Lebar Kovan Community Club",
+        "category": "community-centre",
+        "osmId": "way/283723593"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85138,
+          1.31308
+        ]
+      },
+      "properties": {
+        "name": "Pek Kio Community Centre",
+        "category": "community-centre",
+        "osmId": "way/295367642"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86705,
+          1.33267
+        ]
+      },
+      "properties": {
+        "name": "Potong Pasir Community Club",
+        "category": "community-centre",
+        "osmId": "way/552957495"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89705,
+          1.31643
+        ]
+      },
+      "properties": {
+        "name": "PPIS Family Service Centre (East)",
+        "category": "community-centre",
+        "osmId": "node/9653219411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91358,
+          1.39353
+        ]
+      },
+      "properties": {
+        "name": "Punggol 21 Community Club",
+        "category": "community-centre",
+        "osmId": "way/173574712"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89791,
+          1.41214
+        ]
+      },
+      "properties": {
+        "name": "Punggol BayVue Residents' Network",
+        "category": "community-centre",
+        "osmId": "node/8934945752"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89191,
+          1.37428
+        ]
+      },
+      "properties": {
+        "name": "Punggol Community Club",
+        "category": "community-centre",
+        "osmId": "way/169984632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90141,
+          1.40267
+        ]
+      },
+      "properties": {
+        "name": "Punggol Gems Residents' Network",
+        "category": "community-centre",
+        "osmId": "node/9954715128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90076,
+          1.41118
+        ]
+      },
+      "properties": {
+        "name": "Punggol Parc Terraces Residents' Network",
+        "category": "community-centre",
+        "osmId": "node/10053393744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.80135,
+          1.29912
+        ]
+      },
+      "properties": {
+        "name": "Queenstown Community Centre",
+        "category": "community-centre",
+        "url": "https://www.onepa.gov.sg/sitecore/commerce/commerce-control-panel/shared-settings/paoutlets/queenstown-cc",
+        "opening_hours": "10:00-18:00",
+        "osmId": "way/173391658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81972,
+          1.27583
+        ]
+      },
+      "properties": {
+        "name": "Radin Mas Community Club",
+        "category": "community-centre",
+        "osmId": "way/172093868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74863,
+          1.31889
+        ]
+      },
+      "properties": {
+        "name": "RC Centre",
+        "category": "community-centre",
+        "osmId": "node/10661711853"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85142,
+          1.34959
+        ]
+      },
+      "properties": {
+        "name": "REACH Family Service Centre",
+        "category": "community-centre",
+        "osmId": "node/8499503073"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94018,
+          1.36155
+        ]
+      },
+      "properties": {
+        "name": "Residents' Committee Centre",
+        "category": "community-centre",
+        "osmId": "node/6728957534"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90201,
+          1.39337
+        ]
+      },
+      "properties": {
+        "name": "Rivervale Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2990751457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90235,
+          1.38516
+        ]
+      },
+      "properties": {
+        "name": "Rivervale Community Club",
+        "category": "community-centre",
+        "osmId": "way/909886005"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89016,
+          1.31636
+        ]
+      },
+      "properties": {
+        "name": "SBS Workers' Trust Fund",
+        "category": "community-centre",
+        "osmId": "node/4695869510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84984,
+          1.30008
+        ]
+      },
+      "properties": {
+        "name": "Selegie Arts Centre",
+        "category": "community-centre",
+        "osmId": "way/172596790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8939,
+          1.39284
+        ]
+      },
+      "properties": {
+        "name": "Sengkang Community Club",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 10:00-18:00; PH closed",
+        "osmId": "node/2990751460"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89739,
+          1.38907
+        ]
+      },
+      "properties": {
+        "name": "Sengkang Family Service Centre",
+        "category": "community-centre",
+        "osmId": "node/9872403220"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8968,
+          1.38715
+        ]
+      },
+      "properties": {
+        "name": "Sengkang Family Service Centre @206B",
+        "category": "community-centre",
+        "osmId": "node/8448403906"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88636,
+          1.39347
+        ]
+      },
+      "properties": {
+        "name": "Sengkang West Zone E Residents' Network",
+        "category": "community-centre",
+        "osmId": "node/10067873306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88823,
+          1.39576
+        ]
+      },
+      "properties": {
+        "name": "Sengkang West Zone K CC",
+        "category": "community-centre",
+        "osmId": "node/8481909309"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88861,
+          1.39841
+        ]
+      },
+      "properties": {
+        "name": "Sengkang West Zone L CC",
+        "category": "community-centre",
+        "osmId": "node/8482037451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.76457,
+          1.38168
+        ]
+      },
+      "properties": {
+        "name": "Senja-Cashew Community Centre",
+        "category": "community-centre",
+        "url": "https://www.onepa.gov.sg/cc/senja-cashew-cc",
+        "opening_hours": "10:00-22:00",
+        "osmId": "way/182024585"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90323,
+          1.32085
+        ]
+      },
+      "properties": {
+        "name": "Shan You Wellness Community",
+        "category": "community-centre",
+        "osmId": "node/8496654271"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94685,
+          1.31731
+        ]
+      },
+      "properties": {
+        "name": "Siglap Community Centre",
+        "category": "community-centre",
+        "osmId": "way/860522849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85089,
+          1.29853
+        ]
+      },
+      "properties": {
+        "name": "Singapore Calligraphy Centre",
+        "category": "community-centre",
+        "osmId": "way/172596706"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85482,
+          1.29606
+        ]
+      },
+      "properties": {
+        "name": "Singapore Hainan Society",
+        "category": "community-centre",
+        "osmId": "node/5855481788"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85303,
+          1.31473
+        ]
+      },
+      "properties": {
+        "name": "Singapore Indian Fine Arts Society",
+        "category": "community-centre",
+        "url": "https://www.sifas.org/",
+        "osmId": "way/1039624258"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85957,
+          1.31258
+        ]
+      },
+      "properties": {
+        "name": "Singapore Lee Clan General Association",
+        "category": "community-centre",
+        "osmId": "node/4745185229"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88832,
+          1.31189
+        ]
+      },
+      "properties": {
+        "name": "Singapore Merchant Tailors' Association",
+        "category": "community-centre",
+        "osmId": "node/4697957726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85293,
+          1.30012
+        ]
+      },
+      "properties": {
+        "name": "Stamford Arts Centre",
+        "category": "community-centre",
+        "osmId": "way/172596723"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.72187,
+          1.33535
+        ]
+      },
+      "properties": {
+        "name": "Taman Jurong Community Club",
+        "category": "community-centre",
+        "osmId": "way/107578325"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.93444,
+          1.35533
+        ]
+      },
+      "properties": {
+        "name": "Tampines Central Community Club",
+        "category": "community-centre",
+        "osmId": "way/175179311"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94769,
+          1.34583
+        ]
+      },
+      "properties": {
+        "name": "Tampines Changkat Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367647"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.95461,
+          1.35339
+        ]
+      },
+      "properties": {
+        "name": "Tampines East Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367648"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94663,
+          1.35731
+        ]
+      },
+      "properties": {
+        "name": "Tampines North Community Club",
+        "category": "community-centre",
+        "osmId": "way/264448072"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.93576,
+          1.34877
+        ]
+      },
+      "properties": {
+        "name": "Tampines West Community Club",
+        "category": "community-centre",
+        "osmId": "way/175182324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.82691,
+          1.32339
+        ]
+      },
+      "properties": {
+        "name": "Tanglin Community Club",
+        "category": "community-centre",
+        "url": "https://www.pa.gov.sg/our-network/community-clubs/Locate-CC/detail/Tanglin-Community-Club",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "osmId": "way/254607331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84161,
+          1.27621
+        ]
+      },
+      "properties": {
+        "name": "Tanjong Pagar Community Club",
+        "category": "community-centre",
+        "osmId": "way/295367649"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83499,
+          1.35231
+        ]
+      },
+      "properties": {
+        "name": "Taylors Arts Studio",
+        "category": "community-centre",
+        "osmId": "node/4749237932"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.70166,
+          1.37222
+        ]
+      },
+      "properties": {
+        "name": "Teen Challenge Singapore",
+        "category": "community-centre",
+        "osmId": "node/4459118427"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91039,
+          1.31431
+        ]
+      },
+      "properties": {
+        "name": "Telok Kurau Studios",
+        "category": "community-centre",
+        "osmId": "way/1149673699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90326,
+          1.32066
+        ]
+      },
+      "properties": {
+        "name": "Tembusu Senior Activity Centre",
+        "category": "community-centre",
+        "osmId": "node/8496654267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7347,
+          1.35687
+        ]
+      },
+      "properties": {
+        "name": "Tengah Community Centre",
+        "category": "community-centre",
+        "osmId": "way/750992379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85084,
+          1.28801
+        ]
+      },
+      "properties": {
+        "name": "The Arts House",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su,PH 10:00-22:00",
+        "osmId": "node/4670653220"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85105,
+          1.2886
+        ]
+      },
+      "properties": {
+        "name": "The Arts House At The Old Parliament",
+        "category": "community-centre",
+        "url": "https://www.theartshouse.sg/",
+        "opening_hours": "10:00-22:00",
+        "osmId": "node/4670653219"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83597,
+          1.27656
+        ]
+      },
+      "properties": {
+        "name": "The Attic by SG Montessori #02-03",
+        "category": "community-centre",
+        "url": "https://sgmontessorimoms.simplybook.asia/v2/",
+        "osmId": "node/9143004940"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85339,
+          1.2986
+        ]
+      },
+      "properties": {
+        "name": "The Chinese Opera Institute",
+        "category": "community-centre",
+        "url": "https://www.coi.org.sg/",
+        "osmId": "node/2502386777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.70447,
+          1.34032
+        ]
+      },
+      "properties": {
+        "name": "The Frontier Community Club",
+        "category": "community-centre",
+        "osmId": "way/96696096"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90622,
+          1.30694
+        ]
+      },
+      "properties": {
+        "name": "The Gallery House",
+        "category": "community-centre",
+        "osmId": "node/5414652958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89958,
+          1.40199
+        ]
+      },
+      "properties": {
+        "name": "The Lighthouse",
+        "category": "community-centre",
+        "url": "https://suncaresg.com/",
+        "osmId": "way/543779832"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.86245,
+          1.31024
+        ]
+      },
+      "properties": {
+        "name": "The Martial Arts Centre",
+        "category": "community-centre",
+        "osmId": "node/7184153251"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87409,
+          1.37008
+        ]
+      },
+      "properties": {
+        "name": "The Serangoon CC",
+        "category": "community-centre",
+        "url": "https://www.onepa.gov.sg/cc/the-serangoon-cc?",
+        "opening_hours": "09:00-21:00",
+        "osmId": "way/295367650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83908,
+          1.29432
+        ]
+      },
+      "properties": {
+        "name": "The Singapore Buddhist Lodge",
+        "category": "community-centre",
+        "osmId": "node/5869750885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84918,
+          1.29448
+        ]
+      },
+      "properties": {
+        "name": "The Substation",
+        "category": "community-centre",
+        "osmId": "way/127348523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85104,
+          1.29862
+        ]
+      },
+      "properties": {
+        "name": "The Theatre Practice",
+        "category": "community-centre",
+        "url": "http://www.practice.org.sg/",
+        "osmId": "way/172596727"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90327,
+          1.32049
+        ]
+      },
+      "properties": {
+        "name": "THK Pan-Disability Centre @ Eunos",
+        "category": "community-centre",
+        "osmId": "node/8496654291"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8364,
+          1.35141
+        ]
+      },
+      "properties": {
+        "name": "Thomson Community Club",
+        "category": "community-centre",
+        "osmId": "node/9457435186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83191,
+          1.28348
+        ]
+      },
+      "properties": {
+        "name": "Tiong Bahru Community Centre",
+        "category": "community-centre",
+        "osmId": "way/172242430"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85033,
+          1.33479
+        ]
+      },
+      "properties": {
+        "name": "Toa Payoh Central Community Club",
+        "category": "community-centre",
+        "osmId": "way/170402337"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8547,
+          1.33627
+        ]
+      },
+      "properties": {
+        "name": "Toa Payoh East Community Club",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 09:00-22:00; PH off",
+        "osmId": "way/169518582"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85938,
+          1.33474
+        ]
+      },
+      "properties": {
+        "name": "Toa Payoh South Community Club",
+        "category": "community-centre",
+        "osmId": "way/169538533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84497,
+          1.33516
+        ]
+      },
+      "properties": {
+        "name": "Toa Payoh West CC",
+        "category": "community-centre",
+        "osmId": "way/170089575"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84516,
+          1.33535
+        ]
+      },
+      "properties": {
+        "name": "Toa Payoh West Community Club",
+        "category": "community-centre",
+        "osmId": "node/9457438293"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87625,
+          1.30207
+        ]
+      },
+      "properties": {
+        "name": "TOUCH Youth",
+        "category": "community-centre",
+        "osmId": "node/5808854448"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84612,
+          1.29848
+        ]
+      },
+      "properties": {
+        "name": "Visual Arts Centre",
+        "category": "community-centre",
+        "osmId": "way/1061063331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85145,
+          1.29124
+        ]
+      },
+      "properties": {
+        "name": "VOS @ Adelphi",
+        "category": "community-centre",
+        "osmId": "node/8527367907"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7649,
+          1.30281
+        ]
+      },
+      "properties": {
+        "name": "West Coast Community Centre",
+        "category": "community-centre",
+        "osmId": "way/173552206"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83671,
+          1.30147
+        ]
+      },
+      "properties": {
+        "name": "WeTuft",
+        "category": "community-centre",
+        "opening_hours": "10:00-22:00",
+        "osmId": "node/11104412905"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85706,
+          1.32481
+        ]
+      },
+      "properties": {
+        "name": "Whampoa Community Club",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 09:00-21:30",
+        "osmId": "way/295367651"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.78532,
+          1.43186
+        ]
+      },
+      "properties": {
+        "name": "Woodgrove Community Centre",
+        "category": "community-centre",
+        "osmId": "node/2990751463"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.78823,
+          1.4398
+        ]
+      },
+      "properties": {
+        "name": "Woodlands Community Club",
+        "category": "community-centre",
+        "osmId": "way/125490424"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.80253,
+          1.43903
+        ]
+      },
+      "properties": {
+        "name": "Woodlands Galaxy Community Club",
+        "category": "community-centre",
+        "osmId": "way/189021410"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85322,
+          1.29699
+        ]
+      },
+      "properties": {
+        "name": "XM Studios",
+        "category": "community-centre",
+        "url": "https://www.xm-studios.com/",
+        "osmId": "node/8059378087"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74482,
+          1.39474
+        ]
+      },
+      "properties": {
+        "name": "Yew Tee Community Club",
+        "category": "community-centre",
+        "osmId": "way/233756426"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84142,
+          1.3814
+        ]
+      },
+      "properties": {
+        "name": "Yio Chu Kang Community Club",
+        "category": "community-centre",
+        "osmId": "way/158228643"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.73711,
+          1.33987
+        ]
+      },
+      "properties": {
+        "name": "Yuhua Community Club",
+        "category": "community-centre",
+        "osmId": "way/108729792"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77477,
+          1.2985
+        ]
+      },
+      "properties": {
+        "name": "Yusof Ishak House",
+        "category": "community-centre",
+        "osmId": "way/54583491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77173,
+          1.38685
+        ]
+      },
+      "properties": {
+        "name": "Zhenghua Community Club",
+        "category": "community-centre",
+        "osmId": "way/176174505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.76318,
+          1.38616
+        ]
+      },
+      "properties": {
+        "name": "Zhenghua-Senja Square RC",
+        "category": "community-centre",
+        "osmId": "way/989355112"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84549,
+          1.2824
+        ]
+      },
+      "properties": {
+        "name": "Zi Jung Cultural Centre",
+        "category": "community-centre",
+        "osmId": "node/4723314851"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84558,
+          1.3748
+        ]
+      },
+      "properties": {
+        "name": "Ang Mo Kio Public Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "osmId": "way/31307895"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.93174,
+          1.32662
+        ]
+      },
+      "properties": {
+        "name": "Bedok Public Library",
+        "category": "library",
+        "osmId": "node/5206479111"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84885,
+          1.34995
+        ]
+      },
+      "properties": {
+        "name": "Bishan Public Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "osmId": "node/9457437924"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.74914,
+          1.34966
+        ]
+      },
+      "properties": {
+        "name": "Bukit Batok Public Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/1743938506"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.76456,
+          1.37969
+        ]
+      },
+      "properties": {
+        "name": "Bukit Panjang Public Library",
+        "category": "library",
+        "url": "https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations/libraries/bukit-panjang-public-library",
+        "opening_hours": "11:00-21:00; PH off",
+        "osmId": "node/2990751445"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81818,
+          1.31875
+        ]
+      },
+      "properties": {
+        "name": "C J Koh Law Library",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-18:00, Sa,Su,PH off",
+        "osmId": "way/455160302"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.82328,
+          1.28412
+        ]
+      },
+      "properties": {
+        "name": "Casual Poet Library",
+        "category": "library",
+        "url": "https://casualpoetlibrary.com/",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "node/12091936066"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.80361,
+          1.2863
+        ]
+      },
+      "properties": {
+        "name": "Casual Poet Library",
+        "category": "library",
+        "url": "https://casualpoetlibrary.com/",
+        "opening_hours": "Tu-Su 10:00-21:00",
+        "osmId": "node/13531951022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77308,
+          1.29662
+        ]
+      },
+      "properties": {
+        "name": "Central Library",
+        "category": "library",
+        "osmId": "way/54583490"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89391,
+          1.37239
+        ]
+      },
+      "properties": {
+        "name": "Cheng San Public Library",
+        "category": "library",
+        "osmId": "node/2990751447"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77339,
+          1.29695
+        ]
+      },
+      "properties": {
+        "name": "Chinese Library",
+        "category": "library",
+        "osmId": "way/140087374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7451,
+          1.38515
+        ]
+      },
+      "properties": {
+        "name": "Choa Chu Kang Public Library",
+        "category": "library",
+        "osmId": "node/2990751448"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.76402,
+          1.31468
+        ]
+      },
+      "properties": {
+        "name": "Clementi Public Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/2990751466"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88587,
+          1.31741
+        ]
+      },
+      "properties": {
+        "name": "Geylang East Public Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 10:00-21:00; PH off; Dec 24 10:00-17:00; Dec 31 10:00-17:00",
+        "osmId": "node/6404065371"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77441,
+          1.31133
+        ]
+      },
+      "properties": {
+        "name": "Hilltop Haven",
+        "category": "library",
+        "osmId": "way/104660788"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77444,
+          1.29302
+        ]
+      },
+      "properties": {
+        "name": "Hon Sui Sen Memorial Library",
+        "category": "library",
+        "opening_hours": "Mo-Sa 07:00-23:00",
+        "osmId": "way/54619685"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79325,
+          1.29785
+        ]
+      },
+      "properties": {
+        "name": "Infant Library",
+        "category": "library",
+        "osmId": "node/11059743470"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77697,
+          1.29095
+        ]
+      },
+      "properties": {
+        "name": "ISEAS Library",
+        "category": "library",
+        "url": "https://www.iseas.edu.sg/library/",
+        "opening_hours": "Mo-Th 08:30-17:45; Fr 08:30-17:15; Sa-Su off; PH off",
+        "osmId": "way/607364612"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79208,
+          1.29752
+        ]
+      },
+      "properties": {
+        "name": "Junior Library",
+        "category": "library",
+        "osmId": "node/11059743469"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.73957,
+          1.33273
+        ]
+      },
+      "properties": {
+        "name": "Jurong Regional Library",
+        "category": "library",
+        "opening_hours": "10:00-21:00; PH off",
+        "osmId": "way/103751890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.70476,
+          1.34042
+        ]
+      },
+      "properties": {
+        "name": "Jurong West Library",
+        "category": "library",
+        "osmId": "way/96696098"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84884,
+          1.29517
+        ]
+      },
+      "properties": {
+        "name": "Kwa Geok Choo Law Library",
+        "category": "library",
+        "osmId": "node/4748528992"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77984,
+          1.30861
+        ]
+      },
+      "properties": {
+        "name": "Library",
+        "category": "library",
+        "osmId": "way/104660992"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8449,
+          1.28491
+        ]
+      },
+      "properties": {
+        "name": "library@chinatown",
+        "category": "library",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/2990750577"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8232,
+          1.26378
+        ]
+      },
+      "properties": {
+        "name": "library@harbourfront",
+        "category": "library",
+        "url": "https://www.nlb.gov.sg/VisitUs/BranchDetails/tabid/140/bid/362/Default.aspx?branch=library%40harbourfront",
+        "opening_hours": "11:00-21:00; PH closed \"Closes earlier at 17:00 on eves of Christmas + New Year + CNY\"",
+        "osmId": "node/6157845530"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83968,
+          1.30038
+        ]
+      },
+      "properties": {
+        "name": "library@Orchard",
+        "category": "library",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/3307616670"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77688,
+          1.33367
+        ]
+      },
+      "properties": {
+        "name": "Lien Ying Chow Library",
+        "category": "library",
+        "osmId": "node/1721874810"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90976,
+          1.30497
+        ]
+      },
+      "properties": {
+        "name": "Marine Parade Public Library",
+        "category": "library",
+        "osmId": "node/2990751453"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.78163,
+          1.29526
+        ]
+      },
+      "properties": {
+        "name": "Medical Library",
+        "category": "library",
+        "osmId": "way/141913012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.78173,
+          1.29696
+        ]
+      },
+      "properties": {
+        "name": "Medicine+Science Library",
+        "category": "library",
+        "osmId": "way/141913116"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77276,
+          1.30201
+        ]
+      },
+      "properties": {
+        "name": "Music Library",
+        "category": "library",
+        "osmId": "node/11018992680"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85425,
+          1.29762
+        ]
+      },
+      "properties": {
+        "name": "National Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 10:00-21:00;PH off",
+        "osmId": "way/44414539"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85032,
+          1.33364
+        ]
+      },
+      "properties": {
+        "name": "nlb_logo",
+        "category": "library",
+        "osmId": "node/9938262351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77015,
+          1.30623
+        ]
+      },
+      "properties": {
+        "name": "Node",
+        "category": "library",
+        "osmId": "way/1135724716"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94992,
+          1.37251
+        ]
+      },
+      "properties": {
+        "name": "Pasir Ris Public Library",
+        "category": "library",
+        "url": "https://www.nlb.gov.sg/main/home",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/2990751455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.75125,
+          1.46729
+        ]
+      },
+      "properties": {
+        "name": "Perbadanan Perpustakaan Awam Johor",
+        "category": "library",
+        "osmId": "way/390607655"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90556,
+          1.40901
+        ]
+      },
+      "properties": {
+        "name": "Punggol Regional Library",
+        "category": "library",
+        "url": "https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations/libraries/punggol-regional-library",
+        "opening_hours": "Mo-Su 10:00-21:00; PH -1 day 10:00-17:00; PH off",
+        "osmId": "node/10102519901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.80543,
+          1.29861
+        ]
+      },
+      "properties": {
+        "name": "Queenstown Community Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "osmId": "way/52975976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83997,
+          1.3386
+        ]
+      },
+      "properties": {
+        "name": "S.A.V.H. Library",
+        "category": "library",
+        "osmId": "node/1208261385"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81946,
+          1.44831
+        ]
+      },
+      "properties": {
+        "name": "Sembawang Public Library",
+        "category": "library",
+        "url": "https://www.nlb.gov.sg/main/home",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/2990751459"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89469,
+          1.39189
+        ]
+      },
+      "properties": {
+        "name": "Sengkang Public Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 11:00-21:00; PH closed",
+        "osmId": "node/2990751461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79157,
+          1.29711
+        ]
+      },
+      "properties": {
+        "name": "Senior Library",
+        "category": "library",
+        "osmId": "node/11059743468"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87296,
+          1.35059
+        ]
+      },
+      "properties": {
+        "name": "Serangoon Public Library",
+        "category": "library",
+        "osmId": "node/2990751462"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77544,
+          1.29132
+        ]
+      },
+      "properties": {
+        "name": "Sheares Library",
+        "category": "library",
+        "osmId": "node/5922602926"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7977,
+          1.30788
+        ]
+      },
+      "properties": {
+        "name": "Sitorus Library",
+        "category": "library",
+        "osmId": "node/11059743467"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.87416,
+          1.30194
+        ]
+      },
+      "properties": {
+        "name": "Sports Hub Library",
+        "category": "library",
+        "url": "https://sportshub.spydus.com.sg/",
+        "osmId": "way/358462344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94103,
+          1.35272
+        ]
+      },
+      "properties": {
+        "name": "Tampines Regional Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "osmId": "node/5813931530"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9326,
+          1.34492
+        ]
+      },
+      "properties": {
+        "name": "Temasek Polytechnic Library",
+        "category": "library",
+        "osmId": "node/1394607372"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.89237,
+          1.3196
+        ]
+      },
+      "properties": {
+        "name": "The LLibrary",
+        "category": "library",
+        "url": "https://www.lli.sg/content/lli/home/featured-service/the-llibrary.html",
+        "opening_hours": "Mo-Sa 08:30-22:00",
+        "osmId": "node/6347066485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85046,
+          1.3335
+        ]
+      },
+      "properties": {
+        "name": "Toa Payoh Public Library",
+        "category": "library",
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "osmId": "way/122728028"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.78719,
+          1.43491
+        ]
+      },
+      "properties": {
+        "name": "Woodlands Regional Library",
+        "category": "library",
+        "osmId": "node/1847853715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77256,
+          1.30721
+        ]
+      },
+      "properties": {
+        "name": "Yale-NUS College Library",
+        "category": "library",
+        "osmId": "node/4611330099"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83647,
+          1.42936
+        ]
+      },
+      "properties": {
+        "name": "Yishun Public Library",
+        "category": "library",
+        "url": "https://www.nlb.gov.sg/",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/2990751464"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94102,
+          1.35238
+        ]
+      },
+      "properties": {
+        "name": "MakeIT At Tampines",
+        "category": "makerspace",
+        "opening_hours": "We-Su 12:00-20:30; Mo-Tu closed",
+        "osmId": "node/9810686290"
+      }
+    }
+  ]
+}

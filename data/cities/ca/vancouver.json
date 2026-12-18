@@ -1,0 +1,82 @@
+{
+  "name": "Vancouver",
+  "country": "CA",
+  "slug": "vancouver",
+  "lat": 49.2827,
+  "lon": -123.1207,
+  "links": [
+    {
+      "title": "City of Vancouver Events — official calendar",
+      "url": "https://www.trumba.com/calendars/city-of-vancouver-events",
+      "type": "official",
+      "language": "en",
+      "description": "Official events calendar of the City of Vancouver (hosted on Trumba).",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Vancouver Events Calendar — Destination Vancouver",
+      "url": "https://www.destinationvancouver.com/events/events-calendar",
+      "type": "events",
+      "language": "en",
+      "description": "Official visitor events calendar for Vancouver.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Vancouver",
+      "url": "https://www.meetup.com/find/?location=Vancouver%2C%20BC",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Vancouver.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "CharityVillage — charities and nonprofits",
+      "url": "https://www.charityvillage.com/",
+      "type": "associations",
+      "language": "en",
+      "description": "Canada's largest charity and nonprofit directory — search by Vancouver, BC.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "List of Vancouver Clubs — UBC Wiki",
+      "url": "https://wiki.ubc.ca/List_of_Vancouver_Clubs",
+      "type": "students",
+      "language": "en",
+      "description": "List of student clubs at UBC and around Vancouver.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Vancouver",
+      "url": "https://www.internations.org/vancouver-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Vancouver.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ISSofBC — Immigrant Services Society of BC",
+      "url": "https://www.issbc.org/",
+      "type": "expats",
+      "language": "en",
+      "description": "Services and programs for newcomers and immigrants in Vancouver and British Columbia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer BC",
+      "url": "https://www.volunteerbc.bc.ca/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Provincial hub for volunteering in British Columbia: find opportunities near Vancouver.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

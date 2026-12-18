@@ -1,0 +1,8243 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15929,
+          19.40014
+        ]
+      },
+      "properties": {
+        "name": "Alma Café",
+        "category": "cafe",
+        "url": "https://www.almacafemx.com/",
+        "osmId": "node/12484754502"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14402,
+          19.37068
+        ]
+      },
+      "properties": {
+        "name": "Almanegra Café",
+        "category": "cafe",
+        "url": "https://almanegra.cafe/",
+        "opening_hours": "Mo-Su 09:00-19:00",
+        "osmId": "node/8843502572"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13545,
+          19.38935
+        ]
+      },
+      "properties": {
+        "name": "Amorês Churros & Waffles",
+        "category": "cafe",
+        "url": "https://instagram.com/amores.churros",
+        "opening_hours": "Mo-Su 09:00-21:30",
+        "osmId": "node/11053915496"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18505,
+          19.40338
+        ]
+      },
+      "properties": {
+        "name": "Anversa",
+        "category": "cafe",
+        "url": "https://www.sindelantal.mx/delivery/miguel-hidalgo-df/anversa-sucursal-tacubaya-escandon",
+        "opening_hours": "Mo-Sa 09:00-21:00",
+        "osmId": "node/6279065885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15841,
+          19.42736
+        ]
+      },
+      "properties": {
+        "name": "BAD!",
+        "category": "cafe",
+        "url": "https://www.eldesayunoestuamigo.com/",
+        "opening_hours": "Mo-Fr 08:00-15:00; Sa-Su 09:00-16:00",
+        "osmId": "node/11477023254"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19256,
+          19.42829
+        ]
+      },
+      "properties": {
+        "name": "Baia Café",
+        "category": "cafe",
+        "url": "https://baiacafe.com/",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 08:30-18:30",
+        "osmId": "node/11196610637"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1632,
+          19.34857
+        ]
+      },
+      "properties": {
+        "name": "Boicot Café (Coyoacán)",
+        "category": "cafe",
+        "url": "https://www.boicotcafe.com/",
+        "osmId": "node/10602350589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19699,
+          19.43024
+        ]
+      },
+      "properties": {
+        "name": "Boicot Café Polanco",
+        "category": "cafe",
+        "url": "https://www.boicotcafe.com/",
+        "osmId": "node/10602444043"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17163,
+          19.40597
+        ]
+      },
+      "properties": {
+        "name": "Bola de Oro",
+        "category": "cafe",
+        "url": "https://www.boladeoro.com.mx/",
+        "osmId": "node/3649527396"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14879,
+          19.36919
+        ]
+      },
+      "properties": {
+        "name": "Bon Vivant Café",
+        "category": "cafe",
+        "url": "https://m.facebook.com/Bon-Vivant-Cafe-1791241561200971/",
+        "osmId": "node/4709210892"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16658,
+          19.39629
+        ]
+      },
+      "properties": {
+        "name": "Brewklyn",
+        "category": "cafe",
+        "url": "https://brewklyn.mx/",
+        "opening_hours": "Mo-Su 12:00-21:00",
+        "osmId": "node/8837172253"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13761,
+          19.43572
+        ]
+      },
+      "properties": {
+        "name": "Café de Tacuba",
+        "category": "cafe",
+        "url": "https://cafedetacuba.mx/",
+        "opening_hours": "08:00-23:30",
+        "osmId": "node/4181864727"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1509,
+          19.43086
+        ]
+      },
+      "properties": {
+        "name": "Café Dondé",
+        "category": "cafe",
+        "url": "https://linktr.ee/cafedonde",
+        "opening_hours": "Mo-Su 08:00-19:00",
+        "osmId": "node/13138447701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1651,
+          19.35228
+        ]
+      },
+      "properties": {
+        "name": "Café El Jarocho",
+        "category": "cafe",
+        "url": "www.cafeeljarocho.com.mx",
+        "osmId": "node/2562317485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16076,
+          19.42532
+        ]
+      },
+      "properties": {
+        "name": "Café Nin",
+        "category": "cafe",
+        "url": "https://www.cafenin.com.mx/",
+        "opening_hours": "Mo-Sa 07:00-21:00; Su 07:30-18:00",
+        "osmId": "node/6284918785"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16634,
+          19.39583
+        ]
+      },
+      "properties": {
+        "name": "Café Passmar",
+        "category": "cafe",
+        "url": "https://www.cafepassmar.com/",
+        "opening_hours": "Mo-Sa 07:30-19:30",
+        "osmId": "node/3445441092"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18068,
+          19.33525
+        ]
+      },
+      "properties": {
+        "name": "Café Rébora",
+        "category": "cafe",
+        "url": "https://www.facebook.com/Caf%C3%A9-R%C3%A9bora-376597155838214/?fref=ts",
+        "opening_hours": "Mo-Fr 7:00-21:30; Sa 8:00-16:30",
+        "osmId": "node/3806156061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17136,
+          19.34137
+        ]
+      },
+      "properties": {
+        "name": "Café Rikami",
+        "category": "cafe",
+        "url": "https://www.saketo.com/",
+        "opening_hours": "Mo-Th 09:00-14:00, 15:00-18:00; Fr 09:00-13:00",
+        "osmId": "node/1582065361"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16944,
+          19.34817
+        ]
+      },
+      "properties": {
+        "name": "Café Ruta de la Seda",
+        "category": "cafe",
+        "url": "https://www.caferutadelaseda.com/",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "osmId": "node/4340195747"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1215,
+          19.33749
+        ]
+      },
+      "properties": {
+        "name": "Cafeleería",
+        "category": "cafe",
+        "url": "https://cafeleeria.org/",
+        "opening_hours": "Mo-Sa 11:00-21:00",
+        "osmId": "node/9464711727"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16558,
+          19.34505
+        ]
+      },
+      "properties": {
+        "name": "Cafetzalli",
+        "category": "cafe",
+        "url": "http://www.chiapaspresente.com.mx/",
+        "osmId": "node/5260399522"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15996,
+          19.41849
+        ]
+      },
+      "properties": {
+        "name": "Caravanserai",
+        "category": "cafe",
+        "url": "http://www.caravanserai.com.mx/",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/4485019178"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17377,
+          19.40917
+        ]
+      },
+      "properties": {
+        "name": "Cardinal Coffee House",
+        "category": "cafe",
+        "url": "http://www.casacardinal.mx/",
+        "opening_hours": "Mo-Fr 08:00-20:00, Sa 08:30-21:30, Su 08:30-19:30",
+        "osmId": "node/8237703217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17022,
+          19.40575
+        ]
+      },
+      "properties": {
+        "name": "Catfecito",
+        "category": "cafe",
+        "url": "https://gatogazzu.org/catfecito/",
+        "osmId": "node/9823161972"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19299,
+          19.43028
+        ]
+      },
+      "properties": {
+        "name": "Chai",
+        "category": "cafe",
+        "url": "https://www.chai.com.mx/",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "osmId": "node/4532801505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1935,
+          19.34177
+        ]
+      },
+      "properties": {
+        "name": "Cheesecake Delivery Jardín San Ángel",
+        "category": "cafe",
+        "url": "https://www.facebook.com/profile.php?id=100063241028401",
+        "opening_hours": "Mo-Sa 14:00-21:00",
+        "osmId": "node/10166786924"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19356,
+          19.44091
+        ]
+      },
+      "properties": {
+        "name": "Chez Vous #Timecafe",
+        "category": "cafe",
+        "url": "https://chezvoustimecafe.com/",
+        "opening_hours": "Su-Th 07:30-21:30; Fr-Sa 07:30-22:00",
+        "osmId": "node/11247032637"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16086,
+          19.42489
+        ]
+      },
+      "properties": {
+        "name": "Chez Vous #Timecafé",
+        "category": "cafe",
+        "url": "https://chezvoustimecafe.com/",
+        "opening_hours": "Su-Th 07:30-21:30; Fr,Sa 07:30-22:00",
+        "osmId": "node/11458373394"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17703,
+          19.38627
+        ]
+      },
+      "properties": {
+        "name": "Chiandoni",
+        "category": "cafe",
+        "url": "https://m.facebook.com/Chiandoni-oficial-305938346257345/",
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "osmId": "node/473826898"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17302,
+          19.40695
+        ]
+      },
+      "properties": {
+        "name": "Chiquitito Café",
+        "category": "cafe",
+        "url": "http://www.chiquititocafe.com/",
+        "opening_hours": "Mo-Fr 07:30-20:30, Su 08:30-19:00, Sa 07:30-20:30",
+        "osmId": "node/4103943390"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21131,
+          19.42763
+        ]
+      },
+      "properties": {
+        "name": "Chiquitito Café",
+        "category": "cafe",
+        "url": "http://chiquititocafe.com/",
+        "opening_hours": "Mo-Su 07:30-20:30",
+        "osmId": "node/8238452517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18134,
+          19.43165
+        ]
+      },
+      "properties": {
+        "name": "Churreria El Moro",
+        "category": "cafe",
+        "url": "https://elmoro.mx/",
+        "opening_hours": "Mo-Sa 07:00-23:00; Su 09:00-23:00",
+        "osmId": "node/6835305790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16867,
+          19.41113
+        ]
+      },
+      "properties": {
+        "name": "Churreria El Moro Condesa",
+        "category": "cafe",
+        "url": "https://elmoro.mx/ubicaciones/",
+        "osmId": "node/5087265222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15854,
+          19.42779
+        ]
+      },
+      "properties": {
+        "name": "Cicatriz",
+        "category": "cafe",
+        "url": "https://www.cicatrizcafe.com/",
+        "opening_hours": "Mo-Su 09:00-24:00",
+        "osmId": "node/4695884289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14763,
+          19.383
+        ]
+      },
+      "properties": {
+        "name": "Cielito Querido Café",
+        "category": "cafe",
+        "url": "https://www.cielitoquerido.com.mx/",
+        "opening_hours": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-21:00",
+        "osmId": "node/5852132031"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17199,
+          19.3924
+        ]
+      },
+      "properties": {
+        "name": "Coffeefy",
+        "category": "cafe",
+        "url": "https://coffeefy.com.mx/",
+        "osmId": "node/12737525202"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16175,
+          19.41968
+        ]
+      },
+      "properties": {
+        "name": "Constela Café",
+        "category": "cafe",
+        "url": "https://constelacafe.com/",
+        "opening_hours": "Mo-Th 08:00-20:00; Fr-Su 08:00-21:00",
+        "osmId": "node/9630408073"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17649,
+          19.33267
+        ]
+      },
+      "properties": {
+        "name": "Cooperativa Las 400 voces",
+        "category": "cafe",
+        "url": "https://www.facebook.com/las400voces/",
+        "opening_hours": "Mo-Sa 07:00-21:00",
+        "osmId": "way/418123322"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17497,
+          19.4906
+        ]
+      },
+      "properties": {
+        "name": "Corazón de México Cafe",
+        "category": "cafe",
+        "url": "https://cafecorazondemexico.com/",
+        "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 10:00-20:00",
+        "osmId": "node/12094564201"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15364,
+          19.43324
+        ]
+      },
+      "properties": {
+        "name": "Cúpula de Oro",
+        "category": "cafe",
+        "url": "https://www.hotelimperial.mx/cafeteria-cupula-de-oro.html",
+        "opening_hours": "Mo-Su 07:00-17:00",
+        "osmId": "node/11579612868"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.27048,
+          19.40112
+        ]
+      },
+      "properties": {
+        "name": "Academia Rivero",
+        "category": "community-centre",
+        "osmId": "node/12554409153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.27051,
+          19.40115
+        ]
+      },
+      "properties": {
+        "name": "Acadez",
+        "category": "community-centre",
+        "osmId": "node/12572858105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21468,
+          19.45085
+        ]
+      },
+      "properties": {
+        "name": "Administracion",
+        "category": "community-centre",
+        "osmId": "way/668743234"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.23824,
+          19.49546
+        ]
+      },
+      "properties": {
+        "name": "Agora",
+        "category": "community-centre",
+        "osmId": "node/5474373151"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.26975,
+          19.43002
+        ]
+      },
+      "properties": {
+        "name": "Alcoholicos Anonimos Seccion Mexico",
+        "category": "community-centre",
+        "osmId": "node/12590307953"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.23788,
+          19.38566
+        ]
+      },
+      "properties": {
+        "name": "Antigua Fábrica de Pólvora y Explosivos",
+        "category": "community-centre",
+        "osmId": "node/9679478117"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20656,
+          19.4557
+        ]
+      },
+      "properties": {
+        "name": "Argentina",
+        "category": "community-centre",
+        "osmId": "way/1424222670"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20174,
+          19.36241
+        ]
+      },
+      "properties": {
+        "name": "Asociación México Japonesa",
+        "category": "community-centre",
+        "osmId": "way/55177351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20204,
+          19.36233
+        ]
+      },
+      "properties": {
+        "name": "Asociación México Japonesa A. C.",
+        "category": "community-centre",
+        "osmId": "node/4827456121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21275,
+          19.4341
+        ]
+      },
+      "properties": {
+        "name": "Asociación Montañesa de México",
+        "category": "community-centre",
+        "osmId": "node/4544757761"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15823,
+          19.42898
+        ]
+      },
+      "properties": {
+        "name": "Ateneo Español de México",
+        "category": "community-centre",
+        "url": "https://www.ateneoesmex.com/",
+        "opening_hours": "\"Agenda tu cita\"",
+        "osmId": "way/1230248483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.01632,
+          19.42245
+        ]
+      },
+      "properties": {
+        "name": "Auditorio la Salle",
+        "category": "community-centre",
+        "osmId": "node/10220628517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17558,
+          19.32368
+        ]
+      },
+      "properties": {
+        "name": "Aula Hómero Gómez",
+        "category": "community-centre",
+        "osmId": "node/12846816363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18074,
+          19.32404
+        ]
+      },
+      "properties": {
+        "name": "Aula Magna P",
+        "category": "community-centre",
+        "osmId": "node/13055586715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08444,
+          19.33336
+        ]
+      },
+      "properties": {
+        "name": "Bellavista",
+        "category": "community-centre",
+        "osmId": "way/558523555"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07761,
+          19.46328
+        ]
+      },
+      "properties": {
+        "name": "Bosque de San Juan de Aragon",
+        "category": "community-centre",
+        "osmId": "way/1461749106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12363,
+          19.43067
+        ]
+      },
+      "properties": {
+        "name": "Brigada Callejera Elisa Martinez",
+        "category": "community-centre",
+        "url": "http://brigadaac.mayfirst.org/",
+        "osmId": "node/12852276595"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0559,
+          19.49092
+        ]
+      },
+      "properties": {
+        "name": "Carmen Maza de Del Mazo",
+        "category": "community-centre",
+        "osmId": "way/1178481586"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08439,
+          19.41371
+        ]
+      },
+      "properties": {
+        "name": "carpa comunitaria",
+        "category": "community-centre",
+        "opening_hours": "24/7",
+        "osmId": "way/1310381045"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08795,
+          19.42024
+        ]
+      },
+      "properties": {
+        "name": "Carpa Comunitaria Cultural",
+        "category": "community-centre",
+        "osmId": "way/553233348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17212,
+          19.42335
+        ]
+      },
+      "properties": {
+        "name": "Casa Chiapas CDMX",
+        "category": "community-centre",
+        "osmId": "node/13811907186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.03447,
+          19.39653
+        ]
+      },
+      "properties": {
+        "name": "Casa de Cultura",
+        "category": "community-centre",
+        "osmId": "node/9099179699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17101,
+          19.34937
+        ]
+      },
+      "properties": {
+        "name": "Casa de Cultura \"Jesús Reyes Heroles\"",
+        "category": "community-centre",
+        "url": "http://coyoacan.df.gob.mx/conoce-coyoacan/cultura/casas-de-cultura/",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "osmId": "node/4340242698"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13703,
+          19.3736
+        ]
+      },
+      "properties": {
+        "name": "Casa de cultura \"Zacahuitzco\"",
+        "category": "community-centre",
+        "osmId": "way/1194190512"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.27079,
+          19.44877
+        ]
+      },
+      "properties": {
+        "name": "Casa De Cultura De Chamapa",
+        "category": "community-centre",
+        "osmId": "node/12590212428"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17379,
+          19.55096
+        ]
+      },
+      "properties": {
+        "name": "Casa de Cultura Guillermo Padilla Díaz de León",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 08:30-20:30",
+        "osmId": "way/1020040191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13138,
+          19.47423
+        ]
+      },
+      "properties": {
+        "name": "Casa de Cultura José Ma. Velazco",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 08:00-20:15; Sa 08:00-17:00",
+        "osmId": "node/13625634001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13949,
+          19.51247
+        ]
+      },
+      "properties": {
+        "name": "Casa de Cultura Juventino Rosas",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 08:00-21:00",
+        "osmId": "way/544908727"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18614,
+          19.44156
+        ]
+      },
+      "properties": {
+        "name": "Casa de Cultura Lago Alberto",
+        "category": "community-centre",
+        "osmId": "way/1046393094"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10959,
+          19.39741
+        ]
+      },
+      "properties": {
+        "name": "Casa de Cultura Las Jarillas",
+        "category": "community-centre",
+        "osmId": "way/890055134"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16244,
+          19.42827
+        ]
+      },
+      "properties": {
+        "name": "Casa de Francia",
+        "category": "community-centre",
+        "url": "https://ifal.mx/",
+        "opening_hours": "Tu-Th 11:00-17:00; Fr 11:00-16:00; Sa 12:00-16:00",
+        "osmId": "way/448574410"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.119,
+          19.4927
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Cultura",
+        "category": "community-centre",
+        "osmId": "way/139888402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13444,
+          19.39463
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Cultura Moderna",
+        "category": "community-centre",
+        "osmId": "way/730903771"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24215,
+          19.49155
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Cultura Naucalli",
+        "category": "community-centre",
+        "osmId": "way/396954012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16544,
+          19.34776
+        ]
+      },
+      "properties": {
+        "name": "Casa de las Humanidades",
+        "category": "community-centre",
+        "osmId": "way/1373753589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15301,
+          19.33812
+        ]
+      },
+      "properties": {
+        "name": "Casa de los pueblos y barrios originarios de Coyoacán \"Dr. Miguel León-Portilla\"",
+        "category": "community-centre",
+        "osmId": "node/11062521547"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.26524,
+          19.44063
+        ]
+      },
+      "properties": {
+        "name": "Casa de Música",
+        "category": "community-centre",
+        "osmId": "node/12749206054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11656,
+          19.42082
+        ]
+      },
+      "properties": {
+        "name": "Casa del Adulto Mayor Benito Juárez",
+        "category": "community-centre",
+        "osmId": "node/11749398715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16058,
+          19.30911
+        ]
+      },
+      "properties": {
+        "name": "Casa del Adulto Mayor Soñadores",
+        "category": "community-centre",
+        "osmId": "way/1213755922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24409,
+          19.38386
+        ]
+      },
+      "properties": {
+        "name": "Casa del Agrónomo",
+        "category": "community-centre",
+        "osmId": "way/1195452688"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13757,
+          19.42989
+        ]
+      },
+      "properties": {
+        "name": "Casa del Conde de Regla",
+        "category": "community-centre",
+        "osmId": "node/8262657580"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15996,
+          19.34692
+        ]
+      },
+      "properties": {
+        "name": "Casa del Teatro",
+        "category": "community-centre",
+        "osmId": "way/555818981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18384,
+          19.37817
+        ]
+      },
+      "properties": {
+        "name": "Casa Fragoson",
+        "category": "community-centre",
+        "url": "https://sites.google.com/view/fragoson68/inicio",
+        "osmId": "node/13389002608"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18828,
+          19.46166
+        ]
+      },
+      "properties": {
+        "name": "Casa Hogar Vicente García Torres",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/5588844555"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17171,
+          19.40928
+        ]
+      },
+      "properties": {
+        "name": "Casa Refugio Citlaltépetl",
+        "category": "community-centre",
+        "osmId": "way/1181829803"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20425,
+          19.44993
+        ]
+      },
+      "properties": {
+        "name": "CENDI Legaria",
+        "category": "community-centre",
+        "osmId": "way/1424154115"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13674,
+          19.5333
+        ]
+      },
+      "properties": {
+        "name": "Cento Cultural \"Los Pocitos\"",
+        "category": "community-centre",
+        "osmId": "way/1119976208"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.22875,
+          19.51009
+        ]
+      },
+      "properties": {
+        "name": "Centro Cívico Satélite",
+        "category": "community-centre",
+        "osmId": "node/6011381414"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08416,
+          19.41734
+        ]
+      },
+      "properties": {
+        "name": "Centro comunitario Damitzi",
+        "category": "community-centre",
+        "osmId": "way/619996164"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09869,
+          19.55108
+        ]
+      },
+      "properties": {
+        "name": "Centro Comunitario Lomas de Tepeolulco",
+        "category": "community-centre",
+        "osmId": "node/8181460218"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.138,
+          19.30114
+        ]
+      },
+      "properties": {
+        "name": "Centro Comunitario Los Vergeles",
+        "category": "community-centre",
+        "osmId": "node/4540603981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.00977,
+          19.40337
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural \"El Castillito\"",
+        "category": "community-centre",
+        "osmId": "node/8489976235"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17941,
+          19.45535
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Árbol de la Noche Victoriosa",
+        "category": "community-centre",
+        "osmId": "way/1243082277"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16403,
+          19.34888
+        ]
+      },
+      "properties": {
+        "name": "Centro cultural Bicentenario de Juaréz",
+        "category": "community-centre",
+        "osmId": "node/5830163984"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11473,
+          19.41903
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Carranza",
+        "category": "community-centre",
+        "osmId": "way/376935451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12732,
+          19.42819
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Casa Talavera",
+        "category": "community-centre",
+        "url": "https://portalweb.uacm.edu.mx/uacm/dcyeu/es-es/centrosculturales/casatalavera.aspx",
+        "osmId": "way/217325593"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13292,
+          19.43545
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de España en México",
+        "category": "community-centre",
+        "url": "http://ccemx.org/",
+        "osmId": "way/1422209303"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09377,
+          19.38637
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de las Artes",
+        "category": "community-centre",
+        "osmId": "way/1233394491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19543,
+          19.42373
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural del Bosque",
+        "category": "community-centre",
+        "osmId": "node/3442137718"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13423,
+          19.43895
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural del México Contemporáneo",
+        "category": "community-centre",
+        "osmId": "way/1422338586"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14074,
+          19.43355
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural El Rule",
+        "category": "community-centre",
+        "url": "http://www.fdrule.cdmx.gob.mx/",
+        "osmId": "node/5192270802"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15853,
+          19.34856
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Elena Garro",
+        "category": "community-centre",
+        "osmId": "node/4269909537"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13336,
+          19.49346
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Futurama",
+        "category": "community-centre",
+        "opening_hours": "Mo-Sa 10:00-20:00",
+        "osmId": "way/530123536"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05091,
+          19.35761
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Iztapalapa",
+        "category": "community-centre",
+        "osmId": "way/459246801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05078,
+          19.3577
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Iztapalapa",
+        "category": "community-centre",
+        "osmId": "way/459246804"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14641,
+          19.43681
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural José Martí",
+        "category": "community-centre",
+        "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-16:00",
+        "osmId": "way/217480503"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18996,
+          19.38578
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural La Pirámide",
+        "category": "community-centre",
+        "osmId": "way/1266962589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.26159,
+          19.40192
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Mexiquense Anáhuac",
+        "category": "community-centre",
+        "osmId": "node/9783680482"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20817,
+          19.5117
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Nahui Ollin",
+        "category": "community-centre",
+        "osmId": "way/613652591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17924,
+          19.33847
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Octavio Paz",
+        "category": "community-centre",
+        "osmId": "node/5774049727"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16559,
+          19.3615
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Roberto Cantoral",
+        "category": "community-centre",
+        "osmId": "way/292377726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13756,
+          19.44992
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Universitario Tlatelolco",
+        "category": "community-centre",
+        "osmId": "node/1356001369"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.04534,
+          19.51188
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural y Recreativo Ecatepec",
+        "category": "community-centre",
+        "osmId": "way/442386836"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15949,
+          19.36364
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural y Recreativo Niños Héroes",
+        "category": "community-centre",
+        "url": "www.dif.df.gob.mx",
+        "osmId": "node/5153957612"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16301,
+          19.34409
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural y Social Veracruzano",
+        "category": "community-centre",
+        "osmId": "way/382540129"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16335,
+          19.37355
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Zapata STUNAM",
+        "category": "community-centre",
+        "url": "https://stunam.org.mx/",
+        "osmId": "node/4067931783"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16409,
+          19.35064
+        ]
+      },
+      "properties": {
+        "name": "Centro de Arte Dramático A.C.",
+        "category": "community-centre",
+        "osmId": "node/13036531901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09753,
+          19.47804
+        ]
+      },
+      "properties": {
+        "name": "Centro de Artesanías",
+        "category": "community-centre",
+        "osmId": "way/1493686322"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24557,
+          19.45501
+        ]
+      },
+      "properties": {
+        "name": "Centro de Atención",
+        "category": "community-centre",
+        "osmId": "way/1280386470"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11809,
+          19.36776
+        ]
+      },
+      "properties": {
+        "name": "Centro de Atención al Adulto Mayor Aculco",
+        "category": "community-centre",
+        "osmId": "node/6394737348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08404,
+          19.41699
+        ]
+      },
+      "properties": {
+        "name": "Centro de convivencia",
+        "category": "community-centre",
+        "osmId": "way/551032750"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08414,
+          19.41679
+        ]
+      },
+      "properties": {
+        "name": "Centro de Convivencia",
+        "category": "community-centre",
+        "osmId": "way/551032751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08406,
+          19.41675
+        ]
+      },
+      "properties": {
+        "name": "Centro de Convivencia Carranza",
+        "category": "community-centre",
+        "osmId": "node/5763229277"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1079,
+          19.41794
+        ]
+      },
+      "properties": {
+        "name": "Centro de Convivencia Jardín Balbuena",
+        "category": "community-centre",
+        "opening_hours": "Mo-Sa 08:00-20:00",
+        "osmId": "way/328247057"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17591,
+          19.42306
+        ]
+      },
+      "properties": {
+        "name": "Centro de Cultura Digital",
+        "category": "community-centre",
+        "url": "https://centroculturadigital.mx/",
+        "opening_hours": "Tu-Su 11:00-18:00",
+        "osmId": "node/3967326325"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13962,
+          19.33715
+        ]
+      },
+      "properties": {
+        "name": "Centro de desarrollo comunitario",
+        "category": "community-centre",
+        "osmId": "node/5938072804"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11507,
+          19.50138
+        ]
+      },
+      "properties": {
+        "name": "Centro de Desarrollo Comunitario Lázaro Cárdenas",
+        "category": "community-centre",
+        "osmId": "node/5012524527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20195,
+          19.3362
+        ]
+      },
+      "properties": {
+        "name": "Centro de Desarrollo Comunitario Tizapán",
+        "category": "community-centre",
+        "osmId": "way/1475590580"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17417,
+          19.30776
+        ]
+      },
+      "properties": {
+        "name": "Centro de Desarrollo Comunitario Villa Panamericana",
+        "category": "community-centre",
+        "osmId": "way/286011087"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18942,
+          19.37574
+        ]
+      },
+      "properties": {
+        "name": "Centro de Desarrollo Social Mixcoac",
+        "category": "community-centre",
+        "osmId": "node/8608521230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08146,
+          19.48035
+        ]
+      },
+      "properties": {
+        "name": "Centro de Desarrollo Social y Cultural \"Aarón Gordián\"",
+        "category": "community-centre",
+        "osmId": "way/1493643931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.126,
+          19.55589
+        ]
+      },
+      "properties": {
+        "name": "Centro de Desarrollo Social y Cultural \"La Casilda\"",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00",
+        "osmId": "node/11203810537"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09686,
+          19.46469
+        ]
+      },
+      "properties": {
+        "name": "Centro de Encuentro Juvenil",
+        "category": "community-centre",
+        "osmId": "way/355215449"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14082,
+          19.42558
+        ]
+      },
+      "properties": {
+        "name": "Centro de Estudios Interculturales \"Nezahualcóyotl\"",
+        "category": "community-centre",
+        "osmId": "node/12569258002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09283,
+          19.43846
+        ]
+      },
+      "properties": {
+        "name": "Centro de Integración Juvenil Venustiano Carranza",
+        "category": "community-centre",
+        "osmId": "way/1476715644"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19571,
+          19.53644
+        ]
+      },
+      "properties": {
+        "name": "Centro de la cultura y las artes José Emilio Pacheco",
+        "category": "community-centre",
+        "url": "https://tlalnepantla.gob.mx/",
+        "osmId": "node/9650971662"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.22966,
+          19.4749
+        ]
+      },
+      "properties": {
+        "name": "Centro de Seguridad Social \"Cuauhtémoc\"",
+        "category": "community-centre",
+        "osmId": "way/1426704196"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1633,
+          19.46446
+        ]
+      },
+      "properties": {
+        "name": "Centro de Seguridad Social Tlatilco",
+        "category": "community-centre",
+        "osmId": "node/12881032701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.27303,
+          19.45234
+        ]
+      },
+      "properties": {
+        "name": "Centro De Servicios Alcoholicos Anonimos",
+        "category": "community-centre",
+        "osmId": "node/12574131349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.22207,
+          19.44972
+        ]
+      },
+      "properties": {
+        "name": "Centro Deportivo Israelita",
+        "category": "community-centre",
+        "osmId": "way/176021974"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08937,
+          19.35836
+        ]
+      },
+      "properties": {
+        "name": "Centro Familiar No. 6 Ignacio Manuel Altamirano",
+        "category": "community-centre",
+        "osmId": "node/11369053507"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18025,
+          19.36345
+        ]
+      },
+      "properties": {
+        "name": "Centro Libanés",
+        "category": "community-centre",
+        "osmId": "way/406120355"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15683,
+          19.30972
+        ]
+      },
+      "properties": {
+        "name": "Centro Nacional de las Artes",
+        "category": "community-centre",
+        "osmId": "way/673999889"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13274,
+          19.49221
+        ]
+      },
+      "properties": {
+        "name": "Centro para el desarrollo de la micro y pequeña empresa.",
+        "category": "community-centre",
+        "osmId": "node/12046345823"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07115,
+          19.4111
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Agua Caliente",
+        "category": "community-centre",
+        "opening_hours": "Mo-Sa 08:00-20:00",
+        "osmId": "way/839241764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18546,
+          19.40093
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Javier Solís",
+        "category": "community-centre",
+        "osmId": "way/1212381776"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07458,
+          19.41209
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Nuevo Milenio",
+        "category": "community-centre",
+        "osmId": "way/1366302221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07275,
+          19.39977
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Popular Leandro Valle",
+        "category": "community-centre",
+        "osmId": "node/10845436949"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09142,
+          19.4607
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Popular Miguel Hidalgo",
+        "category": "community-centre",
+        "osmId": "way/359241452"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10284,
+          19.39599
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Tlacotal",
+        "category": "community-centre",
+        "osmId": "node/12092339007"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17056,
+          19.30888
+        ]
+      },
+      "properties": {
+        "name": "Centro Social Villa Panamericana",
+        "category": "community-centre",
+        "osmId": "way/372648089"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18239,
+          19.33568
+        ]
+      },
+      "properties": {
+        "name": "Centro Universitario Cultural",
+        "category": "community-centre",
+        "url": "http://www.cuc.org.mx/",
+        "osmId": "node/290967683"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18486,
+          19.3733
+        ]
+      },
+      "properties": {
+        "name": "Centro Vlady",
+        "category": "community-centre",
+        "url": "https://portalweb.uacm.edu.mx/uacm/dcyeu/es-es/centrosculturales/centrovlady/centrovlady,ellugar.aspx",
+        "osmId": "node/8262684008"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06068,
+          19.33803
+        ]
+      },
+      "properties": {
+        "name": "Ceuntauro del Norte",
+        "category": "community-centre",
+        "osmId": "way/543183982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13888,
+          19.43226
+        ]
+      },
+      "properties": {
+        "name": "Club de Banqueros de México",
+        "category": "community-centre",
+        "osmId": "way/1421923660"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1341,
+          19.35363
+        ]
+      },
+      "properties": {
+        "name": "Colectivo Lazos y Tejidos",
+        "category": "community-centre",
+        "osmId": "way/1521978622"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12858,
+          19.43659
+        ]
+      },
+      "properties": {
+        "name": "Colegio de San Ildefonso",
+        "category": "community-centre",
+        "url": "https://sanildefonso.org.mx/",
+        "osmId": "way/1422168989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1378,
+          19.53386
+        ]
+      },
+      "properties": {
+        "name": "Comedor Comunitario",
+        "category": "community-centre",
+        "osmId": "node/11023856513"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19499,
+          19.42377
+        ]
+      },
+      "properties": {
+        "name": "Compañía Nacional de Danza México",
+        "category": "community-centre",
+        "osmId": "way/337110721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1696,
+          19.34962
+        ]
+      },
+      "properties": {
+        "name": "Compañía Nacional de Teatro",
+        "category": "community-centre",
+        "osmId": "way/1373538653"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2704,
+          19.41825
+        ]
+      },
+      "properties": {
+        "name": "Cursos De Iniciacion Musical",
+        "category": "community-centre",
+        "osmId": "node/12564645893"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.26134,
+          19.38918
+        ]
+      },
+      "properties": {
+        "name": "Dance Stage Mx",
+        "category": "community-centre",
+        "osmId": "node/12536874901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24794,
+          19.38744
+        ]
+      },
+      "properties": {
+        "name": "Dantza Talento En Movimiento",
+        "category": "community-centre",
+        "url": "www.dantza.com.mx",
+        "osmId": "node/12528275820"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.23191,
+          19.34159
+        ]
+      },
+      "properties": {
+        "name": "Danzarte Estudio Academia De Danza Y Musica",
+        "category": "community-centre",
+        "osmId": "node/12574970221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13418,
+          19.4508
+        ]
+      },
+      "properties": {
+        "name": "Deportivo Antonio Caso",
+        "category": "community-centre",
+        "osmId": "way/146381915"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13389,
+          19.45118
+        ]
+      },
+      "properties": {
+        "name": "Deportivo Antonio Caso",
+        "category": "community-centre",
+        "osmId": "way/146381916"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12799,
+          19.30727
+        ]
+      },
+      "properties": {
+        "name": "Deportivo del SME",
+        "category": "community-centre",
+        "osmId": "node/4882388121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05748,
+          19.3584
+        ]
+      },
+      "properties": {
+        "name": "DIF",
+        "category": "community-centre",
+        "osmId": "way/458747059"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2044,
+          19.45123
+        ]
+      },
+      "properties": {
+        "name": "DIF Argentina",
+        "category": "community-centre",
+        "osmId": "way/1424154113"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07778,
+          19.38711
+        ]
+      },
+      "properties": {
+        "name": "Dr. Alfonso Ortiz Tirado",
+        "category": "community-centre",
+        "osmId": "way/551492410"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15426,
+          19.42888
+        ]
+      },
+      "properties": {
+        "name": "El 77 Centro Cultural Autogestivo",
+        "category": "community-centre",
+        "url": "https://foroshakespeare.com/el-77-centro-cultural-autogestivo/",
+        "opening_hours": "Mo-Sa 11:00-21:00",
+        "osmId": "way/1226895559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16338,
+          19.34596
+        ]
+      },
+      "properties": {
+        "name": "El Albergue del Arte",
+        "category": "community-centre",
+        "osmId": "node/12421818492"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09323,
+          19.32687
+        ]
+      },
+      "properties": {
+        "name": "El Colibrí",
+        "category": "community-centre",
+        "osmId": "way/689193999"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.02889,
+          19.37499
+        ]
+      },
+      "properties": {
+        "name": "El CUBITO",
+        "category": "community-centre",
+        "opening_hours": "sunrise-sunset",
+        "osmId": "way/1392897445"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.02893,
+          19.37535
+        ]
+      },
+      "properties": {
+        "name": "El CUBO",
+        "category": "community-centre",
+        "opening_hours": "sunrise-sunset",
+        "osmId": "way/1392897446"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11145,
+          19.50324
+        ]
+      },
+      "properties": {
+        "name": "El Faro Indios Verdes",
+        "category": "community-centre",
+        "osmId": "node/4548152599"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15439,
+          19.5011
+        ]
+      },
+      "properties": {
+        "name": "Espacio comunitario cultural y deportivo Lobo",
+        "category": "community-centre",
+        "osmId": "node/10544234910"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.26963,
+          19.40947
+        ]
+      },
+      "properties": {
+        "name": "Estudio Verificalfit",
+        "category": "community-centre",
+        "osmId": "node/12517699558"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16624,
+          19.44346
+        ]
+      },
+      "properties": {
+        "name": "FARO Cosmos",
+        "category": "community-centre",
+        "osmId": "node/10607564266"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19615,
+          19.40941
+        ]
+      },
+      "properties": {
+        "name": "Faro del Saber Constituyentes",
+        "category": "community-centre",
+        "osmId": "way/668288230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15792,
+          19.34555
+        ]
+      },
+      "properties": {
+        "name": "Foro Cultural \"Ana María Hernández\"",
+        "category": "community-centre",
+        "osmId": "way/595946310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.23869,
+          19.49291
+        ]
+      },
+      "properties": {
+        "name": "Foro Felipe Villanueva",
+        "category": "community-centre",
+        "osmId": "node/5474372473"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15638,
+          19.42767
+        ]
+      },
+      "properties": {
+        "name": "Fundación para las Letras Mexicanas",
+        "category": "community-centre",
+        "url": "https://www.flm.mx/",
+        "osmId": "way/1231576410"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.27046,
+          19.40117
+        ]
+      },
+      "properties": {
+        "name": "Galería del centro de arte Y",
+        "category": "community-centre",
+        "osmId": "node/12505551026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17614,
+          19.3496
+        ]
+      },
+      "properties": {
+        "name": "Galería El círculo azul",
+        "category": "community-centre",
+        "osmId": "node/4524682292"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16376,
+          19.41984
+        ]
+      },
+      "properties": {
+        "name": "Goethe-Institut Mexiko",
+        "category": "community-centre",
+        "url": "https://www.goethe.de/ins/mx/lp/esindex.htm",
+        "osmId": "way/1420811357"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12569,
+          19.47497
+        ]
+      },
+      "properties": {
+        "name": "Grupo de Familia Al-Anon",
+        "category": "community-centre",
+        "osmId": "node/9848502717"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.25948,
+          19.4501
+        ]
+      },
+      "properties": {
+        "name": "Hospital Del Niño Dios",
+        "category": "community-centre",
+        "osmId": "node/12527835152"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18826,
+          19.47666
+        ]
+      },
+      "properties": {
+        "name": "Iglesia Cristiana Bethesda",
+        "category": "community-centre",
+        "opening_hours": "Su 08:00-14:30; Mo-Fr 10:00-11:00",
+        "osmId": "node/4929958621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15737,
+          19.43953
+        ]
+      },
+      "properties": {
+        "name": "Instituto Anglo Español",
+        "category": "community-centre",
+        "osmId": "way/1427820445"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13576,
+          19.42783
+        ]
+      },
+      "properties": {
+        "name": "Instituto Nacional de Bellas Artes",
+        "category": "community-centre",
+        "osmId": "node/5509017421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10701,
+          19.48877
+        ]
+      },
+      "properties": {
+        "name": "Kiosco...Parque.",
+        "category": "community-centre",
+        "osmId": "node/4241874089"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16232,
+          19.37783
+        ]
+      },
+      "properties": {
+        "name": "La Cabaña",
+        "category": "community-centre",
+        "osmId": "way/414481524"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08325,
+          19.41485
+        ]
+      },
+      "properties": {
+        "name": "La Casita",
+        "category": "community-centre",
+        "osmId": "node/5763229280"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1429,
+          19.43812
+        ]
+      },
+      "properties": {
+        "name": "La Nana",
+        "category": "community-centre",
+        "url": "https://www.conartemx.net/lanana",
+        "osmId": "node/13115476982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17734,
+          19.33279
+        ]
+      },
+      "properties": {
+        "name": "LUNA Tina Modotti",
+        "category": "community-centre",
+        "osmId": "node/12596705802"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.01666,
+          19.41391
+        ]
+      },
+      "properties": {
+        "name": "Marbet",
+        "category": "community-centre",
+        "osmId": "node/8572682917"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18144,
+          19.44843
+        ]
+      },
+      "properties": {
+        "name": "Más Vida CMDX",
+        "category": "community-centre",
+        "url": "http://www.más vida.org",
+        "osmId": "node/9708042117"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.25098,
+          19.38825
+        ]
+      },
+      "properties": {
+        "name": "Mex Tenis",
+        "category": "community-centre",
+        "osmId": "node/12525210379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11543,
+          19.31388
+        ]
+      },
+      "properties": {
+        "name": "Módulo comunitario",
+        "category": "community-centre",
+        "osmId": "way/550979341"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13928,
+          19.33511
+        ]
+      },
+      "properties": {
+        "name": "Modulo de participación ciudadana",
+        "category": "community-centre",
+        "osmId": "node/5938072805"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14,
+          19.33233
+        ]
+      },
+      "properties": {
+        "name": "Módulo de participación ciudadana",
+        "category": "community-centre",
+        "osmId": "node/5938072806"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17403,
+          19.34791
+        ]
+      },
+      "properties": {
+        "name": "Monumental Casa del Indio Fernández",
+        "category": "community-centre",
+        "osmId": "node/4528548190"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15864,
+          19.4152
+        ]
+      },
+      "properties": {
+        "name": "oficinas centrales prepa sí",
+        "category": "community-centre",
+        "osmId": "node/4412608494"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.267,
+          19.44704
+        ]
+      },
+      "properties": {
+        "name": "Omega Dance",
+        "category": "community-centre",
+        "osmId": "node/12583760656"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15891,
+          19.42602
+        ]
+      },
+      "properties": {
+        "name": "Orfeó Català de Mèxic",
+        "category": "community-centre",
+        "url": "https://www.ocm.cat/index.php/ca/",
+        "osmId": "way/1231611936"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18797,
+          19.39483
+        ]
+      },
+      "properties": {
+        "name": "Pilares  8 de agosto",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1628/8-de-agosto",
+        "osmId": "way/1380595398"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15594,
+          19.35055
+        ]
+      },
+      "properties": {
+        "name": "Pilares \"El Parián\"",
+        "category": "community-centre",
+        "osmId": "node/12849816641"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14837,
+          19.4064
+        ]
+      },
+      "properties": {
+        "name": "PILARES \"Ratón\" Macías",
+        "category": "community-centre",
+        "osmId": "node/10826200010"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1588,
+          19.52652
+        ]
+      },
+      "properties": {
+        "name": "Pilares 100 Metros",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1569/100-metros",
+        "osmId": "way/1355846999"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10311,
+          19.44747
+        ]
+      },
+      "properties": {
+        "name": "PILARES 20 de noviembre",
+        "category": "community-centre",
+        "osmId": "node/10825614782"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07167,
+          19.42178
+        ]
+      },
+      "properties": {
+        "name": "PILARES Adolfo López Mateos",
+        "category": "community-centre",
+        "osmId": "node/10828203999"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06519,
+          19.38487
+        ]
+      },
+      "properties": {
+        "name": "PILARES Agricola Oriental",
+        "category": "community-centre",
+        "osmId": "way/1166249697"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06824,
+          19.41542
+        ]
+      },
+      "properties": {
+        "name": "Pilares Agrícola Pantitlán",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1510/agricola-pantitlan",
+        "osmId": "way/1304756997"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13952,
+          19.51212
+        ]
+      },
+      "properties": {
+        "name": "Pilares Ali Chumacero",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1634/ali-chumacero",
+        "osmId": "way/1381028324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.03629,
+          19.37178
+        ]
+      },
+      "properties": {
+        "name": "PILARES Álvaro Obregón",
+        "category": "community-centre",
+        "osmId": "node/10832365922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0696,
+          19.47928
+        ]
+      },
+      "properties": {
+        "name": "PILARES Ampliación Providencia",
+        "category": "community-centre",
+        "osmId": "node/10825314528"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18745,
+          19.38381
+        ]
+      },
+      "properties": {
+        "name": "Pilares Antonio Helguera",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1695/antonio-helguera",
+        "osmId": "way/1381604434"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11493,
+          19.38168
+        ]
+      },
+      "properties": {
+        "name": "PILARES Apatlaco",
+        "category": "community-centre",
+        "osmId": "node/10828227216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08546,
+          19.4544
+        ]
+      },
+      "properties": {
+        "name": "PILARES Aragón II",
+        "category": "community-centre",
+        "osmId": "node/10825314879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0657,
+          19.46677
+        ]
+      },
+      "properties": {
+        "name": "PILARES Aragón VI",
+        "category": "community-centre",
+        "osmId": "node/10825541720"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07515,
+          19.47134
+        ]
+      },
+      "properties": {
+        "name": "PILARES Aragón VII",
+        "category": "community-centre",
+        "osmId": "node/10825536608"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.22202,
+          19.38426
+        ]
+      },
+      "properties": {
+        "name": "Pilares Árbol del Conocimiento",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1543/arbol-del-conocimiento",
+        "osmId": "way/1348137933"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16006,
+          19.4606
+        ]
+      },
+      "properties": {
+        "name": "Pilares Atlampa",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1518/atlampa",
+        "osmId": "way/491147873"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06305,
+          19.37482
+        ]
+      },
+      "properties": {
+        "name": "PILARES Atlético Mexicano",
+        "category": "community-centre",
+        "osmId": "node/10826108778"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11326,
+          19.41369
+        ]
+      },
+      "properties": {
+        "name": "Pilares Avenida del Taller",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1573/avenida-del-taller",
+        "osmId": "way/570315255"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2063,
+          19.37848
+        ]
+      },
+      "properties": {
+        "name": "Pilares Barrio Norte",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1604/barrio-norte",
+        "osmId": "way/1379243742"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21729,
+          19.39687
+        ]
+      },
+      "properties": {
+        "name": "Pilares Belén de las Flores",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1524/belen-de-las-flores",
+        "osmId": "way/1305362548"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13836,
+          19.53509
+        ]
+      },
+      "properties": {
+        "name": "Pilares Benemérito de las Américas",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1603/benemerito-de-las-americas",
+        "osmId": "way/1186300332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10033,
+          19.45566
+        ]
+      },
+      "properties": {
+        "name": "Pilares Benita Galeana",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1507/benita-galeana",
+        "osmId": "way/1304689427"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16278,
+          19.41285
+        ]
+      },
+      "properties": {
+        "name": "Pilares Benito Juárez y el Liberalismo Mexicano",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1631/benito-juarez-y-el-liberalismo-mexicano",
+        "osmId": "node/10825193962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12398,
+          19.45719
+        ]
+      },
+      "properties": {
+        "name": "Pilares Boleo",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1587/boleo",
+        "osmId": "way/1360502623"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07764,
+          19.46336
+        ]
+      },
+      "properties": {
+        "name": "PILARES Bosque de Aragón",
+        "category": "community-centre",
+        "osmId": "node/10825295518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19901,
+          19.39212
+        ]
+      },
+      "properties": {
+        "name": "Pilares Bosques II Sección",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1794/bosques-ii-seccion",
+        "osmId": "way/1381329925"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11967,
+          19.43192
+        ]
+      },
+      "properties": {
+        "name": "Pilares Candelaria",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1623/candelaria",
+        "osmId": "way/1380578178"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13248,
+          19.52263
+        ]
+      },
+      "properties": {
+        "name": "PILARES Candelaria Ticoman",
+        "category": "community-centre",
+        "osmId": "node/10825563292"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20512,
+          19.45472
+        ]
+      },
+      "properties": {
+        "name": "Pilares Caneguín",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1537/caneguin",
+        "osmId": "way/1305865646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17205,
+          19.31805
+        ]
+      },
+      "properties": {
+        "name": "Pilares Cantera",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1522/cantera",
+        "osmId": "way/923918717"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16521,
+          19.312
+        ]
+      },
+      "properties": {
+        "name": "PILARES Cantera Papatzin",
+        "category": "community-centre",
+        "osmId": "way/1182564871"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14317,
+          19.3644
+        ]
+      },
+      "properties": {
+        "name": "Pilares Carlos Monsiváis",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1620/carlos-monsivais",
+        "osmId": "way/1380175271"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.02794,
+          19.36694
+        ]
+      },
+      "properties": {
+        "name": "PILARES Carlos Pacheco",
+        "category": "community-centre",
+        "osmId": "node/10832454903"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06628,
+          19.34101
+        ]
+      },
+      "properties": {
+        "name": "Pilares Carlota Botey",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1624/carlota-botey",
+        "osmId": "way/1380578881"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11287,
+          19.32076
+        ]
+      },
+      "properties": {
+        "name": "PILARES Carmen Serdán",
+        "category": "community-centre",
+        "osmId": "node/10832441436"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19065,
+          19.40705
+        ]
+      },
+      "properties": {
+        "name": "PILARES Casa Amarilla",
+        "category": "community-centre",
+        "osmId": "node/10832365652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09074,
+          19.50906
+        ]
+      },
+      "properties": {
+        "name": "Pilares Centenario",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1555/centenario",
+        "osmId": "way/1354823191"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09933,
+          19.37364
+        ]
+      },
+      "properties": {
+        "name": "Pilares Central de Abasto",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1520/central-de-abastos",
+        "osmId": "way/1304954373"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08858,
+          19.37013
+        ]
+      },
+      "properties": {
+        "name": "PILARES Central de Abastos-Productores",
+        "category": "community-centre",
+        "osmId": "node/10832505299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08152,
+          19.34523
+        ]
+      },
+      "properties": {
+        "name": "Pilares Cerro de la Estrella",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1527/cerro-de-la-estrella",
+        "osmId": "way/1305446643"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13609,
+          19.40789
+        ]
+      },
+      "properties": {
+        "name": "Pilares Chabacano",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1593/chabacano",
+        "osmId": "way/1374922645"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1525,
+          19.54585
+        ]
+      },
+      "properties": {
+        "name": "PILARES Chalma de Guadalupe",
+        "category": "community-centre",
+        "osmId": "node/10825606723"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15355,
+          19.48177
+        ]
+      },
+      "properties": {
+        "name": "Pilares Coltongo",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1595/coltongo",
+        "osmId": "way/1136326238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13938,
+          19.56679
+        ]
+      },
+      "properties": {
+        "name": "Pilares Compositores Mexicanos",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1660/compositores-mexicanos",
+        "osmId": "way/1381035262"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06124,
+          19.34429
+        ]
+      },
+      "properties": {
+        "name": "Pilares Constitución de 1917",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1600/constitucion-de-1917",
+        "osmId": "way/1375433267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.04081,
+          19.3413
+        ]
+      },
+      "properties": {
+        "name": "Pilares Cooperemos Pueblo",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1519/cooperemos-pueblo",
+        "opening_hours": "Mo-Sa 10:00-19:00",
+        "osmId": "way/1304947748"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08564,
+          19.4372
+        ]
+      },
+      "properties": {
+        "name": "PILARES Copil",
+        "category": "community-centre",
+        "osmId": "node/10825609407"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05275,
+          19.44844
+        ]
+      },
+      "properties": {
+        "name": "Pilares Cuchilla del Tesoro",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1661/cuchilla-del-tesoro",
+        "osmId": "way/1381036224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19516,
+          19.3662
+        ]
+      },
+      "properties": {
+        "name": "Pilares Eduardo del Río \"Rius\"",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1688/eduardo-del-rio-34rius34",
+        "osmId": "way/1381044557"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05728,
+          19.3866
+        ]
+      },
+      "properties": {
+        "name": "PILARES Ejército Constitucionalista",
+        "category": "community-centre",
+        "osmId": "node/10826153106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.03637,
+          19.37825
+        ]
+      },
+      "properties": {
+        "name": "PILARES Ejército de Oriente Zona Indeco II ISSSTE",
+        "category": "community-centre",
+        "osmId": "node/10825597032"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09131,
+          19.4695
+        ]
+      },
+      "properties": {
+        "name": "Pilares Ejidos de San Juan de Aragón",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1592/ejidos-de-san-juan-de-aragon",
+        "osmId": "way/1374907035"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21225,
+          19.39556
+        ]
+      },
+      "properties": {
+        "name": "Pilares El Capulín",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1504/el-capulin",
+        "osmId": "way/1176351744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14158,
+          19.31746
+        ]
+      },
+      "properties": {
+        "name": "Pilares El Reloj",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1584/el-reloj",
+        "osmId": "way/1360483964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2008,
+          19.51293
+        ]
+      },
+      "properties": {
+        "name": "Pilares El Rosario",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1760/el-rosario",
+        "osmId": "way/1381601336"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13784,
+          19.32694
+        ]
+      },
+      "properties": {
+        "name": "Pilares Emiliano Zapata",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1521/emiliano-zapata",
+        "osmId": "way/1305340049"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0563,
+          19.35274
+        ]
+      },
+      "properties": {
+        "name": "Pilares Emilio Rosas",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1588/emilio-rosas",
+        "osmId": "way/1361864457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17066,
+          19.43273
+        ]
+      },
+      "properties": {
+        "name": "Pilares Enrique Calderón Alzati",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1571/enrique-calderon-alzati",
+        "osmId": "way/1356014641"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10787,
+          19.37015
+        ]
+      },
+      "properties": {
+        "name": "Pilares Escuadrón 201",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1574/escuadron-201",
+        "osmId": "way/1356106654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11572,
+          19.47589
+        ]
+      },
+      "properties": {
+        "name": "Pilares Estrella",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1662/estrella",
+        "osmId": "node/10828247631"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13246,
+          19.42244
+        ]
+      },
+      "properties": {
+        "name": "PILARES Evangelina Corona",
+        "category": "community-centre",
+        "osmId": "way/1429228479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1025,
+          19.34359
+        ]
+      },
+      "properties": {
+        "name": "Pilares Facundo Cabral",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1526/facundo-cabral",
+        "osmId": "way/1305442909"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19546,
+          19.50626
+        ]
+      },
+      "properties": {
+        "name": "Pilares Faro Azcapotzalco",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1656/faro-de-azcapotzalco",
+        "osmId": "node/10825276810"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11348,
+          19.45227
+        ]
+      },
+      "properties": {
+        "name": "PILARES Félipe Ángeles",
+        "category": "community-centre",
+        "osmId": "way/911097642"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10561,
+          19.3257
+        ]
+      },
+      "properties": {
+        "name": "Pilares Francisco J. Mugica",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1629/francisco-j-mugica",
+        "osmId": "way/1380999085"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11142,
+          19.41973
+        ]
+      },
+      "properties": {
+        "name": "Pilares Fray Servando",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1589/fray-servando",
+        "osmId": "way/554178885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14405,
+          19.41058
+        ]
+      },
+      "properties": {
+        "name": "Pilares Frida Kahlo",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1513/frida-kahlo",
+        "osmId": "way/401645440"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0688,
+          19.35988
+        ]
+      },
+      "properties": {
+        "name": "Pilares Gabriela Mistral",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1512/gabriela-mistral",
+        "osmId": "way/1304771420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10141,
+          19.46412
+        ]
+      },
+      "properties": {
+        "name": "PILARES Gertrudis Sánchez",
+        "category": "community-centre",
+        "osmId": "node/10825533913"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14733,
+          19.5601
+        ]
+      },
+      "properties": {
+        "name": "PILARES Girasol",
+        "category": "community-centre",
+        "osmId": "node/10825334587"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24963,
+          19.3803
+        ]
+      },
+      "properties": {
+        "name": "Pilares Gómez Farías",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1621/gomez-farias",
+        "osmId": "way/1380481570"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08937,
+          19.48057
+        ]
+      },
+      "properties": {
+        "name": "PILARES Gran Canal",
+        "category": "community-centre",
+        "osmId": "way/1182314386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.03874,
+          19.36595
+        ]
+      },
+      "properties": {
+        "name": "PILARES Guelatao",
+        "category": "community-centre",
+        "osmId": "node/10825532824"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0463,
+          19.33713
+        ]
+      },
+      "properties": {
+        "name": "PILARES Hank González",
+        "category": "community-centre",
+        "osmId": "node/10825625004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.097,
+          19.45257
+        ]
+      },
+      "properties": {
+        "name": "PILARES Héroes de Cerro Prieto",
+        "category": "community-centre",
+        "osmId": "node/10826200048"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14957,
+          19.32311
+        ]
+      },
+      "properties": {
+        "name": "PILARES Huayamilpas",
+        "category": "community-centre",
+        "osmId": "node/10832419123"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14715,
+          19.30104
+        ]
+      },
+      "properties": {
+        "name": "PILARES Huipulco",
+        "category": "community-centre",
+        "osmId": "way/469564591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20882,
+          19.386
+        ]
+      },
+      "properties": {
+        "name": "Pilares Isidro Fabela",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1542/isidro-fabela",
+        "osmId": "way/1306981197"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10854,
+          19.50884
+        ]
+      },
+      "properties": {
+        "name": "PILARES Ixhuatepec",
+        "category": "community-centre",
+        "osmId": "node/10825276157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13043,
+          19.38616
+        ]
+      },
+      "properties": {
+        "name": "Pilares Iztaccíhuatl",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1622/iztaccihuatl",
+        "osmId": "way/1380489726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14376,
+          19.46136
+        ]
+      },
+      "properties": {
+        "name": "Pilares Jacobo Árbenz",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1514/jacobo-arbenz",
+        "osmId": "way/1429275979"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.23704,
+          19.37423
+        ]
+      },
+      "properties": {
+        "name": "Pilares Jalalpa Tepito",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1505/jalalpa-tepito",
+        "osmId": "way/1304586111"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15659,
+          19.30972
+        ]
+      },
+      "properties": {
+        "name": "Pilares Jesús Maldonado",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1547/jesus-maldonado",
+        "osmId": "node/10822763465"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12121,
+          19.3905
+        ]
+      },
+      "properties": {
+        "name": "Pilares José Martí",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1509/jose-marti",
+        "osmId": "node/10820195367"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11804,
+          19.55916
+        ]
+      },
+      "properties": {
+        "name": "PILARES Joya de Nieves",
+        "category": "community-centre",
+        "osmId": "node/10828165745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16269,
+          19.42313
+        ]
+      },
+      "properties": {
+        "name": "Pilares Juan Jacobo Hernández",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1556/juan-jacobo-hernandez",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "osmId": "way/1339002622"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24032,
+          19.36264
+        ]
+      },
+      "properties": {
+        "name": "Pilares La Araña",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1503/la-arana",
+        "osmId": "way/1304579593"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.22574,
+          19.34568
+        ]
+      },
+      "properties": {
+        "name": "Pilares La Cuesta",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1541/la-cuesta",
+        "osmId": "way/1306939217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13021,
+          19.44411
+        ]
+      },
+      "properties": {
+        "name": "Pilares La Equidad",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1618/la-equidad",
+        "osmId": "way/1380137672"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16489,
+          19.32603
+        ]
+      },
+      "properties": {
+        "name": "Pilares La Escuelita",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1601/la-escuelita",
+        "osmId": "node/10822790540"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0917,
+          19.38791
+        ]
+      },
+      "properties": {
+        "name": "Pilares La Fortaleza",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1550/la-fortaleza",
+        "osmId": "way/1354739856"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14361,
+          19.53279
+        ]
+      },
+      "properties": {
+        "name": "Pilares La Muela",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1613/la-muela",
+        "osmId": "way/1379546346"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21843,
+          19.47448
+        ]
+      },
+      "properties": {
+        "name": "Pilares La Naranja",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1561/la-naranja",
+        "osmId": "way/1355414487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20599,
+          19.36216
+        ]
+      },
+      "properties": {
+        "name": "Pilares Las Águilas",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1619/las-aguilas",
+        "osmId": "way/1380152562"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16636,
+          19.48897
+        ]
+      },
+      "properties": {
+        "name": "Pilares Las Salinas",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1657/las-salinas",
+        "osmId": "way/1381562753"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14283,
+          19.54968
+        ]
+      },
+      "properties": {
+        "name": "PILARES Loma la Palma",
+        "category": "community-centre",
+        "osmId": "node/10825869591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21829,
+          19.38606
+        ]
+      },
+      "properties": {
+        "name": "Pilares Lomas de Becerra",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1690/lomas-de-becerra",
+        "osmId": "way/1381054257"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06539,
+          19.32101
+        ]
+      },
+      "properties": {
+        "name": "PILARES Lomas de San Lorenzo",
+        "category": "community-centre",
+        "osmId": "node/10828227188"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06602,
+          19.34652
+        ]
+      },
+      "properties": {
+        "name": "PILARES Los Ángeles",
+        "category": "community-centre",
+        "osmId": "node/10832483005"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14609,
+          19.47905
+        ]
+      },
+      "properties": {
+        "name": "Pilares Magdalena de Las Salinas",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1607/magdalena-de-las-salinas",
+        "osmId": "way/1136277201"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06943,
+          19.38043
+        ]
+      },
+      "properties": {
+        "name": "PILARES Marcelino Buendía",
+        "category": "community-centre",
+        "osmId": "node/10832403851"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19885,
+          19.49024
+        ]
+      },
+      "properties": {
+        "name": "Pilares Margarita Maza de Juárez",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1535/margarita-maza-de-juarez",
+        "osmId": "way/1305845112"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20707,
+          19.39271
+        ]
+      },
+      "properties": {
+        "name": "Pilares Martha Pérez Bejarano",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1630/martha-perez-bejarano",
+        "osmId": "way/1315568237"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11314,
+          19.48566
+        ]
+      },
+      "properties": {
+        "name": "Pilares Martín Carrera",
+        "category": "community-centre",
+        "osmId": "node/10825314207"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11417,
+          19.39827
+        ]
+      },
+      "properties": {
+        "name": "Pilares Mártires del 10 de Junio",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1625/martires-del-10-de-junio",
+        "osmId": "way/1380580566"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14141,
+          19.36795
+        ]
+      },
+      "properties": {
+        "name": "Pilares Municipio Libre",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1554/municipio-libre",
+        "osmId": "way/1354812357"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08459,
+          19.50063
+        ]
+      },
+      "properties": {
+        "name": "Pilares Nueva Atzacoalco",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1597/nueva-atzacoalco",
+        "osmId": "way/1375165769"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2048,
+          19.37377
+        ]
+      },
+      "properties": {
+        "name": "Pilares Olivar del Conde",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1605/olivar-del-conde",
+        "osmId": "way/1379419498"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09674,
+          19.38236
+        ]
+      },
+      "properties": {
+        "name": "Pilares Paquita Calvo Zapata",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1531/paquita-calvo-zapata",
+        "osmId": "way/1305624532"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14678,
+          19.44923
+        ]
+      },
+      "properties": {
+        "name": "Pilares Parque Abasolo",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1632/parque-abasolo",
+        "osmId": "way/1182633527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.04799,
+          19.3641
+        ]
+      },
+      "properties": {
+        "name": "PILARES Parque Cuitláhuac",
+        "category": "community-centre",
+        "osmId": "node/10832477295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09355,
+          19.33003
+        ]
+      },
+      "properties": {
+        "name": "PILARES Parque Nacional",
+        "category": "community-centre",
+        "osmId": "node/10832428168"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10252,
+          19.41057
+        ]
+      },
+      "properties": {
+        "name": "PILARES Parque Velodromo",
+        "category": "community-centre",
+        "osmId": "node/10828239457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.00804,
+          19.36914
+        ]
+      },
+      "properties": {
+        "name": "PILARES Patolli",
+        "category": "community-centre",
+        "osmId": "node/10832399761"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09263,
+          19.4283
+        ]
+      },
+      "properties": {
+        "name": "PILARES Pelón Osuna",
+        "category": "community-centre",
+        "osmId": "way/1481062360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.23233,
+          19.37151
+        ]
+      },
+      "properties": {
+        "name": "Pilares Piloto",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1758/piloto",
+        "osmId": "way/1381056434"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.22135,
+          19.37729
+        ]
+      },
+      "properties": {
+        "name": "Pilares Presidentes",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1563/presidentes",
+        "osmId": "way/1355430659"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05665,
+          19.33232
+        ]
+      },
+      "properties": {
+        "name": "PILARES Presidentes de México",
+        "category": "community-centre",
+        "osmId": "node/10825535453"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1499,
+          19.47493
+        ]
+      },
+      "properties": {
+        "name": "Pilares Pro Hogar",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1602/pro-hogar",
+        "osmId": "way/1375712242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15259,
+          19.51645
+        ]
+      },
+      "properties": {
+        "name": "PILARES Progreso Nacional",
+        "category": "community-centre",
+        "osmId": "node/10825320900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11281,
+          19.35674
+        ]
+      },
+      "properties": {
+        "name": "Pilares Progreso Sur",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1572/progreso-sur",
+        "osmId": "way/1356035534"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07056,
+          19.4848
+        ]
+      },
+      "properties": {
+        "name": "PILARES Providencia",
+        "category": "community-centre",
+        "osmId": "node/10832382051"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14195,
+          19.5214
+        ]
+      },
+      "properties": {
+        "name": "Pilares Puerto Mazatlán",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1611/puerto-mazatlan",
+        "osmId": "way/1379455820"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11005,
+          19.37917
+        ]
+      },
+      "properties": {
+        "name": "Pilares Purísima",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1576/purisima",
+        "osmId": "way/1356201163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12402,
+          19.47706
+        ]
+      },
+      "properties": {
+        "name": "PILARES Ramón Corona",
+        "category": "community-centre",
+        "osmId": "node/10826156543"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.03186,
+          19.3438
+        ]
+      },
+      "properties": {
+        "name": "PILARES Reforma Política",
+        "category": "community-centre",
+        "osmId": "node/10828187470"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.04695,
+          19.36954
+        ]
+      },
+      "properties": {
+        "name": "Pilares Renovación",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1553/renovacion",
+        "osmId": "way/1354788175"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.01638,
+          19.37113
+        ]
+      },
+      "properties": {
+        "name": "PILARES República Federal",
+        "category": "community-centre",
+        "osmId": "node/10825193483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14199,
+          19.54096
+        ]
+      },
+      "properties": {
+        "name": "PILARES Revolución",
+        "category": "community-centre",
+        "osmId": "node/10825523774"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12908,
+          19.46548
+        ]
+      },
+      "properties": {
+        "name": "Pilares Richard Wagner",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1501/richard-wagner",
+        "opening_hours": "Mo-Su 09:00-18:00",
+        "osmId": "way/1304578486"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18748,
+          19.49725
+        ]
+      },
+      "properties": {
+        "name": "Pilares Rini Templeton",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1692/rini-templeton",
+        "osmId": "way/1381564773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21686,
+          19.37557
+        ]
+      },
+      "properties": {
+        "name": "Pilares Río San Borja",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1627/rio-san-borja",
+        "osmId": "way/1380592983"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10798,
+          19.43601
+        ]
+      },
+      "properties": {
+        "name": "PILARES Rita Guerrero",
+        "category": "community-centre",
+        "osmId": "node/10826156538"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13423,
+          19.43995
+        ]
+      },
+      "properties": {
+        "name": "Pilares Rockdrigo González",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1617/rockdrigo-gonzalez",
+        "osmId": "node/10828713415"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07099,
+          19.40467
+        ]
+      },
+      "properties": {
+        "name": "Pilares Rojo Gómez",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1559/rojo-gomez",
+        "osmId": "way/1305364105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19453,
+          19.44921
+        ]
+      },
+      "properties": {
+        "name": "Pilares Rosario Ibarra De Piedra",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1590/rosario-ibarra-de-piedra",
+        "osmId": "way/1374903233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17719,
+          19.44769
+        ]
+      },
+      "properties": {
+        "name": "PILARES Salesiano",
+        "category": "community-centre",
+        "osmId": "node/10828715355"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21302,
+          19.37475
+        ]
+      },
+      "properties": {
+        "name": "Pilares Salvador Allende La Comuna",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1689/salvador-allende-la-comuna",
+        "osmId": "way/1381051207"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09921,
+          19.48801
+        ]
+      },
+      "properties": {
+        "name": "PILARES Salvador Díaz Mirón",
+        "category": "community-centre",
+        "osmId": "node/10832358241"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13086,
+          19.36891
+        ]
+      },
+      "properties": {
+        "name": "PILARES San Andrés Tetepilco",
+        "category": "community-centre",
+        "osmId": "node/10828232459"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0743,
+          19.50081
+        ]
+      },
+      "properties": {
+        "name": "Pilares San Felipe de Jesús",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1636/san-felipe-de-jesus",
+        "osmId": "way/1298835515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07665,
+          19.49325
+        ]
+      },
+      "properties": {
+        "name": "PILARES San Felipe de Jesús II",
+        "category": "community-centre",
+        "osmId": "node/10825188279"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12882,
+          19.4108
+        ]
+      },
+      "properties": {
+        "name": "Pilares San Francisco Tultenco",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1599/san-francisco-tultenco",
+        "osmId": "way/1427848688"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06727,
+          19.33598
+        ]
+      },
+      "properties": {
+        "name": "PILARES San Juan Joya",
+        "category": "community-centre",
+        "osmId": "node/10825612695"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20443,
+          19.47525
+        ]
+      },
+      "properties": {
+        "name": "PILARES San Miguel Amantla",
+        "category": "community-centre",
+        "osmId": "node/10822537786"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2095,
+          19.48408
+        ]
+      },
+      "properties": {
+        "name": "Pilares San Pedro Xalpa",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1548/san-pedro-xalpa",
+        "osmId": "way/1354302015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11418,
+          19.32847
+        ]
+      },
+      "properties": {
+        "name": "Pilares Santa Ana",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1579/santa-ana",
+        "osmId": "way/1356237363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12155,
+          19.4038
+        ]
+      },
+      "properties": {
+        "name": "PILARES Santa Anita",
+        "category": "community-centre",
+        "osmId": "node/10825293881"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.04435,
+          19.34864
+        ]
+      },
+      "properties": {
+        "name": "Pilares Santa Cruz Meyehualco",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1575/santa-cruz-meyehualco",
+        "osmId": "way/1356190150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24035,
+          19.38271
+        ]
+      },
+      "properties": {
+        "name": "Pilares Santa Fe",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1540/santa-fe",
+        "osmId": "way/1306937829"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.22278,
+          19.36858
+        ]
+      },
+      "properties": {
+        "name": "Pilares Santa Lucía",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1567/santa-lucia",
+        "opening_hours": "Mo-Sa 08:00-20:00",
+        "osmId": "way/1355590342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.03529,
+          19.3539
+        ]
+      },
+      "properties": {
+        "name": "PILARES Santa Maria Aztahuacan (Ejidos II)",
+        "category": "community-centre",
+        "osmId": "node/10832498357"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13319,
+          19.5165
+        ]
+      },
+      "properties": {
+        "name": "PILARES Santa María Ticomán",
+        "category": "community-centre",
+        "osmId": "node/10825314273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09991,
+          19.32222
+        ]
+      },
+      "properties": {
+        "name": "PILARES Santa María Tomatlán",
+        "category": "community-centre",
+        "osmId": "node/10832474918"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14101,
+          19.42563
+        ]
+      },
+      "properties": {
+        "name": "Pilares SEPI",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1633/sepi",
+        "osmId": "node/10826196529"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11368,
+          19.46345
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tablas de San Agustín",
+        "category": "community-centre",
+        "osmId": "node/10828246020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18772,
+          19.39613
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tacubaya",
+        "category": "community-centre",
+        "osmId": "node/10832415715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14331,
+          19.34219
+        ]
+      },
+      "properties": {
+        "name": "Pilares Taxqueña",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1596/taxquena",
+        "osmId": "way/1118777710"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.116,
+          19.3883
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tecma",
+        "category": "community-centre",
+        "osmId": "node/10825480568"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05525,
+          19.3928
+        ]
+      },
+      "properties": {
+        "name": "Pilares Tepalcates",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1612/tepalcates",
+        "osmId": "way/1379456518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18602,
+          19.48971
+        ]
+      },
+      "properties": {
+        "name": "Pilares Tepantongo",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1694/tepantongo",
+        "osmId": "way/1381600822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12566,
+          19.44779
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tepito-Morelos",
+        "category": "community-centre",
+        "osmId": "node/10832418388"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11245,
+          19.38834
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tezontle",
+        "category": "community-centre",
+        "osmId": "node/10825206805"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1004,
+          19.50093
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tixtla",
+        "category": "community-centre",
+        "osmId": "node/10825211604"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18986,
+          19.4601
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tlacopan",
+        "category": "community-centre",
+        "osmId": "node/10825256888"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06007,
+          19.42
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tláloc",
+        "category": "community-centre",
+        "osmId": "node/10828220729"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12574,
+          19.54474
+        ]
+      },
+      "properties": {
+        "name": "Pilares Tlalpexco",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1508/tlalpexco",
+        "osmId": "way/1304716632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19983,
+          19.38795
+        ]
+      },
+      "properties": {
+        "name": "Pilares Tolteca",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1793/tolteca",
+        "osmId": "way/1381328879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15806,
+          19.32272
+        ]
+      },
+      "properties": {
+        "name": "Pilares Topiltzin",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1606/topiltzin",
+        "osmId": "way/1104808973"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11113,
+          19.47134
+        ]
+      },
+      "properties": {
+        "name": "PILARES Tres Estrellas",
+        "category": "community-centre",
+        "osmId": "node/10828674829"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09829,
+          19.33805
+        ]
+      },
+      "properties": {
+        "name": "PILARES Valle de Luces",
+        "category": "community-centre",
+        "osmId": "way/1182325510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09062,
+          19.49644
+        ]
+      },
+      "properties": {
+        "name": "Pilares Vasco de Quiroga",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1635/vasco-de-quiroga",
+        "osmId": "way/1381032722"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11267,
+          19.40642
+        ]
+      },
+      "properties": {
+        "name": "Pilares Viaducto",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1594/viaducto",
+        "osmId": "way/1374923568"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05912,
+          19.35491
+        ]
+      },
+      "properties": {
+        "name": "PILARES Vicente Guerrero",
+        "category": "community-centre",
+        "osmId": "node/10825618681"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05825,
+          19.46285
+        ]
+      },
+      "properties": {
+        "name": "PILARES Villa de Aragón",
+        "category": "community-centre",
+        "osmId": "node/10832440600"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17436,
+          19.3078
+        ]
+      },
+      "properties": {
+        "name": "Pilares Villa Panamericana",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1546/villa-panamericana",
+        "osmId": "node/12470944557"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17984,
+          19.4757
+        ]
+      },
+      "properties": {
+        "name": "Pilares Virgilio Caballero",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1693/virgilio-caballero",
+        "osmId": "way/1381600054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12815,
+          19.56221
+        ]
+      },
+      "properties": {
+        "name": "Pilares Vivero",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1616/vivero",
+        "osmId": "way/1184767202"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.152,
+          19.46422
+        ]
+      },
+      "properties": {
+        "name": "Pilares Xalli",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1502/xalli",
+        "opening_hours": "Mo-Su 09:00-18:00",
+        "osmId": "way/1304578815"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18923,
+          19.50985
+        ]
+      },
+      "properties": {
+        "name": "Pilares Xochinahuac",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1562/xochinahuac",
+        "osmId": "way/1355416834"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16529,
+          19.42433
+        ]
+      },
+      "properties": {
+        "name": "Pilares Zona Rosa",
+        "category": "community-centre",
+        "url": "https://pilares.cdmx.gob.mx/pilares/1534/zona-rosa",
+        "osmId": "node/10822535213"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19454,
+          19.42343
+        ]
+      },
+      "properties": {
+        "name": "Plaza Ángel Salas",
+        "category": "community-centre",
+        "osmId": "way/337110732"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08805,
+          19.41988
+        ]
+      },
+      "properties": {
+        "name": "Poliforum Cultural",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 10:00-22:00",
+        "osmId": "way/562680121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08809,
+          19.41988
+        ]
+      },
+      "properties": {
+        "name": "Poliforum Cultural Venustiano Carranza",
+        "category": "community-centre",
+        "opening_hours": "Mo-Sa 08:00-21:00",
+        "osmId": "node/5321636623"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24605,
+          19.45527
+        ]
+      },
+      "properties": {
+        "name": "Red de Innovación y Aprendizaje",
+        "category": "community-centre",
+        "url": "https://t.me/Zomeyucan",
+        "osmId": "way/1280371316"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.26125,
+          19.38908
+        ]
+      },
+      "properties": {
+        "name": "River Dance Estudio",
+        "category": "community-centre",
+        "osmId": "node/12519311428"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19518,
+          19.42351
+        ]
+      },
+      "properties": {
+        "name": "Sala Xavier Villaurrutia",
+        "category": "community-centre",
+        "osmId": "way/337110726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16109,
+          19.41958
+        ]
+      },
+      "properties": {
+        "name": "Salón de la Plástica Mexicana",
+        "category": "community-centre",
+        "osmId": "node/850383270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06724,
+          19.3199
+        ]
+      },
+      "properties": {
+        "name": "Salón de Usos Múltiples \"Fuego de Oriente\"",
+        "category": "community-centre",
+        "osmId": "way/1140691975"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12833,
+          19.46147
+        ]
+      },
+      "properties": {
+        "name": "Salón Villanueva",
+        "category": "community-centre",
+        "osmId": "node/4017462834"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18881,
+          19.44014
+        ]
+      },
+      "properties": {
+        "name": "Sindicato Nacional de Trabajadores de la Industria Embotelladora C.T.M.",
+        "category": "community-centre",
+        "osmId": "way/790787128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15026,
+          19.39181
+        ]
+      },
+      "properties": {
+        "name": "Sinestesia",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/sinestesialobrego/",
+        "opening_hours": "We 18:00-23:00; Th 18:00-00:00; Fr-Sa 18:00-02:00; Su 17:00-22:00",
+        "osmId": "node/13044597638"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2489,
+          19.36221
+        ]
+      },
+      "properties": {
+        "name": "Sport Dance",
+        "category": "community-centre",
+        "osmId": "node/12745023951"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2503,
+          19.38578
+        ]
+      },
+      "properties": {
+        "name": "Taller De Danza Y Arte",
+        "category": "community-centre",
+        "osmId": "node/12627315004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.26171,
+          19.38902
+        ]
+      },
+      "properties": {
+        "name": "Talleres Zoom",
+        "category": "community-centre",
+        "osmId": "way/1285670366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2513,
+          19.3794
+        ]
+      },
+      "properties": {
+        "name": "Teatro De Los Insurgentes",
+        "category": "community-centre",
+        "osmId": "node/12537656889"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13633,
+          19.44985
+        ]
+      },
+      "properties": {
+        "name": "Unidad de Vinculación Artística",
+        "category": "community-centre",
+        "osmId": "node/11142727131"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07069,
+          19.36327
+        ]
+      },
+      "properties": {
+        "name": "UTOPÍA Cihuacóatl",
+        "category": "community-centre",
+        "osmId": "node/12288244322"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.04703,
+          19.47975
+        ]
+      },
+      "properties": {
+        "name": "Virgen Milagrosa",
+        "category": "community-centre",
+        "osmId": "way/1352274087"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.27058,
+          19.40088
+        ]
+      },
+      "properties": {
+        "name": "Voice Interlomas",
+        "category": "community-centre",
+        "osmId": "node/12569761387"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.23145,
+          19.34168
+        ]
+      },
+      "properties": {
+        "name": "Zen Martial Arts",
+        "category": "community-centre",
+        "osmId": "node/12559508085"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09282,
+          19.3582
+        ]
+      },
+      "properties": {
+        "name": "Acampichtli",
+        "category": "library",
+        "osmId": "way/457307632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16977,
+          19.45448
+        ]
+      },
+      "properties": {
+        "name": "Achivo Historico",
+        "category": "library",
+        "osmId": "way/1312945101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18912,
+          19.42152
+        ]
+      },
+      "properties": {
+        "name": "Alfonso L. Herrera",
+        "category": "library",
+        "osmId": "node/12790535901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1765,
+          19.32801
+        ]
+      },
+      "properties": {
+        "name": "Antonio García Cubas",
+        "category": "library",
+        "opening_hours": "Mo-Sa 08:00-20:00",
+        "osmId": "node/12846816416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11322,
+          19.43633
+        ]
+      },
+      "properties": {
+        "name": "Archivo General de la Nación",
+        "category": "library",
+        "url": "https://www.gob.mx/agn",
+        "opening_hours": "Mo-Fr 09:00-17:30; Sa 10:00-16:00",
+        "osmId": "node/12147155802"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.04364,
+          19.32957
+        ]
+      },
+      "properties": {
+        "name": "Avión Biblioteca",
+        "category": "library",
+        "osmId": "node/12953068686"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1516,
+          19.41442
+        ]
+      },
+      "properties": {
+        "name": "Bibliohemeroteca",
+        "category": "library",
+        "osmId": "way/1385640585"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13465,
+          19.30609
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca",
+        "category": "library",
+        "opening_hours": "Mo-Fr 07:30-21:10",
+        "osmId": "way/860879264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18585,
+          19.33464
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Antonio Caso\"",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-16:00",
+        "osmId": "way/372788409"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12875,
+          19.48355
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Benito Juárez García\"",
+        "category": "library",
+        "osmId": "way/865223166"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10222,
+          19.30559
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Dr. Ramón Villareal Pérez\"",
+        "category": "library",
+        "osmId": "way/317455818"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09385,
+          19.48221
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Erasmo Castellanos Quinto\"",
+        "category": "library",
+        "osmId": "way/860512944"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0492,
+          19.41583
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Jose Vasconcelos\"",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "osmId": "way/1327138880"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24698,
+          19.4554
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Las Cuevitas\"",
+        "category": "library",
+        "url": "https://t.me/Zomeyucan",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "osmId": "way/562614643"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12687,
+          19.41969
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Prof. José Castillo Farreras\"",
+        "category": "library",
+        "osmId": "way/862932546"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09998,
+          19.38449
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Prof. Raúl Martínez Rojas\"",
+        "category": "library",
+        "osmId": "way/551017615"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19464,
+          19.3666
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Raúl Pous Ortíz\"",
+        "category": "library",
+        "osmId": "way/863420007"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17894,
+          19.32495
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Ricardo Monges López\"",
+        "category": "library",
+        "osmId": "node/2653701435"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18652,
+          19.33464
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Samuel Ramos\"",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-20:00",
+        "osmId": "way/313242426"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18297,
+          19.33133
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Stephen A. Bastien\"",
+        "category": "library",
+        "osmId": "way/1164057588"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.03982,
+          19.37279
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca \"Volando a la Utopía\"",
+        "category": "library",
+        "osmId": "node/8243830931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18428,
+          19.32535
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Alfredo Adam Adam",
+        "category": "library",
+        "opening_hours": "8:00- 21:00",
+        "osmId": "way/271698654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15015,
+          19.42912
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Alí Chumacero",
+        "category": "library",
+        "osmId": "way/1366639182"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14985,
+          19.42934
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Antonio Castro Leal",
+        "category": "library",
+        "osmId": "way/1366639190"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15779,
+          19.42763
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Benjamín Franklin",
+        "category": "library",
+        "url": "https://mx.usembassy.gov/biblioteca",
+        "opening_hours": "Mo-Fr 10:00-19:00",
+        "osmId": "way/1230520906"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0372,
+          19.38471
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Campo I",
+        "category": "library",
+        "osmId": "way/703421859"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.03322,
+          19.37352
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Campus II",
+        "category": "library",
+        "osmId": "way/860497445"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15018,
+          19.42896
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Carlos Monsiváis",
+        "category": "library",
+        "osmId": "way/1366639184"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18733,
+          19.3334
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Central UNAM",
+        "category": "library",
+        "opening_hours": "Mo-Su,PH 08:30-21:30",
+        "osmId": "way/437171951"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08781,
+          19.41984
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunale",
+        "category": "library",
+        "osmId": "node/5763229272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13307,
+          19.50574
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Cristina Pacheco",
+        "category": "library",
+        "osmId": "way/544400249"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13332,
+          19.50215
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de ESIQIE",
+        "category": "library",
+        "osmId": "way/293805765"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18151,
+          19.33254
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Estudios Profesionales",
+        "category": "library",
+        "osmId": "node/2560855348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09472,
+          19.3969
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Graduados",
+        "category": "library",
+        "osmId": "node/4564304449"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13005,
+          19.51012
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Ingeniería Eléctrica",
+        "category": "library",
+        "osmId": "node/297525955"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13841,
+          19.43231
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de la Suprema Corte de Justicia",
+        "category": "library",
+        "osmId": "way/1421923631"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14094,
+          19.35654
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de las Artes",
+        "category": "library",
+        "osmId": "node/12663599760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09118,
+          19.39602
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de UPIICSA",
+        "category": "library",
+        "osmId": "node/4506759768"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13779,
+          19.43549
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Congreso de la Unión",
+        "category": "library",
+        "osmId": "way/526251929"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06349,
+          19.33008
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Digital TELMEX",
+        "category": "library",
+        "osmId": "way/483324379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18372,
+          19.33494
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca EGA",
+        "category": "library",
+        "osmId": "way/753544731"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13326,
+          19.50254
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca ESFM",
+        "category": "library",
+        "osmId": "way/293805766"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18614,
+          19.4804
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Fray Bartolomé de las Casas",
+        "category": "library",
+        "osmId": "node/2938268498"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18513,
+          19.37388
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca IBBY",
+        "category": "library",
+        "osmId": "way/741157888"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15013,
+          19.4292
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Jaime García Terrés",
+        "category": "library",
+        "osmId": "way/1366639183"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.04534,
+          19.47536
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Jesús Reyes Heroles",
+        "category": "library",
+        "osmId": "way/234752406"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14969,
+          19.42931
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca José Luis Martínez",
+        "category": "library",
+        "osmId": "way/1366639189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12573,
+          19.40651
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca José María Pino Suárez",
+        "category": "library",
+        "osmId": "way/1163686300"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17614,
+          19.32484
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Juan B. de Oyarzábal",
+        "category": "library",
+        "osmId": "way/259903733"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18309,
+          19.33273
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Luis Unikel",
+        "category": "library",
+        "osmId": "node/2632617850"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18132,
+          19.31125
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Manuel Sandoval Vallarta",
+        "category": "library",
+        "osmId": "node/984577151"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17165,
+          19.40926
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Memorial Javier Valdez",
+        "category": "library",
+        "osmId": "node/10974526454"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15029,
+          19.42853
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca México",
+        "category": "library",
+        "osmId": "way/1366639185"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10885,
+          19.52115
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Miguel Hidalgo",
+        "category": "library",
+        "osmId": "node/2126807761"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13757,
+          19.42948
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Miguel Lerdo de Tejada",
+        "category": "library",
+        "osmId": "node/8207772517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24052,
+          19.47434
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Municipal Enrique Jacob Gutiérrez",
+        "category": "library",
+        "osmId": "way/1063805533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18567,
+          19.42556
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nacional de Antropologia e Historia Dr. Eusebio Dávalos Hurtado",
+        "category": "library",
+        "osmId": "way/1019755193"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13361,
+          19.49609
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nacional de Ciencia y Tecnología \"Víctor Bravo Ahuja\"",
+        "category": "library",
+        "osmId": "way/293807730"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1842,
+          19.31644
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nacional de México",
+        "category": "library",
+        "osmId": "node/2771190877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09387,
+          19.41668
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Octavio Paz Lozano",
+        "category": "library",
+        "osmId": "way/1430791988"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.27001,
+          19.42943
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Publica \"Mancha I\"",
+        "category": "library",
+        "osmId": "way/1268921695"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.27247,
+          19.43118
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Publica \"Mancha II\"",
+        "category": "library",
+        "osmId": "way/922220065"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06165,
+          19.35647
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Publica Albarrada",
+        "category": "library",
+        "osmId": "way/456638690"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13966,
+          19.51198
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Ali Chumacero",
+        "category": "library",
+        "osmId": "way/544908728"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12997,
+          19.40071
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Amado Nervo",
+        "category": "library",
+        "osmId": "way/1320177699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16921,
+          19.41395
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Amalia González",
+        "category": "library",
+        "osmId": "way/455439236"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10146,
+          19.41121
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Balbuena",
+        "category": "library",
+        "osmId": "way/294273109"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24085,
+          19.37204
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública CDC Jalalpa (DIF-DF)",
+        "category": "library",
+        "osmId": "node/4892580282"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.08992,
+          19.36204
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Club Rotario",
+        "category": "library",
+        "osmId": "node/10002988296"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06132,
+          19.34872
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Delegacional 7977 \"Antonio Gómez Rodríguez\"",
+        "category": "library",
+        "url": "http://sic.conaculta.gob.mx/ficha.php?table=biblioteca&table_id=5636",
+        "osmId": "way/421205728"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19658,
+          19.40923
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Faro del Saber Constituyentes",
+        "category": "library",
+        "osmId": "way/668288239"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11848,
+          19.36661
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Japón",
+        "category": "library",
+        "osmId": "node/6394789724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13758,
+          19.45678
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Jesús H. Abitia",
+        "category": "library",
+        "osmId": "way/400023077"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19966,
+          19.34147
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca pública José Martí",
+        "category": "library",
+        "osmId": "way/1124684483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12624,
+          19.47749
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca pública Licenciado José López Portillo y Rojas",
+        "category": "library",
+        "osmId": "node/9848591818"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14546,
+          19.38211
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca pública Magdalena Mondragón",
+        "category": "library",
+        "osmId": "node/12712433962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17598,
+          19.54901
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública María Cárdenas de Malpica",
+        "category": "library",
+        "osmId": "way/1125310883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14588,
+          19.45902
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Parque San Simón",
+        "category": "library",
+        "osmId": "way/1429275262"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.11329,
+          19.44361
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Profesor Misael Núñez Acosta",
+        "category": "library",
+        "osmId": "node/8483893439"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13155,
+          19.42713
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Rubén Darío",
+        "category": "library",
+        "osmId": "node/5509017060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20015,
+          19.38958
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública San Patricio",
+        "category": "library",
+        "osmId": "way/1251483091"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19974,
+          19.34438
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Raúl Baillères Jr",
+        "category": "library",
+        "opening_hours": "Mo-Fr 07:30-21:30, Sa 8:30-12:30",
+        "osmId": "node/5824373622"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.05815,
+          19.41518
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Rosario Castellanos",
+        "category": "library",
+        "osmId": "way/1078944386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07316,
+          19.36108
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca UAM-I",
+        "category": "library",
+        "osmId": "way/398644786"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15096,
+          19.44735
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Vasconcelos",
+        "category": "library",
+        "url": "https://bibliotecavasconcelos.gob.mx/",
+        "opening_hours": "Mo-Su 08:30-19:30",
+        "osmId": "way/153883455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.12162,
+          19.30919
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Vicente Guerrero",
+        "category": "library",
+        "osmId": "node/4635920836"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18268,
+          19.32312
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Wilfrido Castillo Miranda",
+        "category": "library",
+        "opening_hours": "09:00-21:00",
+        "osmId": "way/363242230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13646,
+          19.44973
+        ]
+      },
+      "properties": {
+        "name": "Bibloteca Alaíde Foppa",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+        "osmId": "node/11142727128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19117,
+          19.42343
+        ]
+      },
+      "properties": {
+        "name": "Bibloteca Andrés Henestosa",
+        "category": "library",
+        "osmId": "way/1297448135"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.21877,
+          19.40242
+        ]
+      },
+      "properties": {
+        "name": "Bibloteca de Semillas",
+        "category": "library",
+        "osmId": "way/1286140291"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17092,
+          19.4545
+        ]
+      },
+      "properties": {
+        "name": "Bibloteca ENCB",
+        "category": "library",
+        "osmId": "way/371516734"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18423,
+          19.33198
+        ]
+      },
+      "properties": {
+        "name": "Bilbioteca \"Antonio Dovalí Jaime\"",
+        "category": "library",
+        "osmId": "way/272645378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13074,
+          19.43265
+        ]
+      },
+      "properties": {
+        "name": "Capilla de la Emperatriz",
+        "category": "library",
+        "osmId": "way/464560116"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16064,
+          19.42302
+        ]
+      },
+      "properties": {
+        "name": "Casa Universitaria del Libro",
+        "category": "library",
+        "url": "https://casul.unam.mx/",
+        "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-15:00",
+        "osmId": "node/5825836158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14763,
+          19.45533
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Revolución ISSSTE",
+        "category": "library",
+        "osmId": "way/859483519"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1724,
+          19.41192
+        ]
+      },
+      "properties": {
+        "name": "Centro de Creación Literaria Xavier Villaurrutia",
+        "category": "library",
+        "osmId": "node/2133330378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13399,
+          19.43153
+        ]
+      },
+      "properties": {
+        "name": "Centro de Documentación Francisco Gamoneda",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-14:30",
+        "osmId": "node/10884154704"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2462,
+          19.48367
+        ]
+      },
+      "properties": {
+        "name": "Centro de Información y Documentación",
+        "category": "library",
+        "osmId": "node/4443019990"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.161,
+          19.34971
+        ]
+      },
+      "properties": {
+        "name": "Centro de Información y Documentación Alberto Beltrán",
+        "category": "library",
+        "osmId": "node/12572478958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06871,
+          19.37921
+        ]
+      },
+      "properties": {
+        "name": "Edificio B",
+        "category": "library",
+        "osmId": "way/396057382"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0555,
+          19.35842
+        ]
+      },
+      "properties": {
+        "name": "Edificio G",
+        "category": "library",
+        "osmId": "way/401641660"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.20501,
+          19.44798
+        ]
+      },
+      "properties": {
+        "name": "faro del saber",
+        "category": "library",
+        "opening_hours": "Mo-Su 08:00-19:00",
+        "osmId": "node/5709449321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15615,
+          19.36037
+        ]
+      },
+      "properties": {
+        "name": "Francisco Zarco",
+        "category": "library",
+        "osmId": "node/8842602838"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15004,
+          19.4282
+        ]
+      },
+      "properties": {
+        "name": "Hemeroteca",
+        "category": "library",
+        "osmId": "way/1366639186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.16186,
+          19.35015
+        ]
+      },
+      "properties": {
+        "name": "Ignacio Ramírez",
+        "category": "library",
+        "osmId": "way/223615972"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0878,
+          19.41984
+        ]
+      },
+      "properties": {
+        "name": "Jaime Torres Bodet",
+        "category": "library",
+        "opening_hours": "Mo-Sa 08:00-19:00",
+        "osmId": "way/553233349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18263,
+          19.3255
+        ]
+      },
+      "properties": {
+        "name": "L - Biblioteca \"Enrique Rivero Borrell\"",
+        "category": "library",
+        "osmId": "way/220488920"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.07078,
+          19.41055
+        ]
+      },
+      "properties": {
+        "name": "La Cuartateca",
+        "category": "library",
+        "osmId": "node/7831560122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.09137,
+          19.3571
+        ]
+      },
+      "properties": {
+        "name": "Libreria de la Iglesia del Señor de la Cuevita",
+        "category": "library",
+        "osmId": "way/457301523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13493,
+          19.30623
+        ]
+      },
+      "properties": {
+        "name": "Mediateca",
+        "category": "library",
+        "osmId": "node/10736017814"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1522,
+          19.4488
+        ]
+      },
+      "properties": {
+        "name": "Porrúa",
+        "category": "library",
+        "osmId": "node/4829765112"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.06452,
+          19.32872
+        ]
+      },
+      "properties": {
+        "name": "Public Library",
+        "category": "library",
+        "osmId": "way/435198720"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15843,
+          19.4682
+        ]
+      },
+      "properties": {
+        "name": "Recepción Biblioteca",
+        "category": "library",
+        "opening_hours": "08:30-12:30,15:30-20:00",
+        "osmId": "way/1304332717"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14949,
+          19.42807
+        ]
+      },
+      "properties": {
+        "name": "Sala para Personas con Discapacidad Visual",
+        "category": "library",
+        "osmId": "way/1366639187"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.13792,
+          19.42939
+        ]
+      },
+      "properties": {
+        "name": "San Felipe Neri",
+        "category": "library",
+        "osmId": "way/1421923421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.00483,
+          19.38864
+        ]
+      },
+      "properties": {
+        "name": "Sor Juana Ines de la Cruz",
+        "category": "library",
+        "osmId": "node/8419181374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.15968,
+          19.44194
+        ]
+      },
+      "properties": {
+        "name": "Sor Juana Inés de la Cruz",
+        "category": "library",
+        "osmId": "way/217430557"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.18077,
+          19.32845
+        ]
+      },
+      "properties": {
+        "name": "W - Biblioteca \"Enzo Levi\"",
+        "category": "library",
+        "opening_hours": "Mo-Fr 07:30-21:00; Sa 08:00-14:00",
+        "osmId": "way/220488930"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.24545,
+          19.48336
+        ]
+      },
+      "properties": {
+        "name": "Centro de Desarrollo de Aplicaciones Móviles iOS",
+        "category": "makerspace",
+        "opening_hours": "Mo-Fr 09:00-18:00",
+        "osmId": "node/11115261744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2468,
+          19.48192
+        ]
+      },
+      "properties": {
+        "name": "Centro de Desarrollo Tecnológico Departamento de Servicios de Computo(CEDETEC)",
+        "category": "makerspace",
+        "osmId": "way/425040763"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14078,
+          19.41834
+        ]
+      },
+      "properties": {
+        "name": "Hackerspace Rancho Electrónico",
+        "category": "makerspace",
+        "url": "https://ranchoelectronico.org/",
+        "osmId": "node/5840582538"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17879,
+          19.32477
+        ]
+      },
+      "properties": {
+        "name": "Laboratorio de Computación.",
+        "category": "makerspace",
+        "osmId": "node/4172244692"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14693,
+          19.50432
+        ]
+      },
+      "properties": {
+        "name": "Urban Data Lab",
+        "category": "makerspace",
+        "url": "https://urbandatalab.escom.ipn.mx/",
+        "opening_hours": "Mo-Th 09:00-18:00",
+        "osmId": "node/12054597859"
+      }
+    }
+  ]
+}

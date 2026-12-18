@@ -1,0 +1,4788 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5575,
+          45.49424
+        ]
+      },
+      "properties": {
+        "name": "Allo Velo",
+        "category": "cafe",
+        "url": "https://velolifestyle.com/",
+        "opening_hours": "Tu-Fr 10:00-18:00; Sa-Su 10:00-17:00",
+        "osmId": "node/5821565423"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58013,
+          45.52721
+        ]
+      },
+      "properties": {
+        "name": "Americano",
+        "category": "cafe",
+        "url": "https://www.cafeamericano.ca/",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "osmId": "node/300077245"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57485,
+          45.54838
+        ]
+      },
+      "properties": {
+        "name": "Aquarium Café Bar",
+        "category": "cafe",
+        "url": "http://www.aquariumcafebar.ca/",
+        "opening_hours": "Tu-Su 14:00-03:00",
+        "osmId": "node/12118407407"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.65895,
+          45.57418
+        ]
+      },
+      "properties": {
+        "name": "Arioum chocolats",
+        "category": "cafe",
+        "url": "https://arioumchocolats.com/",
+        "osmId": "node/6052825359"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59741,
+          45.53772
+        ]
+      },
+      "properties": {
+        "name": "Augusta",
+        "category": "cafe",
+        "url": "https://www.instagram.com/augusta_cafe_/",
+        "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 08:00-18:00",
+        "osmId": "node/14282065001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58421,
+          45.48981
+        ]
+      },
+      "properties": {
+        "name": "B.Hive Café",
+        "category": "cafe",
+        "url": "https://bhivecafe.com/",
+        "opening_hours": "Mo-Fr 07:00-21:00; Sa,Su 08:00-21:00",
+        "osmId": "node/13185281684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5763,
+          45.50078
+        ]
+      },
+      "properties": {
+        "name": "Bar Caffettiera",
+        "category": "cafe",
+        "url": "https://www.caffettiera.ca/",
+        "osmId": "node/14310062016"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56297,
+          45.51388
+        ]
+      },
+      "properties": {
+        "name": "Bar Salon",
+        "category": "cafe",
+        "url": "https://www.cinematheque.qc.ca/fr/cafe-bar-et-terrasse/",
+        "opening_hours": "Mo 10:15-18:00; Tu-Fr 10:15-22:00",
+        "osmId": "node/2429724983"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60606,
+          45.53265
+        ]
+      },
+      "properties": {
+        "name": "Bazar",
+        "category": "cafe",
+        "url": "https://www.instagram.com/bazarcafebeaubien/",
+        "opening_hours": "We-Mo 09:00-15:00",
+        "osmId": "node/5464485323"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.53416,
+          45.55021
+        ]
+      },
+      "properties": {
+        "name": "Bistro le Ste-Cath",
+        "category": "cafe",
+        "url": "https://www.stecath.com/",
+        "osmId": "node/2131333481"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59093,
+          45.54948
+        ]
+      },
+      "properties": {
+        "name": "Boutique Low Life",
+        "category": "cafe",
+        "url": "https://www.lowlifemtl.com/",
+        "osmId": "node/13815589875"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59595,
+          45.52249
+        ]
+      },
+      "properties": {
+        "name": "Brioche à tête",
+        "category": "cafe",
+        "url": "https://www.facebook.com/people/BoulangerieP%C3%A2tisserie-Brioche-%C3%80-T%C3%AAte/100063589537918/",
+        "opening_hours": "Mo off; Tu-Fr 07:30-18:00; Sa 08:00-18:00; Su 08:00-16:00",
+        "osmId": "node/5877108885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57441,
+          45.54914
+        ]
+      },
+      "properties": {
+        "name": "Brûlerie St. Denis",
+        "category": "cafe",
+        "url": "https://www.brulerie.com/",
+        "opening_hours": "Mo-Sa 07:00-19:00; Su 08:00-19:00",
+        "osmId": "node/11018636653"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57499,
+          45.52053
+        ]
+      },
+      "properties": {
+        "name": "Brûlerie St. Denis",
+        "category": "cafe",
+        "url": "https://www.brulerie.com/",
+        "opening_hours": "Mo-Su 08:00-18:00",
+        "osmId": "node/11059863229"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57655,
+          45.496
+        ]
+      },
+      "properties": {
+        "name": "Brûleries Faro",
+        "category": "cafe",
+        "url": "https://farocoffee.com/",
+        "osmId": "node/6086868885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58291,
+          45.53458
+        ]
+      },
+      "properties": {
+        "name": "Byblos Le Petit Café",
+        "category": "cafe",
+        "url": "https://bybloslepetitcafe.ca/",
+        "opening_hours": "Tu-Su 09:00-23:00",
+        "osmId": "node/5945467386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60242,
+          45.52684
+        ]
+      },
+      "properties": {
+        "name": "Café Alphabet",
+        "category": "cafe",
+        "url": "https://alphabetcafe.ca/",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-19:00; Su 08:30-19:00",
+        "osmId": "node/11220887204"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.65656,
+          45.54305
+        ]
+      },
+      "properties": {
+        "name": "Café Barista",
+        "category": "cafe",
+        "url": "https://cafebarista.ca/",
+        "osmId": "node/13195339495"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59284,
+          45.45112
+        ]
+      },
+      "properties": {
+        "name": "Café Central",
+        "category": "cafe",
+        "url": "https://www.facebook.com/pages/Caf%C3%A9-Central-Ville-%C3%89mard/1422057618090377",
+        "opening_hours": "Mo-Fr 07:00-17:00; Sa-Su 08:00-17:00",
+        "osmId": "node/12065397275"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57897,
+          45.51755
+        ]
+      },
+      "properties": {
+        "name": "Café Central Portugais",
+        "category": "cafe",
+        "url": "https://www.facebook.com/lecafecentralportugais/",
+        "osmId": "node/1571507511"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57778,
+          45.51856
+        ]
+      },
+      "properties": {
+        "name": "Café Chat L'Heureux",
+        "category": "cafe",
+        "url": "https://cafechatlheureux.com/",
+        "opening_hours": "PH,Tu-Su 11:00-20:00",
+        "osmId": "node/4159656989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.572,
+          45.45709
+        ]
+      },
+      "properties": {
+        "name": "Café Chato",
+        "category": "cafe",
+        "url": "https://cafechato.ca/",
+        "opening_hours": "Sa-Su 09:00-17:00; Mo-Fr 08:00-19:00",
+        "osmId": "node/6910986734"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57191,
+          45.45853
+        ]
+      },
+      "properties": {
+        "name": "Café Chez Charlotte",
+        "category": "cafe",
+        "url": "https://www.facebook.com/cafechezcharlotteverdun/",
+        "opening_hours": "Mo-Tu 08:00-14:00; We-Fr 08:00-17:00; Sa-Su 09:00-17:00",
+        "osmId": "node/2709172866"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5983,
+          45.54121
+        ]
+      },
+      "properties": {
+        "name": "Café Chiado no 28",
+        "category": "cafe",
+        "url": "https://www.cafechiado28.com/",
+        "opening_hours": "Mo-We 07:30-19:00; Th 07:30-18:00; Fr 07:30-19:00; Sa 08:00-19:00; Su 09:00-18:00",
+        "osmId": "node/5824255153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62406,
+          45.50687
+        ]
+      },
+      "properties": {
+        "name": "Café Darlington Buanderie",
+        "category": "cafe",
+        "url": "https://cafelaverie.ca/",
+        "osmId": "node/13953908379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57886,
+          45.54739
+        ]
+      },
+      "properties": {
+        "name": "Café de la 3e",
+        "category": "cafe",
+        "url": "https://www.instagram.com/cafedela3e/",
+        "opening_hours": "Mo-Fr 07:00-17:00; Sa,Su 08:00-17:00",
+        "osmId": "node/11063478838"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62774,
+          45.46991
+        ]
+      },
+      "properties": {
+        "name": "Café de Mercanti",
+        "category": "cafe",
+        "url": "https://www.cafedemercanti.com/",
+        "osmId": "node/4571699491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59232,
+          45.54286
+        ]
+      },
+      "properties": {
+        "name": "Café Dei Campi",
+        "category": "cafe",
+        "url": "https://www.cafedeicampi.ca/",
+        "opening_hours": "Fr-Su,PH 10:00-16:00",
+        "osmId": "node/5028558529"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59122,
+          45.52221
+        ]
+      },
+      "properties": {
+        "name": "Café Dépôt",
+        "category": "cafe",
+        "url": "https://www.cafedepot.com/",
+        "osmId": "node/2496131046"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56492,
+          45.60179
+        ]
+      },
+      "properties": {
+        "name": "Café Dépôt",
+        "category": "cafe",
+        "url": "https://www.cafedepot.com/",
+        "osmId": "node/2496360533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.71136,
+          45.5131
+        ]
+      },
+      "properties": {
+        "name": "Café Dépôt",
+        "category": "cafe",
+        "url": "https://www.cafedepot.com/",
+        "osmId": "node/2500160321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59929,
+          45.49846
+        ]
+      },
+      "properties": {
+        "name": "Café des Amis Lac aux castors",
+        "category": "cafe",
+        "url": "https://www.lemontroyal.qc.ca/en/activities-and-services/services-at-smith-house.sn",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "osmId": "node/4325258221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60472,
+          45.53947
+        ]
+      },
+      "properties": {
+        "name": "Café des Habitudes",
+        "category": "cafe",
+        "url": "https://www.instagram.com/cafedeshabitudes/",
+        "opening_hours": "Mo 08:00-21:00; Tu-We 08:00-18:00; Th-Fr 08:00-19:00; Sa 09:00-18:00; Su 09:00-21:00",
+        "osmId": "node/9549749177"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56726,
+          45.5057
+        ]
+      },
+      "properties": {
+        "name": "Cafe et Crêpe",
+        "category": "cafe",
+        "url": "https://www.cafeetcrepe.ca/",
+        "osmId": "node/11182291312"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57589,
+          45.49844
+        ]
+      },
+      "properties": {
+        "name": "Cafe Filicori Zecchini",
+        "category": "cafe",
+        "url": "https://www.voguehotelmontreal.com/vogue-hotel-caf",
+        "osmId": "node/11179539398"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60628,
+          45.53241
+        ]
+      },
+      "properties": {
+        "name": "Café Grain d'or",
+        "category": "cafe",
+        "url": "https://www.cafegraindor.ca/",
+        "opening_hours": "Mo-Fr 08:00-17:00; Sa 09:00-17:00",
+        "osmId": "node/10107140426"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6157,
+          45.52995
+        ]
+      },
+      "properties": {
+        "name": "Cafe Guerrero",
+        "category": "cafe",
+        "url": "https://www.cafeguerrero.com/",
+        "opening_hours": "Mo-Th 08:30-14:00; Fr 09:00-14:00",
+        "osmId": "node/6918524625"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58453,
+          45.53245
+        ]
+      },
+      "properties": {
+        "name": "Café In Gamba Laurier",
+        "category": "cafe",
+        "url": "https://www.cafeingamba.com/",
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 08:00-20:00",
+        "osmId": "node/13900820403"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56761,
+          45.45438
+        ]
+      },
+      "properties": {
+        "name": "Café Jardin",
+        "category": "cafe",
+        "url": "https://www.cafejardin.ca/",
+        "opening_hours": "Mo-Fr 08:00-18:00; Sa,Su 09:00-18:00",
+        "osmId": "node/5403934724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56762,
+          45.54315
+        ]
+      },
+      "properties": {
+        "name": "Café Kujira",
+        "category": "cafe",
+        "url": "https://www.cafekujira.com/",
+        "opening_hours": "Mo-Fr 07:30-17:00; Sa-Su 09:00-17:00",
+        "osmId": "node/12123269435"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60105,
+          45.52694
+        ]
+      },
+      "properties": {
+        "name": "¡Espace Amalgame?",
+        "category": "community-centre",
+        "url": "https://espace-amalgame.com/",
+        "osmId": "node/13782817292"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59122,
+          45.52502
+        ]
+      },
+      "properties": {
+        "name": "5150 Gaspé - Bâtiment",
+        "category": "community-centre",
+        "osmId": "node/11769857470"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62789,
+          45.46569
+        ]
+      },
+      "properties": {
+        "name": "A deux mains",
+        "category": "community-centre",
+        "osmId": "node/11060931105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60374,
+          45.53631
+        ]
+      },
+      "properties": {
+        "name": "Académie des Beaux Arts de Montreal",
+        "category": "community-centre",
+        "url": "https://academ.ca/",
+        "osmId": "node/11215958349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59907,
+          45.54404
+        ]
+      },
+      "properties": {
+        "name": "Action Vie Montréal",
+        "category": "community-centre",
+        "url": "https://www.actionviemontreal.com/",
+        "osmId": "way/1078368305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64801,
+          45.4326
+        ]
+      },
+      "properties": {
+        "name": "Air-Som/Prisme",
+        "category": "community-centre",
+        "osmId": "node/13049341583"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.69316,
+          45.5327
+        ]
+      },
+      "properties": {
+        "name": "Armenian Society From Istanbul",
+        "category": "community-centre",
+        "osmId": "way/46865706"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56358,
+          45.50991
+        ]
+      },
+      "properties": {
+        "name": "Artexte",
+        "category": "community-centre",
+        "url": "https://artexte.ca/",
+        "opening_hours": "We-Fr 12:00-19:00; Sa 12:00-17:00; Su-Tu off",
+        "osmId": "node/2478493186"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.618,
+          45.53823
+        ]
+      },
+      "properties": {
+        "name": "Associacao Dos Pais Montreal",
+        "category": "community-centre",
+        "osmId": "node/11972625853"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60025,
+          45.56857
+        ]
+      },
+      "properties": {
+        "name": "Association culturelle haïtienne La Perle Retrouvée",
+        "category": "community-centre",
+        "url": "https://laperleretrouvee.net/",
+        "osmId": "way/46844796"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59486,
+          45.52693
+        ]
+      },
+      "properties": {
+        "name": "Atelier Circulaire",
+        "category": "community-centre",
+        "url": "https://ateliercirculaire.org/",
+        "osmId": "node/13950643379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59917,
+          45.53357
+        ]
+      },
+      "properties": {
+        "name": "Audiotopie",
+        "category": "community-centre",
+        "url": "https://www.audiotopie.com/",
+        "osmId": "node/2504567279"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54228,
+          45.56129
+        ]
+      },
+      "properties": {
+        "name": "Badminton Québec",
+        "category": "community-centre",
+        "url": "https://www.badmintonquebec.com/",
+        "osmId": "node/2446632943"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55232,
+          45.48102
+        ]
+      },
+      "properties": {
+        "name": "Bâtiment 7",
+        "category": "community-centre",
+        "url": "https://www.batiment7.org/",
+        "osmId": "node/6074430797"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56145,
+          45.48122
+        ]
+      },
+      "properties": {
+        "name": "Bâtir son Quartier",
+        "category": "community-centre",
+        "osmId": "node/5602899978"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6829,
+          45.43958
+        ]
+      },
+      "properties": {
+        "name": "Bingo",
+        "category": "community-centre",
+        "osmId": "node/7411151371"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60465,
+          45.54574
+        ]
+      },
+      "properties": {
+        "name": "Bureau de la communauté haïtienne de Montréal",
+        "category": "community-centre",
+        "url": "https://www.bchm.ca/",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/10873396353"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.52025,
+          45.60048
+        ]
+      },
+      "properties": {
+        "name": "Café Sésame",
+        "category": "community-centre",
+        "url": "https://www.lesesame.org/",
+        "osmId": "node/2496131050"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.67444,
+          45.44219
+        ]
+      },
+      "properties": {
+        "name": "Carrefour d'entraide Lachine",
+        "category": "community-centre",
+        "osmId": "way/736897577"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54009,
+          45.5516
+        ]
+      },
+      "properties": {
+        "name": "Carrefour Jeunesse",
+        "category": "community-centre",
+        "url": "http://www.ccsemaisonneuve.qc.ca/",
+        "osmId": "way/243013276"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61434,
+          45.53915
+        ]
+      },
+      "properties": {
+        "name": "Casa d'Italia",
+        "category": "community-centre",
+        "url": "https://www.casaditalia.org/",
+        "osmId": "node/6441386091"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.66716,
+          45.51722
+        ]
+      },
+      "properties": {
+        "name": "Centre Alex Manoogian",
+        "category": "community-centre",
+        "osmId": "node/4415323042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63538,
+          45.50247
+        ]
+      },
+      "properties": {
+        "name": "Centre APpleton",
+        "category": "community-centre",
+        "osmId": "node/8353784922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61703,
+          45.54025
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire",
+        "category": "community-centre",
+        "osmId": "node/7133798337"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.67198,
+          45.5524
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire Ahuntsic",
+        "category": "community-centre",
+        "osmId": "way/787515156"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.69733,
+          45.53266
+        ]
+      },
+      "properties": {
+        "name": "Centre Communautaire Arménien",
+        "category": "community-centre",
+        "osmId": "node/7433980034"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63014,
+          45.50999
+        ]
+      },
+      "properties": {
+        "name": "Centre Communautaire Darlington",
+        "category": "community-centre",
+        "osmId": "node/8929765713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.65395,
+          45.49815
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire de la Savane",
+        "category": "community-centre",
+        "osmId": "node/10782168351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64006,
+          45.48655
+        ]
+      },
+      "properties": {
+        "name": "Centre Communautaire des Juifs de Russie",
+        "category": "community-centre",
+        "osmId": "way/1003040290"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63687,
+          45.4949
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire des Phillippines - Centre Famas",
+        "category": "community-centre",
+        "osmId": "node/11886363799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54745,
+          45.45687
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire Elgar",
+        "category": "community-centre",
+        "url": "https://montreal.ca/en/places/centre-communautaire-elgar",
+        "osmId": "node/4374599386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.65186,
+          45.58107
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire et culturel Doux Refuge",
+        "category": "community-centre",
+        "osmId": "node/9921734625"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6193,
+          45.51994
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire intergénérationnel",
+        "category": "community-centre",
+        "osmId": "node/12680478437"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63074,
+          45.57346
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire La Patience",
+        "category": "community-centre",
+        "osmId": "node/12346483636"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.65707,
+          45.42592
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire Lasalle",
+        "category": "community-centre",
+        "osmId": "node/9838796805"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56183,
+          45.52431
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire LGBTQ+ de Montréal",
+        "category": "community-centre",
+        "url": "http://www.cclgbtqplus.org/",
+        "opening_hours": "Mo,We 13:00-20:00; Tu-Su 13:00-18:00; Sa off",
+        "osmId": "node/5189640460"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64823,
+          45.49254
+        ]
+      },
+      "properties": {
+        "name": "Centre Communautaire MADA",
+        "category": "community-centre",
+        "osmId": "node/10785319349"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57649,
+          45.45936
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire Marcel-Giroux",
+        "category": "community-centre",
+        "osmId": "way/655129595"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63235,
+          45.46799
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire Monkland",
+        "category": "community-centre",
+        "osmId": "way/47332053"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61634,
+          45.4775
+        ]
+      },
+      "properties": {
+        "name": "Centre Communautaire Notre-Dame-de-Grâce",
+        "category": "community-centre",
+        "osmId": "node/4486738500"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61376,
+          45.47614
+        ]
+      },
+      "properties": {
+        "name": "Centre Communautaire Notre-Dame-de-Grâce",
+        "category": "community-centre",
+        "osmId": "node/6417576833"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.67597,
+          45.52922
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire Painter",
+        "category": "community-centre",
+        "url": "https://montreal.ca/lieux/centre-communautaire-painter",
+        "osmId": "way/484744324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57676,
+          45.55424
+        ]
+      },
+      "properties": {
+        "name": "Centre Communautaire Petite-Côte",
+        "category": "community-centre",
+        "osmId": "node/11034593337"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57767,
+          45.48771
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire Saint-Antoine 50+",
+        "category": "community-centre",
+        "osmId": "node/913885741"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60835,
+          45.46961
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire Saint-Raymond",
+        "category": "community-centre",
+        "osmId": "node/9912528946"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5996,
+          45.56616
+        ]
+      },
+      "properties": {
+        "name": "Centre communautaire turc",
+        "category": "community-centre",
+        "osmId": "node/10812287958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.66743,
+          45.51666
+        ]
+      },
+      "properties": {
+        "name": "Centre culturel arménien Tékéyan",
+        "category": "community-centre",
+        "osmId": "node/4415323043"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5694,
+          45.52707
+        ]
+      },
+      "properties": {
+        "name": "Centre Culturel Calixa Lavallée",
+        "category": "community-centre",
+        "url": "https://artneuf.net/",
+        "osmId": "node/5676717522"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62193,
+          45.55146
+        ]
+      },
+      "properties": {
+        "name": "Centre culturel canadien japonais (CCCJ)",
+        "category": "community-centre",
+        "url": "http://www.jcccm-cccjm.ca/",
+        "osmId": "node/6035644386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.71576,
+          45.52999
+        ]
+      },
+      "properties": {
+        "name": "Centre culturel et communautaire de Cartierville",
+        "category": "community-centre",
+        "osmId": "node/11768941454"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57515,
+          45.48365
+        ]
+      },
+      "properties": {
+        "name": "Centre culturel Georges-Vanier",
+        "category": "community-centre",
+        "url": "https://ccgv.ca/",
+        "opening_hours": "Sa-Th 10:00-17:00",
+        "osmId": "node/9848184641"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5552,
+          45.51284
+        ]
+      },
+      "properties": {
+        "name": "Centre Culturel Marocain à Montréal",
+        "category": "community-centre",
+        "url": "www.lecentreculturelmarocain.ca",
+        "osmId": "way/344955724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62404,
+          45.54746
+        ]
+      },
+      "properties": {
+        "name": "Centre Culturel Roumain de Montréal",
+        "category": "community-centre",
+        "osmId": "way/710573533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.69226,
+          45.52195
+        ]
+      },
+      "properties": {
+        "name": "Centre D'Encadrement Pour Jeunes Femmes Immigrantes",
+        "category": "community-centre",
+        "osmId": "node/6699520193"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61739,
+          45.54037
+        ]
+      },
+      "properties": {
+        "name": "Centre de Loisirs communautaires Lajeunesse",
+        "category": "community-centre",
+        "url": "https://centrelajeunesse.org/",
+        "osmId": "way/130070820"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64749,
+          45.57174
+        ]
+      },
+      "properties": {
+        "name": "Centre de loisirs Saints-Martyrs-Canadiens",
+        "category": "community-centre",
+        "osmId": "way/46845111"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58101,
+          45.52535
+        ]
+      },
+      "properties": {
+        "name": "Centre de services communautaires du Monastère",
+        "category": "community-centre",
+        "url": "https://www.cscmonastere.org/",
+        "osmId": "node/2496131060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58034,
+          45.52496
+        ]
+      },
+      "properties": {
+        "name": "Centre de services communautaires du Monastère",
+        "category": "community-centre",
+        "osmId": "way/46867717"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56062,
+          45.51919
+        ]
+      },
+      "properties": {
+        "name": "Centre de soir Denise-Massé",
+        "category": "community-centre",
+        "url": "http://www.denise-masse.ca/",
+        "osmId": "node/2422318905"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57716,
+          45.52119
+        ]
+      },
+      "properties": {
+        "name": "Centre de solidarité lesbienne",
+        "category": "community-centre",
+        "opening_hours": "Mo-Th 09:00-16:00",
+        "osmId": "node/12401302321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62021,
+          45.54379
+        ]
+      },
+      "properties": {
+        "name": "Centre des aînés de Villeray",
+        "category": "community-centre",
+        "url": "https://ainesvilleray.com/",
+        "osmId": "node/12793693738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62533,
+          45.54611
+        ]
+      },
+      "properties": {
+        "name": "Centre des femmes d'ici et d'ailleurs",
+        "category": "community-centre",
+        "url": "https://www.cdfia.net/",
+        "osmId": "node/11973285004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.67621,
+          45.51037
+        ]
+      },
+      "properties": {
+        "name": "Centre des Femmes de Saint-Laurent",
+        "category": "community-centre",
+        "osmId": "node/6713313278"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.69089,
+          45.51416
+        ]
+      },
+      "properties": {
+        "name": "Centre des Loisirs de Saint-Laurent",
+        "category": "community-centre",
+        "url": "https://montreal.ca/lieux/centre-des-loisirs-de-saint-laurent",
+        "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 09:00-17:00",
+        "osmId": "node/2500174455"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59159,
+          45.52352
+        ]
+      },
+      "properties": {
+        "name": "Centre des musiciens du monde",
+        "category": "community-centre",
+        "url": "https://centredesmusiciensdumonde.com/",
+        "osmId": "way/1545501336"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59845,
+          45.53056
+        ]
+      },
+      "properties": {
+        "name": "Centre des Textiles Contemporains de Montréal",
+        "category": "community-centre",
+        "url": "http://textiles-mtl.com/",
+        "opening_hours": "Mo-Fr 09:00-16:30",
+        "osmId": "node/14291842001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54948,
+          45.57879
+        ]
+      },
+      "properties": {
+        "name": "Centre Duquesne",
+        "category": "community-centre",
+        "osmId": "way/1256982444"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57979,
+          45.497
+        ]
+      },
+      "properties": {
+        "name": "Centre for Gender Advocacy",
+        "category": "community-centre",
+        "url": "https://genderadvocacy.org/",
+        "opening_hours": "Tu-Th 15:00-17:00",
+        "osmId": "node/14214730228"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63207,
+          45.57176
+        ]
+      },
+      "properties": {
+        "name": "Centre Lasallien Saint-Michel",
+        "category": "community-centre",
+        "osmId": "way/499766799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59709,
+          45.58548
+        ]
+      },
+      "properties": {
+        "name": "Centre Leonardo Da Vinci",
+        "category": "community-centre",
+        "url": "https://cldv.ca/fr/",
+        "osmId": "way/402040738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57602,
+          45.54658
+        ]
+      },
+      "properties": {
+        "name": "Centre Masson",
+        "category": "community-centre",
+        "url": "https://montreal.ca/lieux/centre-dactivites-masson",
+        "osmId": "node/11018712307"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55632,
+          45.50135
+        ]
+      },
+      "properties": {
+        "name": "Centre PHI",
+        "category": "community-centre",
+        "url": "https://phi-centre.com/",
+        "osmId": "node/2258503716"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56223,
+          45.5135
+        ]
+      },
+      "properties": {
+        "name": "Centre Pierre-Péladeau",
+        "category": "community-centre",
+        "url": "https://pierre-mercure.uqam.ca/",
+        "osmId": "way/124134707"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6359,
+          45.43316
+        ]
+      },
+      "properties": {
+        "name": "Centre récréatif et communautaire de LaSalle",
+        "category": "community-centre",
+        "osmId": "node/9841568741"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5948,
+          45.62707
+        ]
+      },
+      "properties": {
+        "name": "Centre Récréatif Riviève-des-Prairies",
+        "category": "community-centre",
+        "osmId": "way/317375625"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60338,
+          45.55044
+        ]
+      },
+      "properties": {
+        "name": "Centre Saint-Barthélemy",
+        "category": "community-centre",
+        "osmId": "node/11610321913"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58154,
+          45.48927
+        ]
+      },
+      "properties": {
+        "name": "Centre Sanaaq",
+        "category": "community-centre",
+        "osmId": "node/13027153760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63569,
+          45.48865
+        ]
+      },
+      "properties": {
+        "name": "Centre Segal des arts de la scène",
+        "category": "community-centre",
+        "url": "https://www.segalcentre.org/",
+        "osmId": "way/1000403547"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64624,
+          45.56488
+        ]
+      },
+      "properties": {
+        "name": "Centre social des cols bleus regroupés de Montréal",
+        "category": "community-centre",
+        "osmId": "node/11406166406"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.53815,
+          45.5518
+        ]
+      },
+      "properties": {
+        "name": "Centre Social l'Achoppe",
+        "category": "community-centre",
+        "url": "https://assoarmu.wordpress.com/",
+        "osmId": "way/363150208"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.70174,
+          45.51976
+        ]
+      },
+      "properties": {
+        "name": "Centrevie LifeCenter",
+        "category": "community-centre",
+        "osmId": "node/13049317310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64626,
+          45.57656
+        ]
+      },
+      "properties": {
+        "name": "Cercle des fermières d'Ahuntsic",
+        "category": "community-centre",
+        "osmId": "node/9921746996"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64763,
+          45.49493
+        ]
+      },
+      "properties": {
+        "name": "Chabad Chai Center Jewish Community Center",
+        "category": "community-centre",
+        "osmId": "node/10790565935"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64464,
+          45.50066
+        ]
+      },
+      "properties": {
+        "name": "Chabad of The Town",
+        "category": "community-centre",
+        "url": "https://www.chabadtmr.com/",
+        "opening_hours": "Mo-Th 09:00-16:00; Fr 09:00-14:00; Sa,Su off",
+        "osmId": "node/4388301289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57448,
+          45.45922
+        ]
+      },
+      "properties": {
+        "name": "Chalet du parc Willibrord",
+        "category": "community-centre",
+        "osmId": "node/9203485748"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60058,
+          45.56245
+        ]
+      },
+      "properties": {
+        "name": "Chalet François-Perrault",
+        "category": "community-centre",
+        "osmId": "way/62845484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59352,
+          45.42883
+        ]
+      },
+      "properties": {
+        "name": "Chevaliers de Colomb",
+        "category": "community-centre",
+        "osmId": "way/414829156"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5595,
+          45.5104
+        ]
+      },
+      "properties": {
+        "name": "Chez Stella",
+        "category": "community-centre",
+        "url": "https://chezstella.org/",
+        "osmId": "node/14480120301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61604,
+          45.55844
+        ]
+      },
+      "properties": {
+        "name": "Cité des arts du cirque",
+        "category": "community-centre",
+        "osmId": "way/964097306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55952,
+          45.52019
+        ]
+      },
+      "properties": {
+        "name": "Comité social centre-sud",
+        "category": "community-centre",
+        "url": "https://comitesocialcentresud.wordpress.com/",
+        "opening_hours": "Mo-Fr 09:00-16:00",
+        "osmId": "node/6266236207"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58989,
+          45.55033
+        ]
+      },
+      "properties": {
+        "name": "Compagnons de Montréal",
+        "category": "community-centre",
+        "url": "www.compagnonsdemtl.com",
+        "osmId": "node/2496131086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58384,
+          45.47278
+        ]
+      },
+      "properties": {
+        "name": "CRCS Saint-Zotique",
+        "category": "community-centre",
+        "osmId": "node/12080575065"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63685,
+          45.4895
+        ]
+      },
+      "properties": {
+        "name": "Cummings Centre for Senoirs",
+        "category": "community-centre",
+        "url": "https://www.cummingscentre.org/",
+        "osmId": "node/2500174457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55748,
+          45.50269
+        ]
+      },
+      "properties": {
+        "name": "DHC/ART",
+        "category": "community-centre",
+        "url": "https://dhc-art.org/",
+        "osmId": "node/2459903988"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63421,
+          45.55728
+        ]
+      },
+      "properties": {
+        "name": "Domaine Saint Supice",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 08:00-23:00",
+        "osmId": "node/4551777994"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.65567,
+          45.54451
+        ]
+      },
+      "properties": {
+        "name": "Eastern Bloc",
+        "category": "community-centre",
+        "url": "https://easternbloc.ca/",
+        "osmId": "node/4485575693"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62063,
+          45.49138
+        ]
+      },
+      "properties": {
+        "name": "École Des Petits Chanteurs Du Mont Royal",
+        "category": "community-centre",
+        "osmId": "way/390814580"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.53196,
+          45.60624
+        ]
+      },
+      "properties": {
+        "name": "École Saint-Justin Annexe",
+        "category": "community-centre",
+        "osmId": "way/46843267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5675,
+          45.50688
+        ]
+      },
+      "properties": {
+        "name": "Edifice Wilder Espace Danse",
+        "category": "community-centre",
+        "url": "https://agoradanse.com/edifice-wilder-locations/",
+        "osmId": "way/600478141"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5662,
+          45.50545
+        ]
+      },
+      "properties": {
+        "name": "Église du Gesú",
+        "category": "community-centre",
+        "url": "https://legesu.com/",
+        "osmId": "way/21345700"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.65827,
+          45.55467
+        ]
+      },
+      "properties": {
+        "name": "Église Sainte Rita",
+        "category": "community-centre",
+        "osmId": "node/11389765573"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55407,
+          45.4987
+        ]
+      },
+      "properties": {
+        "name": "Espace culturel des Productions Feux Sacrés",
+        "category": "community-centre",
+        "url": "https://www.productionsfeuxsacres.ca/",
+        "osmId": "node/13923391245"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6015,
+          45.53756
+        ]
+      },
+      "properties": {
+        "name": "Espace des possibles",
+        "category": "community-centre",
+        "osmId": "node/12442432501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64785,
+          45.54942
+        ]
+      },
+      "properties": {
+        "name": "Espace des Possibles Ahuntsic",
+        "category": "community-centre",
+        "url": "https://solon-collectif.org/action/espace-des-possibles-ahuntsic/",
+        "osmId": "node/11476851442"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6186,
+          45.54329
+        ]
+      },
+      "properties": {
+        "name": "FADOQ",
+        "category": "community-centre",
+        "osmId": "node/11972778899"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58289,
+          45.47838
+        ]
+      },
+      "properties": {
+        "name": "Famijeunes",
+        "category": "community-centre",
+        "url": "https://www.famijeunes.org/",
+        "osmId": "node/8034221766"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64141,
+          45.56843
+        ]
+      },
+      "properties": {
+        "name": "Fondaiton kurde du Québec / Komela Kurda li Quebec",
+        "category": "community-centre",
+        "osmId": "node/10968514578"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54713,
+          45.52844
+        ]
+      },
+      "properties": {
+        "name": "Forêt Dorée",
+        "category": "community-centre",
+        "osmId": "node/6826775989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58166,
+          45.49382
+        ]
+      },
+      "properties": {
+        "name": "Foundation Of Catholic Community Services Inc",
+        "category": "community-centre",
+        "osmId": "way/340442478"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64943,
+          45.54992
+        ]
+      },
+      "properties": {
+        "name": "Galerie Kaf Art",
+        "category": "community-centre",
+        "osmId": "node/4591005835"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60841,
+          45.5648
+        ]
+      },
+      "properties": {
+        "name": "Gap-Vies Inc",
+        "category": "community-centre",
+        "osmId": "node/11247388082"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61666,
+          45.53453
+        ]
+      },
+      "properties": {
+        "name": "Grupo Alcoholicos Anonimos Una Luz en Montreal",
+        "category": "community-centre",
+        "osmId": "node/8512069830"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57921,
+          45.49729
+        ]
+      },
+      "properties": {
+        "name": "HOJO Centre de ressources pour le logement et l'emploi hors campus",
+        "category": "community-centre",
+        "url": "https://www.csu.qc.ca/services/hojo/",
+        "opening_hours": "Mo-Th 10:00-18:00; Fr 11:00-16:00",
+        "osmId": "node/13474520365"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6532,
+          45.58245
+        ]
+      },
+      "properties": {
+        "name": "Institut Pacifique",
+        "category": "community-centre",
+        "url": "https://institutpacifique.com/",
+        "osmId": "way/486275815"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58393,
+          45.52313
+        ]
+      },
+      "properties": {
+        "name": "Jeunesses Musicales Canada",
+        "category": "community-centre",
+        "url": "https://www.jmcanada.ca/",
+        "opening_hours": "Mo-Fr 09:00-12:00,13:00-17:00",
+        "osmId": "way/352425941"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55906,
+          45.51847
+        ]
+      },
+      "properties": {
+        "name": "L'asterisk",
+        "category": "community-centre",
+        "url": "https://www.lasterisk.com/",
+        "osmId": "node/2422318992"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59963,
+          45.53435
+        ]
+      },
+      "properties": {
+        "name": "L'écho des femmes de la Petite Patrie",
+        "category": "community-centre",
+        "osmId": "way/708128392"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56845,
+          45.51236
+        ]
+      },
+      "properties": {
+        "name": "L’Orangeraie",
+        "category": "community-centre",
+        "osmId": "node/11775723128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55079,
+          45.5474
+        ]
+      },
+      "properties": {
+        "name": "La Caserne 18-30",
+        "category": "community-centre",
+        "url": "https://www.caserne1830.ca/",
+        "osmId": "node/2445308609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5982,
+          45.52689
+        ]
+      },
+      "properties": {
+        "name": "La Maison Boussonnière",
+        "category": "community-centre",
+        "url": "https://maisonbuissonniere.org/",
+        "opening_hours": "Mo,Tu,Fr,Sa 09:30-12:30",
+        "osmId": "node/12255731343"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62357,
+          45.57069
+        ]
+      },
+      "properties": {
+        "name": "La Maison d'Haïti",
+        "category": "community-centre",
+        "osmId": "node/12532722745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60676,
+          45.54041
+        ]
+      },
+      "properties": {
+        "name": "La Maisonnée",
+        "category": "community-centre",
+        "osmId": "way/1078368337"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59776,
+          45.528
+        ]
+      },
+      "properties": {
+        "name": "la maudite Boîte",
+        "category": "community-centre",
+        "osmId": "node/1476692849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.67569,
+          45.55115
+        ]
+      },
+      "properties": {
+        "name": "La Serre – Arts Vivants",
+        "category": "community-centre",
+        "osmId": "node/11071659125"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54444,
+          45.45994
+        ]
+      },
+      "properties": {
+        "name": "La Station",
+        "category": "community-centre",
+        "url": "https://www.actionpreventionverdun.org/la-station/",
+        "osmId": "node/10870591530"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56662,
+          45.51242
+        ]
+      },
+      "properties": {
+        "name": "Le Centre communautaire du Faubourg Saint-Laurent",
+        "category": "community-centre",
+        "url": "https://www.economiesocialemontreal.net/repertoire/entreprises/centre-communautaire-du-faubourg-saint-laurent",
+        "osmId": "node/5649506329"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56716,
+          45.48698
+        ]
+      },
+      "properties": {
+        "name": "Le Centre d'art et musée de Montréal",
+        "category": "community-centre",
+        "url": "https://www.montrealartcenter.com/",
+        "osmId": "node/10016921264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59034,
+          45.63138
+        ]
+      },
+      "properties": {
+        "name": "Le Châteaubriand",
+        "category": "community-centre",
+        "osmId": "node/6719539273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58682,
+          45.52045
+        ]
+      },
+      "properties": {
+        "name": "Le Ministère",
+        "category": "community-centre",
+        "url": "https://leministere.ca/",
+        "osmId": "node/13594303870"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6235,
+          45.53683
+        ]
+      },
+      "properties": {
+        "name": "Les Petites Mains",
+        "category": "community-centre",
+        "url": "https://www.petitesmains.com/",
+        "osmId": "node/2496703820"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63025,
+          45.54961
+        ]
+      },
+      "properties": {
+        "name": "Les syndicats des employé-e-s d'Hydro-Québec",
+        "category": "community-centre",
+        "osmId": "node/11553881153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59921,
+          45.55641
+        ]
+      },
+      "properties": {
+        "name": "Loisirs communautaires Saint-Michel",
+        "category": "community-centre",
+        "url": "https://www.everyoneweb.fr/lcsm",
+        "osmId": "node/2496131097"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.66257,
+          45.55347
+        ]
+      },
+      "properties": {
+        "name": "Maison de la culture Ahuntsic",
+        "category": "community-centre",
+        "opening_hours": "Tu-Fr 13:00-17:00; Sa,Su 11:00-17:00",
+        "osmId": "node/9589814576"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61343,
+          45.54164
+        ]
+      },
+      "properties": {
+        "name": "Maison de la culture Claude-Léveillée",
+        "category": "community-centre",
+        "url": "https://montreal.ca/lieux/maison-de-la-culture-claude-leveillee",
+        "osmId": "way/795265479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55161,
+          45.53282
+        ]
+      },
+      "properties": {
+        "name": "Maison de la culture Janine-Sutto",
+        "category": "community-centre",
+        "url": "https://montreal.ca/lieux/maison-de-la-culture-janine-sutto",
+        "opening_hours": "Tu-Th 13:00-19:00; Fr 13:00-18:00; Sa 10:00-17:00",
+        "osmId": "node/8964073798"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54022,
+          45.55116
+        ]
+      },
+      "properties": {
+        "name": "Maison de la culture Maisonneuve",
+        "category": "community-centre",
+        "url": "http://ville.montreal.qc.ca/portal/page?_pageid=95,244952&_dad=portal&_schema=PORTAL",
+        "opening_hours": "We-Fr 13:00-19:00; Sa,Su 13:00-17:00",
+        "osmId": "way/243013275"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.52383,
+          45.59551
+        ]
+      },
+      "properties": {
+        "name": "Maison de la Culture Mercier",
+        "category": "community-centre",
+        "url": "https://montreal.ca/lieux/maison-de-la-culture-mercier",
+        "osmId": "way/362820483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59346,
+          45.58545
+        ]
+      },
+      "properties": {
+        "name": "Maison de la famille de Saint-Léonard",
+        "category": "community-centre",
+        "osmId": "node/6958851484"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62923,
+          45.57222
+        ]
+      },
+      "properties": {
+        "name": "Maison de la Famille de St-Michel",
+        "category": "community-centre",
+        "osmId": "node/12348738702"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62149,
+          45.54326
+        ]
+      },
+      "properties": {
+        "name": "Maison de Quartier Villeray",
+        "category": "community-centre",
+        "osmId": "way/130102519"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63163,
+          45.50521
+        ]
+      },
+      "properties": {
+        "name": "Maison des Jeunes de la Côte-des-Neiges",
+        "category": "community-centre",
+        "osmId": "node/5233630692"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56666,
+          45.46513
+        ]
+      },
+      "properties": {
+        "name": "Maison des Jeunes Point de Mire",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/mdjpointdemire/",
+        "opening_hours": "Mo-Th 15:00-22:00; Fr off; Sa off; Su off",
+        "osmId": "node/2484176776"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.68993,
+          45.43337
+        ]
+      },
+      "properties": {
+        "name": "Maison du Brasseur",
+        "category": "community-centre",
+        "url": "https://montreal.ca/lieux/maison-du-brasseur-complexe-culturel-guy-descary",
+        "osmId": "way/25509971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58061,
+          45.48348
+        ]
+      },
+      "properties": {
+        "name": "Montréal Autochtone - Native Montreal",
+        "category": "community-centre",
+        "osmId": "way/349671888"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55133,
+          45.50465
+        ]
+      },
+      "properties": {
+        "name": "Montreal Science Centre",
+        "category": "community-centre",
+        "url": "https://www.centredessciencesdemontreal.com/",
+        "opening_hours": "Mo-Su 10:00-17:00",
+        "osmId": "node/13013530644"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61671,
+          45.54216
+        ]
+      },
+      "properties": {
+        "name": "Never Was Average",
+        "category": "community-centre",
+        "osmId": "node/11973312791"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64609,
+          45.49667
+        ]
+      },
+      "properties": {
+        "name": "Noor Cultural Center",
+        "category": "community-centre",
+        "osmId": "node/10790392222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.67267,
+          45.55748
+        ]
+      },
+      "properties": {
+        "name": "Pavillon d'accueil du Parcours Gouin",
+        "category": "community-centre",
+        "url": "https://parcoursgouin.ca/",
+        "opening_hours": "May: Mo-Su 10:00-19:00, Jun-Sep: Mo-Su 09:00-20:00, Sep: Mo-Su 10:00-19:00, Oct-Apr: Mo-Su 10:00-17:00",
+        "osmId": "node/9578145721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55706,
+          45.50247
+        ]
+      },
+      "properties": {
+        "name": "PHI",
+        "category": "community-centre",
+        "url": "https://phi.ca/",
+        "osmId": "node/2459903987"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56652,
+          45.50847
+        ]
+      },
+      "properties": {
+        "name": "Place des arts",
+        "category": "community-centre",
+        "osmId": "way/36430663"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59581,
+          45.5273
+        ]
+      },
+      "properties": {
+        "name": "Pôle de Gaspé",
+        "category": "community-centre",
+        "osmId": "way/1442449139"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57976,
+          45.49566
+        ]
+      },
+      "properties": {
+        "name": "QPIRG",
+        "category": "community-centre",
+        "url": "https://www.qpirgconcordia.org/",
+        "opening_hours": "Mo-Th 12:00-18:00",
+        "osmId": "node/12216383501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56508,
+          45.45356
+        ]
+      },
+      "properties": {
+        "name": "Quai 5160 - Maison de la culture de Verdun",
+        "category": "community-centre",
+        "url": "https://montreal.ca/lieux/quai-5160-maison-de-la-culture-de-verdun",
+        "osmId": "way/47175514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57982,
+          45.49696
+        ]
+      },
+      "properties": {
+        "name": "Queer Concordia",
+        "category": "community-centre",
+        "url": "https://queerconcordia.ca/",
+        "opening_hours": "Mo-Th 11:00-16:00; Fr off || \"by appointment\"",
+        "osmId": "node/14269344282"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56756,
+          45.45498
+        ]
+      },
+      "properties": {
+        "name": "Réseau D'Entreaide de Verdun",
+        "category": "community-centre",
+        "url": "https://reseaudentraidedeverdun.wordpress.com/",
+        "opening_hours": "Mo 16:00-18:00; Tu off; We off; Th off; Fr off; Sa off; Su off",
+        "osmId": "node/12118820820"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.68372,
+          45.52345
+        ]
+      },
+      "properties": {
+        "name": "Ressources Jeunesse St-Laurent",
+        "category": "community-centre",
+        "url": "www.rjsl.ca",
+        "osmId": "way/293634783"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59148,
+          45.54184
+        ]
+      },
+      "properties": {
+        "name": "Salle Cartier",
+        "category": "community-centre",
+        "url": "http://st-jean-berchmans.org/location.html",
+        "osmId": "node/11429231196"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64795,
+          45.43278
+        ]
+      },
+      "properties": {
+        "name": "Salle de réception Sofia",
+        "category": "community-centre",
+        "osmId": "node/13049341582"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59124,
+          45.54186
+        ]
+      },
+      "properties": {
+        "name": "Salle St-Jean Berchmans",
+        "category": "community-centre",
+        "url": "http://st-jean-berchmans.org/location.html",
+        "osmId": "node/11429231195"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62335,
+          45.46151
+        ]
+      },
+      "properties": {
+        "name": "Seena Cultural Centre",
+        "category": "community-centre",
+        "osmId": "node/7058688353"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.69797,
+          45.54415
+        ]
+      },
+      "properties": {
+        "name": "Service des Loisirs et du Développement communautaire",
+        "category": "community-centre",
+        "osmId": "node/7433980016"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55333,
+          45.55053
+        ]
+      },
+      "properties": {
+        "name": "Société Générale des Étudiants et Étudiantes du Collège de Maisonneuve",
+        "category": "community-centre",
+        "url": "https://sogeecom.org/",
+        "osmId": "node/2415460809"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.67196,
+          45.5524
+        ]
+      },
+      "properties": {
+        "name": "Solidarité Ahuntsic",
+        "category": "community-centre",
+        "url": "https://solidariteahuntsic.org/",
+        "osmId": "node/14255617473"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56796,
+          45.45481
+        ]
+      },
+      "properties": {
+        "name": "Suspicious Fish",
+        "category": "community-centre",
+        "url": "https://www.suspiciousfish.org/",
+        "opening_hours": "Su 10:00-14:00; We 18:00-21:00",
+        "osmId": "node/13747084684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62565,
+          45.55658
+        ]
+      },
+      "properties": {
+        "name": "Syndicat des cols bleus regroupés de Montréal",
+        "category": "community-centre",
+        "osmId": "node/8915036846"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56966,
+          45.51277
+        ]
+      },
+      "properties": {
+        "name": "Table des regroupements provinciaux d'organismes communautaires et bénévoles",
+        "category": "community-centre",
+        "osmId": "node/458912995"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.65331,
+          45.56866
+        ]
+      },
+      "properties": {
+        "name": "Teamsters",
+        "category": "community-centre",
+        "osmId": "node/11404301478"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64759,
+          45.49497
+        ]
+      },
+      "properties": {
+        "name": "The Living Legacy",
+        "category": "community-centre",
+        "osmId": "node/10790565933"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.69009,
+          45.43329
+        ]
+      },
+      "properties": {
+        "name": "The Teapot",
+        "category": "community-centre",
+        "url": "https://www.teapot.org/",
+        "osmId": "way/242854891"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6032,
+          45.53631
+        ]
+      },
+      "properties": {
+        "name": "Théâtre Plaza",
+        "category": "community-centre",
+        "url": "https://www.theatreplaza.ca/",
+        "osmId": "node/11215965816"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55552,
+          45.51229
+        ]
+      },
+      "properties": {
+        "name": "Union française de Montréal",
+        "category": "community-centre",
+        "url": "https://www.unionfrancaisedemontreal.org/",
+        "osmId": "node/4058675976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62558,
+          45.54598
+        ]
+      },
+      "properties": {
+        "name": "Vers Vous",
+        "category": "community-centre",
+        "osmId": "node/12847979961"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56343,
+          45.50999
+        ]
+      },
+      "properties": {
+        "name": "Vox",
+        "category": "community-centre",
+        "url": "http://centrevox.ca/",
+        "opening_hours": "We-Fr 11:00-18:00; Sa-Su 11:00-17:00",
+        "osmId": "node/2478494852"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63891,
+          45.45481
+        ]
+      },
+      "properties": {
+        "name": "Westhaven Elmhurst Community Recreation Association",
+        "category": "community-centre",
+        "url": "https://westhavenrecreation.org/",
+        "osmId": "way/310731998"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55465,
+          45.51327
+        ]
+      },
+      "properties": {
+        "name": "BAnQ Vieux-Montréal, Édifice Gilles-Hocquart",
+        "category": "library",
+        "osmId": "node/3188873465"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56185,
+          45.52432
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque à livres ouverts",
+        "category": "library",
+        "url": "http://biblio.ccglm.org/",
+        "opening_hours": "Mo,We 13:00-20:00; Tu-Su 13:00-18:00; Sa off",
+        "osmId": "node/5189640458"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64229,
+          45.58193
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Bellevile",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-belleville",
+        "osmId": "way/240211072"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63096,
+          45.46638
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Benny",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-benny",
+        "opening_hours": "Mo, Th-Fr 10:00-18:00; Tu-We 12:00-19:30; Sa-Su 10:00-17:00",
+        "osmId": "node/4022185267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55878,
+          45.51383
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque centrale (UQAM)",
+        "category": "library",
+        "url": "https://bibliotheques.uqam.ca/",
+        "osmId": "node/12720704714"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62078,
+          45.50485
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque d'Aménagement",
+        "category": "library",
+        "url": "https://bib.umontreal.ca/travailler/les-bibliotheques/amenagement",
+        "opening_hours": "Mo-Th 08:00-21:00; Fr 08:00-20:00; Sa-Su 12:00-17:00; PH off",
+        "osmId": "node/10778462877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54557,
+          45.54233
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque d'Hochelaga",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-hochelaga",
+        "opening_hours": "Mo,Th,Fr 10:00-18:00; Tu,We 13:00-18:00; Sa,Su 10:00-16:00",
+        "osmId": "way/1486119656"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.71597,
+          45.5302
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Cartierville",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-cartierville",
+        "osmId": "node/3140494850"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63154,
+          45.59651
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Charleroi",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-yves-ryan",
+        "osmId": "node/3140474576"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61476,
+          45.50314
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de chimie",
+        "category": "library",
+        "osmId": "node/2433948973"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62224,
+          45.49591
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Côte-des-Neiges",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-cote-des-neiges",
+        "opening_hours": "Sa,Su 10:00-17:00; Mo,Th,Fr 10:00-18:00; Tu,We 12:00-19:30",
+        "osmId": "way/158242593"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6172,
+          45.49861
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de droit",
+        "category": "library",
+        "osmId": "node/2433948971"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62073,
+          45.50328
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de HEC Montréal",
+        "category": "library",
+        "url": "https://www.hec.ca/biblio/",
+        "opening_hours": "Mo-Th 08:00-23:30; Fr 08:00-22:00; Sa-Su 10:00-22:00; PH off",
+        "osmId": "node/4326275841"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54735,
+          45.45695
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de l'Île des soeurs",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-lile-des-soeurs",
+        "osmId": "node/2406495181"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58686,
+          45.52636
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de la Danse Vincent-Warren",
+        "category": "library",
+        "url": "http://bibliodanse.ca/",
+        "osmId": "node/11570460851"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59829,
+          45.54741
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de La Petite-Patrie",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-la-petite-patrie",
+        "opening_hours": "Mo,Tu 10:00-18:00; We 13:00-20:00; Th,Fr 10:00-18:00; Sa,Su 10:00-17:00",
+        "osmId": "node/3140563632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61551,
+          45.50083
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de mathématiques et informatique",
+        "category": "library",
+        "osmId": "node/2433948976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.52368,
+          45.5955
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Mercier",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-mercier",
+        "opening_hours": "Sa-Mo 10:00-17:00; Tu-Th 11:00-19:00; Fr10:00-18:00",
+        "osmId": "node/3140573805"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6144,
+          45.4755
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Notre-Dame-de-Grâce",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-notre-dame-de-grace",
+        "opening_hours": "Tu-We 12:00-20:00;Th-Fr 10:00-18:00;Sa-Su 10:00-17:00",
+        "osmId": "node/2717319167"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62898,
+          45.53142
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Parc-Extension",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-parc-extension",
+        "opening_hours": "Mo, Fr 12:00-18:00; Tu, We 10:00-20:00; Th 10:00-18:00; Sa 10:00-17:00; Su 11:00-17:00",
+        "osmId": "node/2296203845"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61482,
+          45.50299
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de physique",
+        "category": "library",
+        "osmId": "node/2433948972"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56071,
+          45.46256
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Plage de Verdun",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/plage-urbaine-de-verdun",
+        "opening_hours": "Fr-Su 10:00-17:00; Aug 26-Jun 24 off",
+        "osmId": "way/1377904754"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58234,
+          45.55193
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Rosemont",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-rosemont",
+        "opening_hours": "Mo,We-Fr 10:00-18:00; Tu 13:00-20:00; Sa 10:00-17:00; Su 10:00-17:00",
+        "osmId": "way/92160984"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58911,
+          45.47265
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Saint-Henri",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-saint-henri",
+        "opening_hours": "Mo,Th,Fr 10:00-18:00; Tu 13:00-20:00; We 10:00-20:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "osmId": "node/3140551828"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59773,
+          45.58666
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Saint-Léonard",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-saint-leonard",
+        "osmId": "node/3140449616"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60202,
+          45.5622
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Saint-Michel",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-saint-michel",
+        "osmId": "node/3140464836"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6515,
+          45.44577
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Saint-Pierre",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-saint-pierre",
+        "osmId": "node/3140555107"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.70383,
+          45.53461
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque De Salaberry",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-de-salaberry",
+        "osmId": "node/3140501163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56746,
+          45.51172
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque DIRA",
+        "category": "library",
+        "url": "https://bibliothequedira.wordpress.com/",
+        "opening_hours": "Tu-Fr 17:00-20:00; Sa 14:00-17:00; PH off",
+        "osmId": "node/2505201225"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.70508,
+          45.50427
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Boisé",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-du-boise",
+        "osmId": "way/266434824"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.64151,
+          45.55231
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Collège Ahuntsic",
+        "category": "library",
+        "osmId": "node/11385723637"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57565,
+          45.60114
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Haut-Anjou",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-du-haut-anjou",
+        "osmId": "way/1034319536"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55798,
+          45.55835
+        ]
+      },
+      "properties": {
+        "name": "Bibliotheque du Jardin",
+        "category": "library",
+        "osmId": "node/5851437281"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58246,
+          45.52488
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Plateau-Mont-Royal",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-du-plateau-mont-royal",
+        "opening_hours": "Mo,Fr 12:00-18:00; Tu,We 10:00-20:00; Th 12:00-20:00; Sa 11:00-17:00; Su 12:00-17:00",
+        "osmId": "node/4723279250"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.67641,
+          45.51265
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Vieux-Saint-Laurent",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-du-vieux-saint-laurent",
+        "opening_hours": "Mo-We 10:00-20:00; Th-Fr 10:00-18:00; Sa-Su 10:00-17:00",
+        "osmId": "way/366524826"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55171,
+          45.53292
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Frontenac",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-frontenac",
+        "opening_hours": "Mo,Tu,Th,Fr 10:00-18:00; We 10:00-19:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "osmId": "node/3140460420"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6626,
+          45.55348
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Hélène-Charbonneau",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-dahuntsic",
+        "opening_hours": "Mo 13:00-18:00; Tu-Th 13:00-20:30; Sa,Su 10:00-17:00",
+        "osmId": "node/1433216456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62501,
+          45.60463
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Henri-Bourassa",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-henri-bourassa",
+        "osmId": "way/240211073"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63687,
+          45.50322
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Interculturelle",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-interculturelle",
+        "osmId": "node/8353776205"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5779,
+          45.44855
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Jacqueline-de-Repentigny",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-jacqueline-de-repentigny",
+        "opening_hours": "Mo-Fr 10:00-18:00; Sa, Su 10:00-17:00",
+        "osmId": "way/657758468"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55879,
+          45.60302
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Jean-Corbeil",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-jean-corbeil",
+        "opening_hours": "Mo-Th 00:00-20:00; Fr 00:00-18:00; Su 00:00-17:00; Sa off",
+        "osmId": "node/3140481409"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62062,
+          45.61609
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Julio-Jean-Pierre",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-julio-jean-pierre-mcc",
+        "osmId": "node/5308341605"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63537,
+          45.4329
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque l'Octogone",
+        "category": "library",
+        "opening_hours": "closed",
+        "osmId": "node/9975870918"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.62353,
+          45.4243
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque L’Octogone",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-loctogone",
+        "opening_hours": "Mo-Th 10:00-21:00; Fr-Su 10:00-17:00",
+        "osmId": "way/47225509"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54415,
+          45.58168
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Langelier",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-langelier",
+        "opening_hours": "Sa-Mo 10:00-17:00; Tu,We 12:00-22:00; Th,Fr 10:00-18:00",
+        "osmId": "node/3140563724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61457,
+          45.54386
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Le Prevost",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-le-prevost",
+        "opening_hours": "Mo 13:00-18:00; Tu 12:00-20:00; We 10:00-20:00; Th,Fr 10:00-18:00; Sa,Su 10:00-17:00; PH off",
+        "osmId": "node/4763192550"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61422,
+          45.50438
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Louise-Lalonde-Lamarre",
+        "category": "library",
+        "url": "https://www.polymtl.ca/biblio/en",
+        "opening_hours": "\"Differs by week\"",
+        "osmId": "node/4412516988"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59713,
+          45.53183
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Marc-Favreau",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-marc-favreau",
+        "opening_hours": "Sa,Su 10:00-17:00; Mo-Fr 10:00-18:00",
+        "osmId": "way/308481767"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.59545,
+          45.45769
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Marie-Uguay",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-marie-uguay",
+        "opening_hours": "Su 12:00-17:00; Sa 10:00-17:00; Mo,Th,Fr 10:00-18:00; Tu 13:00-20:00; We 10:00-20:00",
+        "osmId": "node/3140560513"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6017,
+          45.52163
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Mordecai-Richler",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-mordecai-richler",
+        "opening_hours": "Mo,Th 10:00-18:00; Tu,We 10:00-20:00; Fr 12:00-18:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "osmId": "way/186307179"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56268,
+          45.52279
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Père-Ambroise",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-pere-ambroise",
+        "opening_hours": "Tu,We 10:00-20:00; Th,Fr 10:00-18:00; Sa 10:00-17:00; Su 12:00-17:00; Mo 10:00-18:00",
+        "osmId": "node/3140448822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63631,
+          45.48901
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque publique juive",
+        "category": "library",
+        "osmId": "node/12518718121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57793,
+          45.49682
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque R.-Howard-Webster",
+        "category": "library",
+        "url": "https://library.concordia.ca/",
+        "opening_hours": "Jan 05-12 Mo-Fr 09:00-21:00; Jan 05-12,May 05-Sep 01 Sa,Su 10:00-21:00; Jan 13-May 04,Sep 02-Dec 23 00:00-24:00; May 05-Sep 01 Mo-Th 09:00-22:00; May 05-Sep 01 Fr 09:00-21:00; May 19,Jun 24,Jul 01,Sep 01,Dec 24-Jan 04 off",
+        "osmId": "node/1199684762"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57507,
+          45.4836
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Réjean-Ducharme",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-rejean-ducharme",
+        "opening_hours": "Mo 12:00-18:00; Tu 10:00-20:00; We 13:00-20:00; Th, Fr 10:00-18:00; Sa, Su 10:00-17:00",
+        "osmId": "node/3140556525"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60843,
+          45.51788
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Robert-Bourassa",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-robert-bourassa",
+        "opening_hours": "Mo-Fr 12:00-20:00; Sa-Su 10:00-17:00",
+        "osmId": "way/171582344"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56357,
+          45.47916
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Saint-Charles",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-saint-charles",
+        "opening_hours": "Mo-Fr 09:00-18:00; Tu,We 13:00-20:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "osmId": "node/1573462626"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.69168,
+          45.44004
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Saul-Bellow",
+        "category": "library",
+        "url": "https://montreal.ca/lieux/bibliotheque-saul-bellow",
+        "opening_hours": "Mo-Th 10:00-21:00, Fr-Su 10:00-17:00",
+        "osmId": "node/7356726095"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61493,
+          45.50269
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèques des sciences de la santé",
+        "category": "library",
+        "osmId": "node/2433948974"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57688,
+          45.53669
+        ]
+      },
+      "properties": {
+        "name": "Centre de documentation Marius-Barbeau",
+        "category": "library",
+        "url": "https://www.cdmb.ca/",
+        "osmId": "node/6577389356"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60196,
+          45.47238
+        ]
+      },
+      "properties": {
+        "name": "Centre de ressources McConnell - Bibliothèque médicale",
+        "category": "library",
+        "osmId": "node/10801652898"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.54067,
+          45.54529
+        ]
+      },
+      "properties": {
+        "name": "croque livres (en été)",
+        "category": "library",
+        "opening_hours": "24/7",
+        "osmId": "node/11402606701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56244,
+          45.51543
+        ]
+      },
+      "properties": {
+        "name": "Grande Bibliothèque",
+        "category": "library",
+        "url": "http://www.banq.qc.ca/",
+        "opening_hours": "Tu-Fr 09:00-21:00; Sa-Su 09:00-17:00; Mo off",
+        "osmId": "way/23028929"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57593,
+          45.50327
+        ]
+      },
+      "properties": {
+        "name": "Humanities and Social Sciences Library",
+        "category": "library",
+        "osmId": "way/744393091"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.60337,
+          45.52582
+        ]
+      },
+      "properties": {
+        "name": "Libraire Wino",
+        "category": "library",
+        "url": "https://www.librariewinobooks.com/",
+        "opening_hours": "Mo-Fr 11:00-18:00; Sa-Su 11:00-17:00",
+        "osmId": "node/5021552710"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57593,
+          45.50327
+        ]
+      },
+      "properties": {
+        "name": "McLennan Library Building",
+        "category": "library",
+        "osmId": "way/19912993"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56272,
+          45.51382
+        ]
+      },
+      "properties": {
+        "name": "Médiathèque Guy-L.-Coté",
+        "category": "library",
+        "url": "https://www.guylcote.com/cinema/mediatheque/",
+        "opening_hours": "Tu-Fr 13:00-17:00",
+        "osmId": "node/5228362339"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58061,
+          45.5035
+        ]
+      },
+      "properties": {
+        "name": "Nahum Gelber Law Library",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:00-17:00; Sa,Su,PH off",
+        "osmId": "node/13397537554"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61649,
+          45.49941
+        ]
+      },
+      "properties": {
+        "name": "Pavillon Samuel-Bronfman;Bibliothèque des lettres et sciences humaines",
+        "category": "library",
+        "opening_hours": "Mo-Su 07:00-23:00",
+        "osmId": "way/47332145"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57676,
+          45.50356
+        ]
+      },
+      "properties": {
+        "name": "Redpath Library Building",
+        "category": "library",
+        "osmId": "way/20168923"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57537,
+          45.50494
+        ]
+      },
+      "properties": {
+        "name": "Schulich Library of Science and Engineering",
+        "category": "library",
+        "osmId": "node/1282763807"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63841,
+          45.45906
+        ]
+      },
+      "properties": {
+        "name": "Vanier Library (VL)",
+        "category": "library",
+        "url": "https://library.concordia.ca/",
+        "opening_hours": "Jan 05-12 Mo-Fr 09:00-21:00; Jan 05-12,May 05-Sep 01 Sa,Su 10:00-21:00; Jan 13-May 04,Sep 02-Dec 23 00:00-24:00; May 05-Sep 01 Mo-Th 09:00-22:00; May 05-Sep 01 Fr 09:00-21:00; May 19,Jun 24,Jul 01,Sep 01,Dec 24-Jan 04 off",
+        "osmId": "node/13296569667"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.63113,
+          45.46601
+        ]
+      },
+      "properties": {
+        "name": "BennyFab",
+        "category": "makerspace",
+        "osmId": "node/4412523153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57766,
+          45.49468
+        ]
+      },
+      "properties": {
+        "name": "District 3 Innovation Center",
+        "category": "makerspace",
+        "osmId": "node/4412535671"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56125,
+          45.49516
+        ]
+      },
+      "properties": {
+        "name": "échoFab",
+        "category": "makerspace",
+        "osmId": "node/4406303611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56229,
+          45.51187
+        ]
+      },
+      "properties": {
+        "name": "Espace Ville Autrement",
+        "category": "makerspace",
+        "url": "https://www.villeautrement.ca/",
+        "osmId": "node/12059195734"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.53869,
+          45.54975
+        ]
+      },
+      "properties": {
+        "name": "Fab Lab du Pec",
+        "category": "makerspace",
+        "osmId": "node/4412514353"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.637,
+          45.50325
+        ]
+      },
+      "properties": {
+        "name": "Fab Labs",
+        "category": "makerspace",
+        "osmId": "node/11677698399"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58131,
+          45.47552
+        ]
+      },
+      "properties": {
+        "name": "Helios Makerspace",
+        "category": "makerspace",
+        "url": "http://heliospace.ca/",
+        "osmId": "node/2699438424"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.57948,
+          45.49786
+        ]
+      },
+      "properties": {
+        "name": "IEEE Concordia",
+        "category": "makerspace",
+        "url": "https://www.ieeeconcordia.ca/",
+        "opening_hours": "open \"variable\"",
+        "osmId": "node/14269406402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.58963,
+          45.47924
+        ]
+      },
+      "properties": {
+        "name": "Le Laboratoire Foulab",
+        "category": "makerspace",
+        "url": "https://foulab.org/",
+        "opening_hours": "Tu,Th 19:00-23:00",
+        "osmId": "node/717702812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56188,
+          45.51505
+        ]
+      },
+      "properties": {
+        "name": "Le Square",
+        "category": "makerspace",
+        "url": "https://square.banq.qc.ca/",
+        "opening_hours": "Tu-Fr 10:00-17:00",
+        "osmId": "node/8954807916"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.56116,
+          45.5234
+        ]
+      },
+      "properties": {
+        "name": "Les Affûtés",
+        "category": "makerspace",
+        "url": "https://www.les-affutes.ca/en/",
+        "osmId": "node/6018496602"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.55666,
+          45.53916
+        ]
+      },
+      "properties": {
+        "name": "LeSpaceMaker",
+        "category": "makerspace",
+        "url": "https://www.lespacemaker.com/",
+        "opening_hours": "24/7",
+        "osmId": "node/10733376323"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61797,
+          45.46965
+        ]
+      },
+      "properties": {
+        "name": "MKRLAB",
+        "category": "makerspace",
+        "url": "https://mkrlab.ca/",
+        "opening_hours": "Mo off; Tu-We 15:00-20:00; Th-Fr 15:00-21:00; Sa-Su 10:00-18:00",
+        "osmId": "node/6324300468"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.61429,
+          45.50444
+        ]
+      },
+      "properties": {
+        "name": "PolyFab Normand Brais",
+        "category": "makerspace",
+        "url": "https://polyfab.polymtl.ca/",
+        "osmId": "node/4412518928"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5971,
+          45.52711
+        ]
+      },
+      "properties": {
+        "name": "Sensorica",
+        "category": "makerspace",
+        "url": "https://www.sensorica.co/",
+        "osmId": "node/8309297913"
+      }
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20827,
+          -33.87281
+        ]
+      },
+      "properties": {
+        "name": "Batch Espresso",
+        "category": "cafe",
+        "url": "https://batchespresso.com.au/",
+        "osmId": "node/14419251719"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20752,
+          -33.87277
+        ]
+      },
+      "properties": {
+        "name": "Black Star Pastry & Café",
+        "category": "cafe",
+        "url": "https://www.blackstarpastry.com.au/",
+        "osmId": "node/7012999585"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20602,
+          -33.87024
+        ]
+      },
+      "properties": {
+        "name": "Bomonti",
+        "category": "cafe",
+        "url": "https://social.quandoo.com/en/groups/bomonti-cafe-restaurant",
+        "opening_hours": "Sa-Mo 08:00-15:00; Tu-Fr 07:00-15:00",
+        "osmId": "node/12410283042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21237,
+          -33.86136
+        ]
+      },
+      "properties": {
+        "name": "Caffè Gigi",
+        "category": "cafe",
+        "url": "https://caffegigi.com.au/",
+        "osmId": "node/9503865446"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20402,
+          -33.86585
+        ]
+      },
+      "properties": {
+        "name": "Cali Press",
+        "category": "cafe",
+        "url": "https://www.calipress.com.au/our-locations/kent-street",
+        "opening_hours": "Mo-Th 07:00-15:30; Fr 07:00-14:00; PH closed",
+        "osmId": "node/13524300534"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20912,
+          -33.87263
+        ]
+      },
+      "properties": {
+        "name": "Chapter Five",
+        "category": "cafe",
+        "url": "https://www.thecastlereagh.com.au/dining/cafe-reagh/",
+        "opening_hours": "Mo-Fr 07:00-16:00",
+        "osmId": "node/7015911451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20207,
+          -33.87465
+        ]
+      },
+      "properties": {
+        "name": "Chatime",
+        "category": "cafe",
+        "url": "https://chatime.com.au/stores/chatime-darling-quarter/",
+        "osmId": "node/2524208131"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21294,
+          -33.85995
+        ]
+      },
+      "properties": {
+        "name": "Coconut Cups",
+        "category": "cafe",
+        "url": "https://www.coconutcupsaus.com/",
+        "osmId": "node/14047898432"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20768,
+          -33.86336
+        ]
+      },
+      "properties": {
+        "name": "Diggy Doo’s Coffee",
+        "category": "cafe",
+        "url": "https://diggydooscoffee.square.site/",
+        "opening_hours": "Mo-Fr 07:00-15:00; Sa-Su 08:30-14:30",
+        "osmId": "node/13026045279"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20736,
+          -33.87272
+        ]
+      },
+      "properties": {
+        "name": "Dulcet",
+        "category": "cafe",
+        "url": "https://dulcet.com.au/",
+        "opening_hours": "Mo-Sa 10:00-18:30; Su 11:00-17:30",
+        "osmId": "node/10205324069"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21706,
+          -33.86466
+        ]
+      },
+      "properties": {
+        "name": "Farm Cove Eatery",
+        "category": "cafe",
+        "url": "https://www.botanichouse.com.au/farm-cove-eatery/",
+        "opening_hours": "Mo-Su 08:30-16:30",
+        "osmId": "node/26526157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2086,
+          -33.86856
+        ]
+      },
+      "properties": {
+        "name": "Fossix coffee",
+        "category": "cafe",
+        "url": "https://fossix.com/",
+        "osmId": "node/6395617786"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20579,
+          -33.87587
+        ]
+      },
+      "properties": {
+        "name": "Gacha Cafe",
+        "category": "cafe",
+        "url": "www.gachagacha.com.au",
+        "opening_hours": "Mo-Su 12:00-21:00",
+        "osmId": "node/14093439825"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2072,
+          -33.8721
+        ]
+      },
+      "properties": {
+        "name": "Grounds of the City",
+        "category": "cafe",
+        "url": "https://thegrounds.com.au/dine-in/the-city/",
+        "opening_hours": "Mo,Tu 07:00-17:00; We-Fr 07:00-21:30; Sa 08:00-21:30; Su 08:00-17:00",
+        "osmId": "node/5309791823"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20758,
+          -33.86946
+        ]
+      },
+      "properties": {
+        "name": "Gumption",
+        "category": "cafe",
+        "url": "https://www.gumptioncoffee.com.au/",
+        "opening_hours": "Mo-Fr 08:00-16:30; Sa 10:00-15:30; Su 10:00-14:30",
+        "osmId": "node/8395456588"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2064,
+          -33.86457
+        ]
+      },
+      "properties": {
+        "name": "Happy as Larry",
+        "category": "cafe",
+        "url": "http://www.happyaslarrysydney.com.au/",
+        "osmId": "node/6395687885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20162,
+          -33.87474
+        ]
+      },
+      "properties": {
+        "name": "Harry's Cafe De Wheels",
+        "category": "cafe",
+        "url": "https://www.harryscafedewheels.com.au/",
+        "osmId": "way/1136063020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20644,
+          -33.86681
+        ]
+      },
+      "properties": {
+        "name": "Hester's",
+        "category": "cafe",
+        "url": "https://www.hesters.com.au/",
+        "osmId": "node/6074977901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20986,
+          -33.87649
+        ]
+      },
+      "properties": {
+        "name": "Hydeaway",
+        "category": "cafe",
+        "url": "https://www.hydeaway.com.au/",
+        "opening_hours": "Mo-Fr 07:00-16:00",
+        "osmId": "node/20930438"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20626,
+          -33.86929
+        ]
+      },
+      "properties": {
+        "name": "Industry Beans",
+        "category": "cafe",
+        "url": "https://industrybeans.com/",
+        "opening_hours": "Mo-Fr 07:00-15:30; Sa-Su 08:00-15:30",
+        "osmId": "node/8287736601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2109,
+          -33.87791
+        ]
+      },
+      "properties": {
+        "name": "Joe Black Cafe",
+        "category": "cafe",
+        "url": "https://www.joeblackcafe.com.au/",
+        "opening_hours": "Mo-Fr 06:00-16:00; Sa-Su 08:00-14:00",
+        "osmId": "node/3335550403"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20664,
+          -33.86695
+        ]
+      },
+      "properties": {
+        "name": "June's Shoppe",
+        "category": "cafe",
+        "url": "https://www.junes.com.au/",
+        "opening_hours": "Mo-Fr 06:00-16:00",
+        "osmId": "node/6581505619"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20495,
+          -33.87057
+        ]
+      },
+      "properties": {
+        "name": "Kahii",
+        "category": "cafe",
+        "url": "https://www.kahii.com.au/",
+        "osmId": "node/12202722546"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21523,
+          -33.86596
+        ]
+      },
+      "properties": {
+        "name": "Leaf Dept.",
+        "category": "cafe",
+        "url": "https://www.botanicgardens.org.au/facility/leaf-dept-cafe",
+        "opening_hours": "Mo-Su 08:00-16:00",
+        "osmId": "node/10294481560"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21299,
+          -33.86683
+        ]
+      },
+      "properties": {
+        "name": "Library Cafe",
+        "category": "cafe",
+        "url": "https://www.sl.nsw.gov.au/plan-your-visit/library-cafe",
+        "opening_hours": "Mo-Fr 08:00-16:00; Sa-Su 09:30-16:00",
+        "osmId": "node/4242650989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20516,
+          -33.87085
+        ]
+      },
+      "properties": {
+        "name": "Lime Sandwich and Espresso Bar",
+        "category": "cafe",
+        "url": "https://www.limeespresso.com.au/",
+        "opening_hours": "Mo-Fr 05:00-15:00",
+        "osmId": "node/10117679773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20896,
+          -33.86974
+        ]
+      },
+      "properties": {
+        "name": "Little Sparrow",
+        "category": "cafe",
+        "url": "https://www.littlesparrow.com/contact",
+        "opening_hours": "Mo-We 07:30-19:00; Th 07:30-21:00; Fr-Su 07:30-19:00",
+        "osmId": "node/10744421155"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20654,
+          -33.8746
+        ]
+      },
+      "properties": {
+        "name": "Machi machi",
+        "category": "cafe",
+        "url": "https://machimachi.com.au/?m=home&c=Lists&a=index&tid=70",
+        "opening_hours": "Mo-Su 11:00-22:00",
+        "osmId": "node/12338933542"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2057,
+          -33.86884
+        ]
+      },
+      "properties": {
+        "name": "Mecca Sydney CBD Café",
+        "category": "cafe",
+        "url": "https://mecca.coffee/",
+        "osmId": "node/2059153062"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2176,
+          -33.86809
+        ]
+      },
+      "properties": {
+        "name": "Naala Badu Kiosk",
+        "category": "cafe",
+        "url": "https://www.artgallery.nsw.gov.au/visit/eat-drink/#eat-and-drink-in-the-north-building-kiosk",
+        "opening_hours": "Mo-Su 09:00-16:00",
+        "osmId": "way/1352446210"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20912,
+          -33.87248
+        ]
+      },
+      "properties": {
+        "name": "Pablo & Rusty's",
+        "category": "cafe",
+        "url": "https://pabloandrustys.com.au/",
+        "opening_hours": "Mo-Fr 07:30-14:30",
+        "osmId": "node/6395586086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21062,
+          -33.87796
+        ]
+      },
+      "properties": {
+        "name": "Parami",
+        "category": "cafe",
+        "url": "http://parami.com.au/",
+        "opening_hours": "Mo-Fr 08:00-15:00; Sa-Su 09:00-15:00",
+        "osmId": "node/4338266002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20827,
+          -33.87295
+        ]
+      },
+      "properties": {
+        "name": "Park Street Diner",
+        "category": "cafe",
+        "url": "https://www.parkstdiner.com.au/",
+        "osmId": "node/13660929303"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20773,
+          -33.86684
+        ]
+      },
+      "properties": {
+        "name": "Picco Leo",
+        "category": "cafe",
+        "url": "https://piccoleo.com.au/",
+        "osmId": "node/8086569172"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21306,
+          -33.86447
+        ]
+      },
+      "properties": {
+        "name": "Piccolo Me",
+        "category": "cafe",
+        "url": "https://www.piccolome.com.au/",
+        "osmId": "node/11162771912"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2129,
+          -33.86812
+        ]
+      },
+      "properties": {
+        "name": "Porcellino",
+        "category": "cafe",
+        "url": "https://www.porcellino.com.au/",
+        "opening_hours": "Mo-Fr 06:30-15:00",
+        "osmId": "node/11074478510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20777,
+          -33.8757
+        ]
+      },
+      "properties": {
+        "name": "Rebels N Misfits Espresso",
+        "category": "cafe",
+        "url": "https://rebelsnmisfits.com.au/pages/locations",
+        "osmId": "node/14492188625"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20675,
+          -33.86698
+        ]
+      },
+      "properties": {
+        "name": "Regiment",
+        "category": "cafe",
+        "url": "https://www.regimentcbd.com.au/",
+        "opening_hours": "Mo-Fr 07:00-16:00",
+        "osmId": "node/5977074076"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20765,
+          -33.86942
+        ]
+      },
+      "properties": {
+        "name": "Romolo Cafe",
+        "category": "cafe",
+        "url": "http://romolo.com.au/",
+        "osmId": "node/8086569171"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2084,
+          -33.86625
+        ]
+      },
+      "properties": {
+        "name": "Scoota Café",
+        "category": "cafe",
+        "url": "https://scootacafe.com.au/",
+        "osmId": "node/6461159801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20912,
+          -33.87193
+        ]
+      },
+      "properties": {
+        "name": "China Cultural Centre",
+        "category": "community-centre",
+        "url": "https://cccsydney.org/",
+        "osmId": "node/12298903301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21086,
+          -33.8622
+        ]
+      },
+      "properties": {
+        "name": "Customs House",
+        "category": "community-centre",
+        "url": "https://www.sydneycustomshouse.com.au/",
+        "opening_hours": "Mo-Fr 08:00-00:00; Sa 09:00-00:00; Su 09:00-17:00",
+        "osmId": "way/351374509"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21772,
+          -33.86923
+        ]
+      },
+      "properties": {
+        "name": "Ashley Dawson-Damer Children’s Art Library",
+        "category": "library",
+        "url": "https://www.artgallery.nsw.gov.au/learn/library/#children%E2%80%99s-art-library",
+        "osmId": "node/11705827060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21241,
+          -33.86907
+        ]
+      },
+      "properties": {
+        "name": "Caroline Simpson Library",
+        "category": "library",
+        "url": "https://mhnsw.au/visit-us/caroline-simpson-library/",
+        "osmId": "node/13251057249"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21419,
+          -33.86372
+        ]
+      },
+      "properties": {
+        "name": "Conservatorium Library",
+        "category": "library",
+        "url": "https://www.library.sydney.edu.au/visit/conservatorium-of-music-library",
+        "osmId": "node/12291382605"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21093,
+          -33.86213
+        ]
+      },
+      "properties": {
+        "name": "Customs House Library",
+        "category": "library",
+        "url": "https://www.cityofsydney.nsw.gov.au/explore/libraries/locations/circular-quay",
+        "opening_hours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-16:00; PH closed",
+        "osmId": "node/20959060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21766,
+          -33.86929
+        ]
+      },
+      "properties": {
+        "name": "Edmund and Joanna Capon Research Library",
+        "category": "library",
+        "url": "https://www.artgallery.nsw.gov.au/learn/library/",
+        "osmId": "node/11705827061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20529,
+          -33.87298
+        ]
+      },
+      "properties": {
+        "name": "Library Link Town Hall",
+        "category": "library",
+        "osmId": "node/4370860488"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21325,
+          -33.86641
+        ]
+      },
+      "properties": {
+        "name": "Mitchell Library",
+        "category": "library",
+        "url": "https://www.sl.nsw.gov.au/contact-us/mitchell-library",
+        "osmId": "way/16749540"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21284,
+          -33.86687
+        ]
+      },
+      "properties": {
+        "name": "State Library of New South Wales",
+        "category": "library",
+        "url": "https://www.sl.nsw.gov.au/",
+        "opening_hours": "Mo-Th 09:00-20:00; Fr 09:00-17:00; Sa,Su 10:00-17:00",
+        "osmId": "way/16749946"
+      }
+    }
+  ]
+}

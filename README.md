@@ -23,6 +23,7 @@ npm run check         # validate + lint + typecheck + test + build
 | `npm run build`        | Download the GeoNames cities index, then build the static site to `dist/`       |
 | `npm run validate`     | Validate every file in `data/cities/` against the zod schemas and quality rules |
 | `npm run fetch-cities` | Rebuild `public/cities-index.json` from GeoNames `cities15000` (CC BY 4.0)      |
+| `npm run fetch-osm`    | Refresh `data/places-osm/` from OpenStreetMap via Overpass (one city at a time) |
 | `npm run lint`         | ESLint                                                                          |
 | `npm run typecheck`    | `astro check` (strict TypeScript)                                               |
 | `npm run test`         | Vitest unit tests                                                               |
@@ -34,7 +35,8 @@ npm run check         # validate + lint + typecheck + test + build
   markers for curated cities, a client-side search over a pre-built world-cities index, and a
   text list of curated cities.
 - **City page** (`/city/<cc>/<slug>/`): curated links grouped by type, and a places map
-  filterable by category with a list alternative.
+  (curated places highlighted, OSM places lighter, deduplicated by osmId or name within
+  30 m) filterable by category and tags, with a list alternative.
 - **Empty cities**: searching for a city without curated data opens a friendly "No links here
   yet" view.
 - **Search index**: `scripts/build-cities-index.ts` downloads GeoNames `cities15000` at build time

@@ -906,3 +906,23 @@ a:hover {
   font-weight: 600;
   font-size: 1.05rem;
 }
+
+/* ---------- OSM places layer ---------- */
+
+.osm-attribution {
+  margin: 0.5rem 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.badge-osm {
+  margin-left: 0.4rem;
+  border: 1px solid var(--border);
+  font-size: 0.65rem;
+  padding: 0.05rem 0.4rem;
+}
+
+.place-item-osm {
+  opacity: 0.92;
+  border-style: dashed;
+}

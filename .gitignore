@@ -6,3 +6,4 @@ dist/
 public/cities-index.json
 public/curated-cities.json
 public/data-attribution.txt
+osm-places-summary.md

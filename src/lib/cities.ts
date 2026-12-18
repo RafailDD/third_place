@@ -1,6 +1,7 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { citySchema, type City } from "./schemas";
+import { osmFeatureToPlace, type OsmGeojsonFeature, type OsmPlace } from "./places";
 
 export interface CuratedCityFile {
   cc: string;
@@ -37,4 +38,35 @@ export function loadCuratedCityFiles(
 
 export function loadCuratedCities(dataRoot?: string): City[] {
   return loadCuratedCityFiles(dataRoot).map((f) => f.city);
+}
+
+/**
+ * Load the generated OSM places for a curated city from
+ * data/places-osm/<cc>/<slug>.geojson. Returns [] when the file does not exist.
+ */
+export function loadOsmPlaces(
+  cc: string,
+  slug: string,
+  dataRoot = path.join(process.cwd(), "data", "places-osm"),
+): OsmPlace[] {
+  const file = path.join(dataRoot, cc, `${slug}.geojson`);
+  if (!existsSync(file)) return [];
+  try {
+    const raw = JSON.parse(readFileSync(file, "utf8")) as unknown;
+    if (
+      typeof raw !== "object" ||
+      raw === null ||
+      !Array.isArray((raw as { features?: unknown }).features)
+    ) {
+      return [];
+    }
+    const out: OsmPlace[] = [];
+    for (const f of (raw as { features: OsmGeojsonFeature[] }).features) {
+      const p = osmFeatureToPlace(f);
+      if (p) out.push(p);
+    }
+    return out;
+  } catch {
+    return [];
+  }
 }

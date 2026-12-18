@@ -1,0 +1,6990 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4265,
+          -34.58777
+        ]
+      },
+      "properties": {
+        "name": "Adorado",
+        "category": "cafe",
+        "url": "https://adoradobar.com/",
+        "osmId": "node/11111844589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45933,
+          -34.56085
+        ]
+      },
+      "properties": {
+        "name": "All Saints Café",
+        "category": "cafe",
+        "url": "https://www.allsaintscafe.com.ar/",
+        "osmId": "node/3124920368"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39102,
+          -34.59069
+        ]
+      },
+      "properties": {
+        "name": "Almacén Bevant",
+        "category": "cafe",
+        "url": "http://almacenbevant.com/",
+        "osmId": "node/4448075890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44495,
+          -34.61281
+        ]
+      },
+      "properties": {
+        "name": "Amelia",
+        "category": "cafe",
+        "url": "https://ameliacafe.com.ar/",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "osmId": "node/5933141890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48223,
+          -34.62844
+        ]
+      },
+      "properties": {
+        "name": "ArCo Vision",
+        "category": "cafe",
+        "url": "http://www.facebook.com/lovearco",
+        "opening_hours": "Mo-Sa",
+        "osmId": "node/4680378093"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40282,
+          -34.61488
+        ]
+      },
+      "properties": {
+        "name": "Aroma Amor Café",
+        "category": "cafe",
+        "url": "https://aromaamor.cafe/",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa 10:00-20:00; Su off",
+        "osmId": "node/9994037322"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40618,
+          -34.59562
+        ]
+      },
+      "properties": {
+        "name": "Arte Sano",
+        "category": "cafe",
+        "url": "https://www.artesano-naturista.com.ar/",
+        "osmId": "node/5383249224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39819,
+          -34.58036
+        ]
+      },
+      "properties": {
+        "name": "Audi Lounge",
+        "category": "cafe",
+        "url": "https://www.audi.com.ar/ar/web/es/AudiLounge.html",
+        "osmId": "way/473049389"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4609,
+          -34.56582
+        ]
+      },
+      "properties": {
+        "name": "Bee Coffee",
+        "category": "cafe",
+        "url": "https://instagram.com/beecoffee.ar",
+        "opening_hours": "Mo-Sa 09:00-20:00",
+        "osmId": "node/9670821698"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.398,
+          -34.59439
+        ]
+      },
+      "properties": {
+        "name": "Beio",
+        "category": "cafe",
+        "url": "https://beio.com.ar/",
+        "osmId": "node/6794164070"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41319,
+          -34.58048
+        ]
+      },
+      "properties": {
+        "name": "Birkin",
+        "category": "cafe",
+        "url": "http://www.facebook.com/birkincafe",
+        "opening_hours": "Tu-Fr 09:00-21:00; Sa-Su 10:00-21:00",
+        "osmId": "node/6128976285"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45422,
+          -34.56522
+        ]
+      },
+      "properties": {
+        "name": "Bonafide",
+        "category": "cafe",
+        "url": "https://www.bonafide.com.ar/",
+        "osmId": "node/2815883793"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43929,
+          -34.60575
+        ]
+      },
+      "properties": {
+        "name": "Bonafide",
+        "category": "cafe",
+        "url": "https://www.bonafide.com.ar/",
+        "opening_hours": "08:00-20:00",
+        "osmId": "node/4690926824"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45884,
+          -34.5724
+        ]
+      },
+      "properties": {
+        "name": "Bonafide",
+        "category": "cafe",
+        "url": "https://www.bonafidebelgrano.com.ar/",
+        "opening_hours": "Mo-Fr 10:00-14:00; Sa 10:00-13:00; Su off",
+        "osmId": "node/7888687771"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45422,
+          -34.58517
+        ]
+      },
+      "properties": {
+        "name": "Bonafide",
+        "category": "cafe",
+        "url": "https://www.bonafide.com.ar/",
+        "osmId": "way/472743049"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48937,
+          -34.57862
+        ]
+      },
+      "properties": {
+        "name": "Boreal Café",
+        "category": "cafe",
+        "url": "https://instagram.com/boreal.cafe",
+        "opening_hours": "Tu-Su 10:00-12:30,16:00-19:30",
+        "osmId": "node/9051634457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45638,
+          -34.56212
+        ]
+      },
+      "properties": {
+        "name": "Brioche Dorée",
+        "category": "cafe",
+        "url": "https://www.briochedoree.com.ar/",
+        "osmId": "node/4251288289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39615,
+          -34.60962
+        ]
+      },
+      "properties": {
+        "name": "Café de los Angelitos",
+        "category": "cafe",
+        "url": "https://www.cafedelosangelitos.com/",
+        "opening_hours": "Mo-Su 09:00-19:00",
+        "osmId": "node/2709811222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45262,
+          -34.58643
+        ]
+      },
+      "properties": {
+        "name": "Café del Ciclista",
+        "category": "cafe",
+        "url": "https://www.instagram.com/cafedelciclista/",
+        "opening_hours": "Mo-Su 09:00-18:00",
+        "osmId": "node/12132820302"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45255,
+          -34.58639
+        ]
+      },
+      "properties": {
+        "name": "Café del Ciclista",
+        "category": "cafe",
+        "url": "https://www.instagram.com/cafedelciclista/",
+        "osmId": "way/473087514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46122,
+          -34.5563
+        ]
+      },
+      "properties": {
+        "name": "Café del Doge",
+        "category": "cafe",
+        "url": "https://caffedeldoge.com.ar/",
+        "osmId": "node/2279653168"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43749,
+          -34.61852
+        ]
+      },
+      "properties": {
+        "name": "Café Havanna",
+        "category": "cafe",
+        "url": "https://www.havanna.com.ar/",
+        "osmId": "node/5686369958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39083,
+          -34.58787
+        ]
+      },
+      "properties": {
+        "name": "Café La Biela",
+        "category": "cafe",
+        "url": "http://www.labiela.com/",
+        "opening_hours": "Mo-Su 00:00-02:00,07:00-24:00",
+        "osmId": "node/668331794"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43121,
+          -34.57065
+        ]
+      },
+      "properties": {
+        "name": "Café Maitre",
+        "category": "cafe",
+        "url": "http://www.maitrerestoboutique.com/",
+        "opening_hours": "Mo-Su 08:30-20:00",
+        "osmId": "node/7052695477"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42262,
+          -34.58078
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "osmId": "node/905690272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39254,
+          -34.60331
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 07:30-20:00; Sa 09:00-20:00",
+        "osmId": "node/1107970180"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44061,
+          -34.56534
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 07:30-21:00; Sa 08:00-20:00; Su 10:00-20:00",
+        "osmId": "node/1161502201"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38644,
+          -34.6034
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 07:00-21:00",
+        "osmId": "node/1678467232"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43865,
+          -34.59964
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Sa 08:00-20:30; Su 09:30-20:30",
+        "osmId": "node/1680182739"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38178,
+          -34.61659
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 06:30-22:00; Sa 08:30-20:30; Su 09:00-20:30",
+        "osmId": "node/2011840989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38274,
+          -34.60298
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 10:00-21:00",
+        "osmId": "node/2142825900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44846,
+          -34.56794
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Su 07:30-21:00",
+        "osmId": "node/2259164773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37628,
+          -34.60853
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Sa 07:00-20:00",
+        "osmId": "node/2302763541"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3705,
+          -34.61277
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Th 07:00-21:00; Fr 07:00-24:00; Sa 09:30-23:30; Su 14:00-21:00",
+        "osmId": "node/2434259448"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45122,
+          -34.5632
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 07:30-21:00; Sa 08:30-21:00; Su 09:00-21:00",
+        "osmId": "node/2511119724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42157,
+          -34.59761
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://cafemartinez.com/",
+        "osmId": "node/2711072591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3932,
+          -34.59905
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:30-21:00; Su 09:30-21:00",
+        "osmId": "node/2940519201"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40507,
+          -34.59792
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 07:30-21:00; Sa,Su 09:00-21:00",
+        "osmId": "node/3054593533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38045,
+          -34.59543
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Fr 08:00-20:30; Sa 10:00-18:00",
+        "osmId": "node/3183660261"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44612,
+          -34.62608
+        ]
+      },
+      "properties": {
+        "name": "Café Martínez",
+        "category": "cafe",
+        "url": "https://www.cafemartinez.com/",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "osmId": "node/3238661005"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3941,
+          -34.59177
+        ]
+      },
+      "properties": {
+        "name": "Abdala Club Sirio Libanés",
+        "category": "community-centre",
+        "osmId": "node/9018468646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38555,
+          -34.61861
+        ]
+      },
+      "properties": {
+        "name": "Academia del Lunfardo",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 14:00-19:00",
+        "osmId": "node/4293499289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40141,
+          -34.58271
+        ]
+      },
+      "properties": {
+        "name": "Academia Nacional de Bellas Artes",
+        "category": "community-centre",
+        "osmId": "way/1386050821"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42162,
+          -34.6247
+        ]
+      },
+      "properties": {
+        "name": "Al Carajo Centro Cultural",
+        "category": "community-centre",
+        "osmId": "node/11881427650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45631,
+          -34.64094
+        ]
+      },
+      "properties": {
+        "name": "Anfibio",
+        "category": "community-centre",
+        "osmId": "way/1578227324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37917,
+          -34.61859
+        ]
+      },
+      "properties": {
+        "name": "Apejura",
+        "category": "community-centre",
+        "osmId": "node/4678896516"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4482,
+          -34.58847
+        ]
+      },
+      "properties": {
+        "name": "Arenal",
+        "category": "community-centre",
+        "osmId": "node/13635186201"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49523,
+          -34.61741
+        ]
+      },
+      "properties": {
+        "name": "Asociación Árabe Argentina Islámica",
+        "category": "community-centre",
+        "url": "http://www.arabeislamica.com/",
+        "osmId": "way/1540167310"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39695,
+          -34.61538
+        ]
+      },
+      "properties": {
+        "name": "Asociación Benéfica y Cultural del Partido de Corcubion",
+        "category": "community-centre",
+        "osmId": "node/7016082345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44142,
+          -34.6649
+        ]
+      },
+      "properties": {
+        "name": "Asociación Civil \"Jorge Salas\"",
+        "category": "community-centre",
+        "osmId": "node/12710790249"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44108,
+          -34.66653
+        ]
+      },
+      "properties": {
+        "name": "Asociación Civil \"Soldati Siglo XXI\"",
+        "category": "community-centre",
+        "osmId": "node/12710790319"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42514,
+          -34.61493
+        ]
+      },
+      "properties": {
+        "name": "Asociacion civil cultu_arte",
+        "category": "community-centre",
+        "osmId": "node/4583260199"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43645,
+          -34.64549
+        ]
+      },
+      "properties": {
+        "name": "Asociación Civil Juan XXIII",
+        "category": "community-centre",
+        "osmId": "way/1525494316"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4366,
+          -34.64547
+        ]
+      },
+      "properties": {
+        "name": "Asociación Civil Juan XXIII",
+        "category": "community-centre",
+        "osmId": "way/1525494317"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45825,
+          -34.59617
+        ]
+      },
+      "properties": {
+        "name": "Asociación Civil Tierra, Techo y Trabajo",
+        "category": "community-centre",
+        "osmId": "way/1497829332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43108,
+          -34.59175
+        ]
+      },
+      "properties": {
+        "name": "Asociación Cultural Armenia",
+        "category": "community-centre",
+        "osmId": "node/454509964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43896,
+          -34.6169
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Ex Alumnos del Colegio Nacional Mariano Moreno",
+        "category": "community-centre",
+        "osmId": "way/476384354"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4517,
+          -34.5859
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Fomento Federico Lacroze",
+        "category": "community-centre",
+        "osmId": "node/4549999685"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.51159,
+          -34.59655
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Fomento Villa Devoto",
+        "category": "community-centre",
+        "osmId": "way/684506478"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45139,
+          -34.55633
+        ]
+      },
+      "properties": {
+        "name": "Asociación de los Taiwaneses en Argentina",
+        "category": "community-centre",
+        "osmId": "node/2151940533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37695,
+          -34.59867
+        ]
+      },
+      "properties": {
+        "name": "Asociación Estímulos de Bellas Artes",
+        "category": "community-centre",
+        "url": "https://asociacionestimulobellasartes.com.ar/",
+        "osmId": "node/13140375378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44118,
+          -34.65722
+        ]
+      },
+      "properties": {
+        "name": "Asociación Juvenil Araucana",
+        "category": "community-centre",
+        "url": "http://www.ajaweb.org.ar/",
+        "osmId": "way/1343086461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50431,
+          -34.56408
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal Barrio Brigadier Cornelio Saavedra",
+        "category": "community-centre",
+        "osmId": "node/5531126311"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46915,
+          -34.59447
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal Círculo La Paternal",
+        "category": "community-centre",
+        "osmId": "node/11529081469"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49883,
+          -34.59125
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal de Fomento El Talar Norte",
+        "category": "community-centre",
+        "osmId": "node/7502122286"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47281,
+          -34.65178
+        ]
+      },
+      "properties": {
+        "name": "Asociación Vecinal Florentino Ameghino",
+        "category": "community-centre",
+        "osmId": "way/755688230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38695,
+          -34.62518
+        ]
+      },
+      "properties": {
+        "name": "Associazione Italiana Redeuci Guerra Europea",
+        "category": "community-centre",
+        "osmId": "way/460836423"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39234,
+          -34.58616
+        ]
+      },
+      "properties": {
+        "name": "Auditorio El Aleph",
+        "category": "community-centre",
+        "osmId": "node/4289340360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41585,
+          -34.60266
+        ]
+      },
+      "properties": {
+        "name": "Auditorio Inmaculada Abasto",
+        "category": "community-centre",
+        "osmId": "node/13103033501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42305,
+          -34.6211
+        ]
+      },
+      "properties": {
+        "name": "Auditorio Namuncura",
+        "category": "community-centre",
+        "osmId": "way/1505104529"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43692,
+          -34.59836
+        ]
+      },
+      "properties": {
+        "name": "Awalá",
+        "category": "community-centre",
+        "url": "http://www.awala.com.ar/",
+        "osmId": "node/4702700524"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39665,
+          -34.65429
+        ]
+      },
+      "properties": {
+        "name": "Ayudame a crecer - Uniedo caminos",
+        "category": "community-centre",
+        "osmId": "way/303850677"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41617,
+          -34.62281
+        ]
+      },
+      "properties": {
+        "name": "C.c. El Surco",
+        "category": "community-centre",
+        "osmId": "node/11873593110"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41796,
+          -34.62349
+        ]
+      },
+      "properties": {
+        "name": "Casa Balear de Buenos Aires",
+        "category": "community-centre",
+        "osmId": "node/11873730105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43689,
+          -34.60199
+        ]
+      },
+      "properties": {
+        "name": "Casa Brandon",
+        "category": "community-centre",
+        "url": "https://www.brandon.org.ar/",
+        "osmId": "node/9760819617"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39668,
+          -34.6539
+        ]
+      },
+      "properties": {
+        "name": "Casa Cambalache",
+        "category": "community-centre",
+        "osmId": "way/301959997"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40916,
+          -34.63732
+        ]
+      },
+      "properties": {
+        "name": "Casa Cultural Víctor Jara",
+        "category": "community-centre",
+        "opening_hours": "Th-Sa 18:00-23:30; Mo-Tu 18:00-22:00",
+        "osmId": "node/12182287301"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46772,
+          -34.55196
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Cultura",
+        "category": "community-centre",
+        "osmId": "node/3537254453"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44733,
+          -34.57488
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Cultura y la Solaridad",
+        "category": "community-centre",
+        "osmId": "node/14065440113"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46751,
+          -34.67331
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Juventud (ex Consejería de Salud Sexual y Reproductiva)",
+        "category": "community-centre",
+        "osmId": "node/4268628282"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46209,
+          -34.53846
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Militancia",
+        "category": "community-centre",
+        "url": "https://www.hijos-capital.org.ar/casa-de-la-militancia/",
+        "osmId": "way/219732015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46298,
+          -34.67311
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Mujer y de la Familia",
+        "category": "community-centre",
+        "osmId": "node/4268736133"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.465,
+          -34.68711
+        ]
+      },
+      "properties": {
+        "name": "Casa de los Niños, Niñas y Adolescentes - Lugano",
+        "category": "community-centre",
+        "osmId": "way/1545156836"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39683,
+          -34.65432
+        ]
+      },
+      "properties": {
+        "name": "Casa del Adolescente",
+        "category": "community-centre",
+        "osmId": "way/303850676"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42986,
+          -34.55863
+        ]
+      },
+      "properties": {
+        "name": "Casa Futuro",
+        "category": "community-centre",
+        "osmId": "way/1570439043"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39446,
+          -34.59762
+        ]
+      },
+      "properties": {
+        "name": "Casa Nacional del Bicentenario",
+        "category": "community-centre",
+        "url": "https://casadelbicentenario.cultura.gob.ar/",
+        "osmId": "way/98897634"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40966,
+          -34.62228
+        ]
+      },
+      "properties": {
+        "name": "Casa Nazaret",
+        "category": "community-centre",
+        "osmId": "way/1594642416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44328,
+          -34.60827
+        ]
+      },
+      "properties": {
+        "name": "Casa Política y Cultural Juana Azurduy Frente Nuevo Encuentro",
+        "category": "community-centre",
+        "osmId": "way/475645988"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46189,
+          -34.53914
+        ]
+      },
+      "properties": {
+        "name": "Casa por la Identidad",
+        "category": "community-centre",
+        "url": "https://www.abuelas.org.ar/abuelas/casa-la-identidad-12",
+        "opening_hours": "Mo-Fr 11:00-17:00",
+        "osmId": "way/219732002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42355,
+          -34.58933
+        ]
+      },
+      "properties": {
+        "name": "Casa Rodolfo Walsh",
+        "category": "community-centre",
+        "osmId": "node/4266684989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39439,
+          -34.65259
+        ]
+      },
+      "properties": {
+        "name": "Casa Social",
+        "category": "community-centre",
+        "osmId": "way/465280494"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43809,
+          -34.62453
+        ]
+      },
+      "properties": {
+        "name": "Casa Valle",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/casavalle.espaciodearte/",
+        "osmId": "way/484455122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37594,
+          -34.61812
+        ]
+      },
+      "properties": {
+        "name": "Casal de Catalunya",
+        "category": "community-centre",
+        "url": "http://casal.org.ar/",
+        "osmId": "node/2734380684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46652,
+          -34.67781
+        ]
+      },
+      "properties": {
+        "name": "Casita Kiki Lezcano",
+        "category": "community-centre",
+        "osmId": "node/5161446192"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46131,
+          -34.63195
+        ]
+      },
+      "properties": {
+        "name": "Centro Archipiélago Canario en Buenos Aires",
+        "category": "community-centre",
+        "osmId": "node/12958705829"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44705,
+          -34.57314
+        ]
+      },
+      "properties": {
+        "name": "Centro Colegiales",
+        "category": "community-centre",
+        "osmId": "way/1518313132"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4653,
+          -34.67323
+        ]
+      },
+      "properties": {
+        "name": "Centro Comunitario",
+        "category": "community-centre",
+        "osmId": "node/2897553877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46846,
+          -34.67268
+        ]
+      },
+      "properties": {
+        "name": "Centro Comunitario Mano a Mano",
+        "category": "community-centre",
+        "osmId": "node/4268642224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46831,
+          -34.67624
+        ]
+      },
+      "properties": {
+        "name": "Centro Comunitario Pancho Torres",
+        "category": "community-centre",
+        "osmId": "node/5161490150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.35294,
+          -34.61862
+        ]
+      },
+      "properties": {
+        "name": "Centro Comunitario Rodrigo Bueno",
+        "category": "community-centre",
+        "osmId": "way/361469651"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48874,
+          -34.54919
+        ]
+      },
+      "properties": {
+        "name": "Centro Comunitario y Cultural Asociación civil madres del Barrio Pte. Mitre",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/MadresBarrioMitre/",
+        "osmId": "node/5502429374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47531,
+          -34.66597
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural",
+        "category": "community-centre",
+        "osmId": "way/1280658141"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45256,
+          -34.65971
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural ''La Poderosa''",
+        "category": "community-centre",
+        "url": "https://lapoderosa.org.ar/",
+        "osmId": "node/11037740771"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45324,
+          -34.6082
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Alberto Olmedo",
+        "category": "community-centre",
+        "osmId": "node/13796260812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39328,
+          -34.64839
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Alvarado",
+        "category": "community-centre",
+        "osmId": "node/12389814215"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43511,
+          -34.57542
+        ]
+      },
+      "properties": {
+        "name": "Centro cultural amigos de Eladia Blázquez",
+        "category": "community-centre",
+        "osmId": "node/3556933600"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37402,
+          -34.61277
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Brasil-Argentina",
+        "category": "community-centre",
+        "url": "http://ccba.itamaraty.gov.br/",
+        "osmId": "node/4842882551"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45058,
+          -34.58266
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Carlos Gardel",
+        "category": "community-centre",
+        "url": "https://www.buenosaires.gob.ar/cultura/promocion-cultural/espacios-culturales/gardel",
+        "osmId": "way/1082581156"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39012,
+          -34.63688
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Chau Che Clú",
+        "category": "community-centre",
+        "osmId": "node/5438775621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37734,
+          -34.59667
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Coreano",
+        "category": "community-centre",
+        "url": "https://argentina.korean-culture.org/ES",
+        "opening_hours": "Mo-Fr 09:00-12:30,13:30-17:00",
+        "osmId": "way/1429445127"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48605,
+          -34.67278
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Cultura Oculta",
+        "category": "community-centre",
+        "osmId": "node/12342797114"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42942,
+          -34.58292
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de la Ciencia",
+        "category": "community-centre",
+        "url": "https://ccciencia.gob.ar/",
+        "osmId": "way/319368378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3887,
+          -34.60376
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de la Cooperación Floreal Gorini",
+        "category": "community-centre",
+        "url": "https://www.centrocultural.coop/",
+        "osmId": "way/155457106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46261,
+          -34.53954
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de la Memoria Haroldo Conti",
+        "category": "community-centre",
+        "url": "http://conti.derhuman.jus.gov.ar/",
+        "osmId": "way/219732005"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50842,
+          -34.57019
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Diego Duarte",
+        "category": "community-centre",
+        "osmId": "node/12344639708"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38856,
+          -34.60479
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural General San Martín",
+        "category": "community-centre",
+        "url": "http://elculturalsanmartin.org/",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "osmId": "way/29986197"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4269,
+          -34.61131
+        ]
+      },
+      "properties": {
+        "name": "Centro cultural IMPA La Fábrica",
+        "category": "community-centre",
+        "url": "http://impalafabrica.org.ar/",
+        "osmId": "node/2528833786"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3967,
+          -34.61167
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural La Grieta",
+        "category": "community-centre",
+        "url": "http://centroculturallagrieta.com/",
+        "opening_hours": "Mo-Fr 09:00-22:00; Sa 09:00-21:00",
+        "osmId": "node/6916898985"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37252,
+          -34.61132
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Mariano Moreno",
+        "category": "community-centre",
+        "osmId": "node/4676871460"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42625,
+          -34.59733
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Matienzo",
+        "category": "community-centre",
+        "url": "https://www.ccmatienzo.com.ar/",
+        "osmId": "node/3163300979"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38914,
+          -34.63646
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Miguel Miranda",
+        "category": "community-centre",
+        "osmId": "way/465257491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47248,
+          -34.66598
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Mirando al Sur",
+        "category": "community-centre",
+        "osmId": "node/4156040980"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43537,
+          -34.58975
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Nueva Uriarte",
+        "category": "community-centre",
+        "osmId": "node/13236595524"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37085,
+          -34.60528
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Paco Urondo",
+        "category": "community-centre",
+        "url": "https://pacourondo.filo.uba.ar/",
+        "osmId": "node/12346609166"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43076,
+          -34.57974
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Palermo Grande",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 17:00-21:00",
+        "osmId": "node/3259164363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39257,
+          -34.58623
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Recoleta",
+        "category": "community-centre",
+        "url": "http://www.centroculturalrecoleta.org/",
+        "osmId": "way/113139227"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36961,
+          -34.63152
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural y Biblioteca Popular \"El Sueñero\"",
+        "category": "community-centre",
+        "url": "http://www.xn--ccelsueero-z9a.com.ar/",
+        "osmId": "node/2685727173"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37095,
+          -34.61383
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural y Deportivo 2 de Octubre",
+        "category": "community-centre",
+        "osmId": "way/473619378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47845,
+          -34.68935
+        ]
+      },
+      "properties": {
+        "name": "Centro de Acción Familiar N° 27",
+        "category": "community-centre",
+        "osmId": "node/2285374753"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49685,
+          -34.66765
+        ]
+      },
+      "properties": {
+        "name": "Centro de Día n° 24",
+        "category": "community-centre",
+        "osmId": "way/907881273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39013,
+          -34.58228
+        ]
+      },
+      "properties": {
+        "name": "Centro de Exposiciones",
+        "category": "community-centre",
+        "osmId": "way/52624804"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39202,
+          -34.64356
+        ]
+      },
+      "properties": {
+        "name": "Centro de Innovación y Desarrollo para la Acción Comunitaria",
+        "category": "community-centre",
+        "osmId": "node/12392503271"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50347,
+          -34.57617
+        ]
+      },
+      "properties": {
+        "name": "Centro de Jubilados Amigos de Plaza Alem",
+        "category": "community-centre",
+        "osmId": "node/9859407560"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.52879,
+          -34.64758
+        ]
+      },
+      "properties": {
+        "name": "Centro de Jubilados Liniers Sur",
+        "category": "community-centre",
+        "osmId": "way/1015353101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44148,
+          -34.66392
+        ]
+      },
+      "properties": {
+        "name": "Centro de Jubilados y Pensionados \"Elevación\"",
+        "category": "community-centre",
+        "osmId": "way/1372786371"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44056,
+          -34.66383
+        ]
+      },
+      "properties": {
+        "name": "Centro de Jubilados y Pensionados \"Quinta del Molino\"",
+        "category": "community-centre",
+        "osmId": "way/1263323724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44133,
+          -34.66095
+        ]
+      },
+      "properties": {
+        "name": "Centro de Jubilados y Pensionados de '' Soldati ''",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 15:00-18:00",
+        "osmId": "way/1305803850"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.52717,
+          -34.62038
+        ]
+      },
+      "properties": {
+        "name": "Centro de Jubilados y Pensionados Plaza Villa Real",
+        "category": "community-centre",
+        "osmId": "way/925641982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45839,
+          -34.59608
+        ]
+      },
+      "properties": {
+        "name": "Centro de Jubilados y Pensionados Tierra, Techo y Trabajo",
+        "category": "community-centre",
+        "osmId": "node/13717669105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38872,
+          -34.61021
+        ]
+      },
+      "properties": {
+        "name": "Centro de la Memoria el Amor y la Resistencia - Asociación Madres de Plaza de Mayo",
+        "category": "community-centre",
+        "osmId": "node/10187540240"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4296,
+          -34.60248
+        ]
+      },
+      "properties": {
+        "name": "Centro Dos",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-22:00",
+        "osmId": "node/4615150589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48522,
+          -34.63652
+        ]
+      },
+      "properties": {
+        "name": "Centro Esloveno - Slovenska Hiša",
+        "category": "community-centre",
+        "osmId": "way/1172334163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44219,
+          -34.59912
+        ]
+      },
+      "properties": {
+        "name": "Centro Hebreo Iona",
+        "category": "community-centre",
+        "osmId": "node/11745892024"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37993,
+          -34.65488
+        ]
+      },
+      "properties": {
+        "name": "Centro Metropolitano de Diseño",
+        "category": "community-centre",
+        "url": "http://www.cmd.gov.ar/",
+        "osmId": "way/239342151"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37524,
+          -34.59853
+        ]
+      },
+      "properties": {
+        "name": "Centro Naval",
+        "category": "community-centre",
+        "url": "https://centronaval.org.ar/",
+        "osmId": "node/11296109469"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41811,
+          -34.61483
+        ]
+      },
+      "properties": {
+        "name": "Centro Navarro",
+        "category": "community-centre",
+        "osmId": "node/6032763067"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40184,
+          -34.62329
+        ]
+      },
+      "properties": {
+        "name": "Centro Okinawense en la Argentina",
+        "category": "community-centre",
+        "osmId": "way/203492456"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42681,
+          -34.61129
+        ]
+      },
+      "properties": {
+        "name": "Centro Para Mayores Dulces Encuentros",
+        "category": "community-centre",
+        "osmId": "node/9565040086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48497,
+          -34.56337
+        ]
+      },
+      "properties": {
+        "name": "Centro Patria Portuguesa",
+        "category": "community-centre",
+        "osmId": "node/4658110287"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4408,
+          -34.66141
+        ]
+      },
+      "properties": {
+        "name": "Centro Político Barrial '' Al Sur del Sur ''",
+        "category": "community-centre",
+        "osmId": "node/12094032789"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41044,
+          -34.65738
+        ]
+      },
+      "properties": {
+        "name": "Centro Social y Deportivo \"El Torino\"",
+        "category": "community-centre",
+        "osmId": "node/4604935316"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39561,
+          -34.62504
+        ]
+      },
+      "properties": {
+        "name": "Centro Zamorano",
+        "category": "community-centre",
+        "osmId": "way/460836432"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48313,
+          -34.56194
+        ]
+      },
+      "properties": {
+        "name": "Cepas Centro Cultural",
+        "category": "community-centre",
+        "osmId": "way/1547458299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46721,
+          -34.61235
+        ]
+      },
+      "properties": {
+        "name": "Che Pugliese",
+        "category": "community-centre",
+        "osmId": "node/13807379401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40607,
+          -34.64301
+        ]
+      },
+      "properties": {
+        "name": "CheLa",
+        "category": "community-centre",
+        "osmId": "node/12389814220"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37782,
+          -34.64882
+        ]
+      },
+      "properties": {
+        "name": "Cicuito Cultural Barracas",
+        "category": "community-centre",
+        "osmId": "node/12389814218"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39305,
+          -34.60566
+        ]
+      },
+      "properties": {
+        "name": "círculo de oficiales de mar",
+        "category": "community-centre",
+        "osmId": "node/4729302091"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38484,
+          -34.61973
+        ]
+      },
+      "properties": {
+        "name": "Círculo de Suboficiales de la Prefectura Naval Argentina",
+        "category": "community-centre",
+        "url": "https://www.cspna.org.ar/",
+        "osmId": "node/12058429510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44825,
+          -34.60758
+        ]
+      },
+      "properties": {
+        "name": "Círculo Ítalo Argentino Liber Piemont",
+        "category": "community-centre",
+        "url": "http://clubliberpiemont.blogspot.com/",
+        "osmId": "node/6535755866"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37373,
+          -34.60379
+        ]
+      },
+      "properties": {
+        "name": "Círculo Policía Federal",
+        "category": "community-centre",
+        "url": "https://circulopoliciafederal.ar/",
+        "osmId": "node/12825039688"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41035,
+          -34.60612
+        ]
+      },
+      "properties": {
+        "name": "Ciudad Cultural Konex",
+        "category": "community-centre",
+        "url": "http://ciudadculturalkonex.org/",
+        "osmId": "way/178828413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42672,
+          -34.59442
+        ]
+      },
+      "properties": {
+        "name": "Club 911",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/clubsocial911",
+        "opening_hours": "We-Sa 19:00-01:00",
+        "osmId": "node/13634265637"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46055,
+          -34.62179
+        ]
+      },
+      "properties": {
+        "name": "Club Atlético Independiente - Sede Capital Federal",
+        "category": "community-centre",
+        "url": "https://clubaindependiente.com.ar/institucion/sedes/capital",
+        "osmId": "way/476437718"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43413,
+          -34.57676
+        ]
+      },
+      "properties": {
+        "name": "Club de Musica",
+        "category": "community-centre",
+        "url": "https://www.clubdemusica.com/",
+        "opening_hours": "Mo,Tu 13:00-21:00; We 13:00-24:00; Th-Sa 00:00-02:00,13:00-24:00; Su 00:00-02:00",
+        "osmId": "node/5922563914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39388,
+          -34.65181
+        ]
+      },
+      "properties": {
+        "name": "Club Deportivo y Social Juventud Unida",
+        "category": "community-centre",
+        "osmId": "way/465496539"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41129,
+          -34.65191
+        ]
+      },
+      "properties": {
+        "name": "Club Miriñaque",
+        "category": "community-centre",
+        "osmId": "way/465531603"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42423,
+          -34.59798
+        ]
+      },
+      "properties": {
+        "name": "Club Náutico Hacoaj",
+        "category": "community-centre",
+        "osmId": "node/4700461848"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46733,
+          -34.59206
+        ]
+      },
+      "properties": {
+        "name": "Club S. D. y C. Floreal de La Paternal",
+        "category": "community-centre",
+        "osmId": "node/11529081369"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37354,
+          -34.64492
+        ]
+      },
+      "properties": {
+        "name": "Club Santa Lucía",
+        "category": "community-centre",
+        "osmId": "node/5298130721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48158,
+          -34.68407
+        ]
+      },
+      "properties": {
+        "name": "Club Social y Cultural Yupanqui",
+        "category": "community-centre",
+        "osmId": "node/5546309724"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.52359,
+          -34.63298
+        ]
+      },
+      "properties": {
+        "name": "Club Social y Deportivo El Luchador",
+        "category": "community-centre",
+        "osmId": "node/3157824448"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50133,
+          -34.61702
+        ]
+      },
+      "properties": {
+        "name": "Club Social y Deportivo Federal Juniors",
+        "category": "community-centre",
+        "osmId": "node/12217457729"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49103,
+          -34.58973
+        ]
+      },
+      "properties": {
+        "name": "Club Social y Deportivo Morán",
+        "category": "community-centre",
+        "osmId": "way/589053894"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47757,
+          -34.59907
+        ]
+      },
+      "properties": {
+        "name": "Club Social y Deportivo Raulíes",
+        "category": "community-centre",
+        "osmId": "node/13337682948"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48871,
+          -34.6827
+        ]
+      },
+      "properties": {
+        "name": "Comedor Comunitario La Misión",
+        "category": "community-centre",
+        "osmId": "way/1592891342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46726,
+          -34.6758
+        ]
+      },
+      "properties": {
+        "name": "Comedor Comunitario Polo De Esperanza",
+        "category": "community-centre",
+        "osmId": "node/5161432106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46805,
+          -34.67767
+        ]
+      },
+      "properties": {
+        "name": "Comedor Copacabana",
+        "category": "community-centre",
+        "osmId": "node/6047933077"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39537,
+          -34.65339
+        ]
+      },
+      "properties": {
+        "name": "comedor cuenta con migo cta capital",
+        "category": "community-centre",
+        "osmId": "node/5161592881"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46252,
+          -34.67226
+        ]
+      },
+      "properties": {
+        "name": "Comedor de Lorenza",
+        "category": "community-centre",
+        "osmId": "node/4268732601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46357,
+          -34.67409
+        ]
+      },
+      "properties": {
+        "name": "Comedor del FOL",
+        "category": "community-centre",
+        "osmId": "node/4268743026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46202,
+          -34.67168
+        ]
+      },
+      "properties": {
+        "name": "Comedor FPDS",
+        "category": "community-centre",
+        "osmId": "way/304290119"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46637,
+          -34.67366
+        ]
+      },
+      "properties": {
+        "name": "Comedor Infantil \"Para Todos\"",
+        "category": "community-centre",
+        "osmId": "node/4268752290"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46575,
+          -34.67386
+        ]
+      },
+      "properties": {
+        "name": "Comedor La escuelita",
+        "category": "community-centre",
+        "osmId": "way/304290122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4657,
+          -34.67384
+        ]
+      },
+      "properties": {
+        "name": "Comedor La Escuelita",
+        "category": "community-centre",
+        "osmId": "node/4268762365"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46811,
+          -34.67763
+        ]
+      },
+      "properties": {
+        "name": "Comedor Manos Latinas",
+        "category": "community-centre",
+        "osmId": "node/5161366899"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46649,
+          -34.67354
+        ]
+      },
+      "properties": {
+        "name": "Comedor Menese",
+        "category": "community-centre",
+        "osmId": "node/2897540699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46559,
+          -34.67446
+        ]
+      },
+      "properties": {
+        "name": "Comedor MTD",
+        "category": "community-centre",
+        "osmId": "way/304290115"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39853,
+          -34.61489
+        ]
+      },
+      "properties": {
+        "name": "Complejo Cultural Sanidad",
+        "category": "community-centre",
+        "url": "https://www.atsa.org.ar/ccs/",
+        "osmId": "node/7016082343"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40842,
+          -34.62467
+        ]
+      },
+      "properties": {
+        "name": "Confederación Odontológica De La República Argentina",
+        "category": "community-centre",
+        "osmId": "node/11873441663"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40515,
+          -34.64594
+        ]
+      },
+      "properties": {
+        "name": "Cooperativa Desde el Pié",
+        "category": "community-centre",
+        "osmId": "node/4608167692"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36763,
+          -34.61159
+        ]
+      },
+      "properties": {
+        "name": "Dirección General de Aduanas",
+        "category": "community-centre",
+        "osmId": "way/28734617"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48157,
+          -34.57723
+        ]
+      },
+      "properties": {
+        "name": "Domus Artis",
+        "category": "community-centre",
+        "url": "https://www.domusartis.com.ar/",
+        "osmId": "node/4637947694"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46682,
+          -34.54856
+        ]
+      },
+      "properties": {
+        "name": "Dynart",
+        "category": "community-centre",
+        "osmId": "node/7234144626"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39765,
+          -34.63583
+        ]
+      },
+      "properties": {
+        "name": "El Cántaro",
+        "category": "community-centre",
+        "osmId": "node/12955084295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44541,
+          -34.61093
+        ]
+      },
+      "properties": {
+        "name": "El ciclon",
+        "category": "community-centre",
+        "osmId": "way/1360467438"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48862,
+          -34.62745
+        ]
+      },
+      "properties": {
+        "name": "El Corralón de Floresta",
+        "category": "community-centre",
+        "osmId": "node/2376745276"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42808,
+          -34.62139
+        ]
+      },
+      "properties": {
+        "name": "El Hogar Obrero, Cooperativa de Consumo, Edificación y Crédito Ltda.",
+        "category": "community-centre",
+        "osmId": "node/11873438286"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40935,
+          -34.58086
+        ]
+      },
+      "properties": {
+        "name": "El Lazo",
+        "category": "community-centre",
+        "osmId": "way/711140274"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44206,
+          -34.58746
+        ]
+      },
+      "properties": {
+        "name": "El Taller de la Cigarra",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/taller.delacigarra",
+        "osmId": "way/810625251"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40821,
+          -34.60207
+        ]
+      },
+      "properties": {
+        "name": "El Zorzal Esquina Cultural",
+        "category": "community-centre",
+        "osmId": "node/12363242900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46502,
+          -34.67748
+        ]
+      },
+      "properties": {
+        "name": "Entrada peatonal",
+        "category": "community-centre",
+        "osmId": "node/5611679621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46503,
+          -34.54748
+        ]
+      },
+      "properties": {
+        "name": "Espacio Arcos",
+        "category": "community-centre",
+        "osmId": "node/13837886177"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37328,
+          -34.59613
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural Bitcoin",
+        "category": "community-centre",
+        "osmId": "node/11432563187"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38647,
+          -34.6337
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural del Sur",
+        "category": "community-centre",
+        "osmId": "way/465240012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38655,
+          -34.62122
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural Griego \"Unión Helénica Peloponense\"",
+        "category": "community-centre",
+        "osmId": "node/4402584922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39743,
+          -34.64389
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural Homero Manzi",
+        "category": "community-centre",
+        "opening_hours": "24/7",
+        "osmId": "node/12618045691"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46538,
+          -34.62738
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural Marcó del Pont",
+        "category": "community-centre",
+        "url": "https://www.buenosaires.gob.ar/cultura/promocion-cultural/espacios-culturales/delpont",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "osmId": "way/1085734497"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46357,
+          -34.53669
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural Nuestros Hijos",
+        "category": "community-centre",
+        "url": "https://www.ecunhi.com.ar/",
+        "osmId": "way/219731999"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47827,
+          -34.6066
+        ]
+      },
+      "properties": {
+        "name": "Espacio Cultural Resurgimiento",
+        "category": "community-centre",
+        "osmId": "way/472658589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37869,
+          -34.59218
+        ]
+      },
+      "properties": {
+        "name": "Espacio de Arte Fundación OSDE",
+        "category": "community-centre",
+        "url": "https://artefundacionosde.com.ar/",
+        "osmId": "node/11895238588"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39455,
+          -34.62486
+        ]
+      },
+      "properties": {
+        "name": "Espacio Rincón",
+        "category": "community-centre",
+        "osmId": "node/14489214962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39879,
+          -34.57401
+        ]
+      },
+      "properties": {
+        "name": "ex-bar",
+        "category": "community-centre",
+        "osmId": "node/3579557841"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42505,
+          -34.63319
+        ]
+      },
+      "properties": {
+        "name": "Federacion Nacional de Peones de Taxis de la Republica Argentina",
+        "category": "community-centre",
+        "osmId": "way/463935571"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43046,
+          -34.62445
+        ]
+      },
+      "properties": {
+        "name": "Federación Obrera Ceramista R.A.",
+        "category": "community-centre",
+        "osmId": "node/3346045039"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36388,
+          -34.63134
+        ]
+      },
+      "properties": {
+        "name": "Fundación Boca Social",
+        "category": "community-centre",
+        "osmId": "node/9426901246"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42461,
+          -34.61095
+        ]
+      },
+      "properties": {
+        "name": "G104",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/g104arteyeventos",
+        "osmId": "node/11297416001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39187,
+          -34.59896
+        ]
+      },
+      "properties": {
+        "name": "Galería Notre Dame",
+        "category": "community-centre",
+        "osmId": "node/1141436421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42321,
+          -34.63995
+        ]
+      },
+      "properties": {
+        "name": "General Jose de San Martín",
+        "category": "community-centre",
+        "osmId": "way/463701185"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43599,
+          -34.58601
+        ]
+      },
+      "properties": {
+        "name": "Gorriti Art Center",
+        "category": "community-centre",
+        "osmId": "node/13315551094"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38281,
+          -34.60626
+        ]
+      },
+      "properties": {
+        "name": "Gran Logia de la Argentina de Libres y Aceptados Masones",
+        "category": "community-centre",
+        "osmId": "node/8260661848"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4559,
+          -34.65665
+        ]
+      },
+      "properties": {
+        "name": "Grillitos",
+        "category": "community-centre",
+        "osmId": "node/8778077485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46604,
+          -34.6773
+        ]
+      },
+      "properties": {
+        "name": "Grupo Comunitario \"Los Humildes Primero\"",
+        "category": "community-centre",
+        "osmId": "node/5161457878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4694,
+          -34.67656
+        ]
+      },
+      "properties": {
+        "name": "Grupo Comunitario Los Guaguitas",
+        "category": "community-centre",
+        "osmId": "node/5161382325"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39956,
+          -34.65501
+        ]
+      },
+      "properties": {
+        "name": "Grupo Comunitario MP La dignidad",
+        "category": "community-centre",
+        "osmId": "node/5161637878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36836,
+          -34.62305
+        ]
+      },
+      "properties": {
+        "name": "Grupo Paseo Color",
+        "category": "community-centre",
+        "osmId": "node/4551500293"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41025,
+          -34.65059
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout 155 - Divina Providencia",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596927"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50937,
+          -34.5941
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout 253 - Inmaculada Concepción",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597032"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48719,
+          -34.61575
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout 32 - Santa Rita",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596845"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49359,
+          -34.57814
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Aconcagua",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "way/1331198037"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46756,
+          -34.68198
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Almirante Brown",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596600"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46783,
+          -34.62816
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Bernardino Rivadavia",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596840"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44245,
+          -34.61438
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Buen Pastor",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-19:00",
+        "osmId": "node/6693597154"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42813,
+          -34.62653
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Calasanz",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597284"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48048,
+          -34.62672
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Ceferino Namuncurá",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597339"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39548,
+          -34.59145
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Coronel Benito Meana",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597182"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38005,
+          -34.64935
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Coronel Juan Pascual Pringles",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596728"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49472,
+          -34.61987
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Cristo Maestro",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-20:00",
+        "osmId": "node/6693596645"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44848,
+          -34.63561
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Doctor Rene Favaloro",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596743"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43149,
+          -34.59201
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout General Antranik",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693587453"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47651,
+          -34.5646
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout General Belgrano",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/2153222243"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37723,
+          -34.63378
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Héroes de Malvinas",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37917,
+          -34.61783
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Inmaculada Concepción",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/3367487221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43571,
+          -34.65811
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Islas Malvinas",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596850"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.51216,
+          -34.57723
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Juan Martín de Puerredón - Caminantes Fénix",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "way/813334229"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.486,
+          -34.67309
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Macacha Güemes",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693587454"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41549,
+          -34.63693
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Madre Teresa de Calcuta",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4767,
+          -34.59944
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Martín Rodríguez",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/14404964544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44617,
+          -34.63654
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Medalla Milagrosa",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597040"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37868,
+          -34.64873
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Natividad de María Santísima",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597092"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47749,
+          -34.67574
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Niño Jesús",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597113"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43428,
+          -34.61631
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de Caacupé",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597314"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41782,
+          -34.58943
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de Guadalupe",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596714"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48183,
+          -34.62978
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de la Candelaria",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693587459"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46475,
+          -34.60383
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de la Consolata",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597307"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47437,
+          -34.63304
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de la Paz",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596889"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.52398,
+          -34.62517
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de la Salud",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596908"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47255,
+          -34.62174
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de la Visitación",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4292,
+          -34.6577
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de las Gracias",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597050"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45269,
+          -34.61112
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de los Buenos Aires",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596920"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47843,
+          -34.6507
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de los Remedios",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596661"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.51871,
+          -34.65356
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de Luján de los Patriotas",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596660"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46755,
+          -34.54107
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora de Luján del Buen Viaje",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49288,
+          -34.63367
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora del Buen Consejo - 355",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.51463,
+          -34.62889
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Nuestra Señora del Buen y Perpetuo Socorro",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596882"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3646,
+          -34.62803
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Padre Luigi V. Favero",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596828"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38933,
+          -34.65388
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Padre Luis Varetto",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597183"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41018,
+          -34.63863
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Patrocinio de la Virgen",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597120"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48332,
+          -34.5492
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Presentación del Señor",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596788"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42307,
+          -34.61403
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Pueblo Libre",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44695,
+          -34.59089
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Resurrección del Señor",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597114"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38987,
+          -34.65104
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Sagrado Corazón de Jesús",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596916"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4826,
+          -34.58552
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Alfonso María de Ligorio",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50658,
+          -34.59993
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Antonio de Padua",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597300"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40186,
+          -34.63659
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Antonio de Padua - 496",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597148"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38103,
+          -34.6244
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Antonio María Claret",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/3367487222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44506,
+          -34.60014
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Bernardo",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693587478"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40237,
+          -34.62444
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Cristobal",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597118"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50649,
+          -34.66239
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Felipe Neri",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693587458"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42757,
+          -34.5871
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Francisco Javier",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596919"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49364,
+          -34.64161
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Francisco Solano",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596731"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4923,
+          -34.67728
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San José",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596725"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46314,
+          -34.62989
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San José de Flores",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596983"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48264,
+          -34.59821
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Juan María Vianney",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40408,
+          -34.57816
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Martín de Tours",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597007"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42841,
+          -34.63549
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Maximiliano Kolbe",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597169"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41052,
+          -34.63021
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Miguel del Monte",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597193"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50884,
+          -34.61981
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Pedro Apóstol",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597080"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46743,
+          -34.58084
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Roque",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597146"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37033,
+          -34.62094
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Telmo",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/3367487220"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46517,
+          -34.57269
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout San Vartan",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596634"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40943,
+          -34.62233
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa Cruz",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597116"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38252,
+          -34.63397
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa Elisa",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693587443"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45828,
+          -34.63392
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa Francisca Javier Cabrini",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596768"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43669,
+          -34.63202
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa Isabel de Hungría",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596662"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42286,
+          -34.59451
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa Lucía de Palermo",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596988"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49303,
+          -34.58769
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa Magdalena Sofía Barat",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596968"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49764,
+          -34.55232
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa Margarita",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597226"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42839,
+          -34.61814
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa María - 236",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693587466"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47634,
+          -34.58987
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santa Teresita",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596966"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45303,
+          -34.54794
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santiago Apóstol 88",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/5792983553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4682,
+          -34.54939
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santísima Trinidad",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596796"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40036,
+          -34.59274
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santísimo Redentor",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47208,
+          -34.64874
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Santos Sabino y Bonifacio",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596612"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.51101,
+          -34.58663
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Soledad de María",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596794"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.51439,
+          -34.61652
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Torre Fuerte",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.51215,
+          -34.6497
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Tránsito de San José",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596734"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48371,
+          -34.6422
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Virgen de los Desamparados",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693596985"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37293,
+          -34.64832
+        ]
+      },
+      "properties": {
+        "name": "Grupo Scout Zaccaria",
+        "category": "community-centre",
+        "opening_hours": "Sa 15:00-18:00",
+        "osmId": "node/6693597145"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4015,
+          -34.63861
+        ]
+      },
+      "properties": {
+        "name": "Guemes",
+        "category": "community-centre",
+        "osmId": "node/12389814221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39661,
+          -34.65648
+        ]
+      },
+      "properties": {
+        "name": "Hogar de adolescentes San Juan Pablo II - Parroquia Caacupé",
+        "category": "community-centre",
+        "osmId": "node/5161613803"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46341,
+          -34.68938
+        ]
+      },
+      "properties": {
+        "name": "Instituto de Vivienda de la Ciudad",
+        "category": "community-centre",
+        "osmId": "way/1545109166"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44589,
+          -34.56621
+        ]
+      },
+      "properties": {
+        "name": "Instituto Yunus Emre (Centro Cultural Turco Yunus Emre)",
+        "category": "community-centre",
+        "osmId": "node/10815532225"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38431,
+          -34.61217
+        ]
+      },
+      "properties": {
+        "name": "Jabad Lubavitch",
+        "category": "community-centre",
+        "url": "https://www.bachabad.com/",
+        "osmId": "node/4757410121"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38355,
+          -34.59087
+        ]
+      },
+      "properties": {
+        "name": "Jockey Club",
+        "category": "community-centre",
+        "osmId": "way/1327536272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46674,
+          -34.67644
+        ]
+      },
+      "properties": {
+        "name": "Junta Vecinal",
+        "category": "community-centre",
+        "osmId": "node/4268767536"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38995,
+          -34.60677
+        ]
+      },
+      "properties": {
+        "name": "Kadenza",
+        "category": "community-centre",
+        "url": "http://www.kadenza.com.ar/",
+        "osmId": "node/4964980401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43812,
+          -34.56764
+        ]
+      },
+      "properties": {
+        "name": "La Abadía, Centro de Arte y Estudios Latinoamericanos",
+        "category": "community-centre",
+        "url": "http://www.laabadia.org/",
+        "osmId": "node/3917148981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41495,
+          -34.6459
+        ]
+      },
+      "properties": {
+        "name": "La Casona",
+        "category": "community-centre",
+        "osmId": "node/12389814216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41048,
+          -34.6014
+        ]
+      },
+      "properties": {
+        "name": "La Estación",
+        "category": "community-centre",
+        "osmId": "node/2734534779"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39338,
+          -34.59618
+        ]
+      },
+      "properties": {
+        "name": "La paz arriba",
+        "category": "community-centre",
+        "osmId": "node/12416686888"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45308,
+          -34.58479
+        ]
+      },
+      "properties": {
+        "name": "LABA Laboratorio de Artes Buenos Aires",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/laba.arg/",
+        "opening_hours": "24/7",
+        "osmId": "way/1103254358"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41807,
+          -34.60076
+        ]
+      },
+      "properties": {
+        "name": "Ladran Sancho",
+        "category": "community-centre",
+        "opening_hours": "18:00-03:00",
+        "osmId": "way/484453842"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5274,
+          -34.60875
+        ]
+      },
+      "properties": {
+        "name": "Los Pichones",
+        "category": "community-centre",
+        "osmId": "node/7571885259"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40113,
+          -34.63198
+        ]
+      },
+      "properties": {
+        "name": "Los Pompapetriyasos",
+        "category": "community-centre",
+        "url": "https://pompapetriyasos.com.ar/",
+        "osmId": "node/12874609590"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38844,
+          -34.63828
+        ]
+      },
+      "properties": {
+        "name": "Luzuriaga",
+        "category": "community-centre",
+        "osmId": "node/12389814219"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40778,
+          -34.60335
+        ]
+      },
+      "properties": {
+        "name": "Majon Or Jaia",
+        "category": "community-centre",
+        "url": "https://www.majonorjaia.com/",
+        "osmId": "way/873228889"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47224,
+          -34.60788
+        ]
+      },
+      "properties": {
+        "name": "Metauro Espacio Cultural",
+        "category": "community-centre",
+        "osmId": "node/14363702626"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40244,
+          -34.63592
+        ]
+      },
+      "properties": {
+        "name": "Miguel Miranda",
+        "category": "community-centre",
+        "osmId": "node/12389814217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44184,
+          -34.56659
+        ]
+      },
+      "properties": {
+        "name": "MOA Internacional",
+        "category": "community-centre",
+        "url": "https://linktr.ee/moaargentina",
+        "osmId": "node/10179926343"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37701,
+          -34.59724
+        ]
+      },
+      "properties": {
+        "name": "Museo de Arte Construido",
+        "category": "community-centre",
+        "osmId": "node/13140375377"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37876,
+          -34.61497
+        ]
+      },
+      "properties": {
+        "name": "Mutual Circulo de Suboficiales Gendarmeria Nacional",
+        "category": "community-centre",
+        "osmId": "way/473642707"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4437,
+          -34.66551
+        ]
+      },
+      "properties": {
+        "name": "NIDO Soldati",
+        "category": "community-centre",
+        "url": "https://www.buenosaires.gob.ar/desarrollohumanoyhabitat/habitat/nido-soldati",
+        "osmId": "node/8807790549"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41669,
+          -34.63129
+        ]
+      },
+      "properties": {
+        "name": "O.S.P.I.H.M.P.",
+        "category": "community-centre",
+        "osmId": "way/463917521"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39771,
+          -34.65392
+        ]
+      },
+      "properties": {
+        "name": "ONG Fraternidad del sur",
+        "category": "community-centre",
+        "osmId": "way/303850687"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39502,
+          -34.65779
+        ]
+      },
+      "properties": {
+        "name": "Organización Católica Padre \"Pepe de la Sierra\"",
+        "category": "community-centre",
+        "osmId": "node/5161549563"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40955,
+          -34.60036
+        ]
+      },
+      "properties": {
+        "name": "Organización Hebrea Argentina Macabi",
+        "category": "community-centre",
+        "url": "http://www.macabi.com.ar/",
+        "osmId": "way/867899821"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3583,
+          -34.63882
+        ]
+      },
+      "properties": {
+        "name": "Oxido y Resistencia",
+        "category": "community-centre",
+        "osmId": "node/14052520801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36947,
+          -34.60358
+        ]
+      },
+      "properties": {
+        "name": "Palacio Libertad - Domingo F. Sarmiento",
+        "category": "community-centre",
+        "url": "https://palaciolibertad.gob.ar/",
+        "osmId": "way/17444532"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45114,
+          -34.62256
+        ]
+      },
+      "properties": {
+        "name": "Parque Temático de las y los Recicladores",
+        "category": "community-centre",
+        "url": "https://rudeloeste.com/",
+        "osmId": "way/1284288093"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42219,
+          -34.59792
+        ]
+      },
+      "properties": {
+        "name": "Patagonia Flooring - Design & Art Center",
+        "category": "community-centre",
+        "osmId": "way/476463327"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40173,
+          -34.63
+        ]
+      },
+      "properties": {
+        "name": "Planta Inclan",
+        "category": "community-centre",
+        "url": "https://plantainclan.com/",
+        "osmId": "node/12874623742"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39869,
+          -34.5745
+        ]
+      },
+      "properties": {
+        "name": "Polideportivo Lucía Cullen - Padre Mugica",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-19:00",
+        "osmId": "node/12898003751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3975,
+          -34.65588
+        ]
+      },
+      "properties": {
+        "name": "Prevension y asistencia a adicciones",
+        "category": "community-centre",
+        "osmId": "way/303850691"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45229,
+          -34.55668
+        ]
+      },
+      "properties": {
+        "name": "Quetren",
+        "category": "community-centre",
+        "osmId": "node/9422885286"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37889,
+          -34.6146
+        ]
+      },
+      "properties": {
+        "name": "Red Argentina de Género, Ciencia y Tecnología",
+        "category": "community-centre",
+        "url": "http://www.ragcyt.org.ar/",
+        "osmId": "node/4677153650"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4369,
+          -34.5407
+        ]
+      },
+      "properties": {
+        "name": "Sala PAyS",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 10:00-17:00; Sa,Su,PH 12:00-18:00",
+        "osmId": "way/553890923"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4895,
+          -34.60807
+        ]
+      },
+      "properties": {
+        "name": "Salas LPM",
+        "category": "community-centre",
+        "url": "https://salaslpm.com/",
+        "opening_hours": "Mo-Sa 15:00-23:00",
+        "osmId": "node/10676547694"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3983,
+          -34.57393
+        ]
+      },
+      "properties": {
+        "name": "Saldías Polo Cultural",
+        "category": "community-centre",
+        "osmId": "node/13345261601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38455,
+          -34.59318
+        ]
+      },
+      "properties": {
+        "name": "Sede Nacional Scouts de Argentina",
+        "category": "community-centre",
+        "url": "www.scouts.org.ar",
+        "opening_hours": "Mo-Fr 10:00-21:00",
+        "osmId": "node/6693597348"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37551,
+          -34.61257
+        ]
+      },
+      "properties": {
+        "name": "Sindicato de Mecánicos y Afines del Transporte Automotor",
+        "category": "community-centre",
+        "osmId": "node/4672716116"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38988,
+          -34.59797
+        ]
+      },
+      "properties": {
+        "name": "Sociedad Central de Arquitectos",
+        "category": "community-centre",
+        "osmId": "node/6302784755"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39719,
+          -34.60609
+        ]
+      },
+      "properties": {
+        "name": "Sociedad de San Jose",
+        "category": "community-centre",
+        "osmId": "node/6303691362"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50864,
+          -34.60282
+        ]
+      },
+      "properties": {
+        "name": "Sociedad Friulana",
+        "category": "community-centre",
+        "osmId": "node/1151914621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39864,
+          -34.60568
+        ]
+      },
+      "properties": {
+        "name": "Sociedad Hebraica Argentina",
+        "category": "community-centre",
+        "url": "https://www.hebraica.org.ar/",
+        "osmId": "way/868175148"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4462,
+          -34.5542
+        ]
+      },
+      "properties": {
+        "name": "Sueños Para Vivir",
+        "category": "community-centre",
+        "osmId": "node/11074433015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41901,
+          -34.62553
+        ]
+      },
+      "properties": {
+        "name": "SUTPA",
+        "category": "community-centre",
+        "osmId": "node/2262235679"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38067,
+          -34.5916
+        ]
+      },
+      "properties": {
+        "name": "Uccello-Lopez Espacio De Arte",
+        "category": "community-centre",
+        "osmId": "node/14306844606"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48498,
+          -34.61399
+        ]
+      },
+      "properties": {
+        "name": "Union Argentina de Sordomudos",
+        "category": "community-centre",
+        "osmId": "way/471651559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46284,
+          -34.54518
+        ]
+      },
+      "properties": {
+        "name": "Unión Calabresa San Francisco de Padua",
+        "category": "community-centre",
+        "osmId": "node/8061297652"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4225,
+          -34.64023
+        ]
+      },
+      "properties": {
+        "name": "Union Obrera Metalurgica de la B.A.",
+        "category": "community-centre",
+        "osmId": "way/463695051"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42771,
+          -34.58598
+        ]
+      },
+      "properties": {
+        "name": "Usina Cultural Dain",
+        "category": "community-centre",
+        "osmId": "way/439777222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49682,
+          -34.59191
+        ]
+      },
+      "properties": {
+        "name": "Agustiniana",
+        "category": "library",
+        "osmId": "node/1050234844"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46336,
+          -34.68498
+        ]
+      },
+      "properties": {
+        "name": "Alvaro Yunque",
+        "category": "library",
+        "osmId": "node/2285374743"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.51075,
+          -34.59928
+        ]
+      },
+      "properties": {
+        "name": "Antonio Devoto",
+        "category": "library",
+        "osmId": "node/2285374744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49954,
+          -34.58311
+        ]
+      },
+      "properties": {
+        "name": "Asociación de Fomento y Biblioteca Popular Pueyrredón Sud",
+        "category": "library",
+        "osmId": "node/11380427475"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45023,
+          -34.59141
+        ]
+      },
+      "properties": {
+        "name": "Baldomero Fernández Moreno",
+        "category": "library",
+        "osmId": "node/2285374746"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46726,
+          -34.67829
+        ]
+      },
+      "properties": {
+        "name": "Bartolomé Mitre",
+        "category": "library",
+        "osmId": "node/2285374747"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49668,
+          -34.66769
+        ]
+      },
+      "properties": {
+        "name": "Benito Lynch",
+        "category": "library",
+        "osmId": "node/2285374748"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47843,
+          -34.59352
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca",
+        "category": "library",
+        "osmId": "way/485617379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39103,
+          -34.60254
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Dante Alighieri",
+        "category": "library",
+        "osmId": "node/1141437442"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36804,
+          -34.60969
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Defensa Generala Juana Azurduy",
+        "category": "library",
+        "osmId": "node/4612227937"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39107,
+          -34.61048
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Congreso de la Nación (BCN)",
+        "category": "library",
+        "url": "https://bcn.gob.ar/",
+        "opening_hours": "Mo-Fr 08:00-23:00; Sa-Su 10:00-20:00",
+        "osmId": "node/13624460401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47122,
+          -34.5874
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Hospital Tornú",
+        "category": "library",
+        "osmId": "node/2285374752"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40487,
+          -34.5796
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca del Museo de Arte Popular José Hernández",
+        "category": "library",
+        "url": "https://www.buenosaires.gob.ar/museojosehernandez",
+        "osmId": "node/4419405676"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41116,
+          -34.59459
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Doctor Laureano Rivas Míguez",
+        "category": "library",
+        "url": "http://guti.gob.ar/docencia-e-investigacion/biblioteca.html",
+        "opening_hours": "Mo-Fr 10:30-17:30; Tu 13:00-18:00",
+        "osmId": "node/2285374772"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38884,
+          -34.59957
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Especializada",
+        "category": "library",
+        "osmId": "node/2285374749"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48418,
+          -34.55874
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Incendiaria",
+        "category": "library",
+        "osmId": "node/14459728911"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41855,
+          -34.58238
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Infantil de la Naturaleza",
+        "category": "library",
+        "osmId": "node/11598488172"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44624,
+          -34.56633
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Juan Alfonso Carrizo",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-17:00",
+        "osmId": "node/4455356795"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42922,
+          -34.61614
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Juan B.Justo",
+        "category": "library",
+        "osmId": "node/2285374750"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37401,
+          -34.61497
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nacional",
+        "category": "library",
+        "osmId": "node/7168501685"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37752,
+          -34.59773
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nacional Aeronáutica",
+        "category": "library",
+        "osmId": "node/11721626748"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39108,
+          -34.59756
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nacional de los Maestros",
+        "category": "library",
+        "osmId": "node/1069949849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39797,
+          -34.58439
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nacional Mariano Moreno",
+        "category": "library",
+        "url": "https://www.bn.gov.ar/",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su 12:00-19:00",
+        "osmId": "way/18514760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.41317,
+          -34.60819
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Parque de la Estación",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-20:00",
+        "osmId": "node/6548525739"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45009,
+          -34.62798
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular \"Dr. Tristán J González\"",
+        "category": "library",
+        "osmId": "node/1411277632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47258,
+          -34.54896
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Cornelio Saavedra",
+        "category": "library",
+        "url": "https://bibliotecacsaavedra.org.ar/",
+        "osmId": "node/8048743486"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37766,
+          -34.63643
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular de Barracas",
+        "category": "library",
+        "url": "http://www.bibliobarracas.com.ar/",
+        "osmId": "node/2264846483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40035,
+          -34.59977
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Escribano Bernardo Eugenio Portal",
+        "category": "library",
+        "opening_hours": "Mo,We,Fr 16:00-20:00",
+        "osmId": "node/4699616656"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43909,
+          -34.62496
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Federico Lacroze",
+        "category": "library",
+        "osmId": "way/825275932"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44458,
+          -34.57471
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Fundación Biró",
+        "category": "library",
+        "url": "https://bibliobiro.blogspot.com/",
+        "opening_hours": "Tu, Th 11:00-18:00; We, Fr 14:30-18:00; Sa 10:00-13:00",
+        "osmId": "way/205207715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44481,
+          -34.60519
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular General Benito Nazar",
+        "category": "library",
+        "url": "https://benitonazar.com.ar/",
+        "opening_hours": "Mo,Th 17:00-20:00; Tu,We,Fr 10:00-13:00",
+        "osmId": "node/6359315152"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44065,
+          -34.5942
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Jose Ingenieros",
+        "category": "library",
+        "url": "https://www.nodo50.org/bpji/",
+        "osmId": "node/1378814900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50958,
+          -34.66015
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular José Rodó",
+        "category": "library",
+        "osmId": "node/13585780777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38633,
+          -34.6177
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Juan Bautista Alberdi",
+        "category": "library",
+        "osmId": "node/6335257514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43513,
+          -34.57544
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Juana Azurduy",
+        "category": "library",
+        "osmId": "node/6346137245"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38348,
+          -34.59543
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Sarmiento",
+        "category": "library",
+        "opening_hours": "Tu",
+        "osmId": "node/2948319733"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5116,
+          -34.59658
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Roque Sáenz Peña",
+        "category": "library",
+        "osmId": "node/6413280110"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43907,
+          -34.57191
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca y Mapoteca Coronel José Manuel Olascoaga",
+        "category": "library",
+        "osmId": "node/3641685690"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46506,
+          -34.68415
+        ]
+      },
+      "properties": {
+        "name": "Canónigo Luis Chorroarín",
+        "category": "library",
+        "osmId": "node/2285374754"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4238,
+          -34.58136
+        ]
+      },
+      "properties": {
+        "name": "Carlos Guido y Spano",
+        "category": "library",
+        "osmId": "node/3575615981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40357,
+          -34.5876
+        ]
+      },
+      "properties": {
+        "name": "Carlos Sánchez Viamonte",
+        "category": "library",
+        "osmId": "node/3575793195"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42993,
+          -34.59781
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Lectura",
+        "category": "library",
+        "osmId": "node/2285374758"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.366,
+          -34.6396
+        ]
+      },
+      "properties": {
+        "name": "Casa del niño y del adolescente de La Boca",
+        "category": "library",
+        "osmId": "node/2285374759"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45458,
+          -34.63734
+        ]
+      },
+      "properties": {
+        "name": "Casa Flores",
+        "category": "library",
+        "osmId": "node/2285374756"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45145,
+          -34.63142
+        ]
+      },
+      "properties": {
+        "name": "Casa Puerto",
+        "category": "library",
+        "osmId": "node/2285374757"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38588,
+          -34.59362
+        ]
+      },
+      "properties": {
+        "name": "Circe - Libros Tesoro",
+        "category": "library",
+        "osmId": "node/3192181321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45831,
+          -34.54304
+        ]
+      },
+      "properties": {
+        "name": "Club Ciudad de Buenos Aires",
+        "category": "library",
+        "osmId": "node/2285374761"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39603,
+          -34.62486
+        ]
+      },
+      "properties": {
+        "name": "Don Arturo Jauretche",
+        "category": "library",
+        "osmId": "node/2285374763"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45357,
+          -34.65851
+        ]
+      },
+      "properties": {
+        "name": "El Pastorcito",
+        "category": "library",
+        "osmId": "node/2285374764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40746,
+          -34.63732
+        ]
+      },
+      "properties": {
+        "name": "Enrique Banchs",
+        "category": "library",
+        "osmId": "node/2285374766"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47527,
+          -34.56545
+        ]
+      },
+      "properties": {
+        "name": "Estación Coghlan",
+        "category": "library",
+        "osmId": "node/2285374767"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43833,
+          -34.63399
+        ]
+      },
+      "properties": {
+        "name": "Estanislao Del Campo",
+        "category": "library",
+        "osmId": "node/2285374768"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48144,
+          -34.64084
+        ]
+      },
+      "properties": {
+        "name": "Florentino Ameghino",
+        "category": "library",
+        "osmId": "node/12924859134"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37727,
+          -34.62189
+        ]
+      },
+      "properties": {
+        "name": "Haroldo Conti",
+        "category": "library",
+        "osmId": "node/2285374770"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4924,
+          -34.6233
+        ]
+      },
+      "properties": {
+        "name": "Hilario Ascasubi",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-16:00",
+        "osmId": "node/2285374771"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39569,
+          -34.60728
+        ]
+      },
+      "properties": {
+        "name": "Instituto de Menores Inchausti",
+        "category": "library",
+        "osmId": "node/2285374773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.39073,
+          -34.60846
+        ]
+      },
+      "properties": {
+        "name": "Instituto Patria",
+        "category": "library",
+        "osmId": "node/4881039921"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47437,
+          -34.6652
+        ]
+      },
+      "properties": {
+        "name": "Intendente Julio C. Saguier",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-17:00",
+        "osmId": "node/2285374774"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.43338,
+          -34.6459
+        ]
+      },
+      "properties": {
+        "name": "Javier Villafañe",
+        "category": "library",
+        "osmId": "node/2285374775"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.35906,
+          -34.63546
+        ]
+      },
+      "properties": {
+        "name": "Joaquín V. González",
+        "category": "library",
+        "osmId": "node/2285374776"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.52099,
+          -34.64626
+        ]
+      },
+      "properties": {
+        "name": "José Hernández",
+        "category": "library",
+        "osmId": "node/2285374777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.46174,
+          -34.56493
+        ]
+      },
+      "properties": {
+        "name": "José Mármol",
+        "category": "library",
+        "osmId": "node/2285374778"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47288,
+          -34.65186
+        ]
+      },
+      "properties": {
+        "name": "Juan B. Rebagliati",
+        "category": "library",
+        "osmId": "node/7058442273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4102,
+          -34.611
+        ]
+      },
+      "properties": {
+        "name": "La Balsa",
+        "category": "library",
+        "osmId": "node/2285374780"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4463,
+          -34.58927
+        ]
+      },
+      "properties": {
+        "name": "La Casita",
+        "category": "library",
+        "osmId": "node/2285374781"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4083,
+          -34.645
+        ]
+      },
+      "properties": {
+        "name": "La Prensa",
+        "category": "library",
+        "osmId": "node/2285374782"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44868,
+          -34.56117
+        ]
+      },
+      "properties": {
+        "name": "La Reina Batata",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-17:00; Sa 10:00-18:00",
+        "osmId": "way/204833343"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.449,
+          -34.58929
+        ]
+      },
+      "properties": {
+        "name": "Lea",
+        "category": "library",
+        "osmId": "node/13614866803"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4527,
+          -34.56385
+        ]
+      },
+      "properties": {
+        "name": "Leopoldo Lugones",
+        "category": "library",
+        "opening_hours": "Mo-Fr 10:00-17:00",
+        "osmId": "node/2285374784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.35926,
+          -34.63538
+        ]
+      },
+      "properties": {
+        "name": "Los pibes",
+        "category": "library",
+        "osmId": "node/2285374787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44254,
+          -34.59399
+        ]
+      },
+      "properties": {
+        "name": "Mandrágora",
+        "category": "library",
+        "opening_hours": "Mo-Sa 11:00-20:00",
+        "osmId": "node/13672067801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38894,
+          -34.59957
+        ]
+      },
+      "properties": {
+        "name": "Manuel Gálvez",
+        "category": "library",
+        "osmId": "node/2285374788"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4953,
+          -34.63803
+        ]
+      },
+      "properties": {
+        "name": "María Elena Walsh",
+        "category": "library",
+        "osmId": "node/4902697252"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4567,
+          -34.63781
+        ]
+      },
+      "properties": {
+        "name": "Mariano Pelliza",
+        "category": "library",
+        "osmId": "node/2285374790"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.38832,
+          -34.61477
+        ]
+      },
+      "properties": {
+        "name": "Martín del Barco Centenera",
+        "category": "library",
+        "osmId": "node/2285374791"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37448,
+          -34.60843
+        ]
+      },
+      "properties": {
+        "name": "Mediateca de Patrimonio Cultural",
+        "category": "library",
+        "osmId": "node/2285374793"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.47496,
+          -34.64523
+        ]
+      },
+      "properties": {
+        "name": "Mediateca Parque Avellaneda",
+        "category": "library",
+        "osmId": "node/2285374792"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42634,
+          -34.62486
+        ]
+      },
+      "properties": {
+        "name": "Miguel Cané",
+        "category": "library",
+        "osmId": "way/477545013"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.42382,
+          -34.63347
+        ]
+      },
+      "properties": {
+        "name": "Osvaldo Soriano",
+        "category": "library",
+        "osmId": "node/2285374796"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.44977,
+          -34.54637
+        ]
+      },
+      "properties": {
+        "name": "Pensión del Club River Plate",
+        "category": "library",
+        "osmId": "node/2285374797"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48105,
+          -34.61519
+        ]
+      },
+      "properties": {
+        "name": "Popular Imperio Juniors",
+        "category": "library",
+        "osmId": "way/471926082"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48377,
+          -34.60949
+        ]
+      },
+      "properties": {
+        "name": "Rafael Obligado",
+        "category": "library",
+        "osmId": "node/2285374799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.49635,
+          -34.63765
+        ]
+      },
+      "properties": {
+        "name": "Rodolfo Walsh",
+        "category": "library",
+        "osmId": "node/2285374800"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40965,
+          -34.57613
+        ]
+      },
+      "properties": {
+        "name": "Sala de lectura Fukuokaken",
+        "category": "library",
+        "osmId": "node/1382300036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.45958,
+          -34.64065
+        ]
+      },
+      "properties": {
+        "name": "Santa Ana y San Joaquín",
+        "category": "library",
+        "osmId": "node/2285374801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.48873,
+          -34.55037
+        ]
+      },
+      "properties": {
+        "name": "Silvina Ocampo",
+        "category": "library",
+        "osmId": "node/2285374802"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.40811,
+          -34.60674
+        ]
+      },
+      "properties": {
+        "name": "Una biblioteca en La Vereda",
+        "category": "library",
+        "osmId": "node/2285374803"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37334,
+          -34.61083
+        ]
+      },
+      "properties": {
+        "name": "Ekospace",
+        "category": "makerspace",
+        "url": "https://eko.space/",
+        "osmId": "node/4452634522"
+      }
+    }
+  ]
+}

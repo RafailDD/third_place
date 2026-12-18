@@ -48,3 +48,9 @@ https://guia.barcelona.cat/en/agenda
 # Regex-escape the query string (entries are treated as regex)
 https://guia\.barcelona\.cat/en/directoris/temes/associations\?code0=0062001002&tr=620&c=00620
 https://www2.prefeitura.sp.gov.br/web/cultura/w/bibliotecas/
+# More links from main's city files; verified in-session, but blocked or
+# timing out from CI runners (each failed with --max-retries 5 on 2+ runs).
+https://nowtoronto.com/events/
+https://bibliotecas.madrid.es/
+https://www.plataformavoluntariado.org/
+https://volunteer.org.gr/

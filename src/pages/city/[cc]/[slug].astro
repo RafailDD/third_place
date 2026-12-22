@@ -30,21 +30,21 @@ const osmPlaces = dedupeOsmPlaces(city.places, loadOsmPlaces(cc, slug));
 const totalPlaces = city.places.length + osmPlaces.length;
 ---
 
-<BaseLayout title={`${city.name} — Third Places`} description={`Third places and local event agendas in ${city.name}.`}>
+<BaseLayout title={`${city.name} — Third Places`} description={`Third places and local event agendas in ${city.name}.`} cityId={`${cc}/${slug}`} cityName={city.name}>
   <div class="city-page">
     <section class="city-hero fade-up" aria-labelledby="city-name">
       <div>
         <p class="city-back">
-          <a href={`${base}`}>
+          <a href={`${base}`} data-i18n-source="Back to the world map">
             <svg class="icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d={UI_ICONS.arrowLeft} /></svg>
             Back to the world map
           </a>
         </p>
         <div class="city-title-row">
           {flag && <span class="city-flag" aria-hidden="true">{flag}</span>}
-          <h1 id="city-name">{city.name}</h1>
+          <h1 id="city-name" data-city-id={`${cc}/${slug}`} data-city-name={city.name}>{city.name}</h1>
         </div>
-        <ul class="city-meta" aria-label="City facts">
+        <ul class="city-meta" aria-label="City facts" data-i18n-aria-label-source="City facts">
           <li>
             <svg class="icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d={UI_ICONS.globe} /></svg>
             <span><b>{city.country}</b></span>
@@ -75,7 +75,7 @@ const totalPlaces = city.places.length + osmPlaces.length;
         >
           <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
         </div>
-        <button id="share-btn" class="btn btn-ghost share-btn" type="button" aria-label="Share this city page">
+        <button id="share-btn" class="btn btn-ghost share-btn" type="button" aria-label="Share this city page" data-i18n-aria-label-source="Share this city page">
           <svg class="icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false">
             <path fill="currentColor" d={UI_ICONS.share} />
           </svg>

@@ -1,0 +1,82 @@
+{
+  "name": "Manchester",
+  "country": "GB",
+  "slug": "manchester",
+  "lat": 53.4808,
+  "lon": -2.2426,
+  "links": [
+    {
+      "title": "Events — Manchester City Council",
+      "url": "https://www.manchester.gov.uk/events",
+      "type": "official",
+      "language": "en",
+      "description": "Manchester City Council's events calendar: what's on, where and when in the local area.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's on in Manchester — Visit Manchester",
+      "url": "https://www.visitmanchester.com/whats-on/",
+      "type": "events",
+      "language": "en",
+      "description": "Visit Manchester's official events guide: gigs, exhibitions, comedy and family events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Manchester",
+      "url": "https://www.meetup.com/find/?location=Manchester%2C%20UK",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Manchester.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Manchester Directory — Manchester Community Central",
+      "url": "https://manchestercommunitycentral.org/manchester-directory",
+      "type": "associations",
+      "language": "en",
+      "description": "Find community groups and voluntary organisations in your area of Manchester.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Libraries — Manchester City Council",
+      "url": "https://www.manchester.gov.uk/libraries",
+      "type": "libraries",
+      "language": "en",
+      "description": "Manchester library services: join, search the catalogue, reserve items and find branch opening hours.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Clubs and societies — University of Manchester",
+      "url": "https://www.manchester.ac.uk/study/student-life/experience/clubs-and-societies/",
+      "type": "students",
+      "language": "en",
+      "description": "The University of Manchester has 400+ clubs and societies to join, from sports to hobbies.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Manchester",
+      "url": "https://www.internations.org/manchester-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations community for expats in Manchester: groups, events and guides.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteering opportunities — Volunteer Centre Manchester",
+      "url": "https://manchestercommunitycentral.org/volunteer-centre-manchester/view-opportunities",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Browse volunteering opportunities across Greater Manchester with Volunteer Centre Manchester.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

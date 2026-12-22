@@ -1,0 +1,82 @@
+{
+  "name": "Austin",
+  "country": "US",
+  "slug": "austin",
+  "lat": 30.2672,
+  "lon": -97.7431,
+  "links": [
+    {
+      "title": "Events — City of Austin",
+      "url": "https://www.austintexas.gov/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official events calendar of the City of Austin.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Austin Center for Events — calendar",
+      "url": "https://www.austintexas.gov/ace/events",
+      "type": "events",
+      "language": "en",
+      "description": "Citywide calendar of arts, culture, music and entertainment events in Austin.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Austin",
+      "url": "https://www.meetup.com/find/?location=Austin%2C%20TX",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Austin.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "One Voice Central Texas — Membership Directory",
+      "url": "https://onevoicecentraltx.org/membership-directory/",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of member nonprofits of One Voice Central Texas, a coalition of Central Texas organizations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Austin Public Library",
+      "url": "https://library.austintexas.gov/",
+      "type": "libraries",
+      "language": "en",
+      "description": "The Austin library network: catalogue, opening hours and addresses of all branches.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "HornsLink — UT Austin student organizations",
+      "url": "https://utexas.campuslabs.com/engage/organizations",
+      "type": "students",
+      "language": "en",
+      "description": "Directory of the 1,000+ registered student organizations at the University of Texas at Austin.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Austin",
+      "url": "https://www.internations.org/austin-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Austin.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer with the City of Austin",
+      "url": "https://www.austintexas.gov/communications/programs/volunteer",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official City of Austin volunteering program: boards, commissions and community opportunities.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

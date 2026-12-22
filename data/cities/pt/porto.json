@@ -1,0 +1,82 @@
+{
+  "name": "Porto",
+  "country": "PT",
+  "slug": "porto",
+  "lat": 41.1579,
+  "lon": -8.6291,
+  "links": [
+    {
+      "title": "Eventos — Portal de notícias do Porto",
+      "url": "https://www.porto.pt/pt/eventos",
+      "type": "official",
+      "language": "pt",
+      "description": "Events section of Porto's official city news portal, with the latest events in the city.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda Porto",
+      "url": "https://www.agenda-porto.pt/en/",
+      "type": "events",
+      "language": "en",
+      "description": "Independent English-language agenda of concerts, exhibitions and events in Porto.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bibliotecas do Porto",
+      "url": "https://www.bibliotecasdoporto.pt/en/",
+      "type": "libraries",
+      "language": "en",
+      "description": "English page of Porto's municipal library network, including Biblioteca Pública Municipal do Porto and Almeida Garrett.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bolsa do Voluntariado",
+      "url": "https://bolsadovoluntariado.pt/",
+      "type": "volunteering",
+      "language": "pt",
+      "description": "National volunteering platform where you can register and search volunteering opportunities, including in Porto.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Porto",
+      "url": "https://www.meetup.com/find/?location=Porto%2C%20Portugal",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Porto.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Couchsurfing — Porto",
+      "url": "https://www.couchsurfing.com/places/oporto",
+      "type": "community",
+      "language": "en",
+      "description": "Couchsurfing hangouts and community events in Porto to meet locals and travellers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Porto",
+      "url": "https://esnporto.org/en",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Porto: events, trips and ESNcard discounts for international students.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Porto",
+      "url": "https://www.internations.org/porto-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Porto.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

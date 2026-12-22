@@ -1,0 +1,100 @@
+{
+  "name": "Lima",
+  "country": "PE",
+  "slug": "lima",
+  "lat": -12.0464,
+  "lon": -77.0428,
+  "links": [
+    {
+      "title": "Municipalidad Metropolitana de Lima — noticias y agendas (gob.pe)",
+      "url": "https://www.gob.pe/institucion/munilima/noticias/",
+      "type": "official",
+      "language": "es",
+      "description": "Official news and cultural agendas of the Municipality of Lima on the Peruvian state platform.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "En Lima — agenda cultural",
+      "url": "https://enlima.pe/",
+      "type": "events",
+      "language": "es",
+      "description": "Agenda of the main cultural events, concerts and activities happening in Lima.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda Cultural de Lima — Heptagrama",
+      "url": "https://heptagrama.com/agenda-cultural-lima.htm",
+      "type": "events",
+      "language": "es",
+      "description": "Long-running independent agenda of cultural events in Lima.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Eventos en Lima — Calendario Perú",
+      "url": "https://calendario.net.pe/eventos/ciudad/lima/",
+      "type": "events",
+      "language": "es",
+      "description": "Events calendar for Lima: what to do today, concerts, parties and cultural agenda.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Lima",
+      "url": "https://www.meetup.com/cities/pe/lima/events/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Lima.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Catálogo del Sistema Nacional de Bibliotecas (SNB)",
+      "url": "https://catalogo.snb.gob.pe/",
+      "type": "libraries",
+      "language": "es",
+      "description": "Online catalogue of Peru's National System of Public Libraries, including Lima's libraries.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Registro de Organizaciones Sociales — Datos Abiertos Perú",
+      "url": "https://www.datosabiertos.gob.pe/dataset/reconocimiento-y-registro-de-organizaciones-sociales-cercado-de-lima-2024",
+      "type": "associations",
+      "language": "es",
+      "description": "Open-data registry of registered civil society organizations in central Lima.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Voluntariado — Juegos Panamericanos Lima 2027",
+      "url": "https://www.lima2027.org.pe/voluntariado",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Official volunteer programme for the Lima 2027 Pan American and Parapan American Games.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Lima",
+      "url": "https://www.internations.org/lima-expats/es",
+      "type": "expats",
+      "language": "es",
+      "description": "Community, guides and events for expats and internationals living in Lima.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda — PUCP",
+      "url": "https://agenda.pucp.edu.pe/",
+      "type": "students",
+      "language": "es",
+      "description": "Events agenda of the Pontifical Catholic University of Peru, much of it open to the public.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

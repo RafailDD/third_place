@@ -1,0 +1,100 @@
+{
+  "name": "Toulouse",
+  "country": "FR",
+  "slug": "toulouse",
+  "lat": 43.6047,
+  "lon": 1.4442,
+  "links": [
+    {
+      "title": "Agenda des sorties — Ville et Métropole de Toulouse",
+      "url": "https://metropole.toulouse.fr/agenda",
+      "type": "official",
+      "language": "fr",
+      "description": "Agenda officiel de Toulouse : festivals, expositions, concerts, matchs, visites et spectacles.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Tout l'agenda — Toulouse Tourisme",
+      "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/agenda-sorties-toulouse/",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda des sorties de l'Office de Tourisme de Toulouse : concerts, expositions, festivals, théâtre.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "OnVaSortir! Toulouse",
+      "url": "https://toulouse.onvasortir.com/",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda communautaire de sorties et de rencontres amicales à Toulouse.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groupes et événements à Toulouse",
+      "url": "https://www.meetup.com/cities/fr/toulouse/",
+      "type": "community",
+      "language": "en",
+      "description": "Trouvez des groupes Meetup et des événements à Toulouse.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "HelloAsso",
+      "url": "https://www.helloasso.com/",
+      "type": "community",
+      "language": "fr",
+      "description": "Plateforme française utilisée par plus de 450 000 associations : adhésions, dons, billetterie et événements locaux.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Université de Toulouse — vie étudiante",
+      "url": "https://www.univ-toulouse.fr/",
+      "type": "students",
+      "language": "fr",
+      "description": "Communauté d'universités et d'établissements de Toulouse : actualités et vie étudiante.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "JeVeuxAider.gouv.fr — bénévolat à Toulouse",
+      "url": "https://www.jeveuxaider.gouv.fr/villes/toulouse",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Toulouse.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "France Bénévolat",
+      "url": "https://www.francebenevolat.org/",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Recherchez des missions de bénévolat auprès de milliers d'associations, par ville et par thème.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats à Toulouse",
+      "url": "https://www.internations.org/toulouse-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Communauté InterNations des expatriés à Toulouse : événements, groupes, guides pratiques.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat.com — réseau des expats à Toulouse",
+      "url": "https://www.expat.com/en/network/europe/france/toulouse/",
+      "type": "expats",
+      "language": "en",
+      "description": "Rencontrez et échangez avec la communauté d'expatriés de Toulouse.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

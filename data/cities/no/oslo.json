@@ -1,0 +1,82 @@
+{
+  "name": "Oslo",
+  "country": "NO",
+  "slug": "oslo",
+  "lat": 59.9139,
+  "lon": 10.7522,
+  "links": [
+    {
+      "title": "Welcome to Oslo events — City of Oslo",
+      "url": "https://www.oslo.kommune.no/english/welcome-to-oslo/daily-life-in-oslo/welcome-to-oslo-events/",
+      "type": "official",
+      "language": "en",
+      "description": "City of Oslo's events for newcomers and residents: culture, language practice and introductions to Norwegian society.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's on in Oslo — VisitOSLO",
+      "url": "https://www.visitoslo.com/whats-on",
+      "type": "events",
+      "language": "en",
+      "description": "VisitOSLO's event calendar: concerts, shows, markets, sports and festivals in Oslo.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Oslo",
+      "url": "https://www.meetup.com/find/?location=Oslo%2C%20Norway",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Oslo.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Frivillighet Norge",
+      "url": "https://www.frivillighetnorge.no/",
+      "type": "associations",
+      "language": "no",
+      "description": "The national umbrella organisation for Norway's 370+ voluntary organisations, with a member directory.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "The National Library of Norway",
+      "url": "https://www.nb.no/",
+      "type": "libraries",
+      "language": "no",
+      "description": "Nasjonalbiblioteket in Oslo: open to everyone, with exhibitions, reading rooms and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "SiO — Student welfare in Oslo",
+      "url": "https://www.sio.no/en",
+      "type": "students",
+      "language": "en",
+      "description": "Studentsamskipnaden i Oslo og Akershus (SiO): housing, health, sports and student associations in Oslo.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Oslo",
+      "url": "https://www.internations.org/oslo-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations community for expats in Oslo: groups, events and guides.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Frivillig.no — volunteer tasks in Norway",
+      "url": "https://frivillig.no/",
+      "type": "volunteering",
+      "language": "no",
+      "description": "The national platform listing volunteer tasks across Norway — filter by Oslo.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

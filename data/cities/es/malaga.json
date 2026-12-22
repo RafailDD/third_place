@@ -1,0 +1,73 @@
+{
+  "name": "Málaga",
+  "country": "ES",
+  "slug": "malaga",
+  "lat": 36.7213,
+  "lon": -4.4214,
+  "links": [
+    {
+      "title": "Más Málaga — agenda cultural",
+      "url": "https://mmalaga.es/",
+      "type": "events",
+      "language": "es",
+      "description": "Local magazine with the cultural agenda of Málaga: concerts, theatre, exhibitions and family plans.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bibliotecas Municipales de Málaga",
+      "url": "https://bibliotecas.malaga.eu/",
+      "type": "libraries",
+      "language": "es",
+      "description": "Website of the Red de Bibliotecas Públicas Municipales de Málaga: 18 libraries, catalogue and activities.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Consulta del registro de Asociaciones — Ayuntamiento de Málaga",
+      "url": "https://www.malaga.eu/gobierno-abierto/participacion/consulta-del-registro-de-asociaciones/",
+      "type": "associations",
+      "language": "es",
+      "description": "Searchable municipal register of associations and entities of the Ayuntamiento de Málaga.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Málaga",
+      "url": "https://www.meetup.com/find/?location=Malaga%2C%20Spain",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Málaga.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Couchsurfing — Málaga",
+      "url": "https://www.couchsurfing.com/places/malaga",
+      "type": "community",
+      "language": "en",
+      "description": "Couchsurfing hangouts and community events in Málaga to meet locals and travellers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Málaga",
+      "url": "https://esnmalaga.org/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Málaga: events, trips and support for international students.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Málaga",
+      "url": "https://www.internations.org/malaga-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Málaga.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

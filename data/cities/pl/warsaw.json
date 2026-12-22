@@ -1,0 +1,82 @@
+{
+  "name": "Warsaw",
+  "country": "PL",
+  "slug": "warsaw",
+  "lat": 52.22968,
+  "lon": 21.01223,
+  "links": [
+    {
+      "title": "waw4free — free and cheap events in Warsaw",
+      "url": "https://waw4free.pl/",
+      "type": "events",
+      "language": "pl",
+      "description": "Agenda of free and low-cost events in Warsaw.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Warsaw",
+      "url": "https://www.meetup.com/find/?location=Warsaw%2C%20Poland",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Warsaw.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Warsaw International | Meetup",
+      "url": "https://www.meetup.com/warsawinternational/",
+      "type": "community",
+      "language": "en",
+      "description": "Meetup group for internationals in Warsaw.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Warszawa — ngo.pl",
+      "url": "https://warszawa.ngo.pl/",
+      "type": "associations",
+      "language": "pl",
+      "description": "Portal of non-governmental organisations in Warsaw.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Ochotnicy warszawscy",
+      "url": "https://ochotnicy.waw.pl/",
+      "type": "volunteering",
+      "language": "pl",
+      "description": "Warsaw volunteering portal with offers from local organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "wolontariat.org.pl",
+      "url": "https://wolontariat.org.pl/",
+      "type": "volunteering",
+      "language": "pl",
+      "description": "National Polish volunteering portal.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Warsaw",
+      "url": "https://www.internations.org/warsaw-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Warsaw.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Poland",
+      "url": "https://esn.pl/en/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Poland, with sections at Warsaw universities.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

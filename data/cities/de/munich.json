@@ -1,0 +1,91 @@
+{
+  "name": "Munich",
+  "country": "DE",
+  "slug": "munich",
+  "lat": 48.13743,
+  "lon": 11.57549,
+  "links": [
+    {
+      "title": "Veranstaltungen — muenchen.de",
+      "url": "https://www.muenchen.de/veranstaltungen/",
+      "type": "official",
+      "language": "de",
+      "description": "Official event calendar of the city of Munich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Munich",
+      "url": "https://www.meetup.com/find/?location=Munich%2C%20Germany",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Munich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "nebenan.de",
+      "url": "https://www.nebenan.de/",
+      "type": "community",
+      "language": "de",
+      "description": "Neighbourhood network to meet people around you, active in Munich districts.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Vereine — Stadtbranchenbuch München",
+      "url": "https://www.muenchen.de/service/branchenbuch/V/2595.html",
+      "type": "associations",
+      "language": "de",
+      "description": "Official city directory listing associations (Vereine) in Munich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Münchner Stadtbibliothek",
+      "url": "https://www.muenchner-stadtbibliothek.de/",
+      "type": "libraries",
+      "language": "de",
+      "description": "Munich's public library network: branches, catalogue and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN MESA München",
+      "url": "https://mesa.esn-germany.de/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section for international students in Munich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Munich",
+      "url": "https://www.internations.org/munich-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Munich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "betterplace.org",
+      "url": "https://www.betterplace.org/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Large donation and engagement platform with many local volunteering projects.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bürgerschaftliches Engagement — Landeshauptstadt München",
+      "url": "https://stadt.muenchen.de/infos/buergerschaftlichesengagement",
+      "type": "volunteering",
+      "language": "de",
+      "description": "City portal for civic engagement and volunteering opportunities in Munich.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

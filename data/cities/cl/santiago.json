@@ -1,0 +1,100 @@
+{
+  "name": "Santiago",
+  "country": "CL",
+  "slug": "santiago",
+  "lat": -33.4489,
+  "lon": -70.6693,
+  "links": [
+    {
+      "title": "Agenda Cultural Comunal — Santiago Cultura",
+      "url": "https://www.santiagocultura.cl/agenda-cultural/",
+      "type": "official",
+      "language": "es",
+      "description": "Official cultural agenda of the Municipality of Santiago: theatre, music, exhibitions and free activities.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda Municipal — Ilustre Municipalidad de Santiago",
+      "url": "https://www.munistgo.cl/agenda-municipal/",
+      "type": "official",
+      "language": "es",
+      "description": "Municipal agenda of Santiago with events, workshops and activities in the commune.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda cultural de Santiago — Veamos.cl",
+      "url": "https://veamos.cl/agenda",
+      "type": "events",
+      "language": "es",
+      "description": "Agenda of upcoming cultural events in Santiago de Chile.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Santiago",
+      "url": "https://www.meetup.com/cities/cl/santiago/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Santiago.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Biblioteca de Santiago",
+      "url": "https://www.bibliotecasantiago.gob.cl/",
+      "type": "libraries",
+      "language": "es",
+      "description": "The Biblioteca de Santiago and the commune's network of public libraries, with programming and spaces.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Biblioteca Regional de Santiago — Sistema Nacional de Bibliotecas Públicas",
+      "url": "https://www.bibliotecaspublicas.gob.cl/biblioteca-regional-de-santiago",
+      "type": "libraries",
+      "language": "es",
+      "description": "Santiago's regional public library, part of Chile's National System of Public Libraries.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "COSOC STGO — Consejo de Organizaciones de la Sociedad Civil",
+      "url": "https://www.munistgo.cl/cosoc/",
+      "type": "associations",
+      "language": "es",
+      "description": "The Municipality of Santiago's civil society council: directory and participation of community organizations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda — Universidad de Chile",
+      "url": "https://uchile.cl/agenda",
+      "type": "students",
+      "language": "es",
+      "description": "Searchable agenda of events and activities at the University of Chile, much of it open to the public.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Santiago de Chile",
+      "url": "https://www.internations.org/santiago-de-chile-expats/es",
+      "type": "expats",
+      "language": "es",
+      "description": "Community, guides and events for expats and internationals living in Santiago.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Fundación Trascender — voluntariado profesional",
+      "url": "https://fundaciontrascender.cl/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Chilean foundation that connects professionals with volunteering opportunities in social organizations.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

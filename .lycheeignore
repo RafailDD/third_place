@@ -193,3 +193,7 @@ https://www\.goethe\.de/ins/jo/en/ver\.cfm
 https://www\.visitdubai\.com/en/festivals-and-events/dubai-events-calendar
 # R2 T8e 2026-12-22: Dubai volunteering opened and matched; automated requests receive 403.
 https://www\.dubai\.ae/living/society-welfare/volunteering
+# R2 T8g 2026-12-22: Montevideo events portal opened and matched; automated requests receive a Cloudflare 403.
+https://eventos\.montevideo\.gub\.uy/
+# R2 T8g 2026-12-22: Legacy Montevideo agenda redirects to the verified events portal; automated requests receive a Cloudflare 403.
+https://montevideo\.gub\.uy/ciudad-y-cultura/agenda-cultural

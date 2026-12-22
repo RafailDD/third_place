@@ -1,0 +1,91 @@
+{
+  "name": "Rio de Janeiro",
+  "country": "BR",
+  "slug": "rio-de-janeiro",
+  "lat": -22.9068,
+  "lon": -43.1729,
+  "links": [
+    {
+      "title": "Agenda — Riotur Rio",
+      "url": "https://riotur.rio/agenda/",
+      "type": "official",
+      "language": "pt",
+      "description": "Official events calendar of the city of Rio de Janeiro, run by the municipal tourism company.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda Rio — todos os eventos",
+      "url": "https://agenda.rio.br/eventos",
+      "type": "official",
+      "language": "pt",
+      "description": "The city's official events agenda: all events happening in Rio de Janeiro.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Secretaria Municipal de Cultura — Prefeitura do Rio",
+      "url": "https://cultura.prefeitura.rio/",
+      "type": "official",
+      "language": "pt",
+      "description": "The Municipal Secretariat of Culture of Rio: cultural spaces, libraries, museums and programmes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Rio de Janeiro",
+      "url": "https://www.timeout.com/rio-de-janeiro",
+      "type": "events",
+      "language": "en",
+      "description": "Curated English-language guide to the best events, food and nightlife in Rio de Janeiro.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Rio Show — O Globo",
+      "url": "https://oglobo.globo.com/rioshow/",
+      "type": "events",
+      "language": "pt",
+      "description": "Events guide of O Globo newspaper: shows, parties and what to do in Rio.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — grupos e eventos no Rio de Janeiro",
+      "url": "https://www.meetup.com/pt-BR/cities/br/rio_de_janeiro/events/",
+      "type": "community",
+      "language": "pt",
+      "description": "Find Meetup groups and events happening in Rio de Janeiro.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Atados — voluntariado no Rio de Janeiro",
+      "url": "https://www.atados.com.br/cidade/rio-de-janeiro",
+      "type": "volunteering",
+      "language": "pt",
+      "description": "Brazilian volunteering platform: find volunteer opportunities with NGOs in Rio de Janeiro.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Rio de Janeiro",
+      "url": "https://www.internations.org/rio-de-janeiro-expats/es",
+      "type": "expats",
+      "language": "es",
+      "description": "Community, guides and events for expats and internationals living in Rio de Janeiro.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Portal de Eventos — UFRJ",
+      "url": "https://eventos.ufrj.br/",
+      "type": "students",
+      "language": "pt",
+      "description": "Events portal of the Federal University of Rio de Janeiro, including public cultural events.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

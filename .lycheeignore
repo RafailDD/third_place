@@ -227,3 +227,13 @@ https://thuvientphcm\.org\.vn/
 https://ohblr\.in/events-in-bengaluru/
 # R2 T8h CI 2026-12-22: University of Malaya International Relations opened and matched and curl returned 200; CI timed out.
 https://international\.um\.edu\.my/
+# R2 T8i 2026-12-22: UN Volunteers Nigeria opened and matched; automated requests repeatedly receive 403.
+https://www\.undp\.org/nigeria/united-nations-volunteers
+# R2 T8i 2026-12-22: UN Volunteers Rwanda opened and matched; automated requests repeatedly receive 403.
+https://www\.undp\.org/rwanda/un-volunteer-0
+# R2 T8i 2026-12-22: British Council Nigeria opened and matched; automated requests repeatedly receive 502.
+https://www\.britishcouncil\.org\.ng/
+# R2 T8i 2026-12-22: Our Auckland events opened and matched; automated requests repeatedly receive 403.
+https://ourauckland\.aucklandcouncil\.govt\.nz/events/
+# R2 T8i 2026-12-22: New Zealand Charities Register opened and matched; automated requests repeatedly receive 403.
+https://www\.charities\.govt\.nz/charities-in-new-zealand/the-charities-register

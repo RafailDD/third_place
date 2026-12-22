@@ -1,0 +1,82 @@
+{
+  "name": "Brisbane",
+  "country": "AU",
+  "slug": "brisbane",
+  "lat": -27.46794,
+  "lon": 153.02809,
+  "links": [
+    {
+      "title": "What's on in Brisbane — Brisbane City Council",
+      "url": "https://www.brisbane.qld.gov.au/events-arts-and-culture/what-s-on-in-brisbane",
+      "type": "official",
+      "language": "en",
+      "description": "Official Brisbane City Council calendar: festivals, workshops, markets and family events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "WeekendNotes Brisbane",
+      "url": "https://www.weekendnotes.com/brisbane/",
+      "type": "events",
+      "language": "en",
+      "description": "Long-running guide to what's on in Brisbane: gigs, markets, exhibitions and community events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Brisbane",
+      "url": "https://www.meetup.com/find/au--brisbane/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Brisbane.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Brisbane libraries — Brisbane City Council",
+      "url": "https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/libraries/brisbane-libraries",
+      "type": "libraries",
+      "language": "en",
+      "description": "Brisbane City Council's library network: catalogue, membership, locations and hours.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "State Library of Queensland",
+      "url": "https://www.slq.qld.gov.au/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Queensland's state library in Brisbane: collections, exhibitions, events and research services.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Study Brisbane",
+      "url": "https://study.brisbane.qld.au/",
+      "type": "students",
+      "language": "en",
+      "description": "Official portal for international students in Brisbane: support services, clubs and living guides.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Brisbane",
+      "url": "https://www.internations.org/brisbane-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Brisbane.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteering Queensland",
+      "url": "https://volunteeringqld.org.au/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Search thousands of volunteering opportunities with organisations across Queensland, including Brisbane.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

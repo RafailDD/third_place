@@ -9,3 +9,9 @@
   opened (municipal portals blocking automated access, Cloudflare challenges, HTTP 500/502/404)
   went to `data/candidates/<cc>-<slug>.md` with a one-line note — 22 candidates in total.
 - Ran `npm run validate` (39 city files valid) and a lychee link check over `data/cities`.
+
+## R2 resolution (2026-12-22)
+
+- Merged `develop` without rebasing and moved this entry out of shared `PROGRESS.md`.
+- Nine confirmed-live pages received narrow, documented lychee exclusions after automated 403 responses; no city data was removed.
+- `npm run check` and `npm run validate` pass with 79 city files and 21 country files; lychee over all nine T8e city files finishes with zero errors.

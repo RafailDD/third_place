@@ -175,3 +175,21 @@ https://www\.dublincity\.ie/events
 https://kultur\.stockholm/kalendarium/
 # R2 T8d CI 2026-12-22: Frivilligjob opened and matched and curl returned 200; the CI lychee runner received 403.
 https://frivilligjob\.dk/
+# R2 T8e 2026-12-22: eSTK opened and matched; automated requests receive 403.
+https://estk\.org/en
+# R2 T8e 2026-12-22: Findglocal Amman NGOs opened and matched; automated requests receive 403.
+https://www\.findglocal\.com/JO/Amman/145744-49/genre/2235/Non-Governmental\+Organizations\+\(NGOs\)
+# R2 T8e 2026-12-22: Worldpackers Belgrade opened and matched; automated requests receive 403.
+https://www\.worldpackers\.com/search/europe/serbia/belgrade
+# R2 T8e 2026-12-22: Go Türkiye Istanbul events opened and matched; automated requests receive 403.
+https://goturkiye\.com/istanbul-events
+# R2 T8e 2026-12-22: Afisha Belgrade opened and matched; automated requests receive 403.
+https://afisha\.rs/en
+# R2 T8e 2026-12-22: Oazis Amman events opened and matched; automated requests receive 403.
+https://oazis\.app/en/whats-on/amman
+# R2 T8e 2026-12-22: Goethe-Institut Jordan events opened and matched; automated requests receive 403.
+https://www\.goethe\.de/ins/jo/en/ver\.cfm
+# R2 T8e 2026-12-22: Dubai Calendar opened and matched; automated requests receive 403.
+https://www\.visitdubai\.com/en/festivals-and-events/dubai-events-calendar
+# R2 T8e 2026-12-22: Dubai volunteering opened and matched; automated requests receive 403.
+https://www\.dubai\.ae/living/society-welfare/volunteering

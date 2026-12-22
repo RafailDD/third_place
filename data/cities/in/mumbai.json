@@ -1,0 +1,82 @@
+{
+  "name": "Mumbai",
+  "country": "IN",
+  "slug": "mumbai",
+  "lat": 19.076,
+  "lon": 72.8777,
+  "links": [
+    {
+      "title": "AllEvents — Mumbai events",
+      "url": "https://allevents.in/mumbai",
+      "type": "events",
+      "language": "en",
+      "description": "Listing of upcoming events, concerts, performances and workshops in Mumbai.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Mumbai",
+      "url": "https://www.timeout.com/mumbai",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to the best things to do, events and attractions in Mumbai.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Mumbai",
+      "url": "https://www.meetup.com/find/in--mumbai/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Mumbai.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "The Asiatic Society of Mumbai",
+      "url": "https://asiaticsociety.org.in/",
+      "type": "libraries",
+      "language": "en",
+      "description": "One of Mumbai's oldest libraries and research institutions, at the Town Hall; also hosts talks and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "British Council Mumbai",
+      "url": "https://www.britishcouncil.in/about/what/our-presence-in-india/british-council-mumbai",
+      "type": "libraries",
+      "language": "en",
+      "description": "British Council Mumbai page with library, digital collection and English-language events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Mumbai",
+      "url": "https://www.internations.org/mumbai-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Mumbai.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer in Mumbai — iVolunteer India",
+      "url": "https://www.ivolunteer.in/volunteer-now-in-mumbai",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteering opportunities with partner NGOs in the Mumbai region.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "International programmes — IIT Bombay IRCC",
+      "url": "https://www.ircc.iitb.ac.in/",
+      "type": "students",
+      "language": "en",
+      "description": "Internship, research and international programmes office of IIT Bombay in Mumbai.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

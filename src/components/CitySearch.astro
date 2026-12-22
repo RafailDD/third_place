@@ -1,20 +1,27 @@
 ---
+import { UI_ICONS } from "../lib/icons";
+
 const base = import.meta.env.BASE_URL;
 ---
 
-<div class="city-search" data-base={base}>
+<div class="search-card city-search" data-base={base}>
   <label for="city-search-input">Search for any city in the world</label>
-  <input
-    id="city-search-input"
-    type="search"
-    role="combobox"
-    aria-expanded="false"
-    aria-controls="city-search-results"
-    aria-autocomplete="list"
-    autocomplete="off"
-    spellcheck="false"
-    placeholder="Search any city in the world…"
-  />
+  <div class="search-box">
+    <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <path fill="currentColor" d={UI_ICONS.search} />
+    </svg>
+    <input
+      id="city-search-input"
+      type="search"
+      role="combobox"
+      aria-expanded="false"
+      aria-controls="city-search-results"
+      aria-autocomplete="list"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder="Search any city in the world…"
+    />
+  </div>
   <ul id="city-search-results" class="search-results" role="listbox" aria-label="City results"></ul>
 </div>
 
@@ -27,6 +34,44 @@ const base = import.meta.env.BASE_URL;
     type CuratedCityRef,
   } from "../lib/search";
 
+  interface RecentCity {
+    name: string;
+    cc: string;
+    lat: number;
+    lon: number;
+  }
+
+  const RECENT_KEY = "tp-recent-cities";
+  const RECENT_MAX = 5;
+
+  function loadRecents(): RecentCity[] {
+    try {
+      const raw = localStorage.getItem(RECENT_KEY);
+      const parsed = raw ? (JSON.parse(raw) as unknown) : [];
+      if (!Array.isArray(parsed)) return [];
+      return parsed.filter(
+        (r): r is RecentCity =>
+          typeof r === "object" &&
+          r !== null &&
+          typeof (r as RecentCity).name === "string" &&
+          typeof (r as RecentCity).cc === "string" &&
+          typeof (r as RecentCity).lat === "number" &&
+          typeof (r as RecentCity).lon === "number",
+      );
+    } catch {
+      return [];
+    }
+  }
+
+  function saveRecent(r: RecentCity) {
+    try {
+      const rest = loadRecents().filter((x) => !(x.cc === r.cc && x.name === r.name));
+      localStorage.setItem(RECENT_KEY, JSON.stringify([r, ...rest].slice(0, RECENT_MAX)));
+    } catch {
+      /* private mode */
+    }
+  }
+
   const wrap = document.querySelector(".city-search") as HTMLElement | null;
   if (wrap) {
     const base = wrap.dataset.base ?? "/";
@@ -36,32 +81,56 @@ const base = import.meta.env.BASE_URL;
     let index: CityIndexEntry[] = [];
     let curated: CuratedCityRef[] = [];
     let loaded = false;
+    let loading = false;
 
     async function ensureLoaded() {
-      if (loaded) return;
-      loaded = true;
-      const [idx, cur] = await Promise.all([
-        fetch(`${base}cities-index.json`).then((r) => r.json() as Promise<CityIndexEntry[]>),
-        fetch(`${base}curated-cities.json`).then((r) => r.json() as Promise<CuratedCityRef[]>),
-      ]);
-      index = idx;
-      curated = cur;
+      if (loaded || loading) return;
+      loading = true;
+      renderSkeleton();
+      try {
+        const [idx, cur] = await Promise.all([
+          fetch(`${base}cities-index.json`).then((r) => r.json() as Promise<CityIndexEntry[]>),
+          fetch(`${base}curated-cities.json`).then((r) => r.json() as Promise<CuratedCityRef[]>),
+        ]);
+        index = idx;
+        curated = cur;
+        loaded = true;
+      } catch {
+        loaded = true;
+      } finally {
+        loading = false;
+      }
     }
 
     function go(e: CityIndexEntry) {
       const [name, , cc, , lat, lon] = e;
       const c = findCurated(cc, name, curated);
-      if (c) {
-        window.location.href = `${base}city/${c.cc}/${c.slug}/`;
-      } else {
-        const params = new URLSearchParams({
-          cc: cc.toLowerCase(),
-          name,
-          lat: String(lat),
-          lon: String(lon),
-        });
-        window.location.href = `${base}empty-city/?${params.toString()}`;
-      }
+      saveRecent({ name, cc, lat, lon });
+      const href = c
+        ? `${base}city/${c.cc}/${c.slug}/`
+        : `${base}empty-city/?${new URLSearchParams({
+            cc: cc.toLowerCase(),
+            name,
+            lat: String(lat),
+            lon: String(lon),
+          })}`;
+      // Let the map fly to the city first, then navigate; fall back to a direct jump.
+      let handled = false;
+      window.addEventListener(
+        "tp:flyto-city-ack",
+        () => {
+          handled = true;
+        },
+        { once: true },
+      );
+      window.dispatchEvent(
+        new CustomEvent("tp:flyto-city", {
+          detail: { lat, lon, zoom: c ? 10 : 9, href },
+        }),
+      );
+      window.setTimeout(() => {
+        if (!handled) window.location.href = href;
+      }, 1600);
     }
 
     let activeIndex = -1;
@@ -78,31 +147,76 @@ const base = import.meta.env.BASE_URL;
       }
     }
 
+    function resultRow(e: CityIndexEntry, i: number, subText?: string) {
+      const li = document.createElement("li");
+      li.id = `city-option-${i}`;
+      li.setAttribute("role", "option");
+      li.setAttribute("aria-selected", "false");
+      const label = document.createElement("span");
+      label.className = "place-name";
+      label.textContent = e[0];
+      const sub = document.createElement("span");
+      sub.className = "place-sub";
+      sub.textContent = subText ?? describeEntry(e);
+      li.append(label, sub);
+      li.addEventListener("mousedown", (ev) => {
+        ev.preventDefault();
+        go(e);
+      });
+      li.addEventListener("mousemove", () => {
+        if (activeIndex !== i) setActive(i);
+      });
+      return li;
+    }
+
+    function renderSkeleton() {
+      results.textContent = "";
+      const sk = document.createElement("li");
+      sk.className = "search-skeleton";
+      sk.setAttribute("aria-hidden", "true");
+      for (let i = 0; i < 4; i++) {
+        const row = document.createElement("div");
+        row.className = "sk sk-row";
+        sk.appendChild(row);
+      }
+      results.appendChild(sk);
+      input.setAttribute("aria-expanded", "true");
+    }
+
+    function renderRecents() {
+      const recents = loadRecents();
+      setActive(-1);
+      results.textContent = "";
+      if (recents.length === 0) {
+        current = [];
+        input.setAttribute("aria-expanded", "false");
+        return;
+      }
+      const label = document.createElement("li");
+      label.className = "recent-label";
+      label.setAttribute("aria-hidden", "true");
+      label.textContent = "Recent searches";
+      results.appendChild(label);
+      current = recents.map(
+        (r): CityIndexEntry => [r.name, r.name, r.cc, "", r.lat, r.lon, 0],
+      );
+      recents.forEach((r, i) => {
+        results.appendChild(resultRow(current[i], i, r.cc.toUpperCase()));
+      });
+      input.setAttribute("aria-expanded", "true");
+    }
+
     function render() {
+      if (input.value.trim().length < 2) {
+        renderRecents();
+        return;
+      }
       current = rankCities(input.value, index, 8);
       setActive(-1);
       results.textContent = "";
       input.setAttribute("aria-expanded", String(current.length > 0));
       current.forEach((e, i) => {
-        const li = document.createElement("li");
-        li.id = `city-option-${i}`;
-        li.setAttribute("role", "option");
-        li.setAttribute("aria-selected", "false");
-        const label = document.createElement("span");
-        label.className = "place-name";
-        label.textContent = e[0];
-        const sub = document.createElement("span");
-        sub.className = "place-sub";
-        sub.textContent = describeEntry(e);
-        li.append(label, sub);
-        li.addEventListener("mousedown", (ev) => {
-          ev.preventDefault();
-          go(e);
-        });
-        li.addEventListener("mousemove", () => {
-          if (activeIndex !== i) setActive(i);
-        });
-        results.appendChild(li);
+        results.appendChild(resultRow(e, i));
       });
     }
 
@@ -110,7 +224,10 @@ const base = import.meta.env.BASE_URL;
       void ensureLoaded().then(render);
     });
     input.addEventListener("focus", () => {
-      void ensureLoaded().then(render);
+      void ensureLoaded().then(() => {
+        if (!loaded) return;
+        render();
+      });
     });
     input.addEventListener("keydown", (ev) => {
       if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {

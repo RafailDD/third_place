@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { UI_ICONS } from "../lib/icons";
 
 interface Props {
   title: string;
@@ -17,8 +18,82 @@ const base = import.meta.env.BASE_URL;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content="#f6efe3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link
+      rel="preload"
+      href={`${base}fonts/inter-latin-400.woff2`}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href={`${base}fonts/fraunces-latin-600.woff2`}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <title>{title}</title>
+    <style set:html={`
+      @font-face {
+        font-family: "Inter";
+        src: url("${base}fonts/inter-latin-400.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Inter";
+        src: url("${base}fonts/inter-latin-400-italic.woff2") format("woff2");
+        font-weight: 400;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Inter";
+        src: url("${base}fonts/inter-latin-500.woff2") format("woff2");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Inter";
+        src: url("${base}fonts/inter-latin-600.woff2") format("woff2");
+        font-weight: 600;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Inter";
+        src: url("${base}fonts/inter-latin-700.woff2") format("woff2");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Fraunces";
+        src: url("${base}fonts/fraunces-latin-500.woff2") format("woff2");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Fraunces";
+        src: url("${base}fonts/fraunces-latin-600.woff2") format("woff2");
+        font-weight: 600;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Fraunces";
+        src: url("${base}fonts/fraunces-latin-700.woff2") format("woff2");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+    `} />
     <script is:inline>
       (function () {
         try {
@@ -35,13 +110,18 @@ const base = import.meta.env.BASE_URL;
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="brand" href={`${base}`}>
-        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 2a10 10 0 0 0-10 10c0 7 10 18 10 18s10-11 10-18A10 10 0 0 0 16 2zm0 13.5A3.5 3.5 0 1 1 16 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="19" height="19"><path fill="currentColor" d={UI_ICONS.pin} transform="translate(0,1) scale(0.94)" /></svg>
+        </span>
         <span>Third Places</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href={`${base}`}>Map</a>
-        <a href={`${base}about/`}>About</a>
-        <button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+        <a class="nav-link" href={`${base}`}>Map</a>
+        <a class="nav-link" href={`${base}about/`}>About</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d={UI_ICONS.moon} /></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="display:none"><path fill="currentColor" d={UI_ICONS.sun} /></svg>
+        </button>
       </nav>
     </header>
     <main id="main">
@@ -58,10 +138,15 @@ const base = import.meta.env.BASE_URL;
     <script>
       const toggle = document.getElementById("theme-toggle");
       const root = document.documentElement;
+      const moon = toggle?.querySelector<SVGElement>(".icon-moon");
+      const sun = toggle?.querySelector<SVGElement>(".icon-sun");
       const sync = () => {
         const dark = root.dataset.theme === "dark";
         toggle?.setAttribute("aria-pressed", String(dark));
-        if (toggle) toggle.textContent = dark ? "☀️" : "🌙";
+        if (moon && sun) {
+          moon.style.display = dark ? "none" : "";
+          sun.style.display = dark ? "" : "none";
+        }
       };
       toggle?.addEventListener("click", () => {
         const next = root.dataset.theme === "dark" ? "light" : "dark";
@@ -72,6 +157,7 @@ const base = import.meta.env.BASE_URL;
           /* private mode */
         }
         sync();
+        window.dispatchEvent(new CustomEvent("tp:theme", { detail: { theme: next } }));
       });
       sync();
     </script>

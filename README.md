@@ -112,4 +112,6 @@ One file per curated city: `data/cities/<country-code>/<city-slug>.json`
 ## Deployment
 
 GitHub Actions (`.github/workflows/`): on every push and PR, `npm run check` plus a lychee link
-check over `data/cities`; on `main`, the site is built and deployed to GitHub Pages.
+check over changed city and country data files. A monthly advisory workflow uploads a full-link
+report without blocking merges, and the weekly link-health robot opens data-update PRs. On `main`,
+the site is built and deployed to GitHub Pages.

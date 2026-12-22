@@ -1,0 +1,91 @@
+{
+  "name": "Valencia",
+  "country": "ES",
+  "slug": "valencia",
+  "lat": 39.4699,
+  "lon": -0.3763,
+  "links": [
+    {
+      "title": "Agenda de la ciudad — Ayuntamiento de Valencia",
+      "url": "https://www.valencia.es/cas/agenda-de-la-ciudad",
+      "type": "official",
+      "language": "es",
+      "description": "Official city agenda of events, exhibitions and activities run by the Valencia City Council.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events agenda — Visit Valencia",
+      "url": "https://www.visitvalencia.com/en/events-valencia",
+      "type": "events",
+      "language": "en",
+      "description": "Official tourism board's English-language agenda of events, exhibitions and festivals in Valencia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Valencia",
+      "url": "https://www.meetup.com/find/?location=Valencia%2C%20Spain",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Valencia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Couchsurfing — Valencia",
+      "url": "https://www.couchsurfing.com/places/valencia",
+      "type": "community",
+      "language": "en",
+      "description": "Couchsurfing hangouts and community events in Valencia to meet locals and travellers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Encuentra tu biblioteca — Xarxa de Biblioteques",
+      "url": "https://www.valencia.es/cas/bibliotecas/encuentra-tu-biblioteca",
+      "type": "libraries",
+      "language": "es",
+      "description": "Valencia City Council page to find your nearest municipal library in the city's public library network.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Registro Municipal de Entidades Ciudadanas",
+      "url": "https://www.valencia.es/cas/ayuntamiento/registro-municipal-de-entidades-ciudadanas",
+      "type": "associations",
+      "language": "es",
+      "description": "Valencia City Council's municipal register of civic associations and citizen organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Platavoluntariado — Plataforma del Voluntariat",
+      "url": "https://www.platavoluntariado.org/",
+      "type": "volunteering",
+      "language": "ca",
+      "description": "Volunteering platform of the Valencian Community: member organisations and how to volunteer in Valencia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Spain — local sections",
+      "url": "https://www.esn-spain.org/secciones",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Spain sections, including ESN Valencia: events and support for international students.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Valencia",
+      "url": "https://www.internations.org/valencia-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Valencia.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

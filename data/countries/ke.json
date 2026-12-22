@@ -1,0 +1,51 @@
+{
+  "name": "Kenya",
+  "code": "KE",
+  "links": [
+    {
+      "title": "Office of the President — official government portal",
+      "url": "https://www.president.go.ke/",
+      "type": "official",
+      "language": "en",
+      "description": "Official Kenyan government portal: news, ministries and national services.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Kenya NGO Portal and Directory",
+      "url": "https://ngos.ke/",
+      "type": "associations",
+      "language": "en",
+      "description": "National directory of Kenyan NGOs: search organisations by cause, county and activity.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Foreign Nationals Service (eFNS) — Department of Immigration",
+      "url": "https://fns.immigration.go.ke/",
+      "type": "official",
+      "language": "en",
+      "description": "Official portal for foreign nationals in Kenya: passes, permits, permanent residence and citizenship.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Kenya Red Cross Society",
+      "url": "https://www.redcross.or.ke/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "National Red Cross society: volunteer with humanitarian programmes across Kenya.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Nairobi",
+      "url": "https://www.meetup.com/find/?location=Nairobi%2C%20Kenya",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Kenya.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

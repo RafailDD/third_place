@@ -1,0 +1,51 @@
+{
+  "name": "Canada",
+  "code": "CA",
+  "links": [
+    {
+      "title": "Canada.ca — official portal",
+      "url": "https://www.canada.ca/en.html",
+      "type": "official",
+      "language": "en",
+      "description": "Official Government of Canada website: services, benefits and information for residents and newcomers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer Canada",
+      "url": "https://www.volunteer.ca/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "National organisation promoting volunteering: find local volunteer centres and opportunities across Canada.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "CharityData.ca",
+      "url": "https://www.charitydata.ca/",
+      "type": "associations",
+      "language": "en",
+      "description": "Free national database of Canadian registered charities: search, compare and verify organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Settling in Canada — IRCC",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada.html",
+      "type": "official",
+      "language": "en",
+      "description": "Official settlement guide for newcomers to Canada: housing, work, health care, language and community.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Toronto",
+      "url": "https://www.meetup.com/find/?location=Toronto%2C%20Canada",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Canada.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

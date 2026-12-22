@@ -1,0 +1,82 @@
+{
+  "name": "Kraków",
+  "country": "PL",
+  "slug": "krakow",
+  "lat": 50.06465,
+  "lon": 19.94498,
+  "links": [
+    {
+      "title": "Oficjalny serwis miejski — Magiczny Kraków",
+      "url": "https://www.krakow.pl/",
+      "type": "official",
+      "language": "pl",
+      "description": "Official city portal of Kraków.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Calendar — KrakówCulture",
+      "url": "https://krakowculture.pl/en/calendar/",
+      "type": "events",
+      "language": "en",
+      "description": "Official Kraków culture events calendar.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Biblioteka Kraków",
+      "url": "https://biblioteka.krakow.pl/",
+      "type": "libraries",
+      "language": "pl",
+      "description": "Kraków's public library network: branches, catalogue and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ngo.pl — portal organizacji pozarządowych",
+      "url": "https://ogloszenia.ngo.pl/",
+      "type": "associations",
+      "language": "pl",
+      "description": "National portal of non-governmental organisations in Poland.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Wolontariat Kraków — ngo.pl",
+      "url": "https://ogloszenia.ngo.pl/wolontariat/oferuje/krakow",
+      "type": "volunteering",
+      "language": "pl",
+      "description": "Volunteering offers from organisations in Kraków.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Krakow",
+      "url": "https://www.internations.org/krakow-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Kraków.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Kraków",
+      "url": "https://www.meetup.com/find/?location=Krakow%2C%20Poland",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Kraków.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Poland",
+      "url": "https://esn.pl/en/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Poland, with sections at Kraków universities.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

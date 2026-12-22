@@ -1,0 +1,109 @@
+{
+  "name": "Tel Aviv",
+  "country": "IL",
+  "slug": "tel-aviv",
+  "lat": 32.0853,
+  "lon": 34.7818,
+  "links": [
+    {
+      "title": "Upcoming Events — Tel Aviv-Yafo Municipality",
+      "url": "https://www.tel-aviv.gov.il/en/Visit/UpcomingEvents/Pages/default.aspx",
+      "type": "official",
+      "language": "en",
+      "description": "Official upcoming-events agenda of the Tel Aviv-Yafo Municipality.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's On — Visit Tel Aviv",
+      "url": "https://visit.tel-aviv.gov.il/see-do/whats-on",
+      "type": "events",
+      "language": "en",
+      "description": "Official tourism guide's events listings for Tel Aviv.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "English Events in Tel Aviv — AllEvents.in",
+      "url": "https://allevents.in/tel-aviv/english",
+      "type": "events",
+      "language": "en",
+      "description": "List of upcoming English-language events in Tel Aviv: music, performances, parties.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Tel Aviv",
+      "url": "https://www.timeout.com/tel-aviv",
+      "type": "events",
+      "language": "en",
+      "description": "English-language city guide: top attractions, events and what's on in Tel Aviv.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Tel Aviv",
+      "url": "https://www.meetup.com/find/?location=Tel%20Aviv%2C%20Israel",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Tel Aviv.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Tel Aviv",
+      "url": "https://www.internations.org/tel-aviv-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Tel Aviv.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Public Libraries — Tel Aviv-Yafo Municipality",
+      "url": "https://www.tel-aviv.gov.il/en/Live/Education/Pages/Public-Libraries.aspx",
+      "type": "libraries",
+      "language": "en",
+      "description": "Municipal public library network of Tel Aviv-Yafo, centred on the Beit Ariela central library.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student Clubs & Communities — Tel Aviv University",
+      "url": "https://international.tau.ac.il/communities_at_tau",
+      "type": "students",
+      "language": "en",
+      "description": "Student clubs and communities at Tel Aviv University, including international student groups.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteering — Tel Aviv-Yafo Municipality",
+      "url": "https://www.tel-aviv.gov.il/en/Live/Community/Pages/Volunteering.aspx",
+      "type": "volunteering",
+      "language": "en",
+      "description": "The municipal Volunteer Unit: how to find and join volunteering opportunities in Tel Aviv-Yafo.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteering in Israel — Secret Tel Aviv",
+      "url": "https://www.secrettelaviv.com/volunteering",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Guide to volunteering organisations and one-day volunteering events in Tel Aviv.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Nonprofits in Tel Aviv-Yafo — Israel.com directory",
+      "url": "https://www.israel.com/nonprofits/town/tel-aviv/20",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of registered nonprofit organisations in Tel Aviv-Yafo.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

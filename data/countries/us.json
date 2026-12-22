@@ -1,0 +1,69 @@
+{
+  "name": "United States",
+  "code": "US",
+  "links": [
+    {
+      "title": "USA.gov — official portal",
+      "url": "https://www.usa.gov/",
+      "type": "official",
+      "language": "en",
+      "description": "Official US government portal: benefits, services and guides for residents and new arrivals.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "VolunteerMatch",
+      "url": "https://www.volunteermatch.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "National volunteering matching platform: search volunteer opportunities by cause and location across the US.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Idealist — volunteering and nonprofit jobs",
+      "url": "https://www.idealist.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "National platform for volunteering, nonprofit jobs and organisations across the United States.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Library of Congress",
+      "url": "https://www.loc.gov/",
+      "type": "libraries",
+      "language": "en",
+      "description": "National library of the United States: catalogues, digital collections and free public events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "American Library Association",
+      "url": "https://www.ala.org/",
+      "type": "libraries",
+      "language": "en",
+      "description": "National association of librarians: find your local public library and library services nationwide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "US Student Association",
+      "url": "https://www.usstudentassociation.org/",
+      "type": "students",
+      "language": "en",
+      "description": "National student association of the United States: campus chapters, campaigns and student rights.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in New York",
+      "url": "https://www.meetup.com/find/?location=New%20York%2C%20NY",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in the United States.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

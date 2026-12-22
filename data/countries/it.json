@@ -1,0 +1,51 @@
+{
+  "name": "Italy",
+  "code": "IT",
+  "links": [
+    {
+      "title": "CSVnet — national network of volunteer support centres",
+      "url": "https://www.csvnet.it/",
+      "type": "volunteering",
+      "language": "it",
+      "description": "National network of Centri di Servizio per il Volontariato: find your local volunteer centre anywhere in Italy.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "OPAC SBN — national library catalogue",
+      "url": "https://opac.sbn.it/",
+      "type": "libraries",
+      "language": "it",
+      "description": "Collective catalogue of the Italian SBN library network: search holdings of libraries across the country.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/",
+      "type": "official",
+      "language": "it",
+      "description": "Official ministry portal, including the national register of the third sector (RUNTS) for nonprofits.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Ministero della Cultura",
+      "url": "https://www.cultura.gov.it/",
+      "type": "official",
+      "language": "it",
+      "description": "Official ministry of culture: state libraries, museums and cultural programmes nationwide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Rome",
+      "url": "https://www.meetup.com/find/?location=Rome%2C%20Italy",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Italy.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

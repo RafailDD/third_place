@@ -58,4 +58,5 @@ Warm, friendly and modern, not a template look. Map-first on desktop, a bottom-s
 - Sessions run in temporary sandboxes that are deleted at the end. Commit and push often.
 - Before pushing, run `git pull --rebase origin main`. If the push is rejected, rebase again.
 - When sessions run in parallel, only touch the files or folders your task names.
-- Never commit secrets. Work autonomously, don't ask questions, and log decisions in PROGRESS.md.
+- Write your log to `progress/<session-name>.md` (for example `progress/third_place-T8a.md`), never edit `PROGRESS.md`. The autopilot keeps its log in `progress/autopilot.md`.
+- Never commit secrets. Work autonomously, don't ask questions, and log decisions in your session's progress file.

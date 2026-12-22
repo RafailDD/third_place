@@ -1,0 +1,100 @@
+{
+  "name": "Luxembourg",
+  "country": "LU",
+  "slug": "luxembourg",
+  "lat": 49.6116,
+  "lon": 6.1319,
+  "links": [
+    {
+      "title": "What's on — Ville de Luxembourg",
+      "url": "https://www.vdl.lu/en/whats-on",
+      "type": "official",
+      "language": "en",
+      "description": "Official events agenda of the City of Luxembourg: concerts, exhibitions, festivals and markets.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's on in Luxembourg City — Luxembourg City Tourism",
+      "url": "https://www.luxembourg-city.com/en/what-s-on",
+      "type": "events",
+      "language": "en",
+      "description": "Agenda of all events in Luxembourg City: concerts, entertainment and exhibitions, 2500+ events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events — Luxtoday.lu",
+      "url": "https://luxtoday.lu/en/events",
+      "type": "events",
+      "language": "en",
+      "description": "Luxembourg's events agenda: concerts, festivals, workshops and exhibitions.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Associations — Ville de Luxembourg",
+      "url": "https://www.vdl.lu/en/profile/associations",
+      "type": "associations",
+      "language": "en",
+      "description": "Official City of Luxembourg page for non-profit organisations: grants, support and event listings.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Annuaire des Associations — Agence du Bénévolat Luxembourg",
+      "url": "https://benevolat.lu/annuaire-associations/",
+      "type": "associations",
+      "language": "fr",
+      "description": "Directory of Luxembourg associations by area and activity, run by the national volunteering agency.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Libraries in Luxembourg — bibnet",
+      "url": "https://infobib.bibnet.lu/en.libraries.html",
+      "type": "libraries",
+      "language": "en",
+      "description": "List of libraries in Luxembourg, including the National Library and municipal libraries.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Voluntary work in Luxembourg — Agence du Bénévolat",
+      "url": "https://benevolat.lu/en/missions-directory/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Find a volunteering mission in Luxembourg by geography, sector or organisation.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Luxembourg",
+      "url": "https://www.internations.org/luxembourg-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations expat community in Luxembourg: events, groups and practical guides.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat.com — Luxembourg expat network",
+      "url": "https://www.expat.com/en/network/europe/luxembourg/luxembourg/",
+      "type": "expats",
+      "language": "en",
+      "description": "Meet and connect with the expat community in Luxembourg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — events and groups in Luxembourg",
+      "url": "https://www.meetup.com/find/lu--luxembourg/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events in Luxembourg, LU.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

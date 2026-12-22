@@ -1,0 +1,118 @@
+{
+  "name": "Bogotá",
+  "country": "CO",
+  "slug": "bogota",
+  "lat": 4.711,
+  "lon": -74.0721,
+  "links": [
+    {
+      "title": "Agenda cultural de Bogotá — Alcaldía de Bogotá",
+      "url": "https://bogota.gov.co/que-hacer/agenda-cultural",
+      "type": "official",
+      "language": "es",
+      "description": "Official cultural agenda of the city: concerts, theatre, exhibitions and free events across Bogotá's localities.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda — Idartes",
+      "url": "https://www.idartes.gov.co/es/agenda",
+      "type": "events",
+      "language": "es",
+      "description": "Events agenda of the Instituto Distrital de las Artes: exhibitions, concerts and performing arts in Bogotá.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Bogotá",
+      "url": "https://www.timeout.com/bogota",
+      "type": "events",
+      "language": "en",
+      "description": "Curated English-language guide to the best events, food and nightlife in Bogotá.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Qué hacer en Bogotá — agenda por mes",
+      "url": "https://quehacer.enbogota.app/en/agenda",
+      "type": "events",
+      "language": "es",
+      "description": "Independent Bogotá events agenda organized by month, with plans and concerts around the city.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Event agenda — Visit Bogotá",
+      "url": "https://www.visitbogota.co/en/event-agenda",
+      "type": "events",
+      "language": "en",
+      "description": "Official tourism board event agenda for Bogotá, in English and Spanish.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Bogotá",
+      "url": "https://www.meetup.com/find/?location=Bogota%2C+Colombia",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Bogotá: language exchanges, tech, hiking and more.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "BibloRed — Red Distrital de Bibliotecas Públicas",
+      "url": "https://www.biblored.gov.co/",
+      "type": "libraries",
+      "language": "es",
+      "description": "Bogotá's district network of free public libraries, with locations, catalogues and cultural programming.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Biblioteca Digital de Bogotá",
+      "url": "https://www.bibliotecadigitaldebogota.gov.co/",
+      "type": "libraries",
+      "language": "es",
+      "description": "Free digital library of Bogotá with e-books, audiobooks and online collections.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Cómo ser voluntario en Bogotá — Alcaldía de Bogotá",
+      "url": "https://bogota.gov.co/mi-ciudad/participacion-y-cultura-ciudadana/como-ser-voluntario-en-bogota",
+      "type": "volunteering",
+      "language": "es",
+      "description": "The city's official volunteering programme: how to sign up and help in Bogotá.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Bogotá",
+      "url": "https://www.internations.org/bogota-expats/es",
+      "type": "expats",
+      "language": "es",
+      "description": "Community, guides and events for expats and internationals living in Bogotá.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda cultural — Bibliotecas Universidad Nacional de Colombia",
+      "url": "https://bibliotecas.unal.edu.co/formacion-y-asistencia/agenda-cultural",
+      "type": "students",
+      "language": "es",
+      "description": "Cultural agenda of the National University of Colombia's library system, open to the public.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Entidades Sin Ánimo de Lucro — Datos Abiertos Bogotá",
+      "url": "https://datosabiertos.bogota.gov.co/dataset/entidades-sin-animo-de-lucro-distrito-capital",
+      "type": "associations",
+      "language": "es",
+      "description": "Open-data registry of non-profit civil society organizations registered in the Capital District.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

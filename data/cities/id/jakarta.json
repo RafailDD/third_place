@@ -1,0 +1,91 @@
+{
+  "name": "Jakarta",
+  "country": "ID",
+  "slug": "jakarta",
+  "lat": -6.2088,
+  "lon": 106.8456,
+  "links": [
+    {
+      "title": "Events — Jakarta Tourism (official)",
+      "url": "https://enjoy.jakarta.go.id/events?language=en",
+      "type": "official",
+      "language": "id",
+      "description": "Official Jakarta tourism events list: tourism and cultural agenda of the city, filterable by category and location.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's On Jakarta — events calendar",
+      "url": "https://whatsonjakarta.com/",
+      "type": "events",
+      "language": "en",
+      "description": "English-language calendar of concerts, festivals, exhibitions and markets in Jakarta.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Jakarta",
+      "url": "https://www.timeout.com/jakarta",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to the best things to do, events and attractions in Jakarta.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Jakarta",
+      "url": "https://www.meetup.com/find/id--jakarta/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Jakarta.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Registered libraries — DISPUSIP DKI Jakarta",
+      "url": "https://dispusip.jakarta.go.id/dinas/library/library-locations",
+      "type": "libraries",
+      "language": "id",
+      "description": "Official list of registered library locations from the Jakarta Library and Archives Agency (DISPUSIP).",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "International Office — Universitas Indonesia",
+      "url": "https://international.ui.ac.id/",
+      "type": "students",
+      "language": "en",
+      "description": "International Office of Universitas Indonesia: exchange programmes, international class and life at UI.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Jakarta",
+      "url": "https://www.internations.org/jakarta-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Jakarta.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat clubs and organizations — Living in Indonesia",
+      "url": "https://expat.or.id/orgs/listorg.html",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of expatriate community organizations and clubs in Jakarta and other Indonesian cities.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer — Palang Merah Indonesia (Red Cross)",
+      "url": "https://www.pmi.or.id/volunteer",
+      "type": "volunteering",
+      "language": "id",
+      "description": "Volunteer programmes of the Indonesian Red Cross (PMI), including its DKI Jakarta chapter.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

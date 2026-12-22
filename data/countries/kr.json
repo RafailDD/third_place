@@ -1,0 +1,51 @@
+{
+  "name": "South Korea",
+  "code": "KR",
+  "links": [
+    {
+      "title": "Korea.net — official portal",
+      "url": "https://www.korea.net/",
+      "type": "official",
+      "language": "en",
+      "description": "Official portal about Korea: government policies, culture and news, in English and Korean.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "National Library of Korea",
+      "url": "https://www.nl.go.kr/",
+      "type": "libraries",
+      "language": "ko",
+      "description": "National Library of Korea in Seoul and Sejong: catalogues, digital collections and public programmes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "HiKorea — e-government portal for foreigners",
+      "url": "https://www.hikorea.go.kr/",
+      "type": "official",
+      "language": "en",
+      "description": "Official Ministry of Justice portal for foreigners: immigration, stay, visa and everyday services in Korea.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "1365 Volunteer Portal",
+      "url": "https://www.1365.go.kr/",
+      "type": "volunteering",
+      "language": "ko",
+      "description": "Official national volunteer portal (1365 자원봉사): register and find volunteer activities nationwide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Seoul",
+      "url": "https://www.meetup.com/find/?location=Seoul%2C%20South%20Korea",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in South Korea.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

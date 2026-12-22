@@ -1,0 +1,100 @@
+{
+  "name": "Grenoble",
+  "country": "FR",
+  "slug": "grenoble",
+  "lat": 45.1885,
+  "lon": 5.7245,
+  "links": [
+    {
+      "title": "Agenda — Ville de Grenoble",
+      "url": "https://www.grenoble.fr/79-agenda.htm",
+      "type": "official",
+      "language": "fr",
+      "description": "Agenda officiel de la Ville de Grenoble : sorties culturelles, sportives et de loisirs.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "OnVaSortir! Grenoble",
+      "url": "https://grenoble.onvasortir.com/",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda communautaire de sorties et de rencontres amicales à Grenoble.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda — Office de Tourisme Grenoble Alpes",
+      "url": "https://www.grenoble-tourisme.com/fr/decouvrir/evenements/agenda/",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda de l'Office de Tourisme de Grenoble : événements, animations, expositions en Isère.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Annuaire des associations — Ville de Grenoble",
+      "url": "https://www.grenoble.fr/655-annuaire-des-associations.htm",
+      "type": "associations",
+      "language": "fr",
+      "description": "Annuaire officiel des associations de la Ville de Grenoble : coordonnées et activités.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bibliothèque municipale de Grenoble — réseau des bibliothèques",
+      "url": "https://bm-grenoble.fr/",
+      "type": "libraries",
+      "language": "fr",
+      "description": "Portail de la Bibliothèque municipale de Grenoble et de son réseau de 12 bibliothèques.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Portail étudiant — Université Grenoble Alpes",
+      "url": "https://etudiant.univ-grenoble-alpes.fr/",
+      "type": "students",
+      "language": "fr",
+      "description": "Guide de la vie étudiante sur les campus de l'Université Grenoble Alpes : logement, aides, services.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "JeVeuxAider.gouv.fr — bénévolat à Grenoble",
+      "url": "https://www.jeveuxaider.gouv.fr/villes/grenoble",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Grenoble.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats à Grenoble",
+      "url": "https://www.internations.org/grenoble-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Communauté InterNations des expatriés à Grenoble : événements, groupes, guides pratiques.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat.com — réseau des expats à Grenoble",
+      "url": "https://www.expat.com/en/network/europe/france/grenoble/",
+      "type": "expats",
+      "language": "en",
+      "description": "Rencontrez et échangez avec la communauté d'expatriés de Grenoble.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groupes et événements à Grenoble",
+      "url": "https://www.meetup.com/cities/fr/grenoble/",
+      "type": "community",
+      "language": "en",
+      "description": "Trouvez des groupes Meetup et des événements à Grenoble.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

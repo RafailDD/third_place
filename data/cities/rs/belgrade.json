@@ -1,0 +1,100 @@
+{
+  "name": "Belgrade",
+  "country": "RS",
+  "slug": "belgrade",
+  "lat": 44.7866,
+  "lon": 20.4489,
+  "links": [
+    {
+      "title": "City of Belgrade — official portal",
+      "url": "https://www.beograd.rs/en/",
+      "type": "official",
+      "language": "en",
+      "description": "Official portal of the City of Belgrade with city news, cultural events and services.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events in Belgrade — Tourism Organization of Belgrade",
+      "url": "https://tic.rs/en/belgrade",
+      "type": "events",
+      "language": "en",
+      "description": "What's on in Belgrade according to the city's tourist organisation: concerts, shows, parties and more.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Afisha — What's On in Belgrade",
+      "url": "https://afisha.rs/en",
+      "type": "events",
+      "language": "en",
+      "description": "Events, things to do and nightlife in Belgrade.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Belgrade",
+      "url": "https://timeout.com/belgrade",
+      "type": "events",
+      "language": "en",
+      "description": "English-language guide to the best things to do in Belgrade.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Belgrade",
+      "url": "https://www.meetup.com/find/?location=Belgrade%2C%20Serbia",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Belgrade.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Belgrade Expats | Meetup",
+      "url": "https://www.meetup.com/belgrade-expats/",
+      "type": "expats",
+      "language": "en",
+      "description": "Meetup group for expats and internationals in Belgrade.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Belgrade City Library",
+      "url": "https://bgb.rs/en/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Network of 13 municipal libraries across Belgrade, with the Central Library at Kneza Mihaila.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN BelUPgrade — University of Belgrade",
+      "url": "https://arhiva.rect.bg.ac.rs/en/study-in-belgrade/esn.php",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section at the University of Belgrade, supporting exchange students.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Belgrade",
+      "url": "https://www.internations.org/belgrade-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Belgrade.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Worldpackers — volunteering in Belgrade",
+      "url": "https://www.worldpackers.com/search/europe/serbia/belgrade",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteer work and work exchanges in Belgrade: hostels, NGOs and community projects.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

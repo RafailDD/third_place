@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "npm run fetch-cities && astro build",
-    "validate": "tsx scripts/validate-data.ts",
+    "validate": "tsx scripts/validate-data.ts && tsx scripts/validate-countries.ts",
     "fetch-cities": "tsx scripts/build-cities-index.ts",
     "lint": "eslint .",
     "format": "prettier --check .",

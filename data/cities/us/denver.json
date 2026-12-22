@@ -1,0 +1,82 @@
+{
+  "name": "Denver",
+  "country": "US",
+  "slug": "denver",
+  "lat": 39.7392,
+  "lon": -104.9903,
+  "links": [
+    {
+      "title": "Denver Public Library — Events calendar",
+      "url": "https://www.denverlibrary.org/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Events calendar of the Denver Public Library: workshops, story times, talks and community programs.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Denver",
+      "url": "https://www.meetup.com/find/?location=Denver%2C%20CO",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Denver.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Colorado Nonprofit Association",
+      "url": "https://coloradononprofits.org/",
+      "type": "associations",
+      "language": "en",
+      "description": "Statewide association of Colorado nonprofits, with a member directory covering Denver organizations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Denver Public Library",
+      "url": "https://www.denverlibrary.org/",
+      "type": "libraries",
+      "language": "en",
+      "description": "The Denver library network: catalogue, opening hours and addresses of all branches.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "CU Boulder — Student Organizations directory",
+      "url": "https://www.colorado.edu/involvement/organizations",
+      "type": "students",
+      "language": "en",
+      "description": "Directory of student organizations at the University of Colorado Boulder.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Denver",
+      "url": "https://www.internations.org/denver-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Denver.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteers for Outdoor Colorado",
+      "url": "https://www.voc.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteer stewardship opportunities for Colorado's parks and trails, based in Denver.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "VOC — Volunteer opportunities",
+      "url": "https://www.voc.org/volunteer",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Current volunteer projects with Volunteers for Outdoor Colorado in the Denver area.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

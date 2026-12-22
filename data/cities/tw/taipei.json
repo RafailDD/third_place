@@ -1,0 +1,109 @@
+{
+  "name": "Taipei",
+  "country": "TW",
+  "slug": "taipei",
+  "lat": 25.033,
+  "lon": 121.5654,
+  "links": [
+    {
+      "title": "Taipei City Government — English portal",
+      "url": "https://english.gov.taipei/",
+      "type": "official",
+      "language": "en",
+      "description": "English portal of the Taipei City Government with city services and news.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events and Activities — Taipei City Government",
+      "url": "https://english.gov.taipei/lp.asp?ctNode=8475&CtUnit=5337&BaseDSD=60&mp=100002",
+      "type": "official",
+      "language": "en",
+      "description": "Official events and activities listing of the Taipei City Government.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ACCUPASS — events platform",
+      "url": "https://www.accupass.com/",
+      "type": "events",
+      "language": "zh",
+      "description": "Major Taiwanese events platform with a large selection of Taipei events, workshops and festivals.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Taipei",
+      "url": "https://www.timeout.com/taipei",
+      "type": "events",
+      "language": "en",
+      "description": "Guide to the best things to do, events and attractions in Taipei.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Taipei",
+      "url": "https://www.meetup.com/find/tw--taipei/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Taipei.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Taipei Public Library — English site",
+      "url": "https://english.tpml.gov.taipei/",
+      "type": "libraries",
+      "language": "en",
+      "description": "English site of Taipei Public Library: main library, branches, services and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Taipei",
+      "url": "https://www.internations.org/taipei-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Taipei.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Organizations and groups — Taipei new-residents portal",
+      "url": "https://nite.taipei/cp.aspx?n=5D5E1C43C1EBB059",
+      "type": "expats",
+      "language": "en",
+      "description": "English list of organizations and community groups on the Taipei City new-residents portal.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer — The Center, Taipei",
+      "url": "https://old.communitycenter.org.tw/get-involved/volunteer/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteer opportunities in Taipei curated by The Center community organization.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "International student associations — NTU",
+      "url": "https://isss.ntu.edu.tw/campus-life/student-club/",
+      "type": "students",
+      "language": "en",
+      "description": "Student clubs and international student associations at National Taiwan University.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Department of Social Welfare — Taipei City Government",
+      "url": "https://english.dosw.gov.taipei/",
+      "type": "associations",
+      "language": "en",
+      "description": "English pages of the Taipei City Department of Social Welfare, the authority for registered civic organizations.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

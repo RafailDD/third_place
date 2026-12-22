@@ -1,0 +1,51 @@
+{
+  "name": "Spain",
+  "code": "ES",
+  "links": [
+    {
+      "title": "administracion.gob.es — Punto de Acceso General",
+      "url": "https://administracion.gob.es/",
+      "type": "official",
+      "language": "es",
+      "description": "Official portal of the Spanish public administrations: procedures, services and information for everyone.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Plataforma del Voluntariado de España",
+      "url": "https://www.plataformavoluntariado.org/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "National volunteering platform: find volunteer opportunities and organisations across Spain.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+      "url": "https://www.inclusion.gob.es/",
+      "type": "official",
+      "language": "es",
+      "description": "Official ministry for migration and social inclusion: reception, integration and migrant support programmes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Registro Nacional de Asociaciones — Ministerio del Interior",
+      "url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/asociaciones/",
+      "type": "associations",
+      "language": "es",
+      "description": "Official national register of associations: look up any registered asociación in Spain.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Madrid",
+      "url": "https://www.meetup.com/find/?location=Madrid%2C%20Spain",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Spain.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

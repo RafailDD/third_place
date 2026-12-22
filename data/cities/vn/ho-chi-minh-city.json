@@ -1,0 +1,100 @@
+{
+  "name": "Ho Chi Minh City",
+  "country": "VN",
+  "slug": "ho-chi-minh-city",
+  "lat": 10.8231,
+  "lon": 106.6297,
+  "links": [
+    {
+      "title": "Events in Ho Chi Minh City — Hello HCMC (official tourism)",
+      "url": "https://hello.hochiminhcity.gov.vn/en/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official city tourism portal listing festivals, shopping weeks and free activities in Ho Chi Minh City.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Festivals & Events — Visit HCMC (official tourism)",
+      "url": "https://visithcmc.vn/en/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official Visit HCMC tourism events page with festivals and events across the city.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's on in Saigon — HCMC.com events",
+      "url": "https://hcmc.com/events",
+      "type": "events",
+      "language": "en",
+      "description": "English-language monthly events listing for Ho Chi Minh City (Saigon).",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's on in Ho Chi Minh City — CityGuide",
+      "url": "https://cityguide.vn/en/ho-chi-minh/events",
+      "type": "events",
+      "language": "en",
+      "description": "Events near you in Ho Chi Minh City by date and category: concerts, festivals, exhibitions and workshops.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Ho Chi Minh City",
+      "url": "https://www.meetup.com/find/vn--ho-chi-minh-city/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Ho Chi Minh City.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Ho Chi Minh City",
+      "url": "https://www.internations.org/ho-chi-minh-city-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Ho Chi Minh City.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "General Science Library of Ho Chi Minh City",
+      "url": "https://thuvientphcm.org.vn/",
+      "type": "libraries",
+      "language": "vi",
+      "description": "Official site of the Ho Chi Minh City General Science Library: catalog, digital library and collections.",
+      "free": true,
+      "verified": "2026-12-22"
+    },
+    {
+      "title": "Student Clubs — RMIT University Vietnam",
+      "url": "https://www.rmit.edu.vn/students/campus-life/clubs",
+      "type": "students",
+      "language": "en",
+      "description": "Around 60 student-run clubs and societies at RMIT Vietnam in Ho Chi Minh City, including the International Club.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer — Blue Dragon Children's Foundation",
+      "url": "https://www.bluedragon.org/get-involved/volunteer/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteer sign-up for Blue Dragon Children's Foundation in Ho Chi Minh City.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "American Chamber of Commerce in Vietnam",
+      "url": "https://www.amchamvietnam.com/",
+      "type": "associations",
+      "language": "en",
+      "description": "AmCham Vietnam, the business association with a Ho Chi Minh City chapter, events and member directory.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

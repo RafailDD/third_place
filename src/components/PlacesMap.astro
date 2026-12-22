@@ -1,6 +1,7 @@
 ---
 import { PLACE_CATEGORY_LABELS, PLACE_CATEGORIES, type Place } from "../lib/schemas";
 import { placeCategories, placeTags } from "../lib/filters";
+import { PLACE_CATEGORY_ICONS } from "../lib/icons";
 import type { OsmPlace } from "../lib/places";
 
 interface Props {
@@ -30,6 +31,10 @@ const tags = placeTags(places);
     {
       categories.map((c) => (
         <button type="button" class="filter-chip" data-category={c} aria-pressed="false">
+          <span class="cat-dot" style={`background: var(--cat-${c})`} aria-hidden="true" />
+          <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d={PLACE_CATEGORY_ICONS[c]} />
+          </svg>
           {PLACE_CATEGORY_LABELS[c]}
         </button>
       ))
@@ -47,7 +52,9 @@ const tags = placeTags(places);
     )
   }
   <div class="places-layout">
-    <div id="places-map" class="places-map" role="application" aria-label="Map of places in this city. The list next to it is a text alternative."></div>
+    <div id="places-map" class="places-map" role="application" aria-label="Map of places in this city. The list next to it is a text alternative.">
+      <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
+    </div>
     <ul class="place-list" id="place-list" aria-label="List of places"></ul>
   </div>
   {osmPlaces.length > 0 && <p class="osm-attribution">OSM places © OpenStreetMap contributors</p>}
@@ -57,18 +64,19 @@ const tags = placeTags(places);
   import type * as maplibregl from "maplibre-gl";
   import { PLACE_CATEGORY_LABELS, type Place } from "../lib/schemas";
   import { filterPlaces, ALL_CATEGORIES } from "../lib/filters";
+  import { PLACE_CATEGORY_ICONS } from "../lib/icons";
   import type { OsmPlace } from "../lib/places";
 
   const CATEGORY_COLORS: Record<string, string> = {
-    cafe: "#8c5a2b",
-    library: "#3b6ea5",
-    "community-centre": "#6a4c93",
-    makerspace: "#b3541e",
-    boardgames: "#c2185b",
-    park: "#2e7d32",
-    club: "#00838f",
-    coworking: "#5d4037",
-    other: "#616161",
+    cafe: "var(--cat-cafe)",
+    library: "var(--cat-library)",
+    "community-centre": "var(--cat-community-centre)",
+    makerspace: "var(--cat-makerspace)",
+    boardgames: "var(--cat-boardgames)",
+    park: "var(--cat-park)",
+    club: "var(--cat-club)",
+    coworking: "var(--cat-coworking)",
+    other: "var(--cat-other)",
   };
 
   const block = document.querySelector(".places-block") as HTMLElement | null;
@@ -77,8 +85,10 @@ const tags = placeTags(places);
     const osmPlaces = JSON.parse(block.dataset.osm ?? "[]") as OsmPlace[];
     const lat = Number(block.dataset.lat);
     const lon = Number(block.dataset.lon);
+    const base = block.dataset.base ?? "/";
 
     const mapEl = block.querySelector("#places-map") as HTMLElement;
+    const skeleton = mapEl.querySelector(".map-skeleton");
     const list = block.querySelector("#place-list") as HTMLUListElement;
     const categoryChips = [...block.querySelectorAll(".filter-chip[data-category]")] as HTMLButtonElement[];
     const tagChips = [...block.querySelectorAll(".filter-chip[data-tag]")] as HTMLButtonElement[];
@@ -86,6 +96,9 @@ const tags = placeTags(places);
     let activeCategory = ALL_CATEGORIES;
     const activeTags = new Set<string>();
     let ml: typeof import("maplibre-gl") | null = null;
+
+    const theme = () => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     function toFeature(p: Place, osm: boolean) {
       return {
@@ -113,10 +126,35 @@ const tags = placeTags(places);
       };
     }
 
-    function placeItem(li: HTMLLIElement, name: string, label: string, note: string, tags: string[], url: string | undefined, isOsm: boolean) {
+    function iconSvg(d: string, size: number) {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 24 24");
+      svg.setAttribute("width", String(size));
+      svg.setAttribute("height", String(size));
+      svg.setAttribute("aria-hidden", "true");
+      svg.setAttribute("class", "icon");
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      path.setAttribute("fill", "currentColor");
+      path.setAttribute("d", d);
+      svg.appendChild(path);
+      return svg;
+    }
+
+    function placeItem(
+      li: HTMLLIElement,
+      name: string,
+      category: Place["category"],
+      label: string,
+      note: string,
+      tags: string[],
+      url: string | undefined,
+      isOsm: boolean,
+    ) {
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.textContent = name;
+      btn.className = "place-name-btn";
+      btn.appendChild(iconSvg(PLACE_CATEGORY_ICONS[category], 14));
+      btn.appendChild(document.createTextNode(name));
       li.appendChild(btn);
       const meta = document.createElement("div");
       meta.className = "place-note";
@@ -158,11 +196,15 @@ const tags = placeTags(places);
       for (const p of visibleCurated) {
         const li = document.createElement("li");
         li.className = "place-item place-item-curated";
-        const btn = placeItem(li, p.name, PLACE_CATEGORY_LABELS[p.category], p.note, p.tags, p.url, false);
+        const btn = placeItem(li, p.name, p.category, PLACE_CATEGORY_LABELS[p.category], p.note, p.tags, p.url, false);
         if (map && ml) {
           const mlgl = ml;
           btn.addEventListener("click", () => {
-            map.flyTo({ center: [p.lon, p.lat], zoom: 15 });
+            map.flyTo({
+              center: [p.lon, p.lat],
+              zoom: 15,
+              duration: reduceMotion ? 0 : 700,
+            });
             new mlgl.Popup().setLngLat([p.lon, p.lat]).setText(`${p.name} — ${PLACE_CATEGORY_LABELS[p.category]}`).addTo(map);
           });
         }
@@ -171,11 +213,15 @@ const tags = placeTags(places);
       for (const o of visibleOsm) {
         const li = document.createElement("li");
         li.className = "place-item place-item-osm";
-        const btn = placeItem(li, o.name, PLACE_CATEGORY_LABELS[o.category], o.openingHours ?? "", [], o.url, true);
+        const btn = placeItem(li, o.name, o.category, PLACE_CATEGORY_LABELS[o.category], o.openingHours ?? "", [], o.url, true);
         if (map && ml) {
           const mlgl = ml;
           btn.addEventListener("click", () => {
-            map.flyTo({ center: [o.lon, o.lat], zoom: 15 });
+            map.flyTo({
+              center: [o.lon, o.lat],
+              zoom: 15,
+              duration: reduceMotion ? 0 : 700,
+            });
             new mlgl.Popup().setLngLat([o.lon, o.lat]).setText(`${o.name} — ${PLACE_CATEGORY_LABELS[o.category]} (OSM)`).addTo(map);
           });
         }
@@ -185,8 +231,8 @@ const tags = placeTags(places);
       if (count) count.textContent = `${visibleCurated.length + visibleOsm.length} of ${places.length + osmPlaces.length}`;
       if (visibleCurated.length + visibleOsm.length === 0) {
         const li = document.createElement("li");
-        li.className = "place-item";
-        li.textContent = "No places match these filters yet.";
+        li.className = "places-empty";
+        li.textContent = "No places match these filters yet — try removing a tag or category.";
         list.appendChild(li);
       }
     }
@@ -198,7 +244,7 @@ const tags = placeTags(places);
 
       const map = new mlgl.Map({
         container: mapEl,
-        style: "https://tiles.openfreemap.org/styles/liberty",
+        style: `${base}styles/map-${theme()}.json`,
         center: [lon, lat],
         zoom: 12,
         attributionControl: false,
@@ -207,7 +253,12 @@ const tags = placeTags(places);
       map.addControl(new mlgl.NavigationControl({ showCompass: false }), "top-right");
       map.getCanvas().setAttribute("aria-label", "Map of places in this city.");
 
+      window.addEventListener("tp:theme", () => {
+        map.setStyle(`${base}styles/map-${theme()}.json`);
+      });
+
       map.on("load", () => {
+        skeleton?.classList.add("done");
         map.addSource("places", {
           type: "geojson",
           data: {
@@ -215,11 +266,14 @@ const tags = placeTags(places);
             features: [...places.map((p) => toFeature(p, false)), ...osmPlaces.map(osmFeature)],
           },
         });
+        const cssVar = (name: string) =>
+          getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+        const stroke = cssVar("--bg-raised") || "#fffdf8";
         const colorMatch = [
           "match",
           ["get", "category"],
-          ...[...places, ...osmPlaces].flatMap((p) => [p.category, CATEGORY_COLORS[p.category] ?? "#616161"]),
-          "#616161",
+          ...[...places, ...osmPlaces].flatMap((p) => [p.category, cssVar(`--cat-${p.category}`) || CATEGORY_COLORS[p.category] || "#616161"]),
+          cssVar("--cat-other") || "#616161",
         ] as unknown as maplibregl.ExpressionSpecification;
         map.addLayer({
           id: "osm-points",
@@ -230,7 +284,7 @@ const tags = placeTags(places);
             "circle-radius": 5.5,
             "circle-opacity": 0.45,
             "circle-stroke-width": 1,
-            "circle-stroke-color": "#ffffff",
+            "circle-stroke-color": stroke,
             "circle-stroke-opacity": 0.6,
           },
         });
@@ -242,7 +296,7 @@ const tags = placeTags(places);
             "circle-color": colorMatch,
             "circle-radius": 8,
             "circle-stroke-width": 2,
-            "circle-stroke-color": "#ffffff",
+            "circle-stroke-color": stroke,
           },
         });
         for (const [layerId, isOsm] of [["place-points", false], ["osm-points", true]] as const) {

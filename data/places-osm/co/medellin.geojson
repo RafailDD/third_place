@@ -1,0 +1,3111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58701,
+          6.2116
+        ]
+      },
+      "properties": {
+        "name": "Altrove: Restaurante Café Coworking",
+        "category": "cafe",
+        "url": "https://beacons.ai/altrove",
+        "tags": [
+          "laptop-friendly",
+          "outdoor-seating"
+        ],
+        "osmId": "node/11219092621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58741,
+          6.21083
+        ]
+      },
+      "properties": {
+        "name": "Altrove: Restaurante Café Coworking",
+        "category": "cafe",
+        "url": "https://beacons.ai/altrove",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/11219092620"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60298,
+          6.23759
+        ]
+      },
+      "properties": {
+        "name": "AROS&GARCIA",
+        "category": "cafe",
+        "url": "http://www.arosygarcia.com/",
+        "opening_hours": "Mo-Sa 00:00-24:00",
+        "tags": [
+          "laptop-friendly",
+          "open-late"
+        ],
+        "osmId": "node/6093836686"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58804,
+          6.25299
+        ]
+      },
+      "properties": {
+        "name": "Bakery",
+        "category": "cafe",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13127865892"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55915,
+          6.21189
+        ]
+      },
+      "properties": {
+        "name": "Be Network",
+        "category": "cafe",
+        "opening_hours": "Mo-Fr 08:00-21:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/13655292608"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57629,
+          6.1938
+        ]
+      },
+      "properties": {
+        "name": "Buñuelos de la Gruta",
+        "category": "cafe",
+        "opening_hours": "Mo-Su 06:30-21:30",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/8176512215"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56825,
+          6.2656
+        ]
+      },
+      "properties": {
+        "name": "Burbuja Bloque 1",
+        "category": "cafe",
+        "url": "https://www.domosudea.com/",
+        "opening_hours": "Mo-Fr 06:00-18:00",
+        "osmId": "node/11861161987"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57026,
+          6.26668
+        ]
+      },
+      "properties": {
+        "name": "Burbuja Bloque 13",
+        "category": "cafe",
+        "url": "https://www.domosudea.com/",
+        "opening_hours": "Mo-Fr 06:00-18:00",
+        "osmId": "node/13414600492"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5703,
+          6.26629
+        ]
+      },
+      "properties": {
+        "name": "Burbuja Bloque 14",
+        "category": "cafe",
+        "url": "https://www.domosudea.com/",
+        "opening_hours": "Mo-Fr 06:00-18:00",
+        "osmId": "node/13414600493"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56751,
+          6.26819
+        ]
+      },
+      "properties": {
+        "name": "Burbuja Bloque 19",
+        "category": "cafe",
+        "url": "https://www.domosudea.com/",
+        "opening_hours": "Mo-Fr 06:00-18:00",
+        "osmId": "node/13527714473"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5683,
+          6.26815
+        ]
+      },
+      "properties": {
+        "name": "Burbuja Bloque 21",
+        "category": "cafe",
+        "url": "https://www.domosudea.com/",
+        "opening_hours": "Mo-Fr 06:00-18:00",
+        "osmId": "node/13414600490"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56952,
+          6.26771
+        ]
+      },
+      "properties": {
+        "name": "Burbuja Bloque 25",
+        "category": "cafe",
+        "url": "https://www.domosudea.com/",
+        "opening_hours": "Mo-Fr 06:00-18:00",
+        "osmId": "node/13414600491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56862,
+          6.26657
+        ]
+      },
+      "properties": {
+        "name": "Burbuja Bloque 5",
+        "category": "cafe",
+        "url": "https://www.domosudea.com/",
+        "opening_hours": "Mo-Fr 06:00-18:00",
+        "osmId": "node/11861161986"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56956,
+          6.26572
+        ]
+      },
+      "properties": {
+        "name": "Burbuja Bloque 9",
+        "category": "cafe",
+        "url": "https://www.domosudea.com/",
+        "opening_hours": "Mo-Fr 06:00-18:00",
+        "osmId": "node/11541731904"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59689,
+          6.24387
+        ]
+      },
+      "properties": {
+        "name": "Cabina Literaria",
+        "category": "cafe",
+        "opening_hours": "Mo-Sa 10:00-20:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/5191804621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59775,
+          6.21537
+        ]
+      },
+      "properties": {
+        "name": "Cafe Alegria",
+        "category": "cafe",
+        "url": "https://www.instagram.com/cafealegria.medellin?igsi=MXNuYmhrMnZuMnhtZA==",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "osmId": "node/14125492336"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58581,
+          6.21204
+        ]
+      },
+      "properties": {
+        "name": "Café Cosmonova",
+        "category": "cafe",
+        "url": "https://www.cosmonovacomercializadora.com/",
+        "opening_hours": "Mo-Fr 10:00-21:00; Sa 16:00-23:00; Su 17:00-23:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/11219118873"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56033,
+          6.25455
+        ]
+      },
+      "properties": {
+        "name": "Café El Arrebato",
+        "category": "cafe",
+        "opening_hours": "Tu-Fr 17:00-22:00, Sa 14:00-22:00",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/7192286982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59121,
+          6.2486
+        ]
+      },
+      "properties": {
+        "name": "Café en Calma",
+        "category": "cafe",
+        "url": "https://cafecalma.co/",
+        "opening_hours": "Mo-Sa 07:00-17:30; Su 08:00-13:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/13110527439"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59227,
+          6.24593
+        ]
+      },
+      "properties": {
+        "name": "Café Revolución",
+        "category": "cafe",
+        "url": "https://caferevolucion.co/",
+        "opening_hours": "Mo-Sa 07:00-19:00; Su 07:00-18:00",
+        "tags": [
+          "laptop-friendly",
+          "outdoor-seating"
+        ],
+        "osmId": "node/4799923221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5976,
+          6.24644
+        ]
+      },
+      "properties": {
+        "name": "Café Zeppelin",
+        "category": "cafe",
+        "opening_hours": "Mo-Th 00:00-22:00; Fr-Sa 00:00-12:00",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/4508716289"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56589,
+          6.20808
+        ]
+      },
+      "properties": {
+        "name": "Como pezen el agua",
+        "category": "cafe",
+        "url": "http://www.comopezenelagua.co/",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/6551231586"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5918,
+          6.23242
+        ]
+      },
+      "properties": {
+        "name": "Congo Negro Drink & Coffe",
+        "category": "cafe",
+        "url": "https://www.instagram.com/congonegrodrinks/",
+        "tags": [
+          "laptop-friendly",
+          "outdoor-seating"
+        ],
+        "osmId": "way/1497571684"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56764,
+          6.20764
+        ]
+      },
+      "properties": {
+        "name": "Creador - Café",
+        "category": "cafe",
+        "url": "http://www.creador.cafe/",
+        "opening_hours": "Mo-Sa 06:30-21:30; Su 08:00-20:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/4683253491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56838,
+          6.2683
+        ]
+      },
+      "properties": {
+        "name": "De Lolita",
+        "category": "cafe",
+        "url": "https://delolita.com/",
+        "opening_hours": "Mo-Fr 06:00-19:00; Sa 08:00-16:00; PH off",
+        "osmId": "node/5835293799"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5793,
+          6.1985
+        ]
+      },
+      "properties": {
+        "name": "El Laboratorio de Café",
+        "category": "cafe",
+        "url": "https://ellaboratoriodecafe.com/",
+        "opening_hours": "Mo-Fr 09:00-21:00; Sa 07:00-16:30",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/13762356853"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57202,
+          6.2145
+        ]
+      },
+      "properties": {
+        "name": "General Cafe Bar Medellin",
+        "category": "cafe",
+        "url": "http://generalcafe.co/",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/10702744505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5727,
+          6.20123
+        ]
+      },
+      "properties": {
+        "name": "Juan Valdez Café",
+        "category": "cafe",
+        "url": "https://juanvaldez.com/",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/3830580629"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5743,
+          6.19899
+        ]
+      },
+      "properties": {
+        "name": "La Miguería",
+        "category": "cafe",
+        "url": "https://www.lamigueria.com.co/",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/9222328216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57488,
+          6.28954
+        ]
+      },
+      "properties": {
+        "name": "La Tienda Del Guero",
+        "category": "cafe",
+        "url": "https://wwww.facebook.com/atiendadelguero",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/14443644122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60277,
+          6.24125
+        ]
+      },
+      "properties": {
+        "name": "Mi Buñuelo",
+        "category": "cafe",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "tags": [
+          "laptop-friendly",
+          "outdoor-seating"
+        ],
+        "osmId": "node/9131147067"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56542,
+          6.22445
+        ]
+      },
+      "properties": {
+        "name": "Origin Café 777",
+        "category": "cafe",
+        "url": "https://origincafemenu.netlify.app/",
+        "opening_hours": "Mo-Fr 07:00-18:00; Sa-Su 08:00-14:00",
+        "osmId": "node/14066177601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60735,
+          6.2442
+        ]
+      },
+      "properties": {
+        "name": "Oroverde Café",
+        "category": "cafe",
+        "url": "https://www.instagram.com/oroverde_col/",
+        "opening_hours": "Mo-Su 08:00-19:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/12136506422"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59627,
+          6.24137
+        ]
+      },
+      "properties": {
+        "name": "Pergamino",
+        "category": "cafe",
+        "url": "https://pergamino.co/",
+        "opening_hours": "Mo-Sa 07:30-20:00; Su 08:30-19:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/13100717053"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60069,
+          6.25567
+        ]
+      },
+      "properties": {
+        "name": "Remedios Cafe-arte",
+        "category": "cafe",
+        "url": "@remedios.cafearte",
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/14243813132"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59285,
+          6.24561
+        ]
+      },
+      "properties": {
+        "name": "Semilla Café",
+        "category": "cafe",
+        "url": "https://www.semilla.com.co/",
+        "opening_hours": "Mo-Fr 08:00-20:30; Sa 08:00-20:30; PH 11:00-18:30",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/5099674521"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57276,
+          6.19906
+        ]
+      },
+      "properties": {
+        "name": "Típica",
+        "category": "cafe",
+        "url": "https://cafetipica.com/",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/12873498784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56099,
+          6.28182
+        ]
+      },
+      "properties": {
+        "name": "Tortas y Tortas",
+        "category": "cafe",
+        "url": "https://www.tortasytortas.com.co/",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "way/1229087109"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59045,
+          6.24632
+        ]
+      },
+      "properties": {
+        "name": "Uno mas uno",
+        "category": "cafe",
+        "opening_hours": "Mo-Th 09:30-20:30; Fr-Sa 09:30-21:00",
+        "tags": [
+          "laptop-friendly",
+          "outdoor-seating"
+        ],
+        "osmId": "node/4965936452"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6025,
+          6.23523
+        ]
+      },
+      "properties": {
+        "name": "Vibras Café",
+        "category": "cafe",
+        "opening_hours": "Mo-Th 08:00-21:30; Fr-Sa 08:00-22:00; Su 08:00-20:30",
+        "tags": [
+          "laptop-friendly",
+          "open-late"
+        ],
+        "osmId": "node/10909542105"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61297,
+          6.22954
+        ]
+      },
+      "properties": {
+        "name": "Salón de Ajedrez",
+        "category": "club",
+        "osmId": "way/1361760352"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56188,
+          6.24926
+        ]
+      },
+      "properties": {
+        "name": "Academia Antioqueña de Historia",
+        "category": "community-centre",
+        "osmId": "node/11446665880"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55396,
+          6.29737
+        ]
+      },
+      "properties": {
+        "name": "Acción comunal Andalucía",
+        "category": "community-centre",
+        "osmId": "way/784638730"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61455,
+          6.26872
+        ]
+      },
+      "properties": {
+        "name": "Acción comunal La Divisa",
+        "category": "community-centre",
+        "osmId": "node/13532126102"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6085,
+          6.25937
+        ]
+      },
+      "properties": {
+        "name": "Acción Comunal La pradera",
+        "category": "community-centre",
+        "opening_hours": "\"Depende de los grupos, de las actividades o de las personas que abren el espacio. No hay horarios fijos\"",
+        "osmId": "way/380638950"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6148,
+          6.2346
+        ]
+      },
+      "properties": {
+        "name": "Accion Comunal Las Violetas",
+        "category": "community-centre",
+        "osmId": "node/5548584421"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.54238,
+          6.25279
+        ]
+      },
+      "properties": {
+        "name": "Acción comunal llanaditas",
+        "category": "community-centre",
+        "osmId": "node/13203687601"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58258,
+          6.30352
+        ]
+      },
+      "properties": {
+        "name": "Acción comunal sede picacho",
+        "category": "community-centre",
+        "osmId": "node/6355855062"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57219,
+          6.24493
+        ]
+      },
+      "properties": {
+        "name": "Antigua Estación Medellín del Ferrocarril de Antioquia",
+        "category": "community-centre",
+        "osmId": "node/14261984136"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.615,
+          6.25909
+        ]
+      },
+      "properties": {
+        "name": "Asociación Cristiana de Jóvenes",
+        "category": "community-centre",
+        "osmId": "way/279252246"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5606,
+          6.26481
+        ]
+      },
+      "properties": {
+        "name": "Casa Cultural y de la Memoria del Barrio San Pedro Lovaina",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/jacsplovaina_medellin/",
+        "osmId": "way/1216061436"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57418,
+          6.30062
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Cultura Pedregal",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 10:00-20:00",
+        "osmId": "way/410983821"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60807,
+          6.28286
+        ]
+      },
+      "properties": {
+        "name": "Casa roja",
+        "category": "community-centre",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "node/11831808533"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5587,
+          6.26564
+        ]
+      },
+      "properties": {
+        "name": "CDS San Pedro Lovaina",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/cds_sanpedrolovaina/",
+        "osmId": "way/1216061437"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61325,
+          6.25536
+        ]
+      },
+      "properties": {
+        "name": "CEDEZO",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 08:00-16:00; Sa 08:00-13:00",
+        "osmId": "node/4832692022"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56458,
+          6.27637
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural Moravia",
+        "category": "community-centre",
+        "url": "http://www.comfenalcoantioquia.com/Cultura/CentrodeDesarrolloCulturalMoravia.aspx",
+        "osmId": "way/252559808"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55878,
+          6.27455
+        ]
+      },
+      "properties": {
+        "name": "Centro de integración Barrial",
+        "category": "community-centre",
+        "opening_hours": "08:00-12:00,12:00-16:00",
+        "osmId": "way/115817299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53993,
+          6.25076
+        ]
+      },
+      "properties": {
+        "name": "Centro infantil,altos de la torre",
+        "category": "community-centre",
+        "url": "https://iejva.edu.co/",
+        "opening_hours": "Mo-Su 05:36-19:00",
+        "osmId": "node/13235032001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56262,
+          6.28275
+        ]
+      },
+      "properties": {
+        "name": "Comfama de Aranjuez",
+        "category": "community-centre",
+        "url": "https://www.comfama.com/mapa-de-sedes/aranjuez/",
+        "opening_hours": "Mo-Fr 06:00-21:00; Sa 06:00-17:00; Su 06:00-13:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/1042697610"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5736,
+          6.30031
+        ]
+      },
+      "properties": {
+        "name": "COnsejo Comunal Barrio El Pedregal",
+        "category": "community-centre",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/416858958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5601,
+          6.26473
+        ]
+      },
+      "properties": {
+        "name": "Corporación Amiga Joven",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/amigajoven/",
+        "osmId": "way/1216061435"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56629,
+          6.30044
+        ]
+      },
+      "properties": {
+        "name": "Corporación Camino al Progreso",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 08:30-20:00, Tu-Su 08:00-15:00; Sa 08:00-12:00",
+        "osmId": "node/3823235357"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.54873,
+          6.28647
+        ]
+      },
+      "properties": {
+        "name": "Corporación Convivamos",
+        "category": "community-centre",
+        "url": "https://www.convivamos.org/web25w/",
+        "opening_hours": "Mo-Su 10:00-20:00",
+        "osmId": "node/7461357305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59576,
+          6.26261
+        ]
+      },
+      "properties": {
+        "name": "Corporación Cultural Estanislao Zuleta",
+        "category": "community-centre",
+        "url": "http://www.corpozuleta.org/",
+        "osmId": "node/9301517926"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5604,
+          6.2648
+        ]
+      },
+      "properties": {
+        "name": "Corporación Primavera",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/corpoprimavera/",
+        "osmId": "way/1216026745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56595,
+          6.26993
+        ]
+      },
+      "properties": {
+        "name": "Exploratorio",
+        "category": "community-centre",
+        "url": "http://www.parqueexplora.org/exploratorio",
+        "osmId": "way/469671769"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62978,
+          6.27114
+        ]
+      },
+      "properties": {
+        "name": "Fundación Casa Loma",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/CasaLomaCC/",
+        "opening_hours": "Mo-Sa 08:00-20:00",
+        "osmId": "way/872821040"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56593,
+          6.27791
+        ]
+      },
+      "properties": {
+        "name": "Fundacion Oasis Urbano",
+        "category": "community-centre",
+        "url": "https://oasisurbano.org/",
+        "osmId": "way/784937468"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61236,
+          6.28853
+        ]
+      },
+      "properties": {
+        "name": "Hogar-comunidad Jesús Resucitado",
+        "category": "community-centre",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/12081774470"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62184,
+          6.24824
+        ]
+      },
+      "properties": {
+        "name": "Jordy Art Gallery",
+        "category": "community-centre",
+        "url": "https://jordyartista.com/",
+        "opening_hours": "Mo-Su 10:30-21:00",
+        "osmId": "node/12330859701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53891,
+          6.28354
+        ]
+      },
+      "properties": {
+        "name": "Juan Pablo II",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 09:00-16:00",
+        "osmId": "node/14228012701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5648,
+          6.24491
+        ]
+      },
+      "properties": {
+        "name": "Mata Candelas",
+        "category": "community-centre",
+        "url": "https://www.matacandelas.com/",
+        "osmId": "node/2469625366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53519,
+          6.26724
+        ]
+      },
+      "properties": {
+        "name": "Niños Del Futuro",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/ninos.del.futuro/",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1366085049"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53517,
+          6.26728
+        ]
+      },
+      "properties": {
+        "name": "Niños Del Fututo",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/ninos.del.futuro/",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/12650771355"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.54781,
+          6.23625
+        ]
+      },
+      "properties": {
+        "name": "Salón social urbanización Serranía",
+        "category": "community-centre",
+        "opening_hours": "PH,Mo-Su 00:00-24:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1112750282"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59042,
+          6.19868
+        ]
+      },
+      "properties": {
+        "name": "Sede Colectivo Desenfoque",
+        "category": "community-centre",
+        "url": "http://www.colectivodesenfoque.com/",
+        "opening_hours": "Mo-Sa 09:00-18:00",
+        "osmId": "node/13027124901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60835,
+          6.25904
+        ]
+      },
+      "properties": {
+        "name": "Sede PSF",
+        "category": "community-centre",
+        "opening_hours": "\"Cita previa\"",
+        "osmId": "node/13124181015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56645,
+          6.2994
+        ]
+      },
+      "properties": {
+        "name": "Sede Social Girardot",
+        "category": "community-centre",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/431727491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55971,
+          6.25477
+        ]
+      },
+      "properties": {
+        "name": "Solar del Águila",
+        "category": "community-centre",
+        "url": "http://solardelaguila.com/",
+        "osmId": "node/14455975401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57366,
+          6.30027
+        ]
+      },
+      "properties": {
+        "name": "Telecentro Pedregal",
+        "category": "community-centre",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/416858966"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55575,
+          6.25281
+        ]
+      },
+      "properties": {
+        "name": "UVA de la Imaginacion",
+        "category": "community-centre",
+        "opening_hours": "\"No tiene horario fijo\"",
+        "osmId": "node/4588628100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57945,
+          6.29031
+        ]
+      },
+      "properties": {
+        "name": "BIBLIOTECA",
+        "category": "library",
+        "osmId": "node/10813174682"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56554,
+          6.29752
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Belalcázar",
+        "category": "library",
+        "osmId": "node/13477164396"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59335,
+          6.27909
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Binco",
+        "category": "library",
+        "osmId": "way/300073715"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59035,
+          6.2424
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Central UPB",
+        "category": "library",
+        "osmId": "way/329773559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57633,
+          6.30127
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comfama de pedregal",
+        "category": "library",
+        "osmId": "way/668754658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62479,
+          6.25344
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comfenalco Centro Occidental",
+        "category": "library",
+        "osmId": "way/151928447"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56713,
+          6.30362
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca complejo norte",
+        "category": "library",
+        "osmId": "way/1208170240"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.63688,
+          6.27791
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca comunale San Crisóbal",
+        "category": "library",
+        "osmId": "way/618562151"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57337,
+          6.3073
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Comunitaria Santander",
+        "category": "library",
+        "osmId": "way/300070860"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57422,
+          6.26302
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca de Ingeniería Mecánica",
+        "category": "library",
+        "osmId": "node/10700644985"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57783,
+          6.26168
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Efe Gómez",
+        "category": "library",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "relation/8590020"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57727,
+          6.30884
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Efe Gómez",
+        "category": "library",
+        "osmId": "way/300073716"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53836,
+          6.2513
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca el faro",
+        "category": "library",
+        "osmId": "node/12057564969"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57313,
+          6.24641
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca EPM",
+        "category": "library",
+        "url": "https://www.grupo-epm.com/bibliotecaepm/",
+        "opening_hours": "Mo-Fr 10:00-17:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/32474558"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62772,
+          6.27469
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Escolar I. E. José Horacio Betancur",
+        "category": "library",
+        "osmId": "node/1695153897"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5445,
+          6.2692
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Familia El Raizal",
+        "category": "library",
+        "url": "www.ratondebiblioteca.com/elraizal",
+        "osmId": "node/4444305977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57602,
+          6.29344
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Familia La Esperanza",
+        "category": "library",
+        "osmId": "way/135996562"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55831,
+          6.27406
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Juan Zuleta Ferrer",
+        "category": "library",
+        "osmId": "way/45514091"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55818,
+          6.30428
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca La Toscana",
+        "category": "library",
+        "osmId": "node/13471206497"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56489,
+          6.31136
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Las Brisas",
+        "category": "library",
+        "osmId": "way/300071743"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57843,
+          6.20112
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Luis Echavarría Villegas",
+        "category": "library",
+        "url": "https://www.eafit.edu.co/biblioteca/Paginas",
+        "opening_hours": "Mo-Fr 06:00-21:00+; Sa 08:00-16:00+",
+        "osmId": "way/31021505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5274,
+          6.23411
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Nadino",
+        "category": "library",
+        "osmId": "node/2765119809"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53789,
+          6.24912
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Hierba Mala",
+        "category": "library",
+        "osmId": "node/11215869279"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58266,
+          6.28748
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Kennedy",
+        "category": "library",
+        "osmId": "way/300068401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56777,
+          6.30543
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Popular Tejelo",
+        "category": "library",
+        "osmId": "node/5546798321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56278,
+          6.28218
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública",
+        "category": "library",
+        "osmId": "way/533036883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57029,
+          6.28987
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Comfenalco Castilla",
+        "category": "library",
+        "osmId": "node/1328060069"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60243,
+          6.25662
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública La Floresta",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa,Su 10:00-16:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/155526771"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57426,
+          6.30056
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Piloto",
+        "category": "library",
+        "osmId": "node/4194331958"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57751,
+          6.25544
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Piloto de Medellín para América Latina - Sede Carlos E. Restrepo",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-19:00; Sa 09:59-18:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/4444344887"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.62974,
+          6.27049
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Pública Piloto filial San Javier-La Loma",
+        "category": "library",
+        "opening_hours": "Mo-Fr 09:30-18:00; Sa 09:30-16:00",
+        "osmId": "node/11136520883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.49757,
+          6.20931
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca pública Santa elena",
+        "category": "library",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "way/1242089063"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59256,
+          6.28295
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Publico barrial Fernando Gómez Martínez",
+        "category": "library",
+        "osmId": "way/345363495"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.64261,
+          6.17371
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Público Corregimental El Limonar",
+        "category": "library",
+        "url": "https://www.facebook.com/bibliotecaellimonar",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/3590724729"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.54706,
+          6.30237
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Público Escolar Popular No.2",
+        "category": "library",
+        "osmId": "node/2163213334"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.65592,
+          6.1854
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca San Antonio de Prado",
+        "category": "library",
+        "osmId": "node/4988253237"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5556,
+          6.29002
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Santa Cruz",
+        "category": "library",
+        "osmId": "way/50331680"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.49766,
+          6.20935
+        ]
+      },
+      "properties": {
+        "name": "Biblioteca Santa Elena",
+        "category": "library",
+        "osmId": "node/650941814"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61117,
+          6.23195
+        ]
+      },
+      "properties": {
+        "name": "Bloque 13 - Biblioteca Eduardo Fernández Botero",
+        "category": "library",
+        "osmId": "way/367155698"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56898,
+          6.2669
+        ]
+      },
+      "properties": {
+        "name": "Bloque 8 - Biblioteca Carlos Gaviria Díaz",
+        "category": "library",
+        "url": "https://www.udea.edu.co/wps/portal/udea/web/inicio/sistema-bibliotecas/acerca-sistema-bibliotecas/",
+        "opening_hours": "Mo-Fr 06:00-21:00; Sa 08:00-16:00; Su 09:00-13:00; PH off",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "way/35501762"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55949,
+          6.21181
+        ]
+      },
+      "properties": {
+        "name": "Bukz",
+        "category": "library",
+        "osmId": "node/11267239807"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57872,
+          6.20138
+        ]
+      },
+      "properties": {
+        "name": "Casa de la confianza",
+        "category": "library",
+        "osmId": "way/1433180644"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57267,
+          6.30867
+        ]
+      },
+      "properties": {
+        "name": "Casa de la Cultura Santader K de K",
+        "category": "library",
+        "osmId": "way/300071744"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58905,
+          6.26997
+        ]
+      },
+      "properties": {
+        "name": "Casa de Literatura San Germán",
+        "category": "library",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "way/702953959"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56255,
+          6.27541
+        ]
+      },
+      "properties": {
+        "name": "Centro Cultural de Moravia",
+        "category": "library",
+        "osmId": "node/1539875699"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56446,
+          6.3077
+        ]
+      },
+      "properties": {
+        "name": "Corporación Biblioteca Raíces de La Raza",
+        "category": "library",
+        "osmId": "way/300069258"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53865,
+          6.25337
+        ]
+      },
+      "properties": {
+        "name": "Del viento y la alegría",
+        "category": "library",
+        "osmId": "node/12057567169"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5441,
+          6.29472
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca España",
+        "category": "library",
+        "osmId": "relation/6160599"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57775,
+          6.30432
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca Gabriel García Marquez (Doce de Octubre)",
+        "category": "library",
+        "opening_hours": "Mo-Sa 09:00-20:00; Su 11:00-17:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/366560822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.65444,
+          6.17719
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca José Horacio Betancur",
+        "category": "library",
+        "opening_hours": "Mo-Sa 10:00-19:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/10872060303"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.65454,
+          6.17693
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca José Horacio Betancur",
+        "category": "library",
+        "osmId": "way/229312008"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55395,
+          6.25148
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca León de Greiff",
+        "category": "library",
+        "opening_hours": "Mo-Sa 09:00-19:00; Su,PH 10:00-16:00",
+        "osmId": "way/185522319"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55422,
+          6.25163
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca León de Greiff \"La Ladera\"",
+        "category": "library",
+        "opening_hours": "Mo-Sa off; Su,PH off",
+        "osmId": "node/13201583801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58593,
+          6.22039
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca Manuel Mejía Vallejo",
+        "category": "library",
+        "osmId": "way/292322309"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61894,
+          6.27959
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca Nuevo Occidente Lusitania",
+        "category": "library",
+        "opening_hours": "09:00-18:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/10059879230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61342,
+          6.25449
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca Presbítero José Luis Arroyave - San Javier",
+        "category": "library",
+        "opening_hours": "Mo-Sa 09:00-20:00; Su 10:00-16:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/434692320"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.63697,
+          6.27792
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca San Cristóbal",
+        "category": "library",
+        "osmId": "node/2983540760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58346,
+          6.28536
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca Tomás Carrasquilla - La Quintana",
+        "category": "library",
+        "osmId": "way/273116394"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56592,
+          6.29737
+        ]
+      },
+      "properties": {
+        "name": "Parroquia Nuestra Señora de Las Misericordias",
+        "category": "library",
+        "osmId": "node/13477377424"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57729,
+          6.25586
+        ]
+      },
+      "properties": {
+        "name": "Torres de la Memoria BPP",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:30-19:00,09:00-18:00",
+        "osmId": "way/109109478"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61349,
+          6.25468
+        ]
+      },
+      "properties": {
+        "name": "Makerspace Bibliolabs",
+        "category": "makerspace",
+        "osmId": "node/13117105326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57905,
+          6.30109
+        ]
+      },
+      "properties": {
+        "name": "12 De Octubre",
+        "category": "park",
+        "osmId": "way/430618551"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53891,
+          6.27912
+        ]
+      },
+      "properties": {
+        "name": "Acopio de basuras",
+        "category": "park",
+        "osmId": "node/13753569726"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53772,
+          6.26954
+        ]
+      },
+      "properties": {
+        "name": "Acopio de Basuras",
+        "category": "park",
+        "osmId": "node/14162888337"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57759,
+          6.21063
+        ]
+      },
+      "properties": {
+        "name": "aeropuerto #1",
+        "category": "park",
+        "osmId": "way/398749457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56476,
+          6.21989
+        ]
+      },
+      "properties": {
+        "name": "ARBORIZACION",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13648857401"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58871,
+          6.28941
+        ]
+      },
+      "properties": {
+        "name": "Área de protección de la quebrada La Batea",
+        "category": "park",
+        "osmId": "way/440889922"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5883,
+          6.23262
+        ]
+      },
+      "properties": {
+        "name": "Arenero Playa Tiki",
+        "category": "park",
+        "osmId": "way/314771436"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60082,
+          6.26402
+        ]
+      },
+      "properties": {
+        "name": "Avenida Carrera 83A",
+        "category": "park",
+        "osmId": "way/787827124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59668,
+          6.23254
+        ]
+      },
+      "properties": {
+        "name": "Belén",
+        "category": "park",
+        "osmId": "node/13078923275"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57252,
+          6.30424
+        ]
+      },
+      "properties": {
+        "name": "Bulevar",
+        "category": "park",
+        "osmId": "way/430616752"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56798,
+          6.29681
+        ]
+      },
+      "properties": {
+        "name": "campo",
+        "category": "park",
+        "osmId": "way/800798610"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56888,
+          6.29755
+        ]
+      },
+      "properties": {
+        "name": "campo",
+        "category": "park",
+        "osmId": "way/800798612"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56856,
+          6.29697
+        ]
+      },
+      "properties": {
+        "name": "Campo",
+        "category": "park",
+        "osmId": "way/800798609"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57083,
+          6.21915
+        ]
+      },
+      "properties": {
+        "name": "Canal Parque Gabriel García Márquez",
+        "category": "park",
+        "opening_hours": "sunrise-sunset",
+        "osmId": "way/477775138"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59025,
+          6.30395
+        ]
+      },
+      "properties": {
+        "name": "Ecomirador Cerro El Picacho",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1488611829"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5385,
+          6.29797
+        ]
+      },
+      "properties": {
+        "name": "lectores a la hamaca",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/432386469"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60781,
+          6.23089
+        ]
+      },
+      "properties": {
+        "name": "Los Alpes",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/369144878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56755,
+          6.27746
+        ]
+      },
+      "properties": {
+        "name": "Morro de Moravia",
+        "category": "park",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/702157461"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55971,
+          6.27441
+        ]
+      },
+      "properties": {
+        "name": "Parque",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1042697611"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60955,
+          6.28809
+        ]
+      },
+      "properties": {
+        "name": "Parque al aire libre",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/12084119869"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59822,
+          6.22391
+        ]
+      },
+      "properties": {
+        "name": "Parque BIblioteca Belén",
+        "category": "park",
+        "opening_hours": "Mo-Sa 09:00-20:00, Su 10:00-16:00",
+        "osmId": "way/1364862760"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61349,
+          6.25479
+        ]
+      },
+      "properties": {
+        "name": "Parque Biblioteca Presbítero José Luis Arroyave - San Javier",
+        "category": "park",
+        "opening_hours": "Mo-Sa 08:00-19:00; Su 11:00-17:00; PH 11:00-13:00",
+        "osmId": "way/136005493"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56775,
+          6.20889
+        ]
+      },
+      "properties": {
+        "name": "Parque boston",
+        "category": "park",
+        "opening_hours": "06:00-22:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/28565538"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5576,
+          6.24777
+        ]
+      },
+      "properties": {
+        "name": "Parque de Boston",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/12914946501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57442,
+          6.21001
+        ]
+      },
+      "properties": {
+        "name": "Parque de la bailarina Isabel Cristina Restrepo Cárdenas",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/28566260"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58104,
+          6.23535
+        ]
+      },
+      "properties": {
+        "name": "Parque de las Esculturas",
+        "category": "park",
+        "opening_hours": "Mo-Su 05:00-23:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/5095969290"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56202,
+          6.2494
+        ]
+      },
+      "properties": {
+        "name": "Parque del Periodista",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/32835949"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53853,
+          6.25717
+        ]
+      },
+      "properties": {
+        "name": "Parque Ecoparque",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13201839701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53853,
+          6.25717
+        ]
+      },
+      "properties": {
+        "name": "Parque Ecoparque (c)",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13201839801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57097,
+          6.21036
+        ]
+      },
+      "properties": {
+        "name": "Parque El Poblado",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/28565493"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56556,
+          6.2708
+        ]
+      },
+      "properties": {
+        "name": "Parque Explora",
+        "category": "park",
+        "url": "https://www.parqueexplora.org/",
+        "opening_hours": "Mo-Su 10:00-18:30",
+        "osmId": "way/141166140"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5656,
+          6.2811
+        ]
+      },
+      "properties": {
+        "name": "Parque Infantil",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1493721687"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.60151,
+          6.24182
+        ]
+      },
+      "properties": {
+        "name": "Parque la Matea",
+        "category": "park",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "osmId": "way/33180908"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.59393,
+          6.26523
+        ]
+      },
+      "properties": {
+        "name": "Parque las Piedras",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/785222372"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56996,
+          6.20782
+        ]
+      },
+      "properties": {
+        "name": "Parque Lineal La Presidenta",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/28566321"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.53738,
+          6.27077
+        ]
+      },
+      "properties": {
+        "name": "Parque Los Pinos de la Cruz",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1366084306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56795,
+          6.27243
+        ]
+      },
+      "properties": {
+        "name": "Parque Norte",
+        "category": "park",
+        "url": "https://parquenorte.gov.co/",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "osmId": "way/589704295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57958,
+          6.25476
+        ]
+      },
+      "properties": {
+        "name": "Parque Zona Verde",
+        "category": "park",
+        "tags": [
+          "free"
+        ],
+        "osmId": "node/9115163852"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56613,
+          6.27777
+        ]
+      },
+      "properties": {
+        "name": "Parquecito del Parque Lineal La Bermejala",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1340584352"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56447,
+          6.24626
+        ]
+      },
+      "properties": {
+        "name": "Plazuela San Ignacio",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/32526124"
+      }
+    }
+  ]
+}

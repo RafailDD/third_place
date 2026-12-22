@@ -1,0 +1,3335 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14804,
+          46.20952
+        ]
+      },
+      "properties": {
+        "name": "Le brise glace",
+        "category": "boardgames",
+        "url": "https://www.briseglace.ch/",
+        "opening_hours": "Tu-Th 17:00-24:00, Fr,Sa 17:00-02:00",
+        "osmId": "node/10137522512"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.24204,
+          46.30162
+        ]
+      },
+      "properties": {
+        "name": "Au Pré de l'Eau, Buvette",
+        "category": "cafe",
+        "url": "https://aupredeleau.ch/",
+        "opening_hours": "Mo-Sa 16:30-22:00; Su 14:00-22:00",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "way/633101666"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15953,
+          46.20032
+        ]
+      },
+      "properties": {
+        "name": "Basane Café",
+        "category": "cafe",
+        "url": "https://www.epi.ge.ch/prestations-entreprises-particuliers/ateliers/restauration/basane-cafe/",
+        "opening_hours": "Mo-Fr 08:00-19:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/12676160184"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13776,
+          46.19999
+        ]
+      },
+      "properties": {
+        "name": "Birdie Food & Coffee",
+        "category": "cafe",
+        "url": "http://www.birdiecoffee.com/",
+        "opening_hours": "Mo-Fr 08:00-15:00; Sa,Su 10:00-17:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/4161978890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14096,
+          46.18125
+        ]
+      },
+      "properties": {
+        "name": "Blue Balloon Café",
+        "category": "cafe",
+        "url": "https://www.facebook.com/BlueBalloonCoffee/",
+        "opening_hours": "Tu-Sa 09:00-19:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/6312663914"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14088,
+          46.20348
+        ]
+      },
+      "properties": {
+        "name": "Boréal Coffee Shop",
+        "category": "cafe",
+        "url": "https://www.borealcoffee.ch/",
+        "opening_hours": "Mo-Fr 06:30-21:00; PH,Sa,Su 08:00-21:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/2050873768"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12927,
+          46.22093
+        ]
+      },
+      "properties": {
+        "name": "Boulangerie Eric Emery",
+        "category": "cafe",
+        "url": "https://www.eric-emery.ch/",
+        "opening_hours": "Mo-Fr 06:30-16:00; Su 06:30-13:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/1585664071"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.02013,
+          46.24307
+        ]
+      },
+      "properties": {
+        "name": "C House Café",
+        "category": "cafe",
+        "url": "https://chousecafe-stgenis.com/",
+        "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-20:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/6285551626"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15372,
+          46.26555
+        ]
+      },
+      "properties": {
+        "name": "C'est Ici l'Endroit Ou",
+        "category": "cafe",
+        "url": "https://www.genthod.ch/fr/viesociale/commerceslocaux/",
+        "opening_hours": "Mo-Th 07:30-12:30, Mo-Th 15:00-18:30, Fr 07:30-18:30, Sa 08:00-17:30, Su 08:00-12:30",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "way/1236430061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14363,
+          46.20706
+        ]
+      },
+      "properties": {
+        "name": "Café Calico",
+        "category": "cafe",
+        "url": "https://www.cafecalico.ch/",
+        "opening_hours": "Mo-Fr 07:30-18:00; Sa 09:00-18:00; Su 09:00-16:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/12019979997"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1416,
+          46.20095
+        ]
+      },
+      "properties": {
+        "name": "Café du Grütli",
+        "category": "cafe",
+        "url": "https://www.cafedugrutli.ch/",
+        "opening_hours": "Mo-Th 08:00-24:00, Fr 16:00-23:00, Sa 16:00-01:00, Su 16:00-23:00",
+        "tags": [
+          "open-late",
+          "wheelchair"
+        ],
+        "osmId": "node/656492497"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15017,
+          46.20344
+        ]
+      },
+      "properties": {
+        "name": "Chaud Froid & Chocolats / Moreau",
+        "category": "cafe",
+        "url": "http://www.chaudfroidetchocolats.ch/",
+        "opening_hours": "Mo-Su 06:00-19:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "way/664904604"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14002,
+          46.19594
+        ]
+      },
+      "properties": {
+        "name": "Colette Tea Room",
+        "category": "cafe",
+        "url": "https://www.colette-tearoom.ch/",
+        "opening_hours": "Mo-Fr 08:00-17:30; Sa 09:00-17:30; Su 10:00-16:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/10920275012"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.23622,
+          46.19632
+        ]
+      },
+      "properties": {
+        "name": "Columbus Café",
+        "category": "cafe",
+        "url": "https://www.columbuscafe.com/boutique/annemasse-rue-de-chablais/",
+        "opening_hours": "Mo-Sa 07:30-19:00; Su 09:00-19:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/4579784671"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14851,
+          46.20869
+        ]
+      },
+      "properties": {
+        "name": "Cottage Cafe",
+        "category": "cafe",
+        "url": "https://www.cottagecafe.ch/",
+        "opening_hours": "Mo-Su 07:30-11:00, 12:00-14:00, 18:00-00:00",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "way/666867590"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13427,
+          46.21253
+        ]
+      },
+      "properties": {
+        "name": "Dia's Delicacy",
+        "category": "cafe",
+        "url": "https://auxdeuxportes.ch/",
+        "opening_hours": "Mo-Fr 12:00-18:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/6851953306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.08142,
+          46.14418
+        ]
+      },
+      "properties": {
+        "name": "En Apar' Thé",
+        "category": "cafe",
+        "url": "https://www.en-apar-the.fr/",
+        "opening_hours": "Tu-Fr 08:15-18:30; Sa 09:00-18:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/1960745332"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14504,
+          46.20433
+        ]
+      },
+      "properties": {
+        "name": "Green Gorilla Cafe",
+        "category": "cafe",
+        "url": "https://www.greengorillacafe.com/",
+        "opening_hours": "Mo-Fr 07:30-17:30; Sa 09:00-18:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/12229288777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15612,
+          46.2029
+        ]
+      },
+      "properties": {
+        "name": "Green Gorilla Cafe",
+        "category": "cafe",
+        "url": "https://www.greengorillacafe.com/",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/13444941001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14756,
+          46.20397
+        ]
+      },
+      "properties": {
+        "name": "Green Gorilla Cafe",
+        "category": "cafe",
+        "url": "https://www.greengorillacafe.com/",
+        "opening_hours": "Mo-Fr 07:30-17:30",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/13444942701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13506,
+          46.20301
+        ]
+      },
+      "properties": {
+        "name": "Horace Café",
+        "category": "cafe",
+        "url": "https://horacecafe.ch/",
+        "opening_hours": "Mo-Fr 08:00-14:00; Sa 09:00-14:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/7856590934"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14565,
+          46.14043
+        ]
+      },
+      "properties": {
+        "name": "L'Estrella sous Salève",
+        "category": "cafe",
+        "url": "https://www.estrella-sous-saleve.fr/",
+        "opening_hours": "Tu-Su 08:00-22:00",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/9443210649"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13824,
+          46.19727
+        ]
+      },
+      "properties": {
+        "name": "La Ferblanterie",
+        "category": "cafe",
+        "url": "https://www.facebook.com/cafelaferblanterie/",
+        "opening_hours": "Mo-Th 13:00-01:00, Fr-Sa 13:00-02:00, Su 17:00-24:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/2429889157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.16038,
+          46.20357
+        ]
+      },
+      "properties": {
+        "name": "La Paire",
+        "category": "cafe",
+        "url": "https://www.lapaire-cafefriperie.com/",
+        "opening_hours": "Tu-Fr 09:00-21:00; Sa-Su 10:00-19:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/4494715189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14877,
+          46.21101
+        ]
+      },
+      "properties": {
+        "name": "La Vouivre",
+        "category": "cafe",
+        "url": "https://cafelavouivre.weebly.com/",
+        "opening_hours": "Tu-Fr 07:07-18:33; Sa,Su 07:37-18:33",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/2050878104"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14718,
+          46.21938
+        ]
+      },
+      "properties": {
+        "name": "Le Fix",
+        "category": "cafe",
+        "url": "https://lefix.ch/",
+        "opening_hours": "Mo-Fr 07:30-19:00; Sa-Su 08:00-17:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/3355866149"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.06886,
+          46.23064
+        ]
+      },
+      "properties": {
+        "name": "Le grain du coin par Sirochi",
+        "category": "cafe",
+        "url": "https://www.sirochi.fr/pages/le-grain-du-coin-par-sirochi-meyrin",
+        "opening_hours": "Mo-Fr 07:30-17:00; Sa 08:30-17:00; Su 09:00-12:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/9055191411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.11097,
+          46.25565
+        ]
+      },
+      "properties": {
+        "name": "Le Patriarche",
+        "category": "cafe",
+        "url": "http://www.bistrolepatriarche.com/",
+        "opening_hours": "Mo-Fr 07:00-23:00",
+        "tags": [
+          "laptop-friendly",
+          "open-late"
+        ],
+        "osmId": "node/4988587921"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13859,
+          46.19628
+        ]
+      },
+      "properties": {
+        "name": "Madame",
+        "category": "cafe",
+        "url": "https://www.madamecafe.ch/",
+        "opening_hours": "Mo-Fr 09:00-18:30 off; Sa-Su 09:30-18:30",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/6041013084"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14429,
+          46.19607
+        ]
+      },
+      "properties": {
+        "name": "Mame",
+        "category": "cafe",
+        "url": "https://mame.coffee/",
+        "opening_hours": "Mo-Fr 07:00-18:30; Sa-Su 08:00-18:30",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/5691791021"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14,
+          46.20724
+        ]
+      },
+      "properties": {
+        "name": "Mame",
+        "category": "cafe",
+        "url": "https://mame.coffee/",
+        "opening_hours": "Mo-Fr 08:00-17:30; Sa-Su 09:00-17:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/12291456746"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12482,
+          46.18689
+        ]
+      },
+      "properties": {
+        "name": "Montreux Jazz cafe",
+        "category": "cafe",
+        "url": "https://www.montreuxjazzcafe.com/fr/locations/geneve-pont-rouge/",
+        "opening_hours": "Mo-We 09:30-20:00; Th 09:30-22:00; Fr 09:30-21:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/12048868904"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13976,
+          46.20112
+        ]
+      },
+      "properties": {
+        "name": "Muller's Factory",
+        "category": "cafe",
+        "url": "https://www.mullersfactory.ch/",
+        "opening_hours": "Mo-Su",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/4287211195"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14811,
+          46.22148
+        ]
+      },
+      "properties": {
+        "name": "My Little Cup Genève",
+        "category": "cafe",
+        "url": "https://mylittlecup.ch/",
+        "tags": [
+          "laptop-friendly",
+          "outdoor-seating"
+        ],
+        "osmId": "node/2461284733"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.05463,
+          46.22959
+        ]
+      },
+      "properties": {
+        "name": "Novae",
+        "category": "cafe",
+        "opening_hours": "Mo-Fr 08:00-16:30",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/1421298504"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14204,
+          46.21116
+        ]
+      },
+      "properties": {
+        "name": "Oh Martine !",
+        "category": "cafe",
+        "url": "http://ohmartine.com/",
+        "opening_hours": "Mo-Fr 07:00-18:30; Sa,Su 07:30-18:30",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/11228858544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14672,
+          46.2014
+        ]
+      },
+      "properties": {
+        "name": "Pages & Sips",
+        "category": "cafe",
+        "url": "https://www.pagesandsips.com/",
+        "opening_hours": "Mo-We 08:00-18:00; Th-Fr 08:00-19:00; Sa 08:30-19:00; Su 09:00-18:00",
+        "tags": [
+          "outdoor-seating"
+        ],
+        "osmId": "node/11629852169"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15122,
+          46.21779
+        ]
+      },
+      "properties": {
+        "name": "Pavillon Plantamour",
+        "category": "cafe",
+        "url": "https://lalibellule.ch/",
+        "opening_hours": "We  14:00-18:00;Sa 14:00-18:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "way/82753404"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13712,
+          46.18781
+        ]
+      },
+      "properties": {
+        "name": "Pirojki",
+        "category": "cafe",
+        "url": "https://pirojki.ch/",
+        "opening_hours": "Mo-Th 09:00-21:00; Fr-Su 09:00-22:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/9497385132"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.235,
+          46.19659
+        ]
+      },
+      "properties": {
+        "name": "The Perfect Coffee",
+        "category": "cafe",
+        "url": "https://www.theperfectcoffee74.fr/",
+        "opening_hours": "Tu-Sa 08:30-23:00, Su 10:00-22:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/5314597122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14477,
+          46.20704
+        ]
+      },
+      "properties": {
+        "name": "White Rabbit 1",
+        "category": "cafe",
+        "url": "https://white-rabbit.ch/",
+        "opening_hours": "Mo-Fr 09:00-15:00; Sa-Su 09:00-16:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/9531144417"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13739,
+          46.21239
+        ]
+      },
+      "properties": {
+        "name": "Club des Amateurs d'Échecs de Genève (CAEG)",
+        "category": "club",
+        "url": "http://www.caeg.ch/",
+        "osmId": "node/4603454451"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13221,
+          46.20057
+        ]
+      },
+      "properties": {
+        "name": "3DD espace de concertation",
+        "category": "community-centre",
+        "url": "https://3ddge.org/",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/6563385577"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.18439,
+          46.16301
+        ]
+      },
+      "properties": {
+        "name": "Art’Salève",
+        "category": "community-centre",
+        "url": "https://etrembieres.fr/histoire-et-patrimoine-detrembieres/#card-900",
+        "osmId": "way/79295896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15072,
+          46.21179
+        ]
+      },
+      "properties": {
+        "name": "Association les Créateliers",
+        "category": "community-centre",
+        "url": "https://www.lescreateliers.ch/",
+        "opening_hours": "Mo-Fr 15:00-18:30",
+        "osmId": "node/4471312339"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0834,
+          46.22472
+        ]
+      },
+      "properties": {
+        "name": "Association Octopode",
+        "category": "community-centre",
+        "url": "https://sub-session.ch/",
+        "osmId": "node/9283037764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14163,
+          46.19158
+        ]
+      },
+      "properties": {
+        "name": "ATB - Espace de rencontres et d'activités pour adolescents",
+        "category": "community-centre",
+        "url": "https://cratb.ch/",
+        "osmId": "node/12817060736"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.24343,
+          46.18528
+        ]
+      },
+      "properties": {
+        "name": "Auditorium du Perrier",
+        "category": "community-centre",
+        "url": "http://www.annemasse.fr/Culture/Vie-culturelle/Salles-de-spectacles/Auditorium",
+        "osmId": "node/3721271879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13889,
+          46.2111
+        ]
+      },
+      "properties": {
+        "name": "Centre Culturel des Grottes",
+        "category": "community-centre",
+        "url": "https://www.instagram.com/centrecultureldesgrottes/",
+        "osmId": "node/13468247377"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.02224,
+          46.24484
+        ]
+      },
+      "properties": {
+        "name": "Centre Culturel Jean Monnet",
+        "category": "community-centre",
+        "url": "https://www.saint-genis-pouilly.fr/centre-culturel-jean-monnet",
+        "osmId": "way/121767396"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14434,
+          46.19548
+        ]
+      },
+      "properties": {
+        "name": "Centre de Formation Artistique et Littéraire (C–FAL)",
+        "category": "community-centre",
+        "url": "https://cfal.allyou.net/",
+        "osmId": "node/5859002813"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15748,
+          46.20133
+        ]
+      },
+      "properties": {
+        "name": "Centre de L’Espérance",
+        "category": "community-centre",
+        "url": "https://centre-esperance.ch/",
+        "osmId": "node/14213873501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13019,
+          46.21365
+        ]
+      },
+      "properties": {
+        "name": "Centre Municipal des Asters",
+        "category": "community-centre",
+        "opening_hours": "Mo-Fr 08:00-11:30,13:30-16:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/9637139544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.10544,
+          46.082
+        ]
+      },
+      "properties": {
+        "name": "Chartreuse de Pomier",
+        "category": "community-centre",
+        "url": "https://www.chartreuse-de-pomier.fr/",
+        "osmId": "way/79167066"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.23644,
+          46.18856
+        ]
+      },
+      "properties": {
+        "name": "Château Rouge",
+        "category": "community-centre",
+        "url": "http://www.chateau-rouge.net/",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/1148677425"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.22366,
+          46.19692
+        ]
+      },
+      "properties": {
+        "name": "Clos Babuty",
+        "category": "community-centre",
+        "url": "http://www.ambilly.fr/index.php/Sallescommunales?idpage=37&idmetacontenu=71&iddossiercontenu=21",
+        "osmId": "way/194713072"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12943,
+          46.17632
+        ]
+      },
+      "properties": {
+        "name": "Co-working Les Voisins 105",
+        "category": "community-centre",
+        "url": "https://www.voisins.ch/voisins-105-la-praille/",
+        "osmId": "node/6778971886"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14029,
+          46.21017
+        ]
+      },
+      "properties": {
+        "name": "Duplex : espace d'arts contemporains",
+        "category": "community-centre",
+        "url": "https://www.aduplex.ch/",
+        "osmId": "node/4226416641"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.23702,
+          46.1935
+        ]
+      },
+      "properties": {
+        "name": "École de Danse Laurence Ehly",
+        "category": "community-centre",
+        "url": "https://www.laurence-ehly.com/",
+        "osmId": "node/5323312132"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.24464,
+          46.19342
+        ]
+      },
+      "properties": {
+        "name": "École des Beaux Arts du Genevois",
+        "category": "community-centre",
+        "url": "http://www.annemasse.fr/Culture/Vie-culturelle/Ecole-des-Beaux-Arts",
+        "osmId": "way/86840118"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.24997,
+          46.20404
+        ]
+      },
+      "properties": {
+        "name": "École des Beaux Arts du Genevois",
+        "category": "community-centre",
+        "url": "http://www.annemasse.fr/Culture/Vie-culturelle/Ecole-des-Beaux-Arts",
+        "osmId": "way/187095808"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1335,
+          46.20809
+        ]
+      },
+      "properties": {
+        "name": "Espace de quartier Clos Voltaire",
+        "category": "community-centre",
+        "url": "https://www.geneve.ch/fr/espace-quartier-clos-voltaire",
+        "opening_hours": "Sa,Su 08:00-20:00",
+        "osmId": "way/79393890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14901,
+          46.21429
+        ]
+      },
+      "properties": {
+        "name": "Espace de quartier Pâquis",
+        "category": "community-centre",
+        "url": "https://www.geneve.ch/espace-quartier-paquis",
+        "osmId": "node/12136518189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14205,
+          46.18306
+        ]
+      },
+      "properties": {
+        "name": "Espace Diamono",
+        "category": "community-centre",
+        "url": "https://diamono.art/",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/4445647966"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12697,
+          46.19378
+        ]
+      },
+      "properties": {
+        "name": "Espace Gaimont",
+        "category": "community-centre",
+        "url": "http://www.ghpl.ch/",
+        "osmId": "node/11711173411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.08276,
+          46.25383
+        ]
+      },
+      "properties": {
+        "name": "Espace Jeunes",
+        "category": "community-centre",
+        "url": "https://www.prevessin-moens.fr/espace-jeunes",
+        "osmId": "node/9694648356"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.21275,
+          46.18927
+        ]
+      },
+      "properties": {
+        "name": "Espace Louis Simon",
+        "category": "community-centre",
+        "url": "http://www.gaillard.fr/loisirs-et-sports/les-installations-sportives/les-installations.html",
+        "osmId": "way/775703776"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14087,
+          46.20649
+        ]
+      },
+      "properties": {
+        "name": "Espace Saint-Gervais",
+        "category": "community-centre",
+        "url": "https://espace-saint-gervais.epg.ch/",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/13783179840"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.11402,
+          46.16982
+        ]
+      },
+      "properties": {
+        "name": "Espace Vélodrome",
+        "category": "community-centre",
+        "url": "https://www.plan-les-ouates.ch/lieux/espace-velodrome",
+        "osmId": "node/6268101373"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.25241,
+          46.19707
+        ]
+      },
+      "properties": {
+        "name": "Extravadanse",
+        "category": "community-centre",
+        "url": "http://extravadanse.fr/",
+        "opening_hours": "Mo-Fr 19:00-22:00; Sa-Su off",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/217600548"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.24181,
+          46.19925
+        ]
+      },
+      "properties": {
+        "name": "Extravadanse",
+        "category": "community-centre",
+        "url": "http://extravadanse.fr/",
+        "osmId": "way/185373603"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14136,
+          46.20462
+        ]
+      },
+      "properties": {
+        "name": "Halle Nord",
+        "category": "community-centre",
+        "url": "https://www.halle-nord.ch/",
+        "opening_hours": "Tu-Sa 14:00-18:00",
+        "osmId": "node/11608214594"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.08277,
+          46.1972
+        ]
+      },
+      "properties": {
+        "name": "Jardins de Mamajah",
+        "category": "community-centre",
+        "url": "https://jardinsdemamajah.ch/",
+        "osmId": "node/9969429217"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.08327,
+          46.19776
+        ]
+      },
+      "properties": {
+        "name": "Jardins de Mamajah",
+        "category": "community-centre",
+        "url": "https://jardinsdemamajah.ch/",
+        "osmId": "node/10141187917"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1404,
+          46.20996
+        ]
+      },
+      "properties": {
+        "name": "L'Almacén",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/LAlmac%C3%A9n-996238993740150/",
+        "osmId": "node/4092305614"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.20341,
+          46.24919
+        ]
+      },
+      "properties": {
+        "name": "L'Epicentre",
+        "category": "community-centre",
+        "url": "https://www.epicentre.ch/",
+        "osmId": "node/1507489482"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.31786,
+          46.19145
+        ]
+      },
+      "properties": {
+        "name": "La Grange",
+        "category": "community-centre",
+        "url": "https://lucinges.fr/vivre-a-lucinges/les-demarches/salle-communale/",
+        "osmId": "way/753776713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13784,
+          46.19905
+        ]
+      },
+      "properties": {
+        "name": "Le Commun",
+        "category": "community-centre",
+        "url": "https://scenes-culturelles.geneve.ch/lecommun/",
+        "osmId": "node/13598038732"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.26655,
+          46.20348
+        ]
+      },
+      "properties": {
+        "name": "Le Labo",
+        "category": "community-centre",
+        "url": "https://www.facebook.com/LE-LABO-1635144183439878/timeline/",
+        "osmId": "way/158620783"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2581,
+          46.17443
+        ]
+      },
+      "properties": {
+        "name": "Maison de la Citoyenneté",
+        "category": "community-centre",
+        "url": "http://www.vetraz-monthoux.fr/",
+        "opening_hours": "Mo,We-Th 08:30-12:00, 13:30-17:30; Tu 08:30-12:00, 13:30-18:30; Fr 08:30-16:00; Sa-Su off",
+        "osmId": "way/170047787"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0776,
+          46.23282
+        ]
+      },
+      "properties": {
+        "name": "MMM - Musique municipale de Meyrin",
+        "category": "community-centre",
+        "url": "https://www.musique-meyrin.ch/",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/9608498617"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.23116,
+          46.19317
+        ]
+      },
+      "properties": {
+        "name": "Villa du Parc",
+        "category": "community-centre",
+        "url": "https://www.villaduparc.org/",
+        "opening_hours": "Mo-Su 09:00-12:00, 14:00-18:30",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/78164796"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12707,
+          46.20572
+        ]
+      },
+      "properties": {
+        "name": "1203 Graines",
+        "category": "library",
+        "url": "https://www.1203graines.ch/",
+        "opening_hours": "Tu,Th,Fr 14:30-18:30; We 10:00-18:30; Sa 13:00-17:00",
+        "osmId": "node/9566924244"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14745,
+          46.19909
+        ]
+      },
+      "properties": {
+        "name": "Archives de la Ville de Genève",
+        "category": "library",
+        "url": "https://archives.geneve.ch/",
+        "opening_hours": "We 14:00-18:00; Th 08:30-17:00; PH off",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/12096967528"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13847,
+          46.17696
+        ]
+      },
+      "properties": {
+        "name": "BiblioQuartier des Grands-Hutins",
+        "category": "library",
+        "url": "https://www.bibliotheques-carouge.ch/",
+        "opening_hours": "Tu,Th,Fr 15:00-19:00; We,Sa 14:00-18:00; Su,Mo,PH off",
+        "osmId": "node/5787154695"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15643,
+          46.19093
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque \"Gérard Nordmann\"",
+        "category": "library",
+        "url": "https://comisra.ch/?service=bibliotheque",
+        "opening_hours": "\"Sur rendez-vous\"",
+        "osmId": "node/5823172785"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.20531,
+          46.12397
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque associative",
+        "category": "library",
+        "url": "https://bibliothequelamuraz.wordpress.com/",
+        "opening_hours": "Th 16:15-18:15",
+        "osmId": "way/219075042"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14828,
+          46.19977
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Braille Romande et livre parlé",
+        "category": "library",
+        "url": "https://abage.ch/association/bibliotheque-braille-romande-et-livre-parle-bbr/la-bbr-en-bref/",
+        "opening_hours": "Mo 14:00-17:00, Mo 09:00-12:00 \"réception\"; Tu-Th 09:00-12:00, 14:00-17:00; Fr 09:00-12:00, Fr 14:00-17:00 \"réception\"",
+        "osmId": "node/1765237415"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15014,
+          46.20065
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque centrale du Pouvoir Judiciaire",
+        "category": "library",
+        "url": "https://justice.ge.ch/justice/fr/contenu/bibliotheque-centrale",
+        "opening_hours": "Mo 13:30-17:00; Tu-Th 08:30-12:00, 13:30-17:00; Fr 08:30-12:00",
+        "osmId": "node/13604229398"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15531,
+          46.26518
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque communale de Genthod",
+        "category": "library",
+        "url": "https://www.genthod.ch/services-communaux/10877",
+        "opening_hours": "Mo 15:00-18:00; Tu 15:00-19:00; We 14:00-17:00; Th off; Fr 15:00-18:00; 2026 Aug 22, 2026 Sep 26, 2026 Oct 31, 2026 Nov 21, 2026 Dec 12 09:00-12:00 || Sa 09:00-12:00 \"1 fois par mois\"",
+        "osmId": "node/5795869553"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15066,
+          46.19835
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque d'art et d'archéologie",
+        "category": "library",
+        "url": "https://www.mahmah.ch/bibliotheque-art-et-archeologie",
+        "opening_hours": "Mo-Fr 10:00-18:00",
+        "osmId": "node/2169446013"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13697,
+          46.18525
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Carouge, Site des Promenades",
+        "category": "library",
+        "url": "https://www.bibliotheques-carouge.ch/",
+        "opening_hours": "Mo 10:00-12:00; Tu,Th 10:00-12:00,15:00-19:00; We,Fr 10:00-19:00; Sa 10:00-13:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "way/80962088"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14524,
+          46.19885
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Genève",
+        "category": "library",
+        "url": "https://www.bge-geneve.ch/",
+        "opening_hours": "Mo-Fr 09:00-18:00, Mo-Fr 18:00-22:00 \"Salle de lecture\"; Sa 09:00-12:00, Sa 12:00-17:00 \"Salle de lecture\"; PH off",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/7870954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13979,
+          46.20607
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de l'immobilier",
+        "category": "library",
+        "url": "https://biblioimmo.ch/",
+        "opening_hours": "Tu,We 14:00-18:00",
+        "osmId": "node/13609863360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14935,
+          46.22453
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de l'OMC",
+        "category": "library",
+        "url": "https://library.wto.org/",
+        "opening_hours": "Mo-Fr 09:00-13:00, 14:00-17:00",
+        "osmId": "node/13604229396"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15191,
+          46.19354
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de l'Université de Genève Uni CMU - Médecine",
+        "category": "library",
+        "url": "https://www.unige.ch/biblio/fr/infos/sites/cmu/",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa-Su 09:00-18:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/5817932832"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13952,
+          46.1952
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de l'Université de Genève Uni Mail",
+        "category": "library",
+        "url": "https://www.unige.ch/biblio/fr/infos/sites/mail/",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa-Su 09:00-18:00",
+        "tags": [
+          "open-late",
+          "wheelchair"
+        ],
+        "osmId": "node/5817960273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14504,
+          46.2028
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de la Cité",
+        "category": "library",
+        "url": "https://www.bm-geneve.ch/notice?id=h%3A%3Aaa289a02-9264-4f69-ab97-2db78893a685",
+        "opening_hours": "Tu-Fr 10:00-19:00, Sa 10:00-17:00, Nov-Apr: Su 13:00-17:00; PH off",
+        "osmId": "node/2169156779"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13207,
+          46.19987
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de la Jonction",
+        "category": "library",
+        "url": "https://www.bm-geneve.ch/notice?id=h%3A%3Ac8fba312-4cca-42a9-bb4a-32e4cbaa21e3",
+        "opening_hours": "Tu,Th,Fr 14:30-18:30; We 09:30-18:30; Sa 13:30-17:30; PH off",
+        "osmId": "node/2188913017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14544,
+          46.20255
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de la Société de Lecture",
+        "category": "library",
+        "url": "https://www.societe-de-lecture.ch/la-bibliotheque/accueil/",
+        "opening_hours": "Mo-Fr 09:00-18:30; Sa 09:00-12:00",
+        "osmId": "node/13609007822"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12704,
+          46.20573
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Saint-Jean",
+        "category": "library",
+        "url": "https://www.bm-geneve.ch/notice?id=h%3A%3A34907981-56aa-4578-9bc4-ba9c4d2d6eee",
+        "opening_hours": "Tu, Th-Fr 14:30-18:30; We 10:00-18:30; Sa 13:00-17:00; PH off",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/867374487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.08113,
+          46.21266
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque de Vernier-Village",
+        "category": "library",
+        "url": "https://www.vernier.ch/culture-sports-et-loisirs/culture/bibliotheques",
+        "opening_hours": "Mo 14:00-18:00; Tu 15:00-19:00; We 09:00-12:00,15:00-18:00; Th 13:00-18:00; Fr off; Sa 10:00-12:00; Su off",
+        "osmId": "node/1637937311"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.16594,
+          46.28021
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Boléro",
+        "category": "library",
+        "url": "https://www.versoix.ch/sites-bolero/bolero/bibliotheque/bibliotheque-1407",
+        "opening_hours": "Tu 15:00-18:00; We 10:00-12:00, 14:00-18:00; Th 15:00-19:00; Fr 15:00-18:00; Sa 10:00-16:00; Su,Mo,PH off",
+        "osmId": "node/5820647549"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1363,
+          46.22803
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du CICR",
+        "category": "library",
+        "url": "https://www.icrc.org/fr/la-bibliotheque-du-cicr",
+        "opening_hours": "Mo-Fr 09:00-13:00, Mo-Fr 13:00-17:00 \"sur rendez-vous\"",
+        "osmId": "node/13599246818"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15092,
+          46.21518
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du HCDH",
+        "category": "library",
+        "url": "https://www.ohchr.org/en/library",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/13611758123"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14629,
+          46.22815
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Jardin botanique de Genève",
+        "category": "library",
+        "url": "https://www.jardinbotaniquegeneve.ch/science/collections#bibliothque-scientifique",
+        "opening_hours": "Mo 13:30-16:30; Tu,Th,Fr 10:00-12:00,13:30-16:30; We 10:00-16:30; PH off",
+        "osmId": "node/976710557"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13898,
+          46.22562
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Musée Ariana",
+        "category": "library",
+        "url": "https://www.musee-ariana.ch/preparer-sa-visite/bibliotheque",
+        "opening_hours": "Mo off; Tu-Fr 10:00-12:00, 13:00-17:00; PH off",
+        "osmId": "node/13599246804"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13653,
+          46.19782
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Musée d'ethnographie",
+        "category": "library",
+        "url": "https://www.meg.ch/fr/bibliotheque",
+        "opening_hours": "Tu-Fr 11:00-18:00; PH off",
+        "osmId": "node/13592046658"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13329,
+          46.20769
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque du Musée Voltaire",
+        "category": "library",
+        "url": "https://www.bge-geneve.ch/horaires-acces/les-delices",
+        "opening_hours": "\"sur rendez-vous\"",
+        "osmId": "node/6246247351"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13307,
+          46.21183
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Filigrane",
+        "category": "library",
+        "url": "https://www.f-information.org/filigrane",
+        "opening_hours": "Mo-Tu, Th-Fr 14:00-18:00; We 10:00-12:00, 14:00-18:00; Sa 10:00-15:00",
+        "osmId": "node/4281452000"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.08108,
+          46.23251
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Forum Meyrin",
+        "category": "library",
+        "url": "https://meyrin.ch/fr/bibliotheque",
+        "opening_hours": "Tu,Th,Fr 10:00-12:00, 16:00-20:00; We 10:00-12:00, 14:00-20:00; Sa 10:00-17:00",
+        "osmId": "node/5806175538"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13946,
+          46.1754
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Haute école de gestion de Genève",
+        "category": "library",
+        "url": "https://www.hesge.ch/heg/campus/la-bibliotheque",
+        "opening_hours": "Mo-We 09:00-18:00; Th 08:00-20:00; Fr 08:00-17:00; Sa 09:00-17:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/2305284449"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15241,
+          46.19225
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Haute Ecole de Santé - site Champel",
+        "category": "library",
+        "url": "https://www.hesge.ch/heds/la-heds/bibliotheque",
+        "opening_hours": "Mo-Th 08:00-19:00; Fr 08:00-17:00",
+        "osmId": "node/13592764936"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13438,
+          46.18576
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Haute Ecole de Santé Caroubiers",
+        "category": "library",
+        "url": "https://www.hesge.ch/heds/la-heds/bibliotheque",
+        "opening_hours": "Mo, Tu, Th 08:30-12:30, 13:00-16:30",
+        "osmId": "node/13620648429"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14582,
+          46.19269
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Haute Ecole de Travail Social",
+        "category": "library",
+        "url": "https://www.hesge.ch/hets/campus/infotheque",
+        "opening_hours": "Mo-Fr 09:00-18:00; PH off",
+        "osmId": "node/13592764949"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14385,
+          46.22104
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque IHEID Geneva Graduate Institute",
+        "category": "library",
+        "url": "https://www.graduateinstitute.ch/library",
+        "opening_hours": "Mo-Fr 08:00-22:00, Sa 09:00-19:00, Su 09:00-19:00 \"IHEID community only\"; PH off \"reduced in summer, extended during examens\"",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13599246825"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1473,
+          46.19615
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Institut d'histoire de la Réformation",
+        "category": "library",
+        "url": "https://www.unige.ch/biblio/fr/disciplines/histoire-de-la-reforme/services-et-collections/",
+        "opening_hours": "Mo,We,Fr 08:00-12:00 \"sur rendez-vous\"",
+        "osmId": "node/13606660238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14339,
+          46.19414
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque interculturelle de la Croix-Rouge",
+        "category": "library",
+        "url": "https://www.croix-rouge-ge.ch/activites/personnes-migrantes/centre-dintegration-culturelle/bibliotheque-et-pret-de-livres",
+        "opening_hours": "Sep-Jun: Mo-Th 09:30-11:45,13:30-17:45, Sep-Jun: Fr 09:30-11:45, Sep-Jun: Sa 11:00-15:00, Jul-Aug: Mo-Th 09:30-11:45, Jul-Aug: Fr 09:30-11:45, Jul-Aug: Mo-Th 13:30-17:45",
+        "osmId": "node/5795812182"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.31962,
+          46.18997
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Michel Butor",
+        "category": "library",
+        "url": "https://www.bibliotheques-intermede.fr/mes-bibliotheques/lucinges-michel-butor",
+        "opening_hours": "Tu,Th 16:00-18:00; We 10:00-12:00, 15:00-18:00; Sa 09:30-12:30; Mo,Su off",
+        "osmId": "way/865773165"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.11267,
+          46.21101
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de Châtelaine",
+        "category": "library",
+        "url": "https://www.vernier.ch/culture-sports-et-loisirs/culture/bibliotheques",
+        "opening_hours": "closed",
+        "osmId": "node/5789035006"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.10997,
+          46.2103
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de Châtelaine",
+        "category": "library",
+        "url": "https://www.vernier.ch/culture-sports-et-loisirs/culture/bibliotheques",
+        "opening_hours": "Mo 15:00-19:00, Tu 14:00-18:00, We 09:00-13:00,14:00-18:00, Th 13:00-18:00; Fr,Sa,Su,PH off; 2026 Sep 01-2027 Jan 10 closed",
+        "osmId": "node/14220496579"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13082,
+          46.21286
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de la Servette",
+        "category": "library",
+        "url": "https://www.bm-geneve.ch/notice?id=h%3A%3A247731c9-55ae-4a24-ae09-156b5397bead",
+        "opening_hours": "Tu 15:00-19:00; We 10:00-18:00; Th 15:00-19:00; Fr 15:00-19:00, Sa 10:00-17:00; PH off",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/1804876751"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.11639,
+          46.18588
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de Lancy",
+        "category": "library",
+        "url": "https://biblio.lancy.ch/",
+        "opening_hours": "Tu 15:00-20:00, We 10:00-12:00,14:00-19:00, Th-Fr 15:00-19:00, Sa 10:00-12:00",
+        "osmId": "node/1925952397"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14103,
+          46.24356
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale de Pregny-Chambésy",
+        "category": "library",
+        "url": "https://www.pregny-chambesy.ch/servicescommunaux/8712",
+        "opening_hours": "Mo,Tu,Th 14:30-18:30; We,Fr-Su, PH off",
+        "osmId": "node/5787463383"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.16219,
+          46.20486
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale des Eaux-Vives",
+        "category": "library",
+        "url": "https://www.bm-geneve.ch/notice?id=h%3A%3A7319b4fb-0e9b-4a47-9cb2-589b2df7deb7",
+        "opening_hours": "Jul 2 - Aug 31 Tu, Th-Fr 09:00-13:00; We 09:00-17:00; Aug 19 - Jul 1 Tu, Th-Fr 14:30-18:30; We 10:30-18:30; Sa 13:30-17:30; PH off",
+        "osmId": "node/5795729544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14268,
+          46.19103
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale des Minoteries",
+        "category": "library",
+        "url": "https://www.bm-geneve.ch/notice?id=h%3A%3A5ad6d1fd-390f-4165-a6e5-6870b5421181",
+        "opening_hours": "Tu, Th-Fr 14:30-18:30; We 10:00-18:30; Sa 10:00-13:30; PH off",
+        "osmId": "node/2162831516"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14742,
+          46.21285
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Municipale des Pâquis",
+        "category": "library",
+        "url": "https://www.bm-geneve.ch/notice?id=h%3A%3Ad0908fbf-1617-4880-9bea-2a454afc9a0a",
+        "opening_hours": "Tu,Th,Fr 14:30-18:30; We 10:00-18:30; Sa 13:00-17:00; PH off",
+        "osmId": "node/2050793896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.22809,
+          46.18033
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale Le Petit Prince",
+        "category": "library",
+        "url": "https://www.etrembieres.fr/bibliotheque",
+        "opening_hours": "Mo 14:00-16:00; We 14:00-18:00; Sa 10:00-12:00; Tu,Th-Fr,Su off",
+        "osmId": "way/79295287"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.23217,
+          46.19208
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque municipale Pierre Goy",
+        "category": "library",
+        "url": "https://www.annemasse.fr/au-quotidien/culture-/-memoire/bibliotheques/bibliotheque-pierre-goy",
+        "opening_hours": "Mo-Tu 14:00-18:00; We 10:00-12:00, 14:00-18:00; Th,Su off; Fr-Sa 10:00-18:00",
+        "osmId": "node/5334913921"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13465,
+          46.22861
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque OMT",
+        "category": "library",
+        "url": "https://www.ilo.org/research-and-publications/ilo-library-knowledge-hub",
+        "opening_hours": "Mo-Fr 09:00-17:00 \"sur rendez-vous\"; PH off",
+        "osmId": "node/13604229400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14068,
+          46.17616
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Uni Arve - CUI Espace Battelle",
+        "category": "library",
+        "url": "https://www.unige.ch/biblio/fr/infos/sites/sciences/cui/",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa,Su 09:00-18:00; PH off",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13580541698"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13184,
+          46.19838
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Uni Arve Ernst & Lucie Schmidheiny",
+        "category": "library",
+        "url": "https://www.unige.ch/biblio/fr/infos/sites/sciences/",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa,Su 09:00-18:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/5817858411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1432,
+          46.19857
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Uni Arve Mathématiques Georges de Rham",
+        "category": "library",
+        "url": "https://www.unige.ch/biblio/fr/infos/sites/sciences/maths/",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/13580541700"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14035,
+          46.17596
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Uni Bastions - Espace Battelle",
+        "category": "library",
+        "url": "https://www.unige.ch/biblio/fr/infos/sites/bastions/",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa,Su 09:00-18:00; PH off",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/5817919385"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14444,
+          46.19963
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque Uni Bastions - Espace Jura",
+        "category": "library",
+        "url": "https://www.unige.ch/biblio/fr/infos/sites/bastions/",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa-Su 09:00-18:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13577504713"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.00349,
+          46.15499
+        ]
+      },
+      "properties": {
+        "name": "Bibliothèque-Ludothèque d'Avusy",
+        "category": "library",
+        "url": "https://biblio-avusy.info/NetBiblio/",
+        "opening_hours": "Tu 16:00-18:00; Th 17:30-18:30; PH,SH off",
+        "osmId": "node/13611758124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14648,
+          46.19526
+        ]
+      },
+      "properties": {
+        "name": "Centre d'iconographie de la Bibliothèque de Genève",
+        "category": "library",
+        "url": "http://www.bge-geneve.ch/iconographie/",
+        "opening_hours": "Mo off; Tu-Fr 09:00-12:00 \"sur rendez-vous\"",
+        "osmId": "node/2291497709"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15449,
+          46.19903
+        ]
+      },
+      "properties": {
+        "name": "Centre de documentation ADC",
+        "category": "library",
+        "url": "https://pavillon-adc.ch/centre-de-documentation/",
+        "opening_hours": "Mo-Fr \"sur rendez-vous\"",
+        "osmId": "node/13609863359"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13517,
+          46.17567
+        ]
+      },
+      "properties": {
+        "name": "Centre de documentation Madame-de-Staël",
+        "category": "library",
+        "url": "https://edu.ge.ch/secondaire2/cedoc-stael/accueil",
+        "opening_hours": "Mo,Tu,Th 08:00-17:15, We,Fr 08:00-16:15",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/6194714804"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14152,
+          46.201
+        ]
+      },
+      "properties": {
+        "name": "La Musicale",
+        "category": "library",
+        "url": "https://www.bge-geneve.ch/horaires-acces/la-musicale",
+        "opening_hours": "Mo off; Tu 15:00-19:00; We 14:00-18:00; Th 13:00-17:00; Fr 13:00-17:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/6246225216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.10975,
+          46.25445
+        ]
+      },
+      "properties": {
+        "name": "Médiathèque Le Châtelard",
+        "category": "library",
+        "url": "https://mediatheque.ferney-voltaire.fr/",
+        "opening_hours": "Tu 15:00-19:00; We 10:00-12:00,14:00-18:00; Th 15:00-18:00; Fr 15:00-19:00; Sa 09:30-13:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "way/107471175"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15209,
+          46.22078
+        ]
+      },
+      "properties": {
+        "name": "Secteur d'Information Documentaire Spécialisé du Musée d'histoire des sciences",
+        "category": "library",
+        "url": "https://institutions.ville-geneve.ch/fr/mhn/frontpage/bibliotheques-et-archives/",
+        "opening_hours": "Mo-We 09:00-12:00, 14:00-17:00; PH off",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/6191834820"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.06954,
+          46.13997
+        ]
+      },
+      "properties": {
+        "name": "Fabulien",
+        "category": "makerspace",
+        "osmId": "node/4950631274"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.11293,
+          46.25194
+        ]
+      },
+      "properties": {
+        "name": "Pangloss Labs Fablab / Fablab Pro",
+        "category": "makerspace",
+        "url": "https://panglosslabs.org/fab-lab",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/13503578295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1339,
+          46.18716
+        ]
+      },
+      "properties": {
+        "name": "Post Tenebras Lab",
+        "category": "makerspace",
+        "url": "https://www.posttenebraslab.ch/",
+        "osmId": "node/5891174416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14738,
+          46.22066
+        ]
+      },
+      "properties": {
+        "name": "SDG Solution Space",
+        "category": "makerspace",
+        "url": "https://sdgsolutionspace.org/",
+        "osmId": "node/10755286499"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.11613,
+          46.20456
+        ]
+      },
+      "properties": {
+        "name": "Campagne Masset",
+        "category": "park",
+        "url": "https://www.ge.ch/votations/20251130/doc/Brochure-VdG.pdf",
+        "osmId": "node/14308962845"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13999,
+          46.18349
+        ]
+      },
+      "properties": {
+        "name": "Cour Champendal",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/cour-champendal",
+        "osmId": "way/184353736"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14144,
+          46.18373
+        ]
+      },
+      "properties": {
+        "name": "Cour du Triangle",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-de-carouge-centre",
+        "opening_hours": "06:30-22:30",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "relation/2455418"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1524,
+          46.2043
+        ]
+      },
+      "properties": {
+        "name": "Jardin Anglais",
+        "category": "park",
+        "url": "https://www.geneve.com/en/see-do/jardin-anglais",
+        "osmId": "way/4272831"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.08169,
+          46.22724
+        ]
+      },
+      "properties": {
+        "name": "Jardin Botanique Alpin",
+        "category": "park",
+        "url": "https://meyrin.ch/jbam",
+        "opening_hours": "May 01-Sep 30: Mo-Su 08:30-21:00; Oct 01-Apr 30: Mo-Su 08:30-18:00",
+        "osmId": "way/171071124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14716,
+          46.22714
+        ]
+      },
+      "properties": {
+        "name": "Jardin botanique de Genève",
+        "category": "park",
+        "url": "https://www.jardinbotaniquegeneve.ch/",
+        "opening_hours": "Apr 01-Oct 24: Mo-Su 08:00-19:00; Oct 25-Mar 31: Mo-Su 08:00-17:00",
+        "tags": [
+          "free",
+          "wheelchair"
+        ],
+        "osmId": "relation/8224276"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.24881,
+          46.20308
+        ]
+      },
+      "properties": {
+        "name": "Jardin des Amours",
+        "category": "park",
+        "url": "http://www.vlg.fr/patrimoine",
+        "osmId": "way/331691147"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.07602,
+          46.22986
+        ]
+      },
+      "properties": {
+        "name": "Jardin des Disparus",
+        "category": "park",
+        "url": "https://jardindesdisparus.org/",
+        "osmId": "way/79134618"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13893,
+          46.18434
+        ]
+      },
+      "properties": {
+        "name": "Jardin du Musée",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/jardin-du-musee",
+        "opening_hours": "\"comme le musée\"",
+        "osmId": "way/184898474"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1478,
+          46.19679
+        ]
+      },
+      "properties": {
+        "name": "Jardin Georges-Haldas",
+        "category": "park",
+        "url": "https://www.geneve.ch/jardin-georges-haldas",
+        "osmId": "way/80299622"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13025,
+          46.17337
+        ]
+      },
+      "properties": {
+        "name": "La place haute du Bachet-de-Pesay",
+        "category": "park",
+        "url": "https://www.lancy.ch/la-place-haute-du-bachet-de-pesay-et-lepicerie-du-local",
+        "osmId": "way/851514365"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.17024,
+          46.17928
+        ]
+      },
+      "properties": {
+        "name": "Les Berges de Vessy",
+        "category": "park",
+        "url": "http://www.lesbergesdevessy.ch/",
+        "opening_hours": "Mo off; Tu-Fr 13:00-17:00; Sa-Su 10:00-17:00",
+        "osmId": "way/133002626"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14552,
+          46.18622
+        ]
+      },
+      "properties": {
+        "name": "Parc \"Noie tes puces\"",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-noie-tes-puces",
+        "osmId": "way/183229779"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12262,
+          46.19853
+        ]
+      },
+      "properties": {
+        "name": "Parc aux animaux",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-animalier-bois-batie",
+        "tags": [
+          "free"
+        ],
+        "osmId": "way/49300640"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15138,
+          46.22221
+        ]
+      },
+      "properties": {
+        "name": "Parc Barton",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-barton",
+        "osmId": "node/975414510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13902,
+          46.17757
+        ]
+      },
+      "properties": {
+        "name": "Parc Battelle",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-battelle",
+        "osmId": "node/14181707729"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.23691,
+          46.19126
+        ]
+      },
+      "properties": {
+        "name": "Parc Clemenceau",
+        "category": "park",
+        "url": "https://www.annemasse.fr/au-quotidien/travaux-amenagements-et-grands-projets/amenagements/parc-clemenceau-un-lieu-de-detente-et-de-promenade-en-plein-centre-ville",
+        "osmId": "way/126986313"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.16029,
+          46.19614
+        ]
+      },
+      "properties": {
+        "name": "Parc de Contamines",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-contamines",
+        "osmId": "way/33203358"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13778,
+          46.2249
+        ]
+      },
+      "properties": {
+        "name": "Parc de l'Ariana",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-ariana",
+        "osmId": "node/13764446244"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1414,
+          46.22735
+        ]
+      },
+      "properties": {
+        "name": "Parc de l'Ariana",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-ariana",
+        "osmId": "relation/11823781"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13693,
+          46.18209
+        ]
+      },
+      "properties": {
+        "name": "Parc de la 6e Tour",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-de-la-6e-tour",
+        "osmId": "way/84303291"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13996,
+          46.18449
+        ]
+      },
+      "properties": {
+        "name": "Parc de la Mairie",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-de-la-mairie",
+        "opening_hours": "sunrise-sunset",
+        "osmId": "way/184504731"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15293,
+          46.22077
+        ]
+      },
+      "properties": {
+        "name": "Parc de la Perle-du-Lac",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-perle",
+        "osmId": "node/13453476094"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15234,
+          46.21979
+        ]
+      },
+      "properties": {
+        "name": "Parc de la Perle-du-Lac",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-perle",
+        "osmId": "node/13453476096"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.17024,
+          46.2894
+        ]
+      },
+      "properties": {
+        "name": "Parc de Port Choiseul",
+        "category": "park",
+        "opening_hours": "Mo-Su 08:00-22:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/400678701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15161,
+          46.1809
+        ]
+      },
+      "properties": {
+        "name": "Parc des \"Ponettes\"",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-du-val-darve",
+        "osmId": "way/184504732"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13349,
+          46.18772
+        ]
+      },
+      "properties": {
+        "name": "Parc des Caroubiers",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-des-caroubiers",
+        "osmId": "way/132644837"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13329,
+          46.20764
+        ]
+      },
+      "properties": {
+        "name": "Parc des Délices",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-delices",
+        "osmId": "way/81483001"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.16902,
+          46.1876
+        ]
+      },
+      "properties": {
+        "name": "Parc des Falaises",
+        "category": "park",
+        "url": "https://chene-bougeries.ch/culture-sport-et-loisirs/parcs-communaux/",
+        "osmId": "way/200149458"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.11776,
+          46.21155
+        ]
+      },
+      "properties": {
+        "name": "Parc des Franchises",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-franchises",
+        "osmId": "way/82082993"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.22468,
+          46.1759
+        ]
+      },
+      "properties": {
+        "name": "Parc des Frères Grenat",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/739538500"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1428,
+          46.18338
+        ]
+      },
+      "properties": {
+        "name": "Parc des Halles",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-des-halles",
+        "opening_hours": "open; sunset+ closed",
+        "osmId": "way/84231391"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.24121,
+          46.20469
+        ]
+      },
+      "properties": {
+        "name": "Parc des Iles du Foron",
+        "category": "park",
+        "url": "http://www.vlg.fr/parcs-et-equipements",
+        "osmId": "way/160432585"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.15317,
+          46.18549
+        ]
+      },
+      "properties": {
+        "name": "Parc du Boulodrome",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-du-boulodrome",
+        "osmId": "node/8489025015"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.12551,
+          46.23133
+        ]
+      },
+      "properties": {
+        "name": "Parc du Château-Pictet",
+        "category": "park",
+        "url": "https://www.grand-saconnex.ch/vivre-au-grand-saconnex/environnement-et-nature/espaces-verts/parc-du-chateau-pictet",
+        "osmId": "way/133661208"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2082,
+          46.18915
+        ]
+      },
+      "properties": {
+        "name": "Parc du Petit Vallard",
+        "category": "park",
+        "url": "https://www.gaillard.fr/parc-du-petit-vallard/",
+        "opening_hours": "Jan-Jun, Sep-Dec 08:00-20:00; Jul-Aug 08:00-20:00",
+        "osmId": "way/207376079"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14455,
+          46.18095
+        ]
+      },
+      "properties": {
+        "name": "Parc Ducrest",
+        "category": "park",
+        "url": "https://www.carouge.ch/lieux/parc-ducrest",
+        "osmId": "way/84231402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.13077,
+          46.20969
+        ]
+      },
+      "properties": {
+        "name": "Parc Geisendorf",
+        "category": "park",
+        "url": "https://www.geneve.ch/parc-geisendorf",
+        "osmId": "relation/12910907"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.17696,
+          46.20119
+        ]
+      },
+      "properties": {
+        "name": "Parc Grange-Canard",
+        "category": "park",
+        "url": "https://www.chene-bougeries.ch/parcs-communaux",
+        "osmId": "way/88302030"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.11864,
+          46.2089
+        ]
+      },
+      "properties": {
+        "name": "Parc Gustave-et-Léonard Hentsch",
+        "category": "park",
+        "url": "http://parc-hentsch.ch/",
+        "osmId": "way/176952118"
+      }
+    }
+  ]
+}

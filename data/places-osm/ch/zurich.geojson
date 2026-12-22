@@ -1,0 +1,3570 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5176,
+          47.38887
+        ]
+      },
+      "properties": {
+        "name": "Ahoi!",
+        "category": "cafe",
+        "url": "https://www.ahoi-ladencafe.ch/",
+        "opening_hours": "Mo-Fr 10:00-18:00; Sa 09:00-16:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/11813857616"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50673,
+          47.40826
+        ]
+      },
+      "properties": {
+        "name": "Alumni Lounge",
+        "category": "cafe",
+        "url": "https://alumnilounge.ch/",
+        "opening_hours": "Mo-Fr 08:00-19:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/418745367"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52437,
+          47.38705
+        ]
+      },
+      "properties": {
+        "name": "Ambrosi",
+        "category": "cafe",
+        "url": "https://www.ambrosi.ch/",
+        "opening_hours": "Mo-Fr 11:30-22:30; Sa 11:00-22:30; Su 10:00-22:30",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/683404164"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5443,
+          47.37126
+        ]
+      },
+      "properties": {
+        "name": "Andorra",
+        "category": "cafe",
+        "url": "https://www.andorra.ch/",
+        "opening_hours": "Mo-Th 17:00-24:00; Fr-Sa 16:00-02:00; Su 14:00-22:00",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/370844160"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55281,
+          47.37349
+        ]
+      },
+      "properties": {
+        "name": "Apo THEKE",
+        "category": "cafe",
+        "url": "https://www.apotheke-zh.ch/",
+        "opening_hours": "Mo-Fr 08:00-22:00, Sa 09:00-16:00",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/4035706224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55902,
+          47.43083
+        ]
+      },
+      "properties": {
+        "name": "Arb & Art",
+        "category": "cafe",
+        "url": "https://arb-art.com/",
+        "opening_hours": "Mo-Th 06:00-23:00, Fr-Sa 06:00-02:00, Su 08:00-23:00",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/12133346935"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.45371,
+          47.27854
+        ]
+      },
+      "properties": {
+        "name": "Babas Cup",
+        "category": "cafe",
+        "url": "https://babas-cup.ch/",
+        "opening_hours": "Mo,Su off; Tu-Sa 08:00-16:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/11268546040"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53436,
+          47.37309
+        ]
+      },
+      "properties": {
+        "name": "Babu's Bakery & Coffeehouse",
+        "category": "cafe",
+        "url": "https://www.babus.ch/",
+        "opening_hours": "Mo-Fr 07:00-17:00; Su 09:00-17:00; Sa 08:00-18:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/595136362"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.49176,
+          47.37524
+        ]
+      },
+      "properties": {
+        "name": "Bäckerei Café Fellenberg",
+        "category": "cafe",
+        "url": "https://www.quartierbeck.ch/fellenberg.php",
+        "opening_hours": "Mo-Fr 07:00-18:30; Sa 07:00-17:00; Su 08:00-17:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/3620863226"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.48105,
+          47.40636
+        ]
+      },
+      "properties": {
+        "name": "Bäckerei Café Frankental",
+        "category": "cafe",
+        "url": "https://albisbeck.ch/cafe/albis-beck-cafe-zuerich-hoengg/",
+        "opening_hours": "Mo-Fr 06:30-18:30; Sa 07:00-17:00; Su 08:00-17:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/2100498784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5594,
+          47.4143
+        ]
+      },
+      "properties": {
+        "name": "Bagelboys",
+        "category": "cafe",
+        "url": "https://www.bagelboys.ch/",
+        "opening_hours": "Mo-Fr 07:00-18:00; Sa-Su 08:00-14:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/4414546006"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54515,
+          47.36709
+        ]
+      },
+      "properties": {
+        "name": "Belcafe",
+        "category": "cafe",
+        "url": "https://www.belcafe.ch/",
+        "opening_hours": "Mo-Fr 06:00-23:00; Sa,Su 07:00-23:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/272354078"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5462,
+          47.36508
+        ]
+      },
+      "properties": {
+        "name": "Bernhard Bar Cafe",
+        "category": "cafe",
+        "url": "https://www.opernhaus.ch/home/opernhausgastronomie/bernhard-bar-cafe/",
+        "opening_hours": "Tu-Su 11:00-23:30",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/9178520572"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.43958,
+          47.45176
+        ]
+      },
+      "properties": {
+        "name": "Bistro Neuland",
+        "category": "cafe",
+        "url": "https://neuland-kirche.ch/Neuland-Bistro",
+        "opening_hours": "We-Fr 14:00-17:00",
+        "tags": [
+          "laptop-friendly",
+          "outdoor-seating"
+        ],
+        "osmId": "node/13523658559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54776,
+          47.36629
+        ]
+      },
+      "properties": {
+        "name": "Bistro Park Stadelhofen",
+        "category": "cafe",
+        "url": "https://www.stadelhofen-park.ch/",
+        "opening_hours": "Mar-Oct: Mo-Su 11:00-24:00 \"bei schönem Wetter\"",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/442522931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54094,
+          47.37896
+        ]
+      },
+      "properties": {
+        "name": "Bistro Spitz",
+        "category": "cafe",
+        "url": "https://restaurantspitz.ch/",
+        "opening_hours": "Tu,We,Fr 10:00-17:00; Th 10:00-18:00; Sa,Su 10:00-17:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/7655574678"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.48467,
+          47.38688
+        ]
+      },
+      "properties": {
+        "name": "Bistro uf em Chilehügel",
+        "category": "cafe",
+        "url": "https://reformiert-zuerich.ch/kirchenkreise/neun/bistro-ufem-chilehuegel",
+        "opening_hours": "Mo-We, Fr 09:00-16:00; Th 09:00-22:00",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/9909005887"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.49635,
+          47.37456
+        ]
+      },
+      "properties": {
+        "name": "Bode Bäckerei-Konditorei",
+        "category": "cafe",
+        "url": "https://www.bode-baeckerei.ch/",
+        "opening_hours": "Mo-Fr 06:00-18:00; Sa 07:00-16:00",
+        "tags": [
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/2329582473"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.58211,
+          47.31782
+        ]
+      },
+      "properties": {
+        "name": "BonnieFit",
+        "category": "cafe",
+        "url": "http://fit.bonnie.ch/",
+        "opening_hours": "Mo-Th 07:00-22:00; Fr 07:00-20:00; Sa 08:00-18:00; Su 09:00-18:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/5791885828"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54664,
+          47.37592
+        ]
+      },
+      "properties": {
+        "name": "bQm Kulturcafé & Bar",
+        "category": "cafe",
+        "url": "https://www.bqm-bar.ch/",
+        "opening_hours": "Mo-Fr 13:00-23:00; Sa,Su,PH off",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/321364221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52528,
+          47.3728
+        ]
+      },
+      "properties": {
+        "name": "Bros Beans & Beats",
+        "category": "cafe",
+        "url": "https://www.brosbeansbeats.ch/",
+        "opening_hours": "Mo-Fr 08:00-19:00; Sa-Su 10:00-18:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/5559734861"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.47746,
+          47.41389
+        ]
+      },
+      "properties": {
+        "name": "CaBaRe",
+        "category": "cafe",
+        "url": "https://cabare.ch/",
+        "opening_hours": "Tu-Th 08:00-14:00, Tu-Th 17:00-20:00, Fr,Sa 08:00-14:00, Fr,Sa 17:00-22:00, Su 08:00-14:00; Mo off",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/317216403"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54406,
+          47.37165
+        ]
+      },
+      "properties": {
+        "name": "Cabaret Voltaire",
+        "category": "cafe",
+        "url": "https://www.cabaretvoltaire.ch/",
+        "opening_hours": "Tu-Th 17:00-23:00; Fr-Sa 13:30-24:00; Su 13:30-18:00",
+        "tags": [
+          "laptop-friendly",
+          "open-late"
+        ],
+        "osmId": "way/75803849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54437,
+          47.37149
+        ]
+      },
+      "properties": {
+        "name": "Café & Conditorei 1842",
+        "category": "cafe",
+        "url": "https://www.cafe1842.ch/",
+        "opening_hours": "Mo-Su 09:00-19:00",
+        "tags": [
+          "laptop-friendly",
+          "outdoor-seating"
+        ],
+        "osmId": "node/370843777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53611,
+          47.38865
+        ]
+      },
+      "properties": {
+        "name": "Café des Amis",
+        "category": "cafe",
+        "url": "https://www.desamis.ch/",
+        "opening_hours": "Mo-We 08:00-23:00; Th-Fr 08:00-24:00; Sa 09:00-24:00; Su 09:00-18:00",
+        "tags": [
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/1895863272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53148,
+          47.38511
+        ]
+      },
+      "properties": {
+        "name": "Café Lang",
+        "category": "cafe",
+        "url": "https://www.cafe-lang.ch/",
+        "opening_hours": "Mo-We 08:00-21:00; Th-Fr 08:00-23:00; Sa 09:00-21:00; Su 10:00-16:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/582819804"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5396,
+          47.37783
+        ]
+      },
+      "properties": {
+        "name": "Cafe Oscar",
+        "category": "cafe",
+        "url": "https://www.cafe-oscar.ch/",
+        "opening_hours": "Sa-We 06:00-21:00, Th-Sa 06:00-22:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/4424600900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51099,
+          47.39232
+        ]
+      },
+      "properties": {
+        "name": "Collective Bakery",
+        "category": "cafe",
+        "url": "https://collectivebakery.ch/",
+        "opening_hours": "Mo-Fr 08:00-15:00; Sa,Su 09:00-15:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/9861025948"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5213,
+          47.37415
+        ]
+      },
+      "properties": {
+        "name": "DuBischDra - Board Game Café",
+        "category": "cafe",
+        "url": "https://dubischdra.ch/de/brettspiel-cafe",
+        "opening_hours": "Mo 07:00-14:00; Tu-Th 07:00-23:00; Fr 07:00-00:00; Sa 09:00-00:00; Su 09:00-18:00",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/1069585320"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4235,
+          47.38148
+        ]
+      },
+      "properties": {
+        "name": "GnussEgge am Schäflibach",
+        "category": "cafe",
+        "url": "https://gnussegge.ch/",
+        "opening_hours": "Mo-We 08:30-17:00; Th-Fr 08:30-23:00; Sa 09:00-14:00",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/12308246013"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54368,
+          47.37268
+        ]
+      },
+      "properties": {
+        "name": "Henrici",
+        "category": "cafe",
+        "url": "https://www.cafe-henrici.ch/",
+        "opening_hours": "Mo 08:00-22:00; Tu-Th 08:00-23:00; Fr 08:00-24:00; Sa 08:00-24:00; Su 08:00-22:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/633601362"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53972,
+          47.37848
+        ]
+      },
+      "properties": {
+        "name": "Il Baretto",
+        "category": "cafe",
+        "url": "https://stores.ilbaretto.ch/",
+        "opening_hours": "Mo-We 05:30-22:00; Th,Fr 05:30-23:00; Sa 06:00-23:00; Su 06:00-22:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/4424600906"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53193,
+          47.37214
+        ]
+      },
+      "properties": {
+        "name": "Kraftwerk",
+        "category": "cafe",
+        "url": "https://www.kraftwerk.coffee/",
+        "opening_hours": "Mo-We 08:00-22:00; Th-Fr 08:00-24:00; Sa-Su off",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/5516953836"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5532,
+          47.35463
+        ]
+      },
+      "properties": {
+        "name": "KulturCafé WHISper",
+        "category": "cafe",
+        "url": "https://www.whisper.zuerich/",
+        "opening_hours": "Tu-Th 08:00-17:00; Fr 08:00-22:00; Sa 09:00-22:00; Su,PH off",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/13184311165"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51932,
+          47.33891
+        ]
+      },
+      "properties": {
+        "name": "Olive",
+        "category": "cafe",
+        "url": "https://oliveladencafe.ch/",
+        "opening_hours": "Mo-We 08:00-20:00; Th-Sa 08:00-22:00; Su off",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/6652974153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53478,
+          47.36174
+        ]
+      },
+      "properties": {
+        "name": "Quai Café",
+        "category": "cafe",
+        "url": "https://www.quaicafe.ch/",
+        "opening_hours": "Mo-Fr 07:00-22:00",
+        "tags": [
+          "laptop-friendly",
+          "open-late",
+          "outdoor-seating"
+        ],
+        "osmId": "node/9553599374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53407,
+          47.37724
+        ]
+      },
+      "properties": {
+        "name": "Radix",
+        "category": "cafe",
+        "url": "https://radixweb.ch/shop-zuerich",
+        "opening_hours": "Mo-Fr 07:00-17:00; Sa 09:00-17:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/6937911085"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54261,
+          47.37208
+        ]
+      },
+      "properties": {
+        "name": "Rathaus-Café",
+        "category": "cafe",
+        "url": "https://www.rathauscafe.ch/",
+        "opening_hours": "Mo-We 07:30-22:00; Th,Fr 07:30-23:00; Sa 10:30-23:00; Su 10:30-19:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/331179800"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55767,
+          47.35467
+        ]
+      },
+      "properties": {
+        "name": "Spuntino",
+        "category": "cafe",
+        "url": "https://spuntino.ch/",
+        "opening_hours": "Mo-Fr 07:00-23:00, Sa 07:30-22:00, Su 09:00-21:00",
+        "tags": [
+          "open-late",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/11843562096"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51473,
+          47.38752
+        ]
+      },
+      "properties": {
+        "name": "Steiner",
+        "category": "cafe",
+        "url": "https://www.flughafebeck.ch/standorte/zuerich-pfingstweidpark/",
+        "opening_hours": "Mo-Fr 06:30-18:30; Sa 07:00-15:00; Su 08:00-16:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair",
+          "outdoor-seating"
+        ],
+        "osmId": "node/3193583426"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53603,
+          47.37278
+        ]
+      },
+      "properties": {
+        "name": "Cevi Zürich",
+        "category": "community-centre",
+        "url": "https://cevizuerich.ch/",
+        "opening_hours": "Tu-Sa 10:00-17:00",
+        "osmId": "node/5297517017"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53576,
+          47.34342
+        ]
+      },
+      "properties": {
+        "name": "Dock18",
+        "category": "community-centre",
+        "url": "https://dock18.ch/",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/364423877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53934,
+          47.38331
+        ]
+      },
+      "properties": {
+        "name": "Dynamo",
+        "category": "community-centre",
+        "url": "https://www.dynamo.ch/",
+        "opening_hours": "\"working space: We-Fr 14:00-20:00/21:00, Sa 14:00-19:00\"",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/32533985"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.49681,
+          47.4234
+        ]
+      },
+      "properties": {
+        "name": "Essen für alle",
+        "category": "community-centre",
+        "url": "https://www.essenfueralle.org/",
+        "opening_hours": "Sa 11:00-16:00",
+        "osmId": "node/14330715460"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5345,
+          47.38448
+        ]
+      },
+      "properties": {
+        "name": "Feministisches Streikhaus",
+        "category": "community-centre",
+        "url": "https://streikhaus.ch/",
+        "opening_hours": "\"Jeden Freitag 17:00-19:00 ist Streiki-Kiosk: Infos zum Haus erhalten, in der Bibliothek oder im Gratisladen stöbern, Mate trinken. Danach gibts ab 18:30 leckeres Soli-Znacht. Ausserdem ist das Haus auch immer während Veranstaltungen geöffnet.\"",
+        "osmId": "node/12092189920"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52804,
+          47.31564
+        ]
+      },
+      "properties": {
+        "name": "Freizeitanlage Werd",
+        "category": "community-centre",
+        "url": "http://freizeitanlage-werd.ch/",
+        "opening_hours": "Mo 14:00-21:00; Tu 14:00-21:00; We 14:00-17:00",
+        "osmId": "way/155439646"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.38833,
+          47.46248
+        ]
+      },
+      "properties": {
+        "name": "Gemeinde und Kirchgemeindehaus",
+        "category": "community-centre",
+        "url": "https://www.otelfingen.ch/",
+        "opening_hours": "Mo 08:00-11:30,14:00-16:20; Tu 08:00-11:30,14:00-18:00; We 08:00-11:30,14:00-16:30; Th 08:00-11:30,14:00-16:30; Fr 08:00-13:30",
+        "osmId": "way/419325345"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51089,
+          47.42466
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Affoltern",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-affoltern/",
+        "opening_hours": "Mo 08:30-11:30; Tu,We 08:30-12:00,14:00-18:00; Th 08:30-12:00,14:00-20:30; Fr 08:30-12:00,14:00-18:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/5174433234"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.48613,
+          47.3801
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Bachwiesen",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-bachwiesen/",
+        "opening_hours": "Tu,We,Fr 14:00-17:00",
+        "osmId": "node/5174433238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5347,
+          47.39905
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Buchegg",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-buchegg/",
+        "opening_hours": "Tu-Fr 14:00-18:00; Th off",
+        "osmId": "node/5174433237"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.48972,
+          47.39592
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Grünau",
+        "category": "community-centre",
+        "url": "https://www.gz-zh.ch/gz-gruenau/",
+        "opening_hours": "Tu-Fr 14:00-17:30",
+        "osmId": "node/5174433236"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5038,
+          47.36733
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Heuried",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-heuried/",
+        "opening_hours": "Tu-Fr 14:00-18:00",
+        "osmId": "way/54175095"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.59178,
+          47.40253
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Hirzenbach",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-hirzenbach/",
+        "opening_hours": "Tu-Th 14:00-18:00, Fr 15:00-19:00",
+        "osmId": "way/102459618"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.49729,
+          47.40227
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Höngg",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-hoengg/",
+        "opening_hours": "Th-Fr 10:00-12:00, We-Th 14:00-17:00, Fr 14:00-18:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/5635232927"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4765,
+          47.41388
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Höngg, Standort Rütihof",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-affoltern/",
+        "opening_hours": "We 14:00-17:00; Fr 09:30-12:00,13:00-17:00",
+        "osmId": "node/10731134997"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51414,
+          47.32617
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Leimbach",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-leimbach/",
+        "opening_hours": "We 10:00-12:00,Tu-Fr 14:00-18:00; Th off",
+        "osmId": "node/7111504233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.47258,
+          47.38848
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Loogarten",
+        "category": "community-centre",
+        "url": "https://www.gz-zh.ch/gz-loogarten/",
+        "opening_hours": "Tu-Fr 14:00-17:30",
+        "osmId": "node/5173009855"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.48793,
+          47.3875
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Loogarten - Standort Badenerstrasse",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-loogarten/",
+        "opening_hours": "Tu-Th 14:30-18:00; Mo,Fr off",
+        "osmId": "node/10739464882"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54576,
+          47.40782
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Oerlikon",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-oerlikon/",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/88016797"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55405,
+          47.35918
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Riesbach",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-riesbach/",
+        "opening_hours": "Tu-Fr 14:00-18:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "way/74464569"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.47178,
+          47.43123
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Roos",
+        "category": "community-centre",
+        "url": "https://gzroos.ch/",
+        "opening_hours": "Mo-Th 08:30-12:00,13:30-16:00; Fr 08:30-12:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/31664642"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53623,
+          47.38672
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Schindlergut",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-schindlergut/",
+        "opening_hours": "Tu,Fr 10:30-18:00; We,Th 10:30-18:00",
+        "osmId": "way/39425221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54436,
+          47.4246
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Seebach",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-seebach/",
+        "opening_hours": "Tu, Fr 08:30-11:30, We-Th 14:00-17:00",
+        "osmId": "way/251203235"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51994,
+          47.39312
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Wipkingen",
+        "category": "community-centre",
+        "url": "https://www.gz-zh.ch/gz-wipkingen/",
+        "opening_hours": "Tu 10:00-12:00; We-Th 10:00-12:00, 14:00-17:00",
+        "osmId": "node/5677763324"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53583,
+          47.34501
+        ]
+      },
+      "properties": {
+        "name": "Gemeinschaftszentrum Wollishofen",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-wollishofen/",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "osmId": "way/145483560"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.56796,
+          47.42159
+        ]
+      },
+      "properties": {
+        "name": "Graffland",
+        "category": "community-centre",
+        "url": "https://graffland.ch/",
+        "opening_hours": "We,Th 14:00-20:00; Fr 14:00-23:00; Sa 10:00-23:00; Su 10:00-19:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1380263581"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55625,
+          47.36943
+        ]
+      },
+      "properties": {
+        "name": "GZ Hottingen",
+        "category": "community-centre",
+        "url": "https://gz-zh.ch/gz-hottingen/",
+        "opening_hours": "Tu-Th 10:00-13:00, Fr 14:00-17:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/1701214482"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53937,
+          47.36819
+        ]
+      },
+      "properties": {
+        "name": "Huus Foif",
+        "category": "community-centre",
+        "url": "https://huus-foif.com/",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13283986675"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53269,
+          47.36296
+        ]
+      },
+      "properties": {
+        "name": "ICZ Gemeindezentrum",
+        "category": "community-centre",
+        "url": "https://www.icz.org/",
+        "opening_hours": "Mo-Th 07:30-22:45; Fr 07:30-14:00; Sa off; Su 11:30-22:45",
+        "tags": [
+          "open-late",
+          "wheelchair"
+        ],
+        "osmId": "way/32986272"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54859,
+          47.4057
+        ]
+      },
+      "properties": {
+        "name": "insieme Kulturlokal",
+        "category": "community-centre",
+        "url": "https://insieme-zuerich.ch/",
+        "opening_hours": "We-Fr 16:00-21:00; Sa 14:00-22:00; Su 10:00-17:00; Mo-Tu off",
+        "tags": [
+          "open-late",
+          "wheelchair"
+        ],
+        "osmId": "node/10893341784"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52245,
+          47.38637
+        ]
+      },
+      "properties": {
+        "name": "Jenseits Ruhepol",
+        "category": "community-centre",
+        "url": "https://www.jenseitsimviadukt.ch/",
+        "opening_hours": "Tu-We 11:00-18:00; Th-Fr 11:00-23:00",
+        "tags": [
+          "open-late",
+          "wheelchair"
+        ],
+        "osmId": "node/683404093"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.461,
+          47.37273
+        ]
+      },
+      "properties": {
+        "name": "Jugendtreff",
+        "category": "community-centre",
+        "url": "https://jugendarbeit-uitikon.ch/",
+        "opening_hours": "Mo 11:45-14:00; We 11:45-17:00; Fr 17:00-22:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/12639518929"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.63043,
+          47.42212
+        ]
+      },
+      "properties": {
+        "name": "Jugendtreff Brüttisellen",
+        "category": "community-centre",
+        "url": "https://www.ojawb.ch/",
+        "opening_hours": "Fr 17:00-22:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/13165970124"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50279,
+          47.37444
+        ]
+      },
+      "properties": {
+        "name": "Kafi Klick",
+        "category": "community-centre",
+        "url": "https://kaficlick.ch/",
+        "opening_hours": "Mo-We,Fr 14:00-18:00; Th 14:00-18:00 \"nur Frauen/solo mujeres/women only\"",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/1460272515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5411,
+          47.31803
+        ]
+      },
+      "properties": {
+        "name": "Kirchgemeindehaus",
+        "category": "community-centre",
+        "url": "https://refkilch.ch/",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/99238230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54491,
+          47.37027
+        ]
+      },
+      "properties": {
+        "name": "Kulturhaus Helferei",
+        "category": "community-centre",
+        "url": "https://www.kulturhaus-helferei.ch/",
+        "opening_hours": "08:00-22:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/11166524802"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52986,
+          47.37705
+        ]
+      },
+      "properties": {
+        "name": "Labyrinthplatz",
+        "category": "community-centre",
+        "url": "https://www.labyrinthplatz.ch/",
+        "opening_hours": "24/7",
+        "tags": [
+          "free",
+          "open-late"
+        ],
+        "osmId": "way/121597493"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5445,
+          47.37477
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek",
+        "category": "community-centre",
+        "url": "https://www.pbz.ch/standorte/standorte-und-oeffnungszeiten/altstadt/",
+        "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-16:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/7233487508"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53401,
+          47.38479
+        ]
+      },
+      "properties": {
+        "name": "Photobastei 2.0",
+        "category": "community-centre",
+        "url": "https://www.photobastei.ch/",
+        "opening_hours": "Tu,We 12:00-21:00; Th-Sa 12:00-00:00; Su 12:00-18:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/3973130314"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50035,
+          47.42294
+        ]
+      },
+      "properties": {
+        "name": "Treff Ofenhalle",
+        "category": "community-centre",
+        "url": "https://www.treffpunkt-ofenhalle.ch/",
+        "opening_hours": "\"By reservation\"",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/440814823"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54596,
+          47.37521
+        ]
+      },
+      "properties": {
+        "name": "Archiv für Zeitgeschichte der ETH Zürich",
+        "category": "library",
+        "url": "http://www.afz.ethz.ch/",
+        "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off",
+        "osmId": "way/33854800"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.47375,
+          47.40914
+        ]
+      },
+      "properties": {
+        "name": "Badilektüre",
+        "category": "library",
+        "opening_hours": "May-Sep 09:00-20:00",
+        "tags": [
+          "free",
+          "wheelchair"
+        ],
+        "osmId": "node/6570500168"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50746,
+          47.40864
+        ]
+      },
+      "properties": {
+        "name": "Baubibliothek (1. OG)",
+        "category": "library",
+        "opening_hours": "Mo-Fr 08:00-21:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/1838508084"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54576,
+          47.37239
+        ]
+      },
+      "properties": {
+        "name": "Baugeschichtliches Archiv",
+        "category": "library",
+        "url": "https://www.stadt-zuerich.ch/hbd/de/index/archaeologie_denkmalpflege_u_baugeschichte/baugeschichte.html",
+        "opening_hours": "Mo 13:00-17:00; Tu-Fr 08:00-17:00",
+        "osmId": "node/3483897062"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52545,
+          47.31275
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Adliswil",
+        "category": "library",
+        "url": "http://www.adliswil.ch/xml_1/internet/de/application/d609/d36/f69.cfm",
+        "opening_hours": "Mo 14:00-18:00; Tu 09:00-11:00,14:00-18:00; We 14:00-19:00; Th 09:00-11:00,14:00-18:00; Fr 14:00-19:00; Sa 09:00-13:00",
+        "osmId": "way/36889222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.65754,
+          47.32659
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Aesch-Forch",
+        "category": "library",
+        "url": "http://www.bibliothek-maur.ch/",
+        "opening_hours": "Mo,Th 15:30-17:30; We 17:30-19:30; Fr 15:00-16:30",
+        "osmId": "node/340577844"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.46839,
+          47.32291
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Bonstetten",
+        "category": "library",
+        "url": "http://www.primarschule-bonstetten.ch/de/schulugemeindebibliothek/",
+        "opening_hours": "Mo-We 15:00-19:00; Tu 09:30-11:30, 15:00-19:00; Sa 10:00-13:00",
+        "osmId": "node/1983385023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5595,
+          47.35884
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek der Institute für Systematische Botanik und für Pflanzenbiologie",
+        "category": "library",
+        "url": "http://www.botlib.uzh.ch/de.html",
+        "opening_hours": "Mo-Th 09:00-12:30,13:30-17:00",
+        "tags": [
+          "free"
+        ],
+        "osmId": "node/4089670858"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55112,
+          47.40065
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek der Vetsuisse-Fakultät",
+        "category": "library",
+        "url": "https://www.ub.uzh.ch/de/ub-besuchen/standorte/veterinaermedizin.html",
+        "opening_hours": "Mo-Tu 08:00-16:00; We-Fr 09:00-14:00; Sa-Su off || \"Samstag/Sonntag/Feiertage: Zutritt von 7:00 bis 24:00 Uhr ausschliesslich und nur für Angehörige der Vetsuisse-Fakultät mit gültiger, freigeschalteter und validierter UZH-Card.\"",
+        "osmId": "node/2645338885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53976,
+          47.38453
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek des Schweizerischen Instituts für Kinder- und Jugendmedien SIKJM",
+        "category": "library",
+        "url": "https://www.sikjm.ch/bibliothek-spyri-archiv/",
+        "opening_hours": "Tu-Fr 13:00-17:00",
+        "osmId": "node/6207463870"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.541,
+          47.37901
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek des Schweizerischen Nationalmuseums",
+        "category": "library",
+        "url": "https://www.landesmuseum.ch/bibliothek",
+        "opening_hours": "Mo,Sa-Su,PH off; Tu-We,Fr 10:00-18:00; Th 10:00-19:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/2609734695"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6376,
+          47.35268
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Ebmatingen",
+        "category": "library",
+        "url": "http://www.bibliothek-maur.ch/",
+        "opening_hours": "Mo 15:00-17:00; Tu 09:30-11:00; Th 15:30-17:00,18:30-20:00; Fr 15:30-17:00",
+        "osmId": "node/340573569"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55275,
+          47.37415
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek für Betriebswirtschaft, BfB",
+        "category": "library",
+        "url": "http://www.business.uzh.ch/de/library.html",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "osmId": "node/1733290644"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.41041,
+          47.42221
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Geroldswil",
+        "category": "library",
+        "url": "https://www.bibliotheken-zh.ch/Geroldswil/#Start1",
+        "opening_hours": "Mo 14:00-18:30; Tu-Th 14:00-18:00; Fr,Su off; Sa 09:30-12:00",
+        "osmId": "node/2338495070"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53343,
+          47.2436
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Hausen am Albis",
+        "category": "library",
+        "url": "https://www.hausen.ch/de/bilgesel/bibliotheken/",
+        "opening_hours": "Tu 14:30-18:00; Oct-Mar: We 14:00-16:00; Th 09:00-11:00,15:00-20:00; Sa 09:30-11:30",
+        "osmId": "node/2349712247"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.44859,
+          47.29816
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Hedingen",
+        "category": "library",
+        "url": "http://www.bibliothek-hedingen.ch/",
+        "opening_hours": "Mo 14:00-19:00; Tu 14:00-18:00; We 10:00-12:00,14:00-18:00; Th 14:00-19:00; Sa 10:00-13:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/330618835"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.72651,
+          47.40809
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Illnau",
+        "category": "library",
+        "url": "http://www.bibliotheksverein.ch/illnau/",
+        "opening_hours": "Tu,Th 15:00-17:30; We 09:00-11:00,15:00-17:30; Fr 16:30-19:00; Sa 09:30-12:00",
+        "osmId": "node/1349700235"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.57946,
+          47.31916
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Küsnacht",
+        "category": "library",
+        "url": "https://www.kuesnacht.ch/page/48",
+        "opening_hours": "Mo,Th 17:00-20:00; We,Fr 09:00-12:00,14:30-18:00; Sa 10:00-13:00",
+        "osmId": "node/7449530664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53021,
+          47.35953
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Museum Rietberg",
+        "category": "library",
+        "url": "https://rietberg.ch/bibliothek",
+        "opening_hours": "Tu-Th 13:00-17:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/2645356297"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.46258,
+          47.40879
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Oberengstringen",
+        "category": "library",
+        "url": "https://www.bibliotheken-zh.ch/oberengstringen/",
+        "opening_hours": "Mo 15:00-19:00; Tu-We 15:00-18:00; Th 09:00-12:00,15:00-18:00; Sa 09:00-12:00",
+        "osmId": "node/10007006927"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.40468,
+          47.28061
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Ottenbach",
+        "category": "library",
+        "url": "https://bibliothek-ottenbach.ch/",
+        "opening_hours": "Tu 09:30-11:30,15:00-19:00; We-Fr 15:00-19:00; Sa 09:30-11:30",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/10588552662"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53469,
+          47.37766
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek PH Zürich",
+        "category": "library",
+        "url": "https://phzh.ch/bibliothek",
+        "opening_hours": "Mo-Fr 08:00-19:00, Sa 09:00-16:00",
+        "osmId": "node/6210298896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.46936,
+          47.43425
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Regensdorf",
+        "category": "library",
+        "url": "https://www.winmedio.net/regensdorf",
+        "opening_hours": "Tu-Fr 10:00-18:00; Sa 10:00-13:00; PH closed",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/11774961299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.44345,
+          47.41311
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Unterengstringen",
+        "category": "library",
+        "url": "https://unterengstringen.biblioweb.ch/",
+        "opening_hours": "Mo-Fr 13:30-18:00; Sa 10:00-13:00",
+        "osmId": "way/234723493"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.62842,
+          47.42176
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Wangen-Brüttisellen",
+        "category": "library",
+        "url": "http://www.bibliothek.bruggwiesen.ch/",
+        "opening_hours": "Mo 17:00-20:00, We 10:00-12:00,14:00-18:00, Th 17:00-20:00, Fr 17:00-20:00, Sa 10:00-12:00",
+        "osmId": "node/1983439657"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.57581,
+          47.3382
+        ]
+      },
+      "properties": {
+        "name": "Bibliothek Zollikon",
+        "category": "library",
+        "url": "https://www.bibliotheken-zh.ch/zollikon_zollikerberg/kontakt",
+        "opening_hours": "Mo 09:00-11:00, 15:00-18:00; We 16:00-19:00; Th 15:00-18:00; Fr 09:00-11:00, 15:00-18:00; Sa 10:00-13:00; Tu,Su,PH off; SH Fr 15:00-18:00; SH Sa 10:00-13:00; SH Su-Th off",
+        "osmId": "node/615174078"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.56312,
+          47.29623
+        ]
+      },
+      "properties": {
+        "name": "BUCHbox",
+        "category": "library",
+        "url": "http://www.kulturthalwil.ch/index.php/literatur/buchbox",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/5205640333"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51239,
+          47.35784
+        ]
+      },
+      "properties": {
+        "name": "Büchertausch",
+        "category": "library",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late",
+          "wheelchair"
+        ],
+        "osmId": "node/6570991548"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54817,
+          47.37645
+        ]
+      },
+      "properties": {
+        "name": "ETH-Bibliothek",
+        "category": "library",
+        "url": "http://www.library.ethz.ch/de",
+        "opening_hours": "Mo-Fr 08:00-22:00; Sa,Su 09:00-17:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/2609792667"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54138,
+          47.36925
+        ]
+      },
+      "properties": {
+        "name": "Fachbibliothek zur Gleichstellung von Frau und Mann",
+        "category": "library",
+        "url": "https://www.stadt-zuerich.ch/prd/de/index/gleichstellung/bibliothek.secure.html",
+        "opening_hours": "Tu 09:30-17:30; Th 13:30-17:30 || \"oder nach Vereinbarung\"",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/2610751005"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.64054,
+          47.37181
+        ]
+      },
+      "properties": {
+        "name": "Gemeindebibliothek Fällanden",
+        "category": "library",
+        "url": "http://www.faellanden.ch/de/bibliotheken/",
+        "opening_hours": "Mo,We,Fr 15:00-18:30; Tu,Sa 08:30-11:30; Th,Su off",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/282951414"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.64165,
+          47.26977
+        ]
+      },
+      "properties": {
+        "name": "Gemeindebibliothek Meilen",
+        "category": "library",
+        "url": "http://www.meilen.ch/de/freizeit/bibliothek/",
+        "opening_hours": "Mo-Fr 15:00-19:00; Th 09:30-11:30,15:00-19:00; Sa 09:30-13:30",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/30280197"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54869,
+          47.37891
+        ]
+      },
+      "properties": {
+        "name": "Grüne Bibliothek",
+        "category": "library",
+        "url": "http://www.library.ethz.ch/Kontakt/Standorte-Adressen-Oeffnungszeiten/Gruene-Bibliothek",
+        "opening_hours": "Mo-Fr 09:00-20:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/2609805220"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5464,
+          47.40282
+        ]
+      },
+      "properties": {
+        "name": "HfH-Bibliothek",
+        "category": "library",
+        "url": "https://www.hfh.ch/bibliothek",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/11371438277"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54829,
+          47.36989
+        ]
+      },
+      "properties": {
+        "name": "Kunsthaus Bibliothek",
+        "category": "library",
+        "url": "https://www.kunsthaus.ch/bibliothek/",
+        "opening_hours": "Mo-Fr 13:00-18:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/7251561550"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.48766,
+          47.48034
+        ]
+      },
+      "properties": {
+        "name": "Mediothek Niederhasli",
+        "category": "library",
+        "url": "http://www.mediothek-niederhasli.ch/",
+        "opening_hours": "Mo 08:00-12:00,16:00-20:00; Tu-Fr 08:00-12:00,14:00-18:00; Sa 10:00-12:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/310858280"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.48662,
+          47.3769
+        ]
+      },
+      "properties": {
+        "name": "Offener Bücherschrank",
+        "category": "library",
+        "url": "https://www.hochneun.ch/",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late",
+          "wheelchair"
+        ],
+        "osmId": "node/5502035299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.44783,
+          47.3973
+        ]
+      },
+      "properties": {
+        "name": "Öffentlicher Bücherschrank",
+        "category": "library",
+        "url": "https://www.schlieren.ch/dienstleistungen/67273",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/8592142940"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51093,
+          47.42459
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Affoltern",
+        "category": "library",
+        "url": "https://www.pbz.ch/location/affoltern/",
+        "opening_hours": "Tu 14:00-19:00; We-Fr 14:00-18:00; Sa 10:00-14:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/4472523737"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.48595,
+          47.38725
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Altstetten",
+        "category": "library",
+        "url": "http://www.pbz.ch/standorte/standorte-und-oeffnungszeiten/altstetten/",
+        "opening_hours": "Mo-Fr 12:00-19:00; Sa 10:00-14:00; Su,PH off",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/2330415207"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52446,
+          47.37263
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Aussersihl",
+        "category": "library",
+        "url": "http://www.pbz.ch/standorte/standorte-und-oeffnungszeiten/aussersihl/",
+        "opening_hours": "Tu-Fr 12:00-19:00; Sa 10:00-14:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/1123685030"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50878,
+          47.38031
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Hardau",
+        "category": "library",
+        "url": "http://www.pbz.ch/standorte/standorte-und-oeffnungszeiten/hardau/",
+        "opening_hours": "Tu-Fr 14:00-19:00; Sa 10:00-16:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/4472488146"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50015,
+          47.40091
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Höngg",
+        "category": "library",
+        "url": "https://www.pbz.ch/location/hoengg/",
+        "opening_hours": "Tu,Fr 15:00-19:00; We 10:00-12:00, 14:00-17:00; Sa 10:00-13:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/423795510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54522,
+          47.41179
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Oerlikon",
+        "category": "library",
+        "url": "https://www.pbz.ch/location/pbz-oerlikon/",
+        "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-16:00; Su,PH off",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/135656954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55396,
+          47.35927
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Riesbach",
+        "category": "library",
+        "url": "http://www.pbz.ch/standorte/standorte-und-oeffnungszeiten/riesbach/",
+        "opening_hours": "Tu 14:00-19:00; We 14:00-18:00; Th 12:00-19:00; Fr 14:00-18:00; Sa 10:00-13:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/4472557764"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5733,
+          47.40449
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Schwamendingen",
+        "category": "library",
+        "url": "https://www.pbz.ch/location/pbz-schwamendingen/",
+        "opening_hours": "Mo-Fr 14:00-19:00; We 10:00-19:00; Sa 10:00-15:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/694632568"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.59351,
+          47.35983
+        ]
+      },
+      "properties": {
+        "name": "PBZ Bibliothek Witikon",
+        "category": "library",
+        "url": "http://www.pbz.ch/standorte/standorte-und-oeffnungszeiten/witikon/",
+        "opening_hours": "Tu 14:00-19:00; We 10:00-12:00,14:00-18:00; Th-Fr 14:00-18:00; Sa 10:00-14:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/3387714331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51346,
+          47.33427
+        ]
+      },
+      "properties": {
+        "name": "PBZ Leimbach",
+        "category": "library",
+        "url": "https://www.pbz.ch/location/leimbach/",
+        "opening_hours": "Tu-Fr 14:00-18:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/3000150547"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5445,
+          47.37471
+        ]
+      },
+      "properties": {
+        "name": "Pestalozzi-Bibliothek Altstadt",
+        "category": "library",
+        "url": "https://www.pbz.ch/location/pbz-altstadt/",
+        "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-16:00",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "node/4869996366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50841,
+          47.41011
+        ]
+      },
+      "properties": {
+        "name": "Physikbibliothek",
+        "category": "library",
+        "url": "https://www.phys.ethz.ch/de/dienste-und-berufsbildung/physikbibliothek.html",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/1811516813"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.47563,
+          47.33932
+        ]
+      },
+      "properties": {
+        "name": "Schul- und Gemeindebibliothek Wettswil",
+        "category": "library",
+        "url": "https://www.bibliothek-wettswil.ch/",
+        "opening_hours": "Mo-Fr 15:00-19:00; Sa 10:00-14:00; PH off",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/5327315947"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50384,
+          47.36741
+        ]
+      },
+      "properties": {
+        "name": "Schul- und Kinderbibliothek Heuried",
+        "category": "library",
+        "url": "http://www.skbheuried.ch/",
+        "opening_hours": "Tu, Th 14:30-17:00; We 14:30-17:30",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/4869996363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51645,
+          47.36198
+        ]
+      },
+      "properties": {
+        "name": "Schweizerische Bibliothek für Blinde und Seh- und Lesebehinderte",
+        "category": "library",
+        "url": "http://www.sbs.ch/",
+        "opening_hours": "Mo-Fr 08:00-12:15,13:15-17:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/546169501"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54706,
+          47.39724
+        ]
+      },
+      "properties": {
+        "name": "Staatsarchiv des Kantons Zürich, Bibliothek",
+        "category": "library",
+        "url": "http://www.staatsarchiv.zh.ch/",
+        "opening_hours": "Tu,Th 08:00-19:00; We,Fr 08:00-17:30",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/4869996364"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.62401,
+          47.39804
+        ]
+      },
+      "properties": {
+        "name": "Stadtbibliothek Dübendorf",
+        "category": "library",
+        "url": "http://www.stadtbibliothek-duebendorf.ch/",
+        "tags": [
+          "laptop-friendly",
+          "wheelchair"
+        ],
+        "osmId": "way/180885479"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.68605,
+          47.42754
+        ]
+      },
+      "properties": {
+        "name": "Stadtbibliothek Effretikon",
+        "category": "library",
+        "url": "http://www.bibliotheksverein.ch/effretikon",
+        "opening_hours": "Tu-Fr 09:00-11:00,14:00-18:00; Sa 09:00-12:00; PH off",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "node/1990180457"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54796,
+          47.37524
+        ]
+      },
+      "properties": {
+        "name": "Standort Geschichte, Universitätsbibliothek Zürich",
+        "category": "library",
+        "url": "https://www.ub.uzh.ch/de/ub-besuchen/standorte/geschichte.html",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/3854196527"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.70678,
+          47.35628
+        ]
+      },
+      "properties": {
+        "name": "SwissJazzOrama",
+        "category": "library",
+        "url": "https://swissjazzorama.ch/",
+        "opening_hours": "Mo-Th 10:00-16:00",
+        "tags": [
+          "free"
+        ],
+        "osmId": "node/4693597758"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53427,
+          47.37078
+        ]
+      },
+      "properties": {
+        "name": "Universitätsbibliothek, Völkerkundemuseum",
+        "category": "library",
+        "url": "https://ub.uzh.ch/de/ub-besuchen/standorte/voelkerkundemuseum.html",
+        "opening_hours": "Tu,We,Fr 10:00-17:00; Th 10:00-19:00; Sa 14:00-17:00; Su 11:00-17:00",
+        "tags": [
+          "free"
+        ],
+        "osmId": "node/1266634400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54546,
+          47.37424
+        ]
+      },
+      "properties": {
+        "name": "Zentralbibliothek Zürich",
+        "category": "library",
+        "url": "http://www.zb.uzh.ch/",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-17:00; Su 09:00-17:00",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/33806633"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54925,
+          47.37862
+        ]
+      },
+      "properties": {
+        "name": "Bastli",
+        "category": "makerspace",
+        "url": "https://www.bastli.ch/",
+        "tags": [
+          "free"
+        ],
+        "osmId": "node/5331317522"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5204,
+          47.38703
+        ]
+      },
+      "properties": {
+        "name": "Bitwäscherei",
+        "category": "makerspace",
+        "url": "https://bitwaescherei.ch/",
+        "opening_hours": "Tu 20:00-23:00, We 19:00-23:00",
+        "tags": [
+          "free",
+          "open-late"
+        ],
+        "osmId": "node/7658441951"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52084,
+          47.38487
+        ]
+      },
+      "properties": {
+        "name": "Impact Hub Zürich",
+        "category": "makerspace",
+        "url": "https://zurich.impacthub.ch/",
+        "opening_hours": "Mo-Fr 09:00-19:00",
+        "osmId": "node/2322101575"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52026,
+          47.38699
+        ]
+      },
+      "properties": {
+        "name": "MechArtLab",
+        "category": "makerspace",
+        "url": "https://wiki.sgmk-ssam.ch/wiki/MechArtLab",
+        "osmId": "node/8187739053"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54721,
+          47.37792
+        ]
+      },
+      "properties": {
+        "name": "Student Project House Zentrum",
+        "category": "makerspace",
+        "url": "https://sph.ethz.ch/makerspace",
+        "opening_hours": "Mo-Fr 08:00-20:00; PH off",
+        "tags": [
+          "laptop-friendly"
+        ],
+        "osmId": "node/13040709959"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53999,
+          47.38281
+        ]
+      },
+      "properties": {
+        "name": "Werkbereich 13",
+        "category": "makerspace",
+        "url": "https://www.dynamo.ch/wasserwerkstrasse-13",
+        "tags": [
+          "free"
+        ],
+        "osmId": "node/7852704346"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50974,
+          47.40862
+        ]
+      },
+      "properties": {
+        "name": "Albert-Steiner-Garten",
+        "category": "park",
+        "osmId": "way/244814341"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55253,
+          47.39509
+        ]
+      },
+      "properties": {
+        "name": "Alfred-Altherr-Terrasse",
+        "category": "park",
+        "osmId": "way/24491481"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.38771,
+          47.40584
+        ]
+      },
+      "properties": {
+        "name": "Allmend",
+        "category": "park",
+        "osmId": "way/468504120"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.41928,
+          47.39956
+        ]
+      },
+      "properties": {
+        "name": "Allmend Glanzenberg",
+        "category": "park",
+        "osmId": "way/736419664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55556,
+          47.41349
+        ]
+      },
+      "properties": {
+        "name": "Andreaspark",
+        "category": "park",
+        "osmId": "way/387071104"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55114,
+          47.35455
+        ]
+      },
+      "properties": {
+        "name": "Blatterwiese",
+        "category": "park",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/11567023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55199,
+          47.35497
+        ]
+      },
+      "properties": {
+        "name": "Chinagarten Zürich",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/park-und-gruenanlagen/chinagarten.html",
+        "opening_hours": "11:00-17:00; May-Oct 11:00-19:00",
+        "tags": [
+          "free"
+        ],
+        "osmId": "way/29995256"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.57525,
+          47.37591
+        ]
+      },
+      "properties": {
+        "name": "Freibad Dolder",
+        "category": "park",
+        "url": "https://doldereisundbad.ch/wellenbad/",
+        "opening_hours": "May-Sep Mo 11:30-20:00; May-Sep Tu-Su 10:00-20:00",
+        "osmId": "way/37380208"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4007,
+          47.39944
+        ]
+      },
+      "properties": {
+        "name": "Freizeitanlage Chrüzacher",
+        "category": "park",
+        "opening_hours": "Apr-Oct 08:00-20:00; Nov-Mar 08:00-18:00",
+        "osmId": "way/59046827"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.51208,
+          47.37614
+        ]
+      },
+      "properties": {
+        "name": "Fritschiwiese",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/ted/de/index/gsz/natur-erleben/park-und-gruenanlagen/parkanlagen-von-az/fritschiwiese.html",
+        "osmId": "way/24518883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53368,
+          47.40258
+        ]
+      },
+      "properties": {
+        "name": "Guggach",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/ted/de/index/gsz/aktuell/aktuelle-projekte/quartierpark-guggach.html",
+        "osmId": "way/1311200962"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50759,
+          47.38476
+        ]
+      },
+      "properties": {
+        "name": "Herdernwiese",
+        "category": "park",
+        "url": "https://herdernwiese.ch/",
+        "osmId": "way/1373841608"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52338,
+          47.38575
+        ]
+      },
+      "properties": {
+        "name": "Josefwiese",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/park-und-gruenanlagen/josefwiese.html",
+        "osmId": "way/28054989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.49365,
+          47.38157
+        ]
+      },
+      "properties": {
+        "name": "Koch-Park",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/park-und-gruenanlagen/koch-park.html",
+        "osmId": "way/1410360143"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52831,
+          47.37458
+        ]
+      },
+      "properties": {
+        "name": "Mentona-Moser-Anlage",
+        "category": "park",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/4592592"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54903,
+          47.42498
+        ]
+      },
+      "properties": {
+        "name": "Minigolf Sperletwies",
+        "category": "park",
+        "url": "https://schneckemaus.ch/",
+        "osmId": "way/251217100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.38312,
+          47.32085
+        ]
+      },
+      "properties": {
+        "name": "Mühleggpark",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1459541366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5596,
+          47.35147
+        ]
+      },
+      "properties": {
+        "name": "Panther-Anlage",
+        "category": "park",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/92197632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5518,
+          47.30126
+        ]
+      },
+      "properties": {
+        "name": "Park im Grüene",
+        "category": "park",
+        "url": "https://www.parkimgruene.ch/",
+        "opening_hours": "Mo-Su 08:00-18:00",
+        "osmId": "way/30296202"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.46789,
+          47.42989
+        ]
+      },
+      "properties": {
+        "name": "Pärkli Regensdorf",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/182495731"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.56144,
+          47.4143
+        ]
+      },
+      "properties": {
+        "name": "Parkplatzbrache Hunziker Areal",
+        "category": "park",
+        "url": "https://www.mehralswohnen.ch/fileadmin/downloads/Projekte/2020_maw_Dokumentation_Aussenraumworkshop_Parkplatzbrache.pdf",
+        "osmId": "way/1530821189"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55917,
+          47.35701
+        ]
+      },
+      "properties": {
+        "name": "Patumbah-Park",
+        "category": "park",
+        "opening_hours": "Apr-Sep: Mo-Su,PH 06:00-22:00; Oct-Mar: Mo-Su,PH 06:00-18:45",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/318866103"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54,
+          47.38085
+        ]
+      },
+      "properties": {
+        "name": "Platzpromenade",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/4626910"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.563,
+          47.43536
+        ]
+      },
+      "properties": {
+        "name": "Pocket Park Rohrstrasse",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1093904241"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52201,
+          47.38673
+        ]
+      },
+      "properties": {
+        "name": "Quartierpark Josef-Areal",
+        "category": "park",
+        "url": "https://stadt-zuerich.ch/josefareal",
+        "osmId": "way/1145622518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54837,
+          47.37318
+        ]
+      },
+      "properties": {
+        "name": "Rechberggarten",
+        "category": "park",
+        "opening_hours": "Apr-Oct: 06:00-21:00; Nov-Mar: 08:00-18:00",
+        "osmId": "way/131510929"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53563,
+          47.34596
+        ]
+      },
+      "properties": {
+        "name": "Savera-Areal",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/ted/de/index/gsz/natur-erleben/park-und-gruenanlagen/parkanlagen-von-az/Savera-Areal.html",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/215848221"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.47589,
+          47.26488
+        ]
+      },
+      "properties": {
+        "name": "SBS Sonnenbad Schönhalde",
+        "category": "park",
+        "url": "https://www.sonnenbad-schoenhalde.ch/",
+        "osmId": "way/823072515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.56138,
+          47.4099
+        ]
+      },
+      "properties": {
+        "name": "Schörli-Grünzug",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1080703545"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52362,
+          47.38951
+        ]
+      },
+      "properties": {
+        "name": "Schütze-Areal",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/areal-schuetze",
+        "osmId": "way/29349058"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.67174,
+          47.3668
+        ]
+      },
+      "properties": {
+        "name": "Seebad Furren Greifensee",
+        "category": "park",
+        "url": "https://www.badi-info.ch/furren.html",
+        "osmId": "way/60098407"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55627,
+          47.36042
+        ]
+      },
+      "properties": {
+        "name": "Seeburgpark",
+        "category": "park",
+        "tags": [
+          "wheelchair"
+        ],
+        "osmId": "way/39487464"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.57031,
+          47.37778
+        ]
+      },
+      "properties": {
+        "name": "Stadtoase VGZ",
+        "category": "park",
+        "url": "https://www.stadtoase.ch/",
+        "osmId": "way/972546627"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5651,
+          47.36325
+        ]
+      },
+      "properties": {
+        "name": "Streuli",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "node/12146684114"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5557,
+          47.3158
+        ]
+      },
+      "properties": {
+        "name": "Sulzergut",
+        "category": "park",
+        "opening_hours": "Mo-Su 06:00-22:00",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1091318192"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55474,
+          47.40957
+        ]
+      },
+      "properties": {
+        "name": "Testanlage für Staudenmischpflanzungen",
+        "category": "park",
+        "opening_hours": "24/7",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/1081831416"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.567,
+          47.28314
+        ]
+      },
+      "properties": {
+        "name": "Traumgarten",
+        "category": "park",
+        "url": "https://www.traumgarten-event.ch/",
+        "opening_hours": "Mo-Fr 08:00-17:00 \"Bei Anlässen bleibt der Traumgarten geschlossen.\"; PH off",
+        "osmId": "way/942935255"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.566,
+          47.40753
+        ]
+      },
+      "properties": {
+        "name": "Ueberlandpark",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/park-und-gruenanlagen/ueberlandpark.html",
+        "osmId": "way/1386852445"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55543,
+          47.36195
+        ]
+      },
+      "properties": {
+        "name": "Villa Bleuler",
+        "category": "park",
+        "opening_hours": "Apr-Sep Mo-Su,PH 05:00-22:00; Oct-Mar Mo-Su,PH 05:00-18:30",
+        "tags": [
+          "open-late"
+        ],
+        "osmId": "way/338100075"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54106,
+          47.41569
+        ]
+      },
+      "properties": {
+        "name": "Wahlenpark",
+        "category": "park",
+        "url": "https://www.stadt-zuerich.ch/ted/de/index/gsz/planung_u_bau/bauprojekte/wahlenpark.html",
+        "osmId": "way/550266856"
+      }
+    }
+  ]
+}

@@ -223,3 +223,7 @@ https://library\.iisc\.ac\.in/
 https://oir\.iisc\.ac\.in/
 # R2 T8h CI 2026-12-22: Ho Chi Minh General Science Library opened and matched at the canonical URL; CI resets the connection.
 https://thuvientphcm\.org\.vn/
+# R2 T8h CI 2026-12-22: Oh BLR events opened and matched and curl returned 200; CI timed out.
+https://ohblr\.in/events-in-bengaluru/
+# R2 T8h CI 2026-12-22: University of Malaya International Relations opened and matched and curl returned 200; CI timed out.
+https://international\.um\.edu\.my/

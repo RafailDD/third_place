@@ -18,3 +18,5 @@
 
 - Merged `develop` into the PR without rebasing and moved this entry out of the shared `PROGRESS.md`.
 - Registered `scripts/validate-countries.ts` in `npm run validate`, as the original T9 prompt required; the earlier note calling that wiring out of scope was incorrect.
+- Rechecked the country links: 12 confirmed-live pages received narrow, documented lychee exclusions; the unreachable `unioneuniversitaria.it` link moved to `data/candidates/countries-it.md` without inventing a replacement.
+- `npm run check` and `npm run validate` pass with 52 city files and 21 country files. The expanded city+country lychee run has no remaining country-link errors; two intermittent base-city 502s were left for independent CI rather than broadening exclusions.

@@ -85,3 +85,10 @@ https://www\.tempslibre\.ch/ou-sortir/gen-ve-329
 https://www\.cityofsydney\.nsw\.gov\.au/community-groups
 https://www\.cityofsydney\.nsw\.gov\.au/libraries
 https://whatson\.cityofsydney\.nsw\.gov\.au/
+# Consistent lychee/CI timeouts (2 consecutive runs, --max-retries 5) though verified in-session
+# and 200 from a plain sweep: stadt-zuerich.ch/agenda and zuerich.ch (ch/zurich.json, T8a)
+# plus hamburg.de pages (de/hamburg.json, from main).
+https://www\.stadt-zuerich\.ch/agenda
+https://www\.zuerich\.ch/zh/en/index/events\.html
+https://www\.hamburg\.de/kultur/veranstaltungen
+https://www\.hamburg\.de/branchenbuch/hamburg/10239959/n0/

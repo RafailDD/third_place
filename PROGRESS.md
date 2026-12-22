@@ -38,7 +38,8 @@
   helloasso.com was already listed there.
   `npm run validate` passes (43 city files) and all 66 tests pass; an HTTP status sweep of
   all 142 new links returned 200 except the ignored bot-blocked ones. CI link-check initially
-  failed on 14 such 403s; fixed by extending `.lycheeignore`.
+  failed on 14 such 403s and then on 4 consistent timeouts (2 of them Zurich links, 2 from
+  main's hamburg.json); all were added to `.lycheeignore` and the pipeline is green.
 
 ## 2026-12-11 — Foundation scaffold
 

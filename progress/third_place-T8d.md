@@ -22,3 +22,4 @@
 - Merged `develop` without rebasing and moved this entry out of shared `PROGRESS.md`.
 - Nine confirmed-live pages received narrow, documented lychee exclusions after automated 403/502 responses. A further Stockholm 502 passed on retry and was not excluded.
 - `npm run check` and `npm run validate` pass with 70 city files and 21 country files; lychee over all nine T8d city files finishes with zero errors.
+- CI run `51042667894` found one additional 403 for `frivilligjob.dk`; the page opened and curl returned 200, so a CI-specific exclusion was documented before rerunning CI.

@@ -173,3 +173,5 @@ https://www\.dublincity\.ie/dublin-city-libraries
 https://www\.dublincity\.ie/events
 # R2 T8d 2026-12-22: Stockholm cultural calendar opened and matched; automated requests receive 502.
 https://kultur\.stockholm/kalendarium/
+# R2 T8d CI 2026-12-22: Frivilligjob opened and matched and curl returned 200; the CI lychee runner received 403.
+https://frivilligjob\.dk/

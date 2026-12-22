@@ -4,6 +4,18 @@ A weekly GitHub Action keeps the curated links in `data/cities/` honest. It chec
 published link (every curated city, in every country folder) and opens **one pull request
 per run** with the results.
 
+## CI and advisory reports
+
+- `.github/workflows/ci.yml` checks only added or changed files under `data/cities/` and
+  `data/countries/` on pushes and pull requests. If no data file changed, the link job skips
+  successfully. This keeps unrelated external-site failures from blocking unrelated work.
+- `.github/workflows/full-link-health.yml` runs on the first day of each month at 06:00 UTC and
+  on manual dispatch. It checks every city and country link, uploads the lychee report as an
+  artifact and writes a job summary. The job is advisory (`continue-on-error`) and never blocks
+  a merge.
+- The weekly robot below is separate: it updates verification data and opens a pull request
+  for owner review rather than serving as a required CI check.
+
 ## What it does
 
 - `.github/workflows/link-health.yml` runs `scripts/link-health.ts` weekly (Mondays 07:00

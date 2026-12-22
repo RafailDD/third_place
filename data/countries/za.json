@@ -1,0 +1,60 @@
+{
+  "name": "South Africa",
+  "code": "ZA",
+  "links": [
+    {
+      "title": "gov.za — official portal",
+      "url": "https://www.gov.za/",
+      "type": "official",
+      "language": "en",
+      "description": "Official South African government portal: services, grants and information for residents and newcomers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Services for foreign nationals — gov.za",
+      "url": "https://www.gov.za/services-foreign-nationals",
+      "type": "official",
+      "language": "en",
+      "description": "Official guide to services for foreign nationals: temporary and permanent residence, documents and more.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Department of Home Affairs",
+      "url": "https://www.dha.gov.za/",
+      "type": "official",
+      "language": "en",
+      "description": "Official department for civic and immigration services: IDs, passports, visas and civic registration.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Department of Social Development — NPO directorate",
+      "url": "https://www.dsd.gov.za/",
+      "type": "associations",
+      "language": "en",
+      "description": "Official department hosting the national NPO register and support programmes for non-profit organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "forgood — volunteer in South Africa",
+      "url": "https://www.forgood.co.za/za/en/volunteer",
+      "type": "volunteering",
+      "language": "en",
+      "description": "National volunteering platform: browse and join volunteer opportunities with South African NGOs.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Cape Town",
+      "url": "https://www.meetup.com/find/?location=Cape%20Town%2C%20South%20Africa",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in South Africa.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

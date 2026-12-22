@@ -127,3 +127,27 @@ https://www\.sortir-rennesmetropole\.fr/
 https://voluntariat\.ro/
 # R1 2026-12-22: Tokyo Metropolitan Government global events page opened and matched; lychee repeatedly receives 403 while browser-style requests return 200.
 https://www\.english\.metro\.tokyo\.lg\.jp/events
+# R2 T9 2026-12-22: Biblioteca Nacional Argentina opened and matched; lychee reported HTTP/2 errors while HTTP/1.1 returned 200.
+https://www\.bn\.gov\.ar/
+# R2 T9 2026-12-22: GoVolunteer Australia opened and matched; automated requests receive 403 after redirect.
+https://www\.govolunteer\.com\.au/
+# R2 T9 2026-12-22: União Nacional dos Estudantes opened and matched; automated requests receive 403.
+https://www\.une\.org\.br/
+# R2 T9 2026-12-22: Canada.ca home opened and matched; automated requests intermittently receive 502.
+https://www\.canada\.ca/en\.html
+# R2 T9 2026-12-22: Settling in Canada opened and matched; automated requests intermittently receive 502.
+https://www\.canada\.ca/en/immigration-refugees-citizenship/services/settle-canada\.html
+# R2 T9 2026-12-22: Charity Data Canada opened and matched; automated requests receive 403.
+https://www\.charitydata\.ca/
+# R2 T9 2026-12-22: BAMF opened and matched; automated requests receive 400 after redirect.
+https://www\.bamf\.de/
+# R2 T9 2026-12-22: Spanish Ministry of Inclusion opened and matched; automated requests receive 403.
+https://www\.inclusion\.gob\.es/
+# R2 T9 2026-12-22: Spanish Interior associations page opened and matched; automated requests receive 403.
+https://www\.interior\.gob\.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/asociaciones/
+# R2 T9 2026-12-22: Gov.gr opened and matched; automated requests receive 403.
+https://www\.gov\.gr/
+# R2 T9 2026-12-22: JASSO opened and matched; lychee reported HTTP/2 errors while HTTP/1.1 returned 200.
+https://www\.jasso\.go\.jp/
+# R2 T9 2026-12-22: National Assembly Library of Thailand opened and matched; automated requests receive 403.
+https://library\.parliament\.go\.th/en

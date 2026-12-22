@@ -1,0 +1,82 @@
+{
+  "name": "Washington",
+  "country": "US",
+  "slug": "washington",
+  "lat": 38.9072,
+  "lon": -77.0369,
+  "links": [
+    {
+      "title": "Washington, DC Events — Washington.org",
+      "url": "https://washington.org/find-dc-listings/dc-events",
+      "type": "official",
+      "language": "en",
+      "description": "Official events calendar of Washington, DC (Destination DC, the city's official visitor association).",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Washington DC — Things to Do",
+      "url": "https://www.timeout.com/washington-dc/things-to-do",
+      "type": "events",
+      "language": "en",
+      "description": "Curated agenda of concerts, exhibitions, parties and outings in Washington, DC.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Washington, DC",
+      "url": "https://www.meetup.com/find/?location=Washington%2C%20DC",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Washington, DC.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Nonprofit Organizations — DC.gov",
+      "url": "https://dc.gov/page/nonprofit-organizations",
+      "type": "associations",
+      "language": "en",
+      "description": "Official District of Columbia page on nonprofit organizations and how to find them.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "DC Public Library",
+      "url": "https://www.dclibrary.org/",
+      "type": "libraries",
+      "language": "en",
+      "description": "The DC library network: catalogue, opening hours and branch locations across the District.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Georgetown University — Student Organizations",
+      "url": "https://global.georgetown.edu/for-students/student-organizations",
+      "type": "students",
+      "language": "en",
+      "description": "Directory of student organizations at Georgetown University, Washington DC.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Washington, D.C.",
+      "url": "https://www.internations.org/washington-dc-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Washington, DC.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Serve DC — Mayor's Office on Volunteerism and Partnerships",
+      "url": "https://serve.dc.gov/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "The District's official volunteering portal: service opportunities across Washington, DC.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Seattle",
+  "country": "US",
+  "slug": "seattle",
+  "lat": 47.6062,
+  "lon": -122.3321,
+  "links": [
+    {
+      "title": "Events Calendar — City of Seattle",
+      "url": "https://www.seattle.gov/event-calendar",
+      "type": "official",
+      "language": "en",
+      "description": "Official citywide calendar of events and public outreach in Seattle.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "The Stranger — Events",
+      "url": "https://www.thestranger.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Events calendar of The Stranger, Seattle's independent weekly newspaper.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Seattle",
+      "url": "https://www.meetup.com/find/?location=Seattle%2C%20WA",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Seattle.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Crisis Connections — 2-1-1 King County",
+      "url": "https://www.crisisconnections.org/",
+      "type": "associations",
+      "language": "en",
+      "description": "Runs 2-1-1 for King County: a directory of community services and organizations in the Seattle area.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Seattle Public Library",
+      "url": "https://www.spl.org/",
+      "type": "libraries",
+      "language": "en",
+      "description": "The Seattle library network: catalogue, opening hours and addresses of all branches.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "UW HUB — Registered Student Organizations directory",
+      "url": "https://hub.washington.edu/get-involved/sao/rso-directory/",
+      "type": "students",
+      "language": "en",
+      "description": "Directory of registered student organizations at the University of Washington.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Seattle",
+      "url": "https://www.internations.org/seattle-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Seattle.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Serve Washington",
+      "url": "https://www.servewashington.wa.gov/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Washington state service commission: find volunteer and service opportunities in the Seattle area and statewide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "United Way of King County",
+      "url": "https://www.uwkc.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "United Way of King County: local volunteering, giving and community impact programs.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

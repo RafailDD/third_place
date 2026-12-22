@@ -14,3 +14,4 @@
 - Merged `develop` without rebasing and moved this entry out of shared `PROGRESS.md`.
 - Ten confirmed-live pages received narrow, documented lychee exclusions after automated 403/502 or HTTP/2 failures; no city data was removed.
 - `npm run check` and `npm run validate` pass with 106 city files and 21 country files; lychee over all ten T8h city files finishes with zero errors.
+- CI run `51066163582` found three more issues: two IISc pages received HTTP/2-specific exclusions after HTTP/1.1 returned 200, and `thuvientphcm.gov.vn` was replaced with the canonical `https://thuvientphcm.org.vn/`, which opened and matched on 2026-12-22.

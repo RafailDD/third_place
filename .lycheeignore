@@ -92,3 +92,6 @@ https://www\.stadt-zuerich\.ch/agenda
 https://www\.zuerich\.ch/zh/en/index/events\.html
 https://www\.hamburg\.de/kultur/veranstaltungen
 https://www\.hamburg\.de/branchenbuch/hamburg/10239959/n0/
+# bm-grenoble.fr (fr/grenoble.json, T8a); verified in-session, 200 on a plain sweep,
+# but consistently 403 from lychee/CI runners.
+https://bm-grenoble\.fr/

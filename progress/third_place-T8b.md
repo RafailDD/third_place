@@ -13,3 +13,9 @@
   automated access; Bologna and Bilbao use Idealist for volunteering because the municipal pages
   were unreachable; Couchsurfing place URLs for Porto and Naples needed /places/oporto and
   /places/napoli (the plain slugs resolve to Porto Alegre and Naples, Florida).
+
+## R2 resolution (2026-12-22)
+
+- Merged `develop` without rebasing and moved this entry out of shared `PROGRESS.md`.
+- Porto and Seville links passed on retry. Two confirmed-live Málaga pages received narrow lychee exclusions; the agenda and volunteering pages that could not be opened directly moved to `data/candidates/es-malaga.md`.
+- `npm run check` and `npm run validate` pass with 61 city files and 21 country files; lychee over all nine T8b city files finishes with zero errors.

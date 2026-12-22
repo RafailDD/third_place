@@ -6,15 +6,6 @@
   "lon": -4.4214,
   "links": [
     {
-      "title": "Agenda — Ayuntamiento de Málaga",
-      "url": "https://www.malaga.eu/la-ciudad/agenda/",
-      "type": "official",
-      "language": "es",
-      "description": "Official Málaga City Council agenda of events and activities in the city.",
-      "free": true,
-      "verified": "2026-12-18"
-    },
-    {
       "title": "Más Málaga — agenda cultural",
       "url": "https://mmalaga.es/",
       "type": "events",
@@ -38,15 +29,6 @@
       "type": "associations",
       "language": "es",
       "description": "Searchable municipal register of associations and entities of the Ayuntamiento de Málaga.",
-      "free": true,
-      "verified": "2026-12-18"
-    },
-    {
-      "title": "Voluntariado — Participación Ciudadana de Málaga",
-      "url": "https://participa.malaga.eu/participacion-ciudadana/voluntariado/",
-      "type": "volunteering",
-      "language": "es",
-      "description": "Málaga's volunteering portal, run with the city's Platform of Volunteering and associations.",
       "free": true,
       "verified": "2026-12-18"
     },

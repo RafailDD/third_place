@@ -151,3 +151,7 @@ https://www\.gov\.gr/
 https://www\.jasso\.go\.jp/
 # R2 T9 2026-12-22: National Assembly Library of Thailand opened and matched; automated requests receive 403.
 https://library\.parliament\.go\.th/en
+# R2 T8b 2026-12-22: Málaga municipal libraries page opened and matched; lychee repeatedly receives 502.
+https://bibliotecas\.malaga\.eu/
+# R2 T8b 2026-12-22: Málaga associations register opened and matched; lychee repeatedly receives 502.
+https://www\.malaga\.eu/gobierno-abierto/participacion/consulta-del-registro-de-asociaciones/

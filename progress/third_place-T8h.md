@@ -8,3 +8,9 @@
   links that could not be opened (blocked automated access, network failure, Cloudflare, not found)
   went to `data/candidates/<cc>-<slug>.md` with a one-line note.
 - No place data, no country-level links, no UI changes. `npm run validate` passes. (third_place T8h)
+
+## R2 resolution (2026-12-22)
+
+- Merged `develop` without rebasing and moved this entry out of shared `PROGRESS.md`.
+- Ten confirmed-live pages received narrow, documented lychee exclusions after automated 403/502 or HTTP/2 failures; no city data was removed.
+- `npm run check` and `npm run validate` pass with 106 city files and 21 country files; lychee over all ten T8h city files finishes with zero errors.

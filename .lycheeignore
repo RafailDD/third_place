@@ -56,3 +56,42 @@ https://www.plataformavoluntariado.org/
 https://volunteer.org.gr/
 # Marseille library network (main's fr/marseille.json); verified in-session, 403 from CI
 https://www.bmvr.marseille.fr/
+# Antwerp city and tourism pages added in data/cities/be/antwerp.json; verified in-session
+# on 2026-12-18, but the sites WAF-block automated checkers (403) or time out.
+https://www\.antwerpen\.be/nl/info/5a00b529b85c8dbbb22c73f6/agenda-en-tips
+https://visit\.antwerpen\.be/en/events-exhibitions-en
+https://inantwerpen\.be/
+https://www\.antwerpen\.be/verenigingen
+https://www\.antwerpen\.be/bibliotheken
+https://www\.antwerpen\.be/vrijwilligerswerk-vinden
+# expat.com city network pages and tempslibre.ch added in the T8a city files; verified
+# in-session on 2026-12-18, but 403 from lychee (CI) with --max-retries 5.
+https://www\.expat\.com/en/network/europe/belgium/antwerp/
+https://www\.expat\.com/en/network/europe/france/bordeaux/
+https://www\.expat\.com/en/network/europe/france/grenoble/
+https://www\.expat\.com/en/network/europe/france/lille/
+https://www\.expat\.com/en/network/europe/france/montpellier/
+https://www\.expat\.com/en/network/europe/france/nantes/
+https://www\.expat\.com/en/network/europe/france/rennes/
+https://www\.expat\.com/en/network/europe/france/strasbourg/
+https://www\.expat\.com/en/network/europe/france/toulouse/
+https://www\.expat\.com/en/network/europe/luxembourg/luxembourg/
+https://www\.expat\.com/en/network/europe/netherlands/rotterdam/
+https://www\.expat\.com/en/network/europe/switzerland/geneva/
+https://www\.expat\.com/en/network/europe/switzerland/zurich/
+https://www\.tempslibre\.ch/ou-sortir/gen-ve-329
+# Sydney city pages (au/sydney.json, from main); 403 from lychee/CI on PR #10's second run
+# although they passed on the first run (intermittent WAF rate-limiting).
+https://www\.cityofsydney\.nsw\.gov\.au/community-groups
+https://www\.cityofsydney\.nsw\.gov\.au/libraries
+https://whatson\.cityofsydney\.nsw\.gov\.au/
+# Consistent lychee/CI timeouts (2 consecutive runs, --max-retries 5) though verified in-session
+# and 200 from a plain sweep: stadt-zuerich.ch/agenda and zuerich.ch (ch/zurich.json, T8a)
+# plus hamburg.de pages (de/hamburg.json, from main).
+https://www\.stadt-zuerich\.ch/agenda
+https://www\.zuerich\.ch/zh/en/index/events\.html
+https://www\.hamburg\.de/kultur/veranstaltungen
+https://www\.hamburg\.de/branchenbuch/hamburg/10239959/n0/
+# bm-grenoble.fr (fr/grenoble.json, T8a); verified in-session, 200 on a plain sweep,
+# but consistently 403 from lychee/CI runners.
+https://bm-grenoble\.fr/

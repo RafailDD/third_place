@@ -1,0 +1,109 @@
+{
+  "name": "Zurich",
+  "country": "CH",
+  "slug": "zurich",
+  "lat": 47.3769,
+  "lon": 8.5417,
+  "links": [
+    {
+      "title": "Veranstaltungen — Stadt Zürich",
+      "url": "https://www.stadt-zuerich.ch/agenda",
+      "type": "official",
+      "language": "de",
+      "description": "Offizieller Veranstaltungskalender der Stadt Zürich: Kultur, Sport und Feste.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events — Zuri.net",
+      "url": "https://zuri.net/en/zurich/agenda",
+      "type": "events",
+      "language": "en",
+      "description": "Ultimativer Veranstaltungskalender für Zürich: Partys, Konzerte, Kultur und Sport.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events — Zürich Tourismus",
+      "url": "https://www.zuerich.ch/zh/en/index/events.html",
+      "type": "events",
+      "language": "en",
+      "description": "Offizielle Event-Übersicht von Zürich Tourismus: Festivals, Konzerte und Highlights der Stadt.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Vereinsverzeichnis — Vereine in der Stadt Zürich",
+      "url": "https://www.vereinsverzeichnis.ch/vereine-kanton/category/zuerichstadtzuerichzuerich",
+      "type": "associations",
+      "language": "de",
+      "description": "Grösstes Vereinsverzeichnis der Schweiz: Organisationen, Clubs und Verbände in der Stadt Zürich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "PBZ — Public Library of Zurich",
+      "url": "https://www.pbz.ch/en/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Öffentliche Bibliotheken der Stadt Zürich (PBZ): Katalog, Standorte und digitale Angebote.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Life at UZH — Universität Zürich",
+      "url": "https://www.students.uzh.ch/en/studentlife.html",
+      "type": "students",
+      "language": "en",
+      "description": "Student life at the University of Zurich: housing, wellbeing, associations and campus services.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student portal — ETH Zurich",
+      "url": "https://ethz.ch/students/en.html",
+      "type": "students",
+      "language": "en",
+      "description": "ETH Zurich student portal: housing, services and everyday student life in Zurich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "benevol-jobs.ch — volunteering in Zurich",
+      "url": "https://www.benevol-jobs.ch/en/volunteer-opportunities/zurich",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Swiss volunteering platform: find volunteer opportunities with non-profits in Zurich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Zurich",
+      "url": "https://www.internations.org/zurich-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations expat community in Zurich: events, groups and practical guides.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat.com — Zurich expat network",
+      "url": "https://www.expat.com/en/network/europe/switzerland/zurich/",
+      "type": "expats",
+      "language": "en",
+      "description": "Meet and connect with the expat community in Zurich.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — events and groups in Zürich",
+      "url": "https://www.meetup.com/find/ch--zurich/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events in Zürich, CH.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

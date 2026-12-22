@@ -1,0 +1,100 @@
+{
+  "name": "Rennes",
+  "country": "FR",
+  "slug": "rennes",
+  "lat": 48.1173,
+  "lon": -1.6778,
+  "links": [
+    {
+      "title": "Rennes Ville et Métropole — site officiel",
+      "url": "https://metropole.rennes.fr/",
+      "type": "official",
+      "language": "fr",
+      "description": "Site officiel de Rennes Ville et Métropole : actualités, agendas et services de la métropole rennaise.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Sortir ! Rennes Métropole",
+      "url": "https://www.sortir-rennesmetropole.fr/",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda des activités et événements à prix réduits dans la métropole rennaise.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "OnVaSortir! Rennes",
+      "url": "https://rennes.onvasortir.com/",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda communautaire de sorties et de rencontres amicales à Rennes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Sortir à Rennes — Office de Tourisme",
+      "url": "https://www.tourisme-rennes.com/sortir/",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda des sorties de l'Office de Tourisme de Rennes : expositions, concerts, spectacles.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Annuaire des associations — MDA Rennes",
+      "url": "https://annuaire.mda-rennes.org/",
+      "type": "associations",
+      "language": "fr",
+      "description": "Annuaire des associations et collectifs de la Maison des associations de Rennes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bibliothèques de Rennes",
+      "url": "https://www.bibliotheques.rennes.fr/",
+      "type": "libraries",
+      "language": "fr",
+      "description": "Portail des 12 bibliothèques gratuites de la Ville de Rennes : catalogues, horaires et informations pratiques.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Portail étudiant — Université de Rennes",
+      "url": "https://etudiant.univ-rennes.fr/les-services-lies-la-vie-etudiante",
+      "type": "students",
+      "language": "fr",
+      "description": "Services liés à la vie étudiante de l'Université de Rennes, dont le Pôle Vie Étudiante.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "JeVeuxAider.gouv.fr — bénévolat à Rennes",
+      "url": "https://www.jeveuxaider.gouv.fr/villes/rennes",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Rennes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat.com — réseau des expats à Rennes",
+      "url": "https://www.expat.com/en/network/europe/france/rennes/",
+      "type": "expats",
+      "language": "en",
+      "description": "Rencontrez et échangez avec la communauté d'expatriés de Rennes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groupes et événements à Rennes",
+      "url": "https://www.meetup.com/fr-FR/cities/fr/rennes/",
+      "type": "community",
+      "language": "en",
+      "description": "Trouvez des groupes Meetup et des événements à Rennes.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

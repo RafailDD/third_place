@@ -1,0 +1,51 @@
+{
+  "name": "Greece",
+  "code": "GR",
+  "links": [
+    {
+      "title": "gov.gr — official portal",
+      "url": "https://www.gov.gr/",
+      "type": "official",
+      "language": "el",
+      "description": "Official Greek government portal: all public services and procedures in one place, with English version.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Ministry of Migration and Asylum",
+      "url": "https://migration.gov.gr/",
+      "type": "official",
+      "language": "el",
+      "description": "Official ministry portal: asylum, residence permits and integration information for migrants in Greece.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer4Greece",
+      "url": "https://www.volunteer4greece.gr/en/index.php",
+      "type": "volunteering",
+      "language": "en",
+      "description": "National volunteering platform: search volunteer positions from hundreds of Greek NGOs.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer Online Today (EVEC Athens)",
+      "url": "https://volunteer.org.gr/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteering actions in Greece, online and on the ground, run by a Greek EVS hosting organisation.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Athens",
+      "url": "https://www.meetup.com/find/?location=Athens%2C%20Greece",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Greece.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

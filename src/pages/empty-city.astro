@@ -1,12 +1,16 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CitySearch from "../components/CitySearch.astro";
+import { UI_ICONS } from "../lib/icons";
 
 const base = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout title="No links here yet — Third Places">
   <div class="empty-state" id="empty-city" data-base={base}>
+    <span class="empty-art" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="44" height="44"><path fill="currentColor" d={UI_ICONS.pin} /></svg>
+    </span>
     <h1 id="empty-city-name">This city</h1>
     <p class="empty-copy">
       No links here yet — this city hasn't been curated so far. If you know a good third place or a
@@ -15,10 +19,10 @@ const base = import.meta.env.BASE_URL;
     <button type="button" class="btn btn-disabled" disabled aria-disabled="true">
       Suggest a link (coming soon)
     </button>
-    <div class="map-overlay" style="position: static; justify-content: center; margin: 1.5rem 0;">
-      <CitySearch />
+    <CitySearch />
+    <div id="empty-city-map" class="mini-map" role="application" aria-label="Map showing the city location">
+      <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
     </div>
-    <div id="empty-city-map" class="places-map" style="max-width: 560px; margin: 0 auto 1.5rem;" role="application" aria-label="Map showing the city location"></div>
     <section class="nearest-cities" aria-labelledby="nearest-heading">
       <h2 id="nearest-heading">Nearest curated cities</h2>
       <ul id="nearest-list" class="nearest-list"></ul>
@@ -42,25 +46,33 @@ const base = import.meta.env.BASE_URL;
       if (heading) heading.textContent = cc ? `${name}, ${cc}` : name;
 
       const mapEl = document.getElementById("empty-city-map");
+      const theme = () => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
       let mapStarted = false;
-      async function initMap() {
+      const initMap = async () => {
         if (mapStarted || !mapEl || !Number.isFinite(lat) || !Number.isFinite(lon)) return;
         mapStarted = true;
         const ml = await import("maplibre-gl");
         await import("maplibre-gl/dist/maplibre-gl.css");
         const map = new ml.Map({
           container: mapEl,
-          style: "https://tiles.openfreemap.org/styles/liberty",
+          style: `${base}styles/map-${theme()}.json`,
           center: [lon, lat],
           zoom: 10,
           attributionControl: false,
           interactive: false,
         });
         map.addControl(new ml.AttributionControl({ compact: true }), "bottom-right");
-        map.on("load", () => {
-          new ml.Marker().setLngLat([lon, lat]).addTo(map);
+        window.addEventListener("tp:theme", () => {
+          map.setStyle(`${base}styles/map-${theme()}.json`);
         });
-      }
+        map.on("load", () => {
+          mapEl?.querySelector(".map-skeleton")?.classList.add("done");
+          const accent =
+            getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() ||
+            "#c14e24";
+          new ml.Marker({ color: accent }).setLngLat([lon, lat]).addTo(map);
+        });
+      };
       if ("IntersectionObserver" in window && mapEl) {
         const io = new IntersectionObserver(
           (entries) => {

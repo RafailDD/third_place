@@ -16,3 +16,9 @@
   Library of Norway (nb.no) stands in for Oslo libraries since Deichman blocks automated access;
   Helmet finna network used for Helsinki libraries; Moniheli directory for Helsinki
   associations. (third_place T8d)
+
+## R2 resolution (2026-12-22)
+
+- Merged `develop` without rebasing and moved this entry out of shared `PROGRESS.md`.
+- Nine confirmed-live pages received narrow, documented lychee exclusions after automated 403/502 responses. A further Stockholm 502 passed on retry and was not excluded.
+- `npm run check` and `npm run validate` pass with 70 city files and 21 country files; lychee over all nine T8d city files finishes with zero errors.

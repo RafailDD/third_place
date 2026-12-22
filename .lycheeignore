@@ -155,3 +155,21 @@ https://library\.parliament\.go\.th/en
 https://bibliotecas\.malaga\.eu/
 # R2 T8b 2026-12-22: Málaga associations register opened and matched; lychee repeatedly receives 502.
 https://www\.malaga\.eu/gobierno-abierto/participacion/consulta-del-registro-de-asociaciones/
+# R2 T8d 2026-12-22: Dublin.ie events opened and matched; automated requests receive 403.
+https://dublin\.ie/whats-on/
+# R2 T8d 2026-12-22: Helmet Finna opened and matched; automated requests receive 403.
+https://helmet\.finna\.fi/
+# R2 T8d 2026-12-22: Manchester events opened and matched; automated requests receive 403.
+https://www\.manchester\.gov\.uk/events
+# R2 T8d 2026-12-22: Manchester libraries opened and matched; automated requests receive 403.
+https://www\.manchester\.gov\.uk/libraries
+# R2 T8d 2026-12-22: Visit London events opened and matched; automated requests receive 403.
+https://www\.visitlondon\.com/things-to-do/whats-on
+# R2 T8d 2026-12-22: NUS UK opened and matched; automated requests receive 403.
+https://www\.nus\.org\.uk/
+# R2 T8d 2026-12-22: Dublin City libraries opened and matched; automated requests receive 403.
+https://www\.dublincity\.ie/dublin-city-libraries
+# R2 T8d 2026-12-22: Dublin City events opened and matched; automated requests receive 403.
+https://www\.dublincity\.ie/events
+# R2 T8d 2026-12-22: Stockholm cultural calendar opened and matched; automated requests receive 502.
+https://kultur\.stockholm/kalendarium/

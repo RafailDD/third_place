@@ -1,0 +1,60 @@
+{
+  "name": "Portugal",
+  "code": "PT",
+  "links": [
+    {
+      "title": "Portugal.gov.pt — official portal",
+      "url": "https://www.portugal.gov.pt/",
+      "type": "official",
+      "language": "pt",
+      "description": "Official Portuguese government portal: public services, news and information for residents and newcomers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bolsa do Voluntariado — national volunteering platform",
+      "url": "https://www.bolsadovoluntariado.pt/",
+      "type": "volunteering",
+      "language": "pt",
+      "description": "Official national volunteering platform: register as a volunteer and search opportunities across Portugal.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Biblioteca Nacional de Portugal",
+      "url": "https://www.bnportugal.gov.pt/",
+      "type": "libraries",
+      "language": "pt",
+      "description": "National Library of Portugal in Lisbon: catalogues, exhibitions and public programmes.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "CASES — Cooperativa António Sérgio para a Economia Social",
+      "url": "https://www.cases.pt/",
+      "type": "associations",
+      "language": "pt",
+      "description": "National cooperative for the social economy: information on associations, cooperatives and volunteering.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "CNAIM — Centros Nacionais de Apoio à Integração de Migrantes",
+      "url": "https://www.gov.pt/servicos/centros-nacionais-de-apoio-a-integracao-de-migrantes-cnaim-",
+      "type": "official",
+      "language": "pt",
+      "description": "Official network of national migrant integration support centres (CNAIM), coordinated by AIMA.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Lisbon",
+      "url": "https://www.meetup.com/find/?location=Lisbon%2C%20Portugal",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Portugal.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

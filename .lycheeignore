@@ -56,3 +56,102 @@ https://www.plataformavoluntariado.org/
 https://volunteer.org.gr/
 # Marseille library network (main's fr/marseille.json); verified in-session, 403 from CI
 https://www.bmvr.marseille.fr/
+# Antwerp city and tourism pages added in data/cities/be/antwerp.json; verified in-session
+# on 2026-12-18, but the sites WAF-block automated checkers (403) or time out.
+https://www\.antwerpen\.be/nl/info/5a00b529b85c8dbbb22c73f6/agenda-en-tips
+https://visit\.antwerpen\.be/en/events-exhibitions-en
+https://inantwerpen\.be/
+https://www\.antwerpen\.be/verenigingen
+https://www\.antwerpen\.be/bibliotheken
+https://www\.antwerpen\.be/vrijwilligerswerk-vinden
+# expat.com city network pages and tempslibre.ch added in the T8a city files; verified
+# in-session on 2026-12-18, but 403 from lychee (CI) with --max-retries 5.
+https://www\.expat\.com/en/network/europe/belgium/antwerp/
+https://www\.expat\.com/en/network/europe/france/bordeaux/
+https://www\.expat\.com/en/network/europe/france/grenoble/
+https://www\.expat\.com/en/network/europe/france/lille/
+https://www\.expat\.com/en/network/europe/france/montpellier/
+https://www\.expat\.com/en/network/europe/france/nantes/
+https://www\.expat\.com/en/network/europe/france/rennes/
+https://www\.expat\.com/en/network/europe/france/strasbourg/
+https://www\.expat\.com/en/network/europe/france/toulouse/
+https://www\.expat\.com/en/network/europe/luxembourg/luxembourg/
+https://www\.expat\.com/en/network/europe/netherlands/rotterdam/
+https://www\.expat\.com/en/network/europe/switzerland/geneva/
+https://www\.expat\.com/en/network/europe/switzerland/zurich/
+https://www\.tempslibre\.ch/ou-sortir/gen-ve-329
+# Sydney city pages (au/sydney.json, from main); 403 from lychee/CI on PR #10's second run
+# although they passed on the first run (intermittent WAF rate-limiting).
+https://www\.cityofsydney\.nsw\.gov\.au/community-groups
+https://www\.cityofsydney\.nsw\.gov\.au/libraries
+https://whatson\.cityofsydney\.nsw\.gov\.au/
+# Consistent lychee/CI timeouts (2 consecutive runs, --max-retries 5) though verified in-session
+# and 200 from a plain sweep: stadt-zuerich.ch/agenda and zuerich.ch (ch/zurich.json, T8a)
+# plus hamburg.de pages (de/hamburg.json, from main).
+https://www\.stadt-zuerich\.ch/agenda
+https://www\.zuerich\.ch/zh/en/index/events\.html
+https://www\.hamburg\.de/kultur/veranstaltungen
+https://www\.hamburg\.de/branchenbuch/hamburg/10239959/n0/
+# bm-grenoble.fr (fr/grenoble.json, T8a); verified in-session, 200 on a plain sweep,
+# but consistently 403 from lychee/CI runners.
+https://bm-grenoble\.fr/
+# R1 2026-12-22: SNU International Student Association page opened and matched; lychee repeatedly fails with HTTP/2 protocol errors while HTTP/1.1 returns 200.
+https://snusisa\.com/
+# R1 2026-12-22: NYC Service page opened and matched; lychee repeatedly fails with HTTP/2 protocol errors while HTTP/1.1 returns 200.
+https://www\.nycservice\.org/
+# R1 2026-12-22: Tokyo Metropolitan Government events page opened and matched; lychee receives 403 while browser-style requests return 200.
+https://www\.tokyoupdates\.metro\.tokyo\.lg\.jp/en/tag/events/
+# R1 2026-12-22: Go Tokyo calendar opened and matched; lychee repeatedly receives 502 while browser-style requests return 200.
+https://www\.gotokyo\.org/en/calendar/index\.html
+# R1 CI 2026-12-22: Munich associations directory opened and matched; CI received 503 while a browser-style request returned 200.
+https://www\.muenchen\.de/service/branchenbuch/V/2595\.html
+# R1 CI 2026-12-22: Bordeaux Tourism agenda opened and matched; CI received 403 while a browser-style request returned 200.
+https://www\.bordeaux-tourisme\.com/agenda
+# R1 CI 2026-12-22: Nantes Tourism homepage opened and matched; CI received 503 while a browser-style request returned 200.
+https://www\.nantes-tourisme\.com/
+# R1 CI 2026-12-22: Amsterdamse Kamer van Verenigingen opened and matched; CI reported an HTTP/2 error while HTTP/1.1 returned 200.
+https://akvv\.nl/
+# R1 CI 2026-12-22: Rotterdamse Kamer van Verenigingen opened and matched; CI reported network unreachable while a browser-style request returned 200.
+https://rkvv\.nl/
+# R1 CI 2026-12-22: Zurich associations directory opened and matched; CI timed out while a browser-style request returned 200.
+https://www\.vereinsverzeichnis\.ch/vereine-kanton/category/zuerichstadtzuerichzuerich
+# R1 CI 2026-12-22: Zurich agenda opened and matched; CI timed out while a browser-style request returned 200.
+https://zuri\.net/en/zurich/agenda
+# R1 CI 2026-12-22: Le Voyage à Nantes agenda opened and matched; CI timed out while a browser-style request returned 200.
+https://www\.levoyageanantes\.fr/agenda/
+# R1 CI 2026-12-22: Rennes Métropole homepage opened and matched; CI timed out while a browser-style request returned 200.
+https://metropole\.rennes\.fr/
+# R1 CI 2026-12-22: Sortir Rennes Métropole opened and matched; CI timed out while a browser-style request returned 200.
+https://www\.sortir-rennesmetropole\.fr/
+# R1 CI 2026-12-22: Voluntariat.ro opened and matched; CI timed out while a browser-style request returned 200.
+https://voluntariat\.ro/
+# R1 2026-12-22: Tokyo Metropolitan Government global events page opened and matched; lychee repeatedly receives 403 while browser-style requests return 200.
+https://www\.english\.metro\.tokyo\.lg\.jp/events
+# R2 T9 2026-12-22: Biblioteca Nacional Argentina opened and matched; lychee reported HTTP/2 errors while HTTP/1.1 returned 200.
+https://www\.bn\.gov\.ar/
+# R2 T9 2026-12-22: GoVolunteer Australia opened and matched; automated requests receive 403 after redirect.
+https://www\.govolunteer\.com\.au/
+# R2 T9 2026-12-22: União Nacional dos Estudantes opened and matched; automated requests receive 403.
+https://www\.une\.org\.br/
+# R2 T9 2026-12-22: Canada.ca home opened and matched; automated requests intermittently receive 502.
+https://www\.canada\.ca/en\.html
+# R2 T9 2026-12-22: Settling in Canada opened and matched; automated requests intermittently receive 502.
+https://www\.canada\.ca/en/immigration-refugees-citizenship/services/settle-canada\.html
+# R2 T9 2026-12-22: Charity Data Canada opened and matched; automated requests receive 403.
+https://www\.charitydata\.ca/
+# R2 T9 2026-12-22: BAMF opened and matched; automated requests receive 400 after redirect.
+https://www\.bamf\.de/
+# R2 T9 2026-12-22: Spanish Ministry of Inclusion opened and matched; automated requests receive 403.
+https://www\.inclusion\.gob\.es/
+# R2 T9 2026-12-22: Spanish Interior associations page opened and matched; automated requests receive 403.
+https://www\.interior\.gob\.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/asociaciones/
+# R2 T9 2026-12-22: Gov.gr opened and matched; automated requests receive 403.
+https://www\.gov\.gr/
+# R2 T9 2026-12-22: JASSO opened and matched; lychee reported HTTP/2 errors while HTTP/1.1 returned 200.
+https://www\.jasso\.go\.jp/
+# R2 T9 2026-12-22: National Assembly Library of Thailand opened and matched; automated requests receive 403.
+https://library\.parliament\.go\.th/en
+# R2 T8b 2026-12-22: Málaga municipal libraries page opened and matched; lychee repeatedly receives 502.
+https://bibliotecas\.malaga\.eu/
+# R2 T8b 2026-12-22: Málaga associations register opened and matched; lychee repeatedly receives 502.
+https://www\.malaga\.eu/gobierno-abierto/participacion/consulta-del-registro-de-asociaciones/

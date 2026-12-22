@@ -1,0 +1,82 @@
+{
+  "name": "Naples",
+  "country": "IT",
+  "slug": "naples",
+  "lat": 40.8518,
+  "lon": 14.2681,
+  "links": [
+    {
+      "title": "Tutti gli eventi a Napoli — NapoliToday",
+      "url": "https://www.napolitoday.it/eventi/",
+      "type": "events",
+      "language": "it",
+      "description": "Daily-updated agenda of all events in Naples: concerts, theatre, exhibitions and weekend plans.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events in Naples — Napolike",
+      "url": "https://www.napolike.com/calendario-eventi-napoli",
+      "type": "events",
+      "language": "en",
+      "description": "English-language calendar of events and things to do in Naples today and in the coming days.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's On in Naples — Wanted in Rome",
+      "url": "https://www.wantedinrome.com/whatson/whats-on-in-naples",
+      "type": "events",
+      "language": "en",
+      "description": "Weekly-updated English guide to concerts, exhibitions and events in Naples.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "CSV Napoli — Centro di Servizio per il Volontariato",
+      "url": "https://www.csvnapoli.it/",
+      "type": "volunteering",
+      "language": "it",
+      "description": "Volunteer support centre of Naples: promotes and supports the city's volunteer organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Naples",
+      "url": "https://www.meetup.com/find/?location=Naples%2C%20Italy",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Naples.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Couchsurfing — Naples",
+      "url": "https://www.couchsurfing.com/places/napoli",
+      "type": "community",
+      "language": "en",
+      "description": "Couchsurfing hangouts and community events in Naples to meet locals and travellers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Napoli",
+      "url": "https://napoli.esn.it/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Napoli: events, trips and support for international students.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Naples",
+      "url": "https://www.internations.org/naples-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Naples.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

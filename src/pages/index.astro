@@ -3,6 +3,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import WorldMap from "../components/WorldMap.astro";
 import CitySearch from "../components/CitySearch.astro";
 import { loadCuratedCityFiles } from "../lib/cities";
+import { computeSiteStats, pickFeaturedCities } from "../lib/stats";
+import { countryCodeToFlag } from "../lib/flags";
+import { UI_ICONS } from "../lib/icons";
 
 const base = import.meta.env.BASE_URL;
 const files = loadCuratedCityFiles();
@@ -15,6 +18,8 @@ const mapCities = files.map((f) => ({
   nLinks: f.city.links.length,
   nPlaces: f.city.places.length,
 }));
+const stats = computeSiteStats(files.map((f) => f.city));
+const featured = pickFeaturedCities(files.map((f) => f.city), 6);
 ---
 
 <BaseLayout title="Third Places — find a third place in any city">
@@ -22,10 +27,14 @@ const mapCities = files.map((f) => ({
     <WorldMap cities={mapCities} />
     <div class="map-overlay">
       <CitySearch />
-      <span class="cities-count">{files.length} cities with links</span>
-      <button id="city-list-toggle" class="city-list-toggle" type="button" aria-expanded="false" aria-controls="city-list">
-        Curated cities
-      </button>
+      <div class="home-actions">
+        <button id="city-list-toggle" class="pill-btn" type="button" aria-expanded="false" aria-controls="city-list">
+          <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d={UI_ICONS.list} />
+          </svg>
+          Cities
+        </button>
+      </div>
     </div>
     <aside id="city-list" class="city-list" hidden aria-label="List of curated cities">
       <h2>Curated cities</h2>
@@ -34,7 +43,7 @@ const mapCities = files.map((f) => ({
           files.map((f) => (
             <li>
               <a href={`${base}city/${f.cc}/${f.slug}/`}>
-                {f.city.name}, {f.city.country}
+                {countryCodeToFlag(f.city.country)} {f.city.name}, {f.city.country}
                 <span class="city-meta">
                   {f.city.links.length} links · {f.city.places.length} places
                 </span>
@@ -44,6 +53,27 @@ const mapCities = files.map((f) => ({
         }
       </ul>
     </aside>
+    <div class="home-bottom">
+      <div class="featured-chips" aria-label="Featured cities">
+        {featured.map((c) => (
+          <button
+            type="button"
+            class="featured-chip"
+            data-lat={c.lat}
+            data-lon={c.lon}
+            data-href={`${base}city/${c.country.toLowerCase()}/${c.slug}/`}
+          >
+            <span class="flag" aria-hidden="true">{countryCodeToFlag(c.country)}</span>
+            {c.name}
+          </button>
+        ))}
+      </div>
+      <div class="stats-strip" aria-label="Site statistics">
+        <div class="stat"><b>{stats.cities}</b><span>cities</span></div>
+        <div class="stat"><b>{stats.links}</b><span>links</span></div>
+        <div class="stat"><b>{stats.places}</b><span>places</span></div>
+      </div>
+    </div>
   </div>
   <script>
     const toggle = document.getElementById("city-list-toggle");
@@ -55,6 +85,24 @@ const mapCities = files.map((f) => ({
         else list.setAttribute("hidden", "");
       }
       toggle?.setAttribute("aria-expanded", String(open));
+    });
+
+    // Featured chips fly the map to the city, then open its page.
+    document.querySelectorAll<HTMLButtonElement>(".featured-chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        const lat = Number(chip.dataset.lat);
+        const lon = Number(chip.dataset.lon);
+        const href = chip.dataset.href;
+        if (!Number.isFinite(lat) || !Number.isFinite(lon) || !href) return;
+        let handled = false;
+        window.addEventListener("tp:flyto-city-ack", () => (handled = true), { once: true });
+        window.dispatchEvent(
+          new CustomEvent("tp:flyto-city", { detail: { lat, lon, zoom: 10, href } }),
+        );
+        window.setTimeout(() => {
+          if (!handled) window.location.href = href;
+        }, 1600);
+      });
     });
   </script>
 </BaseLayout>

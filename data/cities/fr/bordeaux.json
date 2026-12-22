@@ -1,0 +1,100 @@
+{
+  "name": "Bordeaux",
+  "country": "FR",
+  "slug": "bordeaux",
+  "lat": 44.8378,
+  "lon": -0.5792,
+  "links": [
+    {
+      "title": "Agenda culture, sport et loisirs — Ville de Bordeaux",
+      "url": "https://www.bordeaux.fr/evenements",
+      "type": "official",
+      "language": "fr",
+      "description": "Agenda officiel de la Ville de Bordeaux : spectacles, concerts, expositions et loisirs.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda — Bordeaux Tourisme",
+      "url": "https://www.bordeaux-tourisme.com/agenda",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda de l'Office de Tourisme de Bordeaux Métropole : expositions, concerts, grands rendez-vous.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "OnVaSortir! Bordeaux",
+      "url": "https://bordeaux.onvasortir.com/",
+      "type": "events",
+      "language": "fr",
+      "description": "Agenda communautaire de sorties et de rencontres amicales à Bordeaux.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Annuaire des associations — Bordeaux.fr",
+      "url": "https://associations.bordeaux.fr/annuaire",
+      "type": "associations",
+      "language": "fr",
+      "description": "Annuaire officiel des associations de Bordeaux : publiez les missions de votre association et trouvez des bénévoles.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bibliothèques de Bordeaux",
+      "url": "https://bibliotheque.bordeaux.fr/",
+      "type": "libraries",
+      "language": "fr",
+      "description": "Portail du réseau des bibliothèques municipales de Bordeaux : catalogues, horaires et services numériques.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Université de Bordeaux — vie quotidienne",
+      "url": "https://www.u-bordeaux.fr/campus/vie-quotidiennne",
+      "type": "students",
+      "language": "fr",
+      "description": "Guide étudiant de l'Université de Bordeaux : logement, aides et vie pratique sur les campus.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "JeVeuxAider.gouv.fr — bénévolat à Bordeaux",
+      "url": "https://www.jeveuxaider.gouv.fr/villes/bordeaux",
+      "type": "volunteering",
+      "language": "fr",
+      "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Bordeaux.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats à Bordeaux",
+      "url": "https://www.internations.org/bordeaux-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Communauté InterNations des expatriés à Bordeaux : événements, groupes, guides pratiques.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat.com — réseau des expats à Bordeaux",
+      "url": "https://www.expat.com/en/network/europe/france/bordeaux/",
+      "type": "expats",
+      "language": "en",
+      "description": "Rencontrez et échangez avec la communauté d'expatriés de Bordeaux.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groupes et événements à Bordeaux",
+      "url": "https://www.meetup.com/fr-FR/cities/fr/bordeaux/",
+      "type": "community",
+      "language": "en",
+      "description": "Trouvez des groupes Meetup et des événements à Bordeaux.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

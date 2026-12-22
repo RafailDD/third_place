@@ -1,0 +1,82 @@
+{
+  "name": "Cologne",
+  "country": "DE",
+  "slug": "cologne",
+  "lat": 50.93753,
+  "lon": 6.96028,
+  "links": [
+    {
+      "title": "Veranstaltungskalender — Stadt Köln",
+      "url": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/veranstaltungskalender",
+      "type": "official",
+      "language": "de",
+      "description": "Official event calendar of the city of Cologne.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Cologne",
+      "url": "https://www.meetup.com/find/?location=Cologne%2C%20Germany",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Cologne.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "nebenan.de",
+      "url": "https://www.nebenan.de/",
+      "type": "community",
+      "language": "de",
+      "description": "Neighbourhood network to meet people around you, active in Cologne districts.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Stadtbibliothek Köln",
+      "url": "https://www.stadt-koeln.de/leben-in-koeln/stadtbibliothek/index.html",
+      "type": "libraries",
+      "language": "de",
+      "description": "Cologne's public library network: central library, branches and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Ehrenamtsbörse digital — Stadt Köln",
+      "url": "https://www.stadt-koeln.de/artikel/70301/index.html",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Digital volunteering board of the city of Cologne with local initiatives and organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Cologne",
+      "url": "https://www.internations.org/cologne-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Cologne.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Köln",
+      "url": "https://koeln.esn-germany.de/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section for international students in Cologne.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "betterplace.org",
+      "url": "https://www.betterplace.org/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Large donation and engagement platform with many local volunteering projects.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

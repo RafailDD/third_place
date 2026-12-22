@@ -1,0 +1,91 @@
+{
+  "name": "Hamburg",
+  "country": "DE",
+  "slug": "hamburg",
+  "lat": 53.55108,
+  "lon": 9.99369,
+  "links": [
+    {
+      "title": "Veranstaltungskalender — hamburg.de",
+      "url": "https://www.hamburg.de/kultur/veranstaltungen",
+      "type": "official",
+      "language": "de",
+      "description": "Official event calendar of the city of Hamburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Hamburg",
+      "url": "https://www.meetup.com/find/?location=Hamburg%2C%20Germany",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Hamburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "nebenan.de",
+      "url": "https://www.nebenan.de/",
+      "type": "community",
+      "language": "de",
+      "description": "Neighbourhood network to meet people around you, active in Hamburg districts.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Vereine — Branchenbuch hamburg.de",
+      "url": "https://www.hamburg.de/branchenbuch/hamburg/10239959/n0/",
+      "type": "associations",
+      "language": "de",
+      "description": "Official city directory listing associations (Vereine) in Hamburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bücherhallen Hamburg",
+      "url": "https://www.buecherhallen.de/",
+      "type": "libraries",
+      "language": "de",
+      "description": "Hamburg's public library network: 32+ branches, catalogue and events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Hamburg",
+      "url": "https://hamburg.esn-germany.de/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section for international students in Hamburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Hamburg",
+      "url": "https://www.internations.org/hamburg-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Hamburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "freiwillig.hamburg",
+      "url": "https://freiwillig.hamburg/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "City volunteering portal connecting helpers with associations across Hamburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "betterplace.org",
+      "url": "https://www.betterplace.org/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Large donation and engagement platform with many local volunteering projects.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

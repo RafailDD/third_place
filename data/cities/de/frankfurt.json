@@ -1,0 +1,82 @@
+{
+  "name": "Frankfurt",
+  "country": "DE",
+  "slug": "frankfurt",
+  "lat": 50.1109,
+  "lon": 8.68213,
+  "links": [
+    {
+      "title": "Calendar of events — #visitfrankfurt",
+      "url": "https://www.visitfrankfurt.travel/en/experience/calendar-of-events",
+      "type": "events",
+      "language": "en",
+      "description": "Official tourism calendar of events in Frankfurt am Main.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Frankfurt",
+      "url": "https://www.meetup.com/find/?location=Frankfurt%2C%20Germany",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Frankfurt.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "nebenan.de",
+      "url": "https://www.nebenan.de/",
+      "type": "community",
+      "language": "de",
+      "description": "Neighbourhood network to meet people around you, active in Frankfurt districts.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Katalog — Stadtbücherei Frankfurt am Main",
+      "url": "https://katalog.stadtbuecherei.frankfurt.de/",
+      "type": "libraries",
+      "language": "de",
+      "description": "Catalogue of the public libraries (Stadtbücherei) of Frankfurt am Main.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Frankfurt (Main)",
+      "url": "https://unifrankfurt.esn-germany.de/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section for international students in Frankfurt.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Frankfurt",
+      "url": "https://www.internations.org/frankfurt-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Frankfurt.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Freiwilligenagentur — Bürgerinstitut Frankfurt",
+      "url": "https://www.buergerinstitut.de/freiwilligenagentur/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Volunteer agency matching people in Frankfurt with volunteering opportunities.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "betterplace.org",
+      "url": "https://www.betterplace.org/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "Large donation and engagement platform with many local volunteering projects.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

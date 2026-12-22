@@ -1,0 +1,100 @@
+{
+  "name": "Edinburgh",
+  "country": "GB",
+  "slug": "edinburgh",
+  "lat": 55.9533,
+  "lon": -3.1883,
+  "links": [
+    {
+      "title": "Events — The City of Edinburgh Council",
+      "url": "https://www.edinburgh.gov.uk/events",
+      "type": "official",
+      "language": "en",
+      "description": "The City of Edinburgh Council's events listing.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's on — Forever Edinburgh",
+      "url": "https://edinburgh.org/whats-on/",
+      "type": "events",
+      "language": "en",
+      "description": "The official guide to Edinburgh: shows, festivals, exhibitions and debates across the city.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's on in Edinburgh — The List",
+      "url": "https://list.co.uk/whats-on/edinburgh",
+      "type": "events",
+      "language": "en",
+      "description": "The List's Edinburgh listings: gigs, theatre, comedy, exhibitions and club nights.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Edinburgh events — Skiddle",
+      "url": "https://www.skiddle.com/whats-on/Edinburgh/",
+      "type": "events",
+      "language": "en",
+      "description": "Skiddle's guide to Edinburgh: concerts, clubs, festivals and live music.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Edinburgh",
+      "url": "https://www.meetup.com/find/?location=Edinburgh%2C%20UK",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Edinburgh.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "EVOC — Edinburgh Voluntary Organisations' Council",
+      "url": "https://www.evoc.org.uk/",
+      "type": "associations",
+      "language": "en",
+      "description": "Supporting Edinburgh's voluntary sector since 1868: networks, membership and guidance for community groups.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Libraries — The City of Edinburgh Council",
+      "url": "https://www.edinburgh.gov.uk/libraries",
+      "type": "libraries",
+      "language": "en",
+      "description": "Edinburgh Libraries: locations, opening hours, membership and what's on in libraries.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Clubs and societies — University of Edinburgh",
+      "url": "https://study.ed.ac.uk/undergraduate/student-life/clubs-societies",
+      "type": "students",
+      "language": "en",
+      "description": "University of Edinburgh clubs and societies: develop your interests and meet like-minded people.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Edinburgh",
+      "url": "https://www.internations.org/edinburgh-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations community for expats in Edinburgh: groups, events and city guides.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Find volunteering opportunities — Volunteer Scotland",
+      "url": "https://search.volunteerscotland.net/search",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Search volunteering opportunities from organisations across Edinburgh and Scotland.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

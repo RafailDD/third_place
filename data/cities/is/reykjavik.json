@@ -1,0 +1,82 @@
+{
+  "name": "Reykjavík",
+  "country": "IS",
+  "slug": "reykjavik",
+  "lat": 64.1466,
+  "lon": -21.9426,
+  "links": [
+    {
+      "title": "Events — Visit Reykjavík",
+      "url": "https://visitreykjavik.is/see-do/events",
+      "type": "official",
+      "language": "en",
+      "description": "Visit Reykjavík's event calendar: all kinds of events happening in the city, filterable by venue.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events — The Reykjavík Grapevine",
+      "url": "https://grapevine.is/events/",
+      "type": "events",
+      "language": "en",
+      "description": "The Reykjavík Grapevine's events listings: music, arts and culture across Iceland.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Reykjavík",
+      "url": "https://www.meetup.com/find/?location=Reykjavik%2C%20Iceland",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Reykjavík.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Associations — City of Reykjavík",
+      "url": "https://reykjavik.is/en/associations",
+      "type": "associations",
+      "language": "en",
+      "description": "The City of Reykjavík's information for associations (félagasamtök) and community groups.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Reykjavík City Library",
+      "url": "https://borgarbokasafn.is/en",
+      "type": "libraries",
+      "language": "en",
+      "description": "Borgarbókasafnið, the public library of Reykjavík: branches, opening hours, events and collections.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student clubs — University of Iceland",
+      "url": "https://student.is/en/student-clubs/",
+      "type": "students",
+      "language": "en",
+      "description": "The University of Iceland Student Council's list of student clubs and societies.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Reykjavík",
+      "url": "https://www.internations.org/reykjavik-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations community for expats in Reykjavík: build a network and attend events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Get involved — Icelandic Red Cross",
+      "url": "https://www.raudikrossinn.is/english/volunteers/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "How to become a volunteer with the Icelandic Red Cross, with teams across Reykjavík.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Bucharest",
+  "country": "RO",
+  "slug": "bucharest",
+  "lat": 44.42677,
+  "lon": 26.10254,
+  "links": [
+    {
+      "title": "Evenimente în București — bucuresti.ro",
+      "url": "https://www.bucuresti.ro/evenimente",
+      "type": "official",
+      "language": "ro",
+      "description": "Events agenda of the official Bucharest city guide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events in Bucharest — bucharest.ro",
+      "url": "https://www.bucharest.ro/events",
+      "type": "events",
+      "language": "en",
+      "description": "English-language events guide: what's on in Bucharest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ARCUB",
+      "url": "https://arcub.ro/",
+      "type": "events",
+      "language": "ro",
+      "description": "ARCUB — institution organising cultural events and performances in Bucharest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Bucharest",
+      "url": "https://www.meetup.com/find/?location=Bucharest%2C%20Romania",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Bucharest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "FDSC — Fundația pentru Dezvoltarea Societății Civile",
+      "url": "https://www.fdsc.ro/en/",
+      "type": "associations",
+      "language": "en",
+      "description": "Federation of Romanian NGOs with a directory of civil society organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Voluntariat.ro",
+      "url": "https://voluntariat.ro/",
+      "type": "volunteering",
+      "language": "ro",
+      "description": "National Romanian portal for volunteering information and opportunities.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Bucharest",
+      "url": "https://www.internations.org/bucharest-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community and guides for expats living in Bucharest.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN UniBucharest",
+      "url": "https://unibucharest.esn.ro/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section at the University of Bucharest for international students.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

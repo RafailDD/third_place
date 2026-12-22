@@ -1,0 +1,51 @@
+{
+  "name": "Mexico",
+  "code": "MX",
+  "links": [
+    {
+      "title": "Cruz Roja Mexicana",
+      "url": "https://www.cruzrojamexicana.org.mx/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Mexican Red Cross: volunteer in humanitarian, health and community programmes nationwide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Grupos Voluntarios — Protección Civil",
+      "url": "https://preparados.gob.mx/apps/Voluntarios/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Official civil protection platform to register and join volunteer groups across Mexico.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "CNDH — Comisión Nacional de los Derechos Humanos",
+      "url": "https://www.cndh.org.mx/",
+      "type": "official",
+      "language": "es",
+      "description": "Official national human rights commission: rights information and support, including for migrants in Mexico.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "UNAM — Universidad Nacional Autónoma de México",
+      "url": "https://www.unam.mx/",
+      "type": "students",
+      "language": "es",
+      "description": "Mexico's national public university: study programmes, culture and community events open to everyone.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Mexico City",
+      "url": "https://www.meetup.com/find/?location=Mexico%20City%2C%20Mexico",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Mexico.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

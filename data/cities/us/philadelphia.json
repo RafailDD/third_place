@@ -1,0 +1,82 @@
+{
+  "name": "Philadelphia",
+  "country": "US",
+  "slug": "philadelphia",
+  "lat": 39.9526,
+  "lon": -75.1652,
+  "links": [
+    {
+      "title": "All events — City of Philadelphia",
+      "url": "https://www.phila.gov/the-latest/all-events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official calendar of events of the City of Philadelphia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Philly Mag — Events",
+      "url": "https://www.phillymag.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Events calendar of Philadelphia Magazine.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Philadelphia Weekly — Events",
+      "url": "https://philadelphiaweekly.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Calendar of concerts, events and things to do in Philadelphia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Philadelphia",
+      "url": "https://www.meetup.com/find/?location=Philadelphia%2C%20PA",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Philadelphia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Community Partners — United Way of Greater Philadelphia and Southern New Jersey",
+      "url": "https://unitedforimpact.org/growing-the-movement/community-partners",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of nonprofit community partners across Greater Philadelphia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Groups & Organizations — University of Pennsylvania",
+      "url": "https://www.upenn.edu/life-at-penn/groups-and-organizations",
+      "type": "students",
+      "language": "en",
+      "description": "Directory of registered student groups and organizations at Penn.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Philadelphia",
+      "url": "https://www.internations.org/philadelphia-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Philadelphia.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer opportunities — Philadelphia Parks & Recreation",
+      "url": "https://www.phila.gov/departments/philadelphia-parks-recreation/get-involved/business-and-individual-volunteer-opportunities/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official City of Philadelphia volunteer opportunities, including Parks & Recreation.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

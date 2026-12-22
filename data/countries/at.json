@@ -1,0 +1,69 @@
+{
+  "name": "Austria",
+  "code": "AT",
+  "links": [
+    {
+      "title": "oesterreich.gv.at — official portal",
+      "url": "https://www.oesterreich.gv.at/",
+      "type": "official",
+      "language": "de",
+      "description": "Official Austrian government portal: all administrative information and online services in one place.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Freiwilligenweb",
+      "url": "https://www.freiwilligenweb.at/",
+      "type": "volunteering",
+      "language": "de",
+      "description": "National register and information platform for volunteering organisations in Austria.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Österreichischer Integrationsfonds (ÖIF)",
+      "url": "https://www.integrationsfonds.at/",
+      "type": "official",
+      "language": "de",
+      "description": "Austrian Integration Fund: German courses, integration offers and welcome information for newcomers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ÖH — Österreichische Hochschüler_innenschaft",
+      "url": "https://www.oeh.ac.at/",
+      "type": "students",
+      "language": "de",
+      "description": "National student union of Austria: advice, services and representation for all university students.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Österreichische Nationalbibliothek",
+      "url": "https://www.onb.ac.at/",
+      "type": "libraries",
+      "language": "de",
+      "description": "Austrian National Library: catalogues, digital collections and public reading rooms in Vienna.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Zentrales Vereinsregister (ZVR)",
+      "url": "https://www.bmi.gv.at/609/zvr.html",
+      "type": "associations",
+      "language": "de",
+      "description": "Official central register of all associations (Vereine) registered in Austria.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Vienna",
+      "url": "https://www.meetup.com/find/?location=Vienna%2C%20Austria",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Austria.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "name": "Rotterdam",
+  "country": "NL",
+  "slug": "rotterdam",
+  "lat": 51.9244,
+  "lon": 4.4777,
+  "links": [
+    {
+      "title": "Kalender — Gemeente Rotterdam",
+      "url": "https://www.rotterdam.nl/kalender",
+      "type": "official",
+      "language": "nl",
+      "description": "Officiële evenementenkalender van de gemeente Rotterdam.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda — Uitagenda Rotterdam",
+      "url": "https://www.uitagendarotterdam.nl/en/agenda/",
+      "type": "events",
+      "language": "en",
+      "description": "Uitagenda Rotterdam: fun activities, concerts, festivals and exhibitions in Rotterdam.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Upcoming Rotterdam events — Rotterdam.info",
+      "url": "https://www.rotterdam.info/en/visit/finder-events",
+      "type": "events",
+      "language": "en",
+      "description": "Official tourism events finder for Rotterdam: music, festivals, art exhibitions and theatre.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "RKvV — Rotterdamse Kamer van Verenigingen",
+      "url": "https://rkvv.nl/",
+      "type": "associations",
+      "language": "nl",
+      "description": "Rotterdamse Kamer van Verenigingen: het adresboek van sport- en cultuurverenigingen in Rotterdam.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Bibliotheek Rotterdam",
+      "url": "https://www.bibliotheek.rotterdam.nl/",
+      "type": "libraries",
+      "language": "nl",
+      "description": "Openbare bibliotheek van Rotterdam: catalogus, locaties en digitale diensten.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student life — Erasmus University Rotterdam",
+      "url": "https://www.eur.nl/en/education/study-rotterdam/student-life",
+      "type": "students",
+      "language": "en",
+      "description": "Student life at Erasmus University Rotterdam: student organisations, housing and campus services.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Vrijwilligerswerk — Gemeente Rotterdam",
+      "url": "https://www.rotterdam.nl/vrijwilligerswerk",
+      "type": "volunteering",
+      "language": "nl",
+      "description": "Officiële pagina van de gemeente Rotterdam over vrijwilligerswerk in de stad.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Zorgzaam010 — vrijwilligerswerk platform Rotterdam",
+      "url": "https://www.zorgzaam010.nl/",
+      "type": "volunteering",
+      "language": "nl",
+      "description": "Platform van de gemeente Rotterdam om vrijwilligerswerk te vinden of hulp te vragen.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "NLvoorelkaar — vrijwilligerswerk in Nederland",
+      "url": "https://www.nlvoorelkaar.nl/",
+      "type": "volunteering",
+      "language": "nl",
+      "description": "Grootste vrijwilligersplatform van Nederland, met vrijwilligersvacatures in o.a. Rotterdam.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Rotterdam",
+      "url": "https://www.internations.org/rotterdam-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations expat community in Rotterdam: events, groups and practical guides.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Expat.com — Rotterdam expat network",
+      "url": "https://www.expat.com/en/network/europe/netherlands/rotterdam/",
+      "type": "expats",
+      "language": "en",
+      "description": "Meet and connect with the expat community in Rotterdam.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — events and groups in Rotterdam",
+      "url": "https://www.meetup.com/cities/nl/rotterdam/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events in Rotterdam, NL.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

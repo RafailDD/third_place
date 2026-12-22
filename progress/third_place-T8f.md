@@ -14,3 +14,8 @@
   303magazine.com, denver.org), a verified equivalent was listed instead (Trumba-hosted City of
   Vancouver calendar, apps.miami.gov calendar, asa.mit.edu, global.georgetown.edu,
   denverlibrary.org events, boston.gov/getting-involved) and the original went to candidates.
+
+## R2 resolution (2026-12-22)
+
+- Merged `develop` without rebasing and moved this entry out of shared `PROGRESS.md`.
+- `npm run check` and `npm run validate` pass with 88 city files and 21 country files; all 74 links across the nine T8f city files pass lychee with no additional exclusions.

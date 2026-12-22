@@ -1,0 +1,79 @@
+name: Suggest a place
+description: Suggest a third place in a curated city
+title: "Suggest a place: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve Third Places. The owner reviews every submission; nothing is published until the approved pull request is merged."
+  - type: input
+    id: country-code
+    attributes:
+      label: Country code
+      placeholder: FR
+    validations:
+      required: true
+  - type: input
+    id: city-slug
+    attributes:
+      label: City slug
+      placeholder: lyon
+    validations:
+      required: true
+  - type: input
+    id: place-name
+    attributes:
+      label: Place name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - cafe
+        - library
+        - community-centre
+        - makerspace
+        - boardgames
+        - park
+        - club
+        - coworking
+        - other
+    validations:
+      required: true
+  - type: input
+    id: latitude
+    attributes:
+      label: Latitude
+      placeholder: "45.76400"
+    validations:
+      required: true
+  - type: input
+    id: longitude
+    attributes:
+      label: Longitude
+      placeholder: "4.83570"
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website (optional)
+      placeholder: https://example.org/place
+    validations:
+      required: false
+  - type: input
+    id: tags
+    attributes:
+      label: Tags (optional)
+      description: Comma-separated values from free, quiet, laptop-friendly, open-late, family.
+      placeholder: free, quiet
+    validations:
+      required: false
+  - type: textarea
+    id: note
+    attributes:
+      label: Note (optional)
+    validations:
+      required: false

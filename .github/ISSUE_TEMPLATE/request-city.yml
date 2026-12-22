@@ -1,0 +1,44 @@
+name: Request a city
+description: Request a new curated city with an empty links and places collection
+title: "Request a city: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for suggesting a city. The owner reviews every request; approval creates a pull request, not an automatic publication."
+  - type: input
+    id: city-name
+    attributes:
+      label: City name
+      placeholder: Lyon
+    validations:
+      required: true
+  - type: input
+    id: country-code
+    attributes:
+      label: Country code
+      placeholder: FR
+    validations:
+      required: true
+  - type: input
+    id: city-slug
+    attributes:
+      label: City slug
+      description: Lowercase kebab-case data file name.
+      placeholder: lyon
+    validations:
+      required: true
+  - type: input
+    id: latitude
+    attributes:
+      label: Latitude
+      placeholder: "45.76400"
+    validations:
+      required: true
+  - type: input
+    id: longitude
+    attributes:
+      label: Longitude
+      placeholder: "4.83570"
+    validations:
+      required: true

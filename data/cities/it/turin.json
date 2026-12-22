@@ -1,0 +1,91 @@
+{
+  "name": "Turin",
+  "country": "IT",
+  "slug": "turin",
+  "lat": 45.0703,
+  "lon": 7.6869,
+  "links": [
+    {
+      "title": "Calendario Eventi — Eventi a Torino",
+      "url": "https://eventi.comune.torino.it/calendario/",
+      "type": "official",
+      "language": "it",
+      "description": "Official City of Turin events calendar: search events by date, category and venue.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Tutti gli eventi a Torino — TorinoToday",
+      "url": "https://www.torinotoday.it/eventi/",
+      "type": "events",
+      "language": "it",
+      "description": "Daily-updated agenda of all events in Turin: concerts, theatre, exhibitions and weekend plans.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Biblioteche Civiche Torinesi",
+      "url": "https://bct.comune.torino.it/",
+      "type": "libraries",
+      "language": "it",
+      "description": "Turin's civic library network: branches, opening hours, free membership and catalogue.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Registro delle Associazioni — Città di Torino",
+      "url": "https://www.comune.torino.it/registroassociazioni/",
+      "type": "associations",
+      "language": "it",
+      "description": "City of Turin's register of associations: how to enrol and the list of registered organisations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volontariato — Città di Torino",
+      "url": "https://www.comune.torino.it/argomenti/sport-tempo-libero/volontariato",
+      "type": "volunteering",
+      "language": "it",
+      "description": "City of Turin's volunteering page, including the Giovani per Torino (GXT) programme for young volunteers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Turin",
+      "url": "https://www.meetup.com/find/?location=Turin%2C%20Italy",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Turin.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Couchsurfing — Turin",
+      "url": "https://www.couchsurfing.com/places/turin",
+      "type": "community",
+      "language": "en",
+      "description": "Couchsurfing hangouts and community events in Turin to meet locals and travellers.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "ESN Torino",
+      "url": "https://torino.esn.it/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Torino: events, trips and support for international students.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Turin",
+      "url": "https://www.internations.org/turin-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Turin.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

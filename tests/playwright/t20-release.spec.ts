@@ -129,6 +129,17 @@ test("place list category labels follow the selected language", async ({ page })
     .toBe(true);
 });
 
+test("links panel shows a single Links label per viewport", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto(`${site.siteUrl}city/fr/lyon/`, { waitUntil: "domcontentloaded" });
+  await expect(page.locator(".links-heading")).toBeVisible();
+  await expect(page.locator(".links-toggle")).toBeHidden();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(page.locator(".links-toggle")).toBeVisible();
+  const headingBox = await page.locator(".links-heading").boundingBox();
+  expect(headingBox === null || headingBox.x < 0).toBe(true);
+});
+
 test("home stats exclude links marked broken", async ({ page }) => {
   await page.goto(site.siteUrl, { waitUntil: "domcontentloaded" });
   const stats = await page.locator(".stats-strip b").allTextContents();

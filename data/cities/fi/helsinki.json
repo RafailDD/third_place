@@ -12,25 +12,25 @@
       "language": "en",
       "description": "The City of Helsinki's official event search (Löydä tapahtumia), available in English.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Helsinki event calendar — MyHelsinki",
-      "url": "https://www.myhelsinki.fi/en/events",
+      "url": "https://www.myhelsinki.fi/helsinki-event-calendar/",
       "type": "events",
       "language": "en",
       "description": "MyHelsinki's English-language calendar of current events in Helsinki.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Helsinki",
-      "url": "https://www.meetup.com/find/?location=Helsinki%2C%20Finland",
+      "url": "https://www.meetup.com/find/fi--helsinki/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Helsinki.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Member directory — Moniheli",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Directory of Moniheli's member associations in the Helsinki region, many working with newcomers.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Helmet library network",
@@ -48,7 +48,7 @@
       "language": "fi",
       "description": "The Helmet network of Helsinki Metropolitan Area libraries (Helsinki, Espoo, Vantaa, Kauniainen): catalogue, branches and services.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "HYY — Student Union of the University of Helsinki",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "The Student Union of the University of Helsinki: student activities, organisations and support.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Helsinki",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "InterNations community for expats in Helsinki: groups, events and guides.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InfoFinland — your guide to Finland",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Official English-language guide for people who have moved to or are planning to move to Finland.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Citizen Forum — Kansalaisareena",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Finland's umbrella organisation for volunteering: information and ways to get involved.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

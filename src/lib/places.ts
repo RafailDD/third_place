@@ -1,6 +1,9 @@
 import type { Place } from "./schemas";
+import { ALL_PLACE_TAGS } from "./constants";
 import { distanceKm } from "./geo";
 import { normalize } from "./search";
+
+export type OsmPlaceTag = (typeof ALL_PLACE_TAGS)[number];
 
 /** A place imported from OpenStreetMap (stored in data/places-osm/<cc>/<slug>.geojson). */
 export interface OsmPlace {
@@ -11,6 +14,7 @@ export interface OsmPlace {
   url?: string;
   openingHours?: string;
   osmId: string;
+  tags?: OsmPlaceTag[];
 }
 
 /** Two places are the same venue when they share an osmId, or share a name within this distance (km). */
@@ -52,6 +56,7 @@ export interface OsmGeojsonFeature {
     url?: string;
     opening_hours?: string;
     osmId: string;
+    tags?: unknown;
   };
 }
 
@@ -68,6 +73,12 @@ export function osmFeatureToPlace(f: OsmGeojsonFeature): OsmPlace | null {
   ) {
     return null;
   }
+  const tags = Array.isArray(p.tags)
+    ? p.tags.filter(
+        (tag): tag is OsmPlaceTag =>
+          typeof tag === "string" && (ALL_PLACE_TAGS as readonly string[]).includes(tag),
+      )
+    : [];
   return {
     name: p.name,
     category: p.category as Place["category"],
@@ -76,5 +87,6 @@ export function osmFeatureToPlace(f: OsmGeojsonFeature): OsmPlace | null {
     url: p.url,
     openingHours: p.opening_hours,
     osmId: p.osmId,
+    ...(tags.length > 0 ? { tags } : {}),
   };
 }

@@ -23,6 +23,18 @@ export const PLACE_CATEGORIES = [
 ] as const;
 
 export const PLACE_TAGS = ["free", "quiet", "laptop-friendly", "open-late", "family"] as const;
+export const PLACE_DETAIL_TAGS = ["wheelchair", "outdoor-seating"] as const;
+export const ALL_PLACE_TAGS = [...PLACE_TAGS, ...PLACE_DETAIL_TAGS] as const;
+
+export const PLACE_TAG_LABELS: Record<(typeof ALL_PLACE_TAGS)[number], string> = {
+  free: "free",
+  quiet: "quiet",
+  "laptop-friendly": "internet access",
+  "open-late": "open late",
+  family: "family",
+  wheelchair: "wheelchair accessible",
+  "outdoor-seating": "outdoor seating",
+};
 
 export const LINK_TYPE_LABELS: Record<(typeof LINK_TYPES)[number], string> = {
   events: "Events & agendas",

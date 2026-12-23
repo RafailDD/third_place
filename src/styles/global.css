@@ -1215,7 +1215,10 @@ a:hover {
 
 .filter-chip {
   display: inline-flex;
+  max-width: 100%;
   align-items: center;
+  white-space: normal;
+  text-align: left;
   gap: var(--s-1);
   border: 1px solid var(--border);
   background: var(--bg-raised);
@@ -1399,6 +1402,12 @@ a:hover {
   gap: var(--s-1);
   flex-wrap: wrap;
   margin-top: var(--s-2);
+}
+
+.place-tags .badge {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .place-url {

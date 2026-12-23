@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { filterPlaces, placeCategories, placeTags } from "../src/lib/filters";
 import type { Place } from "../src/lib/schemas";
+import type { OsmPlace } from "../src/lib/places";
 
 const place = (name: string, category: Place["category"], tags: Place["tags"]): Place => ({
   name,
@@ -48,6 +49,48 @@ describe("filterPlaces", () => {
 
   it("returns an empty list when nothing matches", () => {
     expect(filterPlaces(PLACES, { category: "club", tags: [] })).toEqual([]);
+  });
+});
+
+describe("OSM place details", () => {
+  const osmPlaces: OsmPlace[] = [
+    {
+      name: "Accessible café",
+      category: "cafe",
+      lat: 0,
+      lon: 0,
+      osmId: "node/1",
+      tags: ["wheelchair", "laptop-friendly"],
+    },
+    {
+      name: "Terrace café",
+      category: "cafe",
+      lat: 0,
+      lon: 0,
+      osmId: "node/2",
+      tags: ["outdoor-seating"],
+    },
+    {
+      name: "Unlabelled café",
+      category: "cafe",
+      lat: 0,
+      lon: 0,
+      osmId: "node/3",
+    },
+  ];
+
+  it("filters OSM places by their actual tags", () => {
+    expect(
+      filterPlaces(osmPlaces, { category: "all", tags: ["wheelchair"] }).map((p) => p.name),
+    ).toEqual(["Accessible café"]);
+    expect(
+      filterPlaces(osmPlaces, { category: "all", tags: ["outdoor-seating"] }).map((p) => p.name),
+    ).toEqual(["Terrace café"]);
+  });
+
+  it("lists only tags present in the data", () => {
+    expect(placeTags(osmPlaces)).toEqual(["laptop-friendly", "wheelchair", "outdoor-seating"]);
+    expect(placeTags([osmPlaces[2]])).toEqual([]);
   });
 });
 

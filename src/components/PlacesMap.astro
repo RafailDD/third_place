@@ -1,5 +1,5 @@
 ---
-import { PLACE_CATEGORY_LABELS, PLACE_CATEGORIES } from "../lib/constants";
+import { PLACE_CATEGORY_LABELS, PLACE_CATEGORIES, PLACE_TAG_LABELS } from "../lib/constants";
 import type { Place } from "../lib/schemas";
 import { placeCategories, placeTags } from "../lib/filters";
 import { PLACE_CATEGORY_ICONS } from "../lib/icons";
@@ -16,7 +16,7 @@ const { places, osmPlaces = [], cityLat, cityLon } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const osmCategories = new Set(osmPlaces.map((p) => p.category));
 const categories = PLACE_CATEGORIES.filter((c) => placeCategories(places).includes(c) || osmCategories.has(c));
-const tags = placeTags(places);
+const tags = placeTags([...places, ...osmPlaces]);
 ---
 
 <div
@@ -45,8 +45,14 @@ const tags = placeTags(places);
     tags.length > 0 && (
       <div class="filter-chips filter-chips-tags" role="group" aria-label="Filter places by tag" data-i18n-aria-label-source="Filter places by tag">
         {tags.map((t) => (
-          <button type="button" class="filter-chip tag-chip" data-tag={t} aria-pressed="false">
-            {t}
+          <button
+            type="button"
+            class="filter-chip tag-chip"
+            data-tag={t}
+            data-i18n-source={PLACE_TAG_LABELS[t]}
+            aria-pressed="false"
+          >
+            {PLACE_TAG_LABELS[t]}
           </button>
         ))}
       </div>
@@ -67,7 +73,7 @@ const tags = placeTags(places);
 
 <script>
   import type * as maplibregl from "maplibre-gl";
-  import { PLACE_CATEGORY_LABELS } from "../lib/constants";
+  import { PLACE_CATEGORY_LABELS, PLACE_TAG_LABELS } from "../lib/constants";
   import type { Place } from "../lib/schemas";
   import { filterPlaces, ALL_CATEGORIES } from "../lib/filters";
   import { PLACE_CATEGORY_ICONS } from "../lib/icons";
@@ -129,7 +135,7 @@ const tags = placeTags(places);
           lat: o.lat,
           lon: o.lon,
           url: o.url,
-          tags: [] as string[],
+          tags: o.tags ?? [],
           note: o.openingHours ?? "",
           source: "osm",
           osmId: o.osmId,
@@ -158,7 +164,7 @@ const tags = placeTags(places);
       category: Place["category"],
       label: string,
       note: string,
-      tags: string[],
+      tags: readonly string[],
       url: string | undefined,
       isOsm: boolean,
     ) {
@@ -184,7 +190,9 @@ const tags = placeTags(places);
         for (const t of tags) {
           const b = document.createElement("span");
           b.className = "badge";
-          b.textContent = t;
+          const label = PLACE_TAG_LABELS[t as keyof typeof PLACE_TAG_LABELS] ?? t;
+          b.dataset.i18nSource = label;
+          b.textContent = label;
           tagsEl.appendChild(b);
         }
         li.appendChild(tagsEl);
@@ -233,7 +241,10 @@ const tags = placeTags(places);
 
     function renderList(map?: maplibregl.Map) {
       const visibleCurated = filterPlaces(places, { category: activeCategory, tags: [...activeTags] });
-      const visibleOsm = osmPlaces.filter((o) => activeCategory === ALL_CATEGORIES || o.category === activeCategory);
+      const visibleOsm = filterPlaces(osmPlaces, {
+        category: activeCategory,
+        tags: [...activeTags],
+      });
       list.textContent = "";
       for (const p of visibleCurated) {
         const li = document.createElement("li");
@@ -256,7 +267,7 @@ const tags = placeTags(places);
       for (const o of visibleOsm) {
         const li = document.createElement("li");
         li.className = "place-item place-item-osm";
-        const btn = placeItem(li, o.name, o.category, PLACE_CATEGORY_LABELS[o.category], o.openingHours ?? "", [], o.url, true);
+        const btn = placeItem(li, o.name, o.category, PLACE_CATEGORY_LABELS[o.category], o.openingHours ?? "", o.tags ?? [], o.url, true);
         btn.addEventListener("click", () => {
           focusPlace(
             map,
@@ -290,7 +301,7 @@ const tags = placeTags(places);
       if (activeCategory !== ALL_CATEGORIES) {
         parts.push(["==", ["get", "category"], activeCategory]);
       }
-      if (!isOsm) for (const t of activeTags) parts.push(["in", t, ["get", "tags"]]);
+      for (const t of activeTags) parts.push(["in", t, ["get", "tags"]]);
       return (parts.length === 1 ? parts[0] : ["all", ...parts]) as maplibregl.FilterSpecification;
     };
     const applyFilter = () => {

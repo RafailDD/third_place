@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { DEDUPE_RADIUS_KM, dedupeOsmPlaces, samePlace } from "../src/lib/places";
+import { DEDUPE_RADIUS_KM, dedupeOsmPlaces, osmFeatureToPlace, samePlace } from "../src/lib/places";
 import type { OsmPlace } from "../src/lib/places";
 import type { Place } from "../src/lib/schemas";
 
@@ -91,5 +91,33 @@ describe("dedupeOsmPlaces", () => {
       [osm("B", 10, 10, "node/1"), osm("C", 20, 20, "node/2")],
     );
     expect(res).toHaveLength(2);
+  });
+});
+
+describe("osmFeatureToPlace", () => {
+  const feature = {
+    type: "Feature" as const,
+    geometry: { type: "Point" as const, coordinates: [4.8357, 45.764] as [number, number] },
+    properties: {
+      name: "Café Central",
+      category: "cafe",
+      osmId: "node/1",
+      tags: ["wheelchair", "outdoor-seating", "laptop-friendly", "unknown"],
+    },
+  };
+
+  it("keeps supported tags and ignores unknown values", () => {
+    expect(osmFeatureToPlace(feature)?.tags).toEqual([
+      "wheelchair",
+      "outdoor-seating",
+      "laptop-friendly",
+    ]);
+  });
+
+  it("does not invent tags when the source has none", () => {
+    expect(
+      osmFeatureToPlace({ ...feature, properties: { ...feature.properties, tags: undefined } })
+        ?.tags,
+    ).toBeUndefined();
   });
 });

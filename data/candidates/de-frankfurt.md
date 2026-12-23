@@ -1,9 +1,11 @@
 # Candidates — Frankfurt (DE)
 
-Links found but NOT verified by opening them in this session (2026-12-18). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://www.frankfurt.de/veranstaltungen/ — official city event calendar; loads in a browser (verified via open_url) but Cloudflare returns 403 to automated checkers, so it cannot be link-checked.
-- https://www.frankfurt.de/stadtbuecherei — official Stadtbücherei page; same Cloudflare bot protection (403 to automated checkers).
-- https://www.journal-frankfurt.de/ — Journal Frankfurt city magazine; redirected oddly to another site when fetched, not verifiable.
-- https://rausgegangen.de/frankfurt/ — Rausgone.de events agenda for Frankfurt; WAF blocks automated access (403).
-- https://www.eventbrite.de/d/germany--frankfurt/ — Eventbrite's Frankfurt event listing; human-verification page to automated access.
+## T18c recheck (2026-12-23)
+
+- https://www.frankfurt.de/veranstaltungen/ — official city event calendar; opened successfully today via full-page open ("Veranstaltungen | FRANKFURT.DE"), but Cloudflare returns 403 to curl/lychee, so it cannot pass the CI link check and was NOT added to city data (`.lycheeignore` is out of scope for this step).
+- https://www.frankfurt.de/stadtbuecherei — official Stadtbücherei page; same Cloudflare bot protection (403 to automated checkers) today.
+- https://www.journal-frankfurt.de/ — Journal Frankfurt city magazine; not verifiable today.
+- https://rausgegangen.de/frankfurt/ — still WAF-blocks automated access (403) today.
+- https://www.eventbrite.de/d/germany--frankfurt/ — still shows a human-verification page today.

@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Manchester City Council's events calendar: what's on, where and when in the local area.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's on in Manchester — Visit Manchester",
@@ -21,16 +21,16 @@
       "language": "en",
       "description": "Visit Manchester's official events guide: gigs, exhibitions, comedy and family events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Manchester",
-      "url": "https://www.meetup.com/find/?location=Manchester%2C%20UK",
+      "url": "https://www.meetup.com/find/gb--manchester/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Manchester.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Manchester Directory — Manchester Community Central",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find community groups and voluntary organisations in your area of Manchester.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Libraries — Manchester City Council",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Manchester library services: join, search the catalogue, reserve items and find branch opening hours.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Clubs and societies — University of Manchester",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "The University of Manchester has 400+ clubs and societies to join, from sports to hobbies.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Manchester",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "InterNations community for expats in Manchester: groups, events and guides.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteering opportunities — Volunteer Centre Manchester",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Browse volunteering opportunities across Greater Manchester with Volunteer Centre Manchester.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

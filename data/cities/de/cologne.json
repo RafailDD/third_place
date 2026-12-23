@@ -12,25 +12,25 @@
       "language": "de",
       "description": "Official event calendar of the city of Cologne.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Cologne",
-      "url": "https://www.meetup.com/find/?location=Cologne%2C%20Germany",
+      "url": "https://www.meetup.com/find/de--cologne/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Cologne.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "nebenan.de",
-      "url": "https://www.nebenan.de/",
+      "url": "https://nebenan.de/",
       "type": "community",
       "language": "de",
       "description": "Neighbourhood network to meet people around you, active in Cologne districts.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Stadtbibliothek Köln",
@@ -39,7 +39,7 @@
       "language": "de",
       "description": "Cologne's public library network: central library, branches and events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Ehrenamtsbörse digital — Stadt Köln",
@@ -48,7 +48,7 @@
       "language": "de",
       "description": "Digital volunteering board of the city of Cologne with local initiatives and organisations.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Cologne",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community and guides for expats living in Cologne.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Köln",
@@ -66,16 +66,25 @@
       "language": "en",
       "description": "Erasmus Student Network section for international students in Cologne.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "betterplace.org",
-      "url": "https://www.betterplace.org/",
+      "url": "https://www.betterplace.org/de",
       "type": "volunteering",
       "language": "de",
       "description": "Large donation and engagement platform with many local volunteering projects.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Vereine Köln — Stadtbranchenbuch Köln",
+      "url": "https://www.koeln.de/branchen/vereine/v/1826",
+      "type": "associations",
+      "language": "de",
+      "description": "Offizielles Stadtbranchenbuch von Köln: Verzeichnis der Vereine in Köln und Umgebung (544 Einträge).",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

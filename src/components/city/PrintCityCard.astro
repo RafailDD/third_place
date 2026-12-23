@@ -14,7 +14,8 @@ const base = import.meta.env.BASE_URL;
 const pageUrl = new URL(`${base}city/${cc}/${slug}/`, Astro.site ?? Astro.url.origin).toString();
 ---
 
-<section class="print-card" aria-label={`Printable city card for ${city.name}`}>
+<template data-print-card>
+  <section class="print-card" aria-label={`Printable city card for ${city.name}`}>
   <header>
     <p>Third Places</p>
     <h1>{city.name}, {city.country}</h1>
@@ -43,8 +44,19 @@ const pageUrl = new URL(`${base}city/${cc}/${slug}/`, Astro.site ?? Astro.url.or
       ))
     }
   </ul>
-  <footer>Map data © OpenStreetMap contributors · City search data from GeoNames (CC BY 4.0)</footer>
-</section>
+    <footer>Map data © OpenStreetMap contributors · City search data from GeoNames (CC BY 4.0)</footer>
+  </section>
+</template>
+<div data-print-card-mount></div>
+
+<script>
+  const template = document.querySelector<HTMLTemplateElement>("[data-print-card]");
+  const mount = document.querySelector<HTMLElement>("[data-print-card-mount]");
+  window.addEventListener("beforeprint", () => {
+    if (!template || !mount || mount.hasChildNodes()) return;
+    mount.appendChild(template.content.cloneNode(true));
+  });
+</script>
 
 <style>
   .print-card {

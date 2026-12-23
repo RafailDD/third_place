@@ -8,8 +8,10 @@
     "dev": "astro dev",
     "preview": "astro preview",
     "screenshots": "tsx scripts/screenshots.ts",
-    "build": "npm run fetch-cities && astro build && npm run og-images",
+    "build": "npm run fetch-cities && npm run pwa-icons && astro build && npm run og-images",
     "og-images": "tsx scripts/og-images.ts",
+    "optimize-images": "tsx scripts/optimize-images.ts",
+    "pwa-icons": "tsx scripts/pwa-icons.ts",
     "validate": "tsx scripts/validate-data.ts && tsx scripts/validate-countries.ts",
     "fetch-cities": "tsx scripts/build-cities-index.ts",
     "lint": "eslint .",
@@ -17,6 +19,7 @@
     "typecheck": "astro check && tsc --noEmit",
     "test": "vitest run",
     "test:playwright": "playwright test",
+    "lighthouse": "lhci autorun --config=lighthouserc.cjs",
     "check": "npm run validate && npm run lint && npm run typecheck && npm run test && npm run build",
     "fetch-osm": "tsx scripts/fetch-osm.ts"
   },
@@ -27,6 +30,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.0",
+    "@lhci/cli": "^0.18.0",
     "@playwright/test": "^1.66.1",
     "@resvg/resvg-js": "^2.6.2",
     "@types/adm-zip": "^0.5.7",

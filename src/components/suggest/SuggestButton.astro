@@ -1,0 +1,29 @@
+---
+interface Props {
+  kind?: "link" | "place" | "report" | "city";
+  cc?: string;
+  slug?: string;
+  label?: string;
+  class?: string;
+}
+
+const {
+  kind = "link",
+  cc,
+  slug,
+  label = kind === "place" ? "Suggest a place" : kind === "report" ? "Report a link" : kind === "city" ? "Request a city" : "Suggest a link",
+  class: className = "btn",
+} = Astro.props;
+const templates = {
+  link: "suggest-link.yml",
+  place: "suggest-place.yml",
+  report: "report-link.yml",
+  city: "request-city.yml",
+};
+const params = new URLSearchParams({ template: templates[kind] });
+if (cc) params.set("country-code", cc.toUpperCase());
+if (slug) params.set("city-slug", slug);
+const href = `https://github.com/RafailDD/third_place/issues/new?${params.toString()}`;
+---
+
+<a class={className} href={href} target="_blank" rel="noopener noreferrer">{label}</a>

@@ -1,0 +1,26 @@
+---
+import { qrSvg } from "./qr";
+
+interface Props {
+  value: string;
+  label: string;
+}
+
+const { value, label } = Astro.props;
+const svg = qrSvg(value);
+---
+
+<div class="qr-code" role="img" aria-label={`QR code for ${label}`} set:html={svg} />
+
+<style>
+  .qr-code {
+    width: 6rem;
+    height: 6rem;
+    flex: 0 0 6rem;
+  }
+  .qr-code :global(svg) {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+</style>

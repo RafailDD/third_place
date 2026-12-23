@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Cultural agenda of Medellín: concerts, festivals, theatre and city events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Eventos en Medellín — Descubre Medellín",
@@ -21,7 +21,7 @@
       "language": "es",
       "description": "Official tourism agenda of Medellín with events and things to do in the city.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda Comfama",
@@ -30,16 +30,16 @@
       "language": "es",
       "description": "Events agenda of Comfama, the family compensation fund, with cultural and recreational activities in Medellín.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Medellín",
-      "url": "https://www.meetup.com/find/?location=Medellin%2C+Colombia",
+      "url": "https://www.meetup.com/find/co--medellin/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Medellín.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Ruta N",
@@ -48,7 +48,7 @@
       "language": "es",
       "description": "Medellín's innovation and entrepreneurship district, with coworking spaces, events and community programmes.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Sistema de Bibliotecas Públicas de Medellín",
@@ -57,7 +57,7 @@
       "language": "es",
       "description": "The city's public library system, including the Parque Bibliotecas, with locations and catalogues.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Únete como voluntario — Fundación Aurelio Llano Posada",
@@ -66,7 +66,7 @@
       "language": "es",
       "description": "Volunteering programme of a long-standing Medellín foundation; sign up to support social projects.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats in Medellín",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Community, guides and events for expats and internationals living in Medellín.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Eventos — Universidad de Antioquia",
@@ -84,7 +84,25 @@
       "language": "es",
       "description": "Events listing of the University of Antioquia, including public cultural and academic activities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Voluntariado — Fundación Ximena Rico",
+      "url": "https://ximenarico.org/unete/quiero-ser-voluntario/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Volunteering programme of the Fundación Ximena Rico in Medellín: how to become a volunteer and support its social projects.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Organizaciones sin ánimo de lucro en Medellín — Empresite",
+      "url": "https://empresite.eleconomistaamerica.co/Actividad/ORGANIZACIONES-SIN-ANIMO-DE-LUCRO/localidad/MEDELLIN/",
+      "type": "associations",
+      "language": "es",
+      "description": "Directory listing non-profit organizations and associations registered in Medellín (Antioquia).",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

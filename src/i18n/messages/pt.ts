@@ -72,6 +72,11 @@ export const pt: Messages = {
   offlineTitle: "Está offline",
   offlineCopy:
     "Volta a ligar-te para abrires novas páginas. As páginas de cidades que já abriste continuam disponíveis neste dispositivo.",
+  "places.openingMap": "A abrir o mapa…",
+  "places.centered": "Mapa centrado neste local.",
+  "places.mapLoadFailed":
+    "Não foi possível carregar o mapa. Os detalhes dos locais continuam disponíveis.",
+  "places.shown": "{count} locais mostrados.",
   cityFacts: "Informações da cidade",
   shareCityLabel: "Partilhar esta página da cidade",
   share: "Partilhar",

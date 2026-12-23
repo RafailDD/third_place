@@ -71,6 +71,11 @@ export const fr = {
   offlineTitle: "Vous êtes hors ligne",
   offlineCopy:
     "Reconnectez-vous pour ouvrir de nouvelles pages. Les pages de villes déjà ouvertes restent disponibles sur cet appareil.",
+  "places.openingMap": "Ouverture de la carte…",
+  "places.centered": "Carte centrée sur ce lieu.",
+  "places.mapLoadFailed":
+    "La carte n’a pas pu être chargée. Les détails des lieux restent disponibles.",
+  "places.shown": "{count} lieux affichés.",
   cityFacts: "Informations sur la ville",
   shareCityLabel: "Partager cette page de ville",
   share: "Partager",

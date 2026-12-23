@@ -68,6 +68,9 @@ export const sourceKeys: Record<string, string> = {
   "You’re offline": "offlineTitle",
   "Reconnect to open new pages. City pages you have already opened remain available on this device.":
     "offlineCopy",
+  "Opening the map…": "places.openingMap",
+  "Map centered on this place.": "places.centered",
+  "Map could not be loaded. Place details remain available.": "places.mapLoadFailed",
   "City facts": "cityFacts",
   "Share this city page": "shareCityLabel",
   Share: "share",

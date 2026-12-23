@@ -109,6 +109,26 @@ for (const [path, urlFragment] of Object.entries(brokenLinks)) {
   });
 }
 
+test("place list category labels follow the selected language", async ({ page }) => {
+  await page.goto(`${site.siteUrl}city/jp/tokyo/?lang=el`, { waitUntil: "domcontentloaded" });
+  await expect
+    .poll(async () => {
+      const texts = await page.locator("#place-list .place-note").allTextContents();
+      return texts.some((t) => t.includes(messages.el["cat.cafe"]));
+    })
+    .toBe(true);
+  const elTexts = await page.locator("#place-list .place-note").allTextContents();
+  expect(elTexts.some((t) => t.includes("Café ·"))).toBe(false);
+  await expect(page.locator("#places-status")).toContainText("Εμφανίζονται");
+  await page.goto(`${site.siteUrl}city/jp/tokyo/?lang=fr`, { waitUntil: "domcontentloaded" });
+  await expect
+    .poll(async () => {
+      const texts = await page.locator("#place-list .place-note").allTextContents();
+      return texts.some((t) => t.includes(messages.fr["cat.library"]));
+    })
+    .toBe(true);
+});
+
 test("home stats exclude links marked broken", async ({ page }) => {
   await page.goto(site.siteUrl, { waitUntil: "domcontentloaded" });
   const stats = await page.locator(".stats-strip b").allTextContents();

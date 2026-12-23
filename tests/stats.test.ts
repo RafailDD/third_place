@@ -120,6 +120,35 @@ describe("countDedupedOsmPlaces", () => {
   });
 });
 
+describe("loadCuratedCityFiles broken links", () => {
+  const root = mkdtempSync(path.join(tmpdir(), "third-place-broken-"));
+  afterAll(() => rmSync(root, { recursive: true, force: true }));
+
+  it("hides links marked status broken and keeps the rest", () => {
+    const citiesDir = path.join(root, "cities", "fr");
+    mkdirSync(citiesDir, { recursive: true });
+    writeFileSync(
+      path.join(citiesDir, "lyon.json"),
+      JSON.stringify({
+        name: "Lyon",
+        country: "FR",
+        slug: "lyon",
+        lat: 45.764,
+        lon: 4.8357,
+        links: [
+          { ...link("visible"), url: "https://example.org/visible" },
+          { ...link("hidden"), url: "https://example.org/hidden", status: "broken" },
+        ],
+        places: [],
+      }),
+    );
+    const files = loadCuratedCityFiles(path.join(root, "cities"));
+    expect(files).toHaveLength(1);
+    expect(files[0].city.links.map((l) => l.title)).toEqual(["visible"]);
+    expect(computeSiteStats(files.map((f) => f.city)).links).toBe(1);
+  });
+});
+
 describe("formatNumber", () => {
   it("groups large numbers per locale", () => {
     expect(formatNumber(12345, "en")).toBe("12,345");

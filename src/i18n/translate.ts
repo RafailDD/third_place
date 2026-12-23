@@ -8,6 +8,7 @@ const patterns: { regex: RegExp; key: string }[] = [
   { regex: /^(?<count>\d+) places$/, key: "count.places" },
   { regex: /^Links \((?<count>\d+)\)$/, key: "links.heading" },
   { regex: /^(?<shown>\d+) of (?<total>\d+)$/, key: "places.count" },
+  { regex: /^(?<count>\d+) places? shown\.$/, key: "places.shown" },
   { regex: /^(?<links>\d+) links · (?<places>\d+) places$/, key: "map.meta" },
   { regex: /^(?<cc>[A-Z]{2}) · (?<km>\d+) km away$/, key: "empty.away" },
   {

@@ -6,6 +6,7 @@ export const landingSourceKeys: Record<string, string> = {
     "heroSubtitle",
   "Open the map": "openMap",
   "World map, light": "shotHomeLight",
+  "World map, light — phone": "shotHomeLightMobile",
   "World map, dark": "shotHomeDark",
   "Tokyo city page": "shotCity",
   "Places map with filters": "shotPlaces",
@@ -21,8 +22,7 @@ export const landingSourceKeys: Record<string, string> = {
   "Save favourites, compare cities and share a page.": "stepThreeBody",
   countries: "countries",
   Contribute: "contributeTitle",
-  "Missing a place or agenda? Suggest it on GitHub.":
-    "contributeBody",
+  "Missing a place or agenda? Suggest it on GitHub.": "contributeBody",
   "Contribute on GitHub": "contributeCta",
   "Privacy by default": "privacyTitle",
   "No tracking, no accounts. Your searches stay in your browser.": "privacyBody",
@@ -40,6 +40,7 @@ export const landingFr = {
     "Cafés, bibliothèques, parcs et lieux communautaires, ainsi que les agendas qui font se rencontrer les gens.",
   openMap: "Ouvrir la carte",
   shotHomeLight: "Carte du monde, clair",
+  shotHomeLightMobile: "Carte du monde, clair — téléphone",
   shotHomeDark: "Carte du monde, sombre",
   shotCity: "Page de la ville de Tokyo",
   shotPlaces: "Carte des lieux avec filtres",
@@ -55,19 +56,16 @@ export const landingFr = {
   stepThreeBody: "Enregistrez des favoris, comparez des villes et partagez une page.",
   countries: "pays",
   contributeTitle: "Contribuer",
-  contributeBody:
-    "Un lieu ou un agenda manque ? Suggérez-le sur GitHub.",
+  contributeBody: "Un lieu ou un agenda manque ? Suggérez-le sur GitHub.",
   contributeCta: "Contribuer sur GitHub",
   privacyTitle: "La confidentialité par défaut",
-  privacyBody:
-    "Aucun suivi, aucun compte. Vos recherches restent dans votre navigateur.",
+  privacyBody: "Aucun suivi, aucun compte. Vos recherches restent dans votre navigateur.",
   faqTitle: "Questions fréquentes",
   faqFreeQuestion: "Third Places est-il gratuit ?",
   faqFreeAnswer: "Oui. Il est gratuit, sans aucun service payant.",
   faqAccountQuestion: "Faut-il un compte ?",
   faqAccountAnswer: "Non. Il n’y a ni compte ni suivi.",
-  faqAddAnswer:
-    "Suggérez des liens et des lieux sur GitHub.",
+  faqAddAnswer: "Suggérez des liens et des lieux sur GitHub.",
 } as const;
 
 type LandingMessages = Record<keyof typeof landingFr, string>;
@@ -78,6 +76,7 @@ const es: LandingMessages = {
     "Cafeterías, bibliotecas, parques y espacios comunitarios, además de las agendas que reúnen a las personas.",
   openMap: "Abrir el mapa",
   shotHomeLight: "Mapa mundial, claro",
+  shotHomeLightMobile: "Mapa mundial, claro — teléfono",
   shotHomeDark: "Mapa mundial, oscuro",
   shotCity: "Página de la ciudad de Tokio",
   shotPlaces: "Mapa de lugares con filtros",
@@ -93,8 +92,7 @@ const es: LandingMessages = {
   stepThreeBody: "Guarda favoritos, compara ciudades y comparte una página.",
   countries: "países",
   contributeTitle: "Contribuye",
-  contributeBody:
-    "¿Echas en falta un lugar o una agenda? Propónlo en GitHub.",
+  contributeBody: "¿Echas en falta un lugar o una agenda? Propónlo en GitHub.",
   contributeCta: "Contribuye en GitHub",
   privacyTitle: "Privacidad desde el principio",
   privacyBody: "Sin seguimiento ni cuentas. Tus búsquedas permanecen en tu navegador.",
@@ -103,8 +101,7 @@ const es: LandingMessages = {
   faqFreeAnswer: "Sí. Es gratis y no usa servicios de pago.",
   faqAccountQuestion: "¿Necesito una cuenta?",
   faqAccountAnswer: "No. No hay cuentas ni seguimiento.",
-  faqAddAnswer:
-    "Propón enlaces y lugares en GitHub.",
+  faqAddAnswer: "Propón enlaces y lugares en GitHub.",
 };
 
 const de: LandingMessages = {
@@ -113,6 +110,7 @@ const de: LandingMessages = {
     "Cafés, Bibliotheken, Parks und Gemeinschaftsorte sowie Veranstaltungskalender, die Menschen zusammenbringen.",
   openMap: "Karte öffnen",
   shotHomeLight: "Weltkarte, hell",
+  shotHomeLightMobile: "Weltkarte, hell — Telefon",
   shotHomeDark: "Weltkarte, dunkel",
   shotCity: "Tokio-Stadseite",
   shotPlaces: "Orte-Karte mit Filtern",
@@ -128,12 +126,10 @@ const de: LandingMessages = {
   stepThreeBody: "Speichere Favoriten, vergleiche Städte und teile eine Seite.",
   countries: "Länder",
   contributeTitle: "Mitmachen",
-  contributeBody:
-    "Fehlt ein Ort oder Kalender? Schlage ihn auf GitHub vor.",
+  contributeBody: "Fehlt ein Ort oder Kalender? Schlage ihn auf GitHub vor.",
   contributeCta: "Auf GitHub mitmachen",
   privacyTitle: "Datenschutz von Anfang an",
-  privacyBody:
-    "Kein Tracking, keine Konten. Deine Suchen bleiben in deinem Browser.",
+  privacyBody: "Kein Tracking, keine Konten. Deine Suchen bleiben in deinem Browser.",
   faqTitle: "Häufige Fragen",
   faqFreeQuestion: "Ist Third Places kostenlos?",
   faqFreeAnswer: "Ja. Die Nutzung ist kostenlos, ohne kostenpflichtige Dienste.",
@@ -148,6 +144,7 @@ const it: LandingMessages = {
     "Caffè, biblioteche, parchi e spazi comunitari, insieme agli eventi che fanno incontrare le persone.",
   openMap: "Apri la mappa",
   shotHomeLight: "Mappa del mondo, chiara",
+  shotHomeLightMobile: "Mappa del mondo, chiara — telefono",
   shotHomeDark: "Mappa del mondo, scura",
   shotCity: "Pagina della città di Tokyo",
   shotPlaces: "Mappa dei luoghi con filtri",
@@ -163,8 +160,7 @@ const it: LandingMessages = {
   stepThreeBody: "Salva preferiti, confronta città e condividi una pagina.",
   countries: "paesi",
   contributeTitle: "Contribuisci",
-  contributeBody:
-    "Manca un luogo o un’agenda? Segnalalo su GitHub.",
+  contributeBody: "Manca un luogo o un’agenda? Segnalalo su GitHub.",
   contributeCta: "Contribuisci su GitHub",
   privacyTitle: "Privacy per impostazione predefinita",
   privacyBody: "Nessun tracciamento, nessun account. Le tue ricerche restano nel browser.",
@@ -182,6 +178,7 @@ const pt: LandingMessages = {
     "Cafés, bibliotecas, parques e espaços comunitários, além das agendas que aproximam as pessoas.",
   openMap: "Abrir o mapa",
   shotHomeLight: "Mapa-múndi, claro",
+  shotHomeLightMobile: "Mapa-múndi, claro — telemóvel",
   shotHomeDark: "Mapa-múndi, escuro",
   shotCity: "Página da cidade de Tóquio",
   shotPlaces: "Mapa de lugares com filtros",
@@ -197,8 +194,7 @@ const pt: LandingMessages = {
   stepThreeBody: "Guarde favoritos, compare cidades e partilhe uma página.",
   countries: "países",
   contributeTitle: "Contribua",
-  contributeBody:
-    "Falta um lugar ou agenda? Sugira-o no GitHub.",
+  contributeBody: "Falta um lugar ou agenda? Sugira-o no GitHub.",
   contributeCta: "Contribua no GitHub",
   privacyTitle: "Privacidade por predefinição",
   privacyBody: "Sem rastreamento, sem contas. As suas pesquisas ficam no seu navegador.",
@@ -216,6 +212,7 @@ const el: LandingMessages = {
     "Καφετέριες, βιβλιοθήκες, πάρκα και κοινοτικοί χώροι, μαζί με ατζέντες που φέρνουν κοντά τους ανθρώπους.",
   openMap: "Ανοίξτε τον χάρτη",
   shotHomeLight: "Παγκόσμιος χάρτης, φωτεινός",
+  shotHomeLightMobile: "Παγκόσμιος χάρτης, φωτεινός — τηλέφωνο",
   shotHomeDark: "Παγκόσμιος χάρτης, σκοτεινός",
   shotCity: "Σελίδα της πόλης του Τόκιο",
   shotPlaces: "Χάρτης μερών με φίλτρα",
@@ -231,8 +228,7 @@ const el: LandingMessages = {
   stepThreeBody: "Αποθηκεύστε αγαπημένα, συγκρίνετε πόλεις και μοιραστείτε μια σελίδα.",
   countries: "χώρες",
   contributeTitle: "Συνεισφέρετε",
-  contributeBody:
-    "Λείπει ένα μέρος ή μια ατζέντα; Προτείνετέ το στο GitHub.",
+  contributeBody: "Λείπει ένα μέρος ή μια ατζέντα; Προτείνετέ το στο GitHub.",
   contributeCta: "Συνεισφέρετε στο GitHub",
   privacyTitle: "Ιδιωτικότητα εξ ορισμού",
   privacyBody:
@@ -242,8 +238,7 @@ const el: LandingMessages = {
   faqFreeAnswer: "Ναι. Είναι δωρεάν και δεν χρησιμοποιεί υπηρεσίες επί πληρωμή.",
   faqAccountQuestion: "Χρειάζομαι λογαριασμό;",
   faqAccountAnswer: "Όχι. Δεν υπάρχουν λογαριασμοί ούτε παρακολούθηση.",
-  faqAddAnswer:
-    "Προτείνετε συνδέσμους και μέρη στο GitHub.",
+  faqAddAnswer: "Προτείνετε συνδέσμους και μέρη στο GitHub.",
 };
 
 export const landingMessages: Record<Exclude<Locale, "en">, LandingMessages> = {

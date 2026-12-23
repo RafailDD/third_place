@@ -176,7 +176,11 @@ const tags = placeTags([...places, ...osmPlaces]);
       li.appendChild(btn);
       const meta = document.createElement("div");
       meta.className = "place-note";
-      meta.textContent = `${label}${note ? ` · ${note}` : ""}`;
+      const labelEl = document.createElement("span");
+      labelEl.dataset.i18nSource = label;
+      labelEl.textContent = label;
+      meta.appendChild(labelEl);
+      if (note) meta.appendChild(document.createTextNode(` · ${note}`));
       li.appendChild(meta);
       if (isOsm) {
         const b = document.createElement("span");
@@ -209,6 +213,37 @@ const tags = placeTags([...places, ...osmPlaces]);
       return btn;
     }
 
+    function popupContent(name: string, label: string, osm: boolean): HTMLElement {
+      const content = document.createElement("div");
+      const nameEl = document.createElement("span");
+      nameEl.className = "place-name";
+      nameEl.textContent = name;
+      const labelEl = document.createElement("span");
+      labelEl.dataset.i18nSource = label;
+      labelEl.textContent = label;
+      content.append(nameEl, document.createTextNode(" — "), labelEl);
+      if (osm) content.appendChild(document.createTextNode(" (OSM)"));
+      return content;
+    }
+
+    function setPlaceStatus(name: string, label: string, note: string, osm: boolean, suffix: string) {
+      if (!status) return;
+      const nameEl = document.createElement("span");
+      nameEl.className = "place-name";
+      nameEl.textContent = name;
+      const labelEl = document.createElement("span");
+      labelEl.dataset.i18nSource = label;
+      labelEl.textContent = label;
+      const suffixEl = document.createElement("span");
+      suffixEl.dataset.i18nSource = suffix;
+      suffixEl.textContent = suffix;
+      status.textContent = "";
+      status.append(nameEl, document.createTextNode(", "), labelEl);
+      if (note) status.appendChild(document.createTextNode(`, ${note}`));
+      if (osm) status.appendChild(document.createTextNode(", OpenStreetMap"));
+      status.append(document.createTextNode(". "), suffixEl);
+    }
+
     function focusPlace(
       map: maplibregl.Map | undefined,
       mlgl: typeof import("maplibre-gl") | null,
@@ -219,24 +254,20 @@ const tags = placeTags([...places, ...osmPlaces]);
       note: string,
       osm: boolean,
     ) {
-      const details = `${name}, ${label}${note ? `, ${note}` : ""}${osm ? ", OpenStreetMap" : ""}`;
       if (!map || !mlgl) {
-        if (status) status.textContent = `${details}. Opening the map…`;
+        setPlaceStatus(name, label, note, osm, "Opening the map…");
         pendingFocus = () =>
           focusPlace(activeMap ?? undefined, ml, lon, lat, name, label, note, osm);
         startMap();
         return;
       }
-      if (status) status.textContent = `${details}. Map centered on this place.`;
+      setPlaceStatus(name, label, note, osm, "Map centered on this place.");
       map.flyTo({
         center: [lon, lat],
         zoom: 15,
         duration: reduceMotion() ? 0 : 700,
       });
-      new mlgl.Popup()
-        .setLngLat([lon, lat])
-        .setText(`${name} — ${label}${osm ? " (OSM)" : ""}`)
-        .addTo(map);
+      new mlgl.Popup().setLngLat([lon, lat]).setDOMContent(popupContent(name, label, osm)).addTo(map);
     }
 
     function renderList(map?: maplibregl.Map) {
@@ -429,7 +460,7 @@ const tags = placeTags([...places, ...osmPlaces]);
             const coords = (f.geometry as GeoJSON.Point).coordinates.slice() as [number, number];
             new mlgl.Popup()
               .setLngLat(coords)
-              .setText(`${p.name} — ${PLACE_CATEGORY_LABELS[p.category]}${isOsm ? " (OSM)" : ""}`)
+              .setDOMContent(popupContent(p.name, PLACE_CATEGORY_LABELS[p.category], isOsm))
               .addTo(map);
           });
           map.on("mouseenter", layerId, () => {

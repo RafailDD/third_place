@@ -985,10 +985,6 @@ a:hover {
     box-shadow: var(--shadow-md);
     padding: var(--s-4);
   }
-
-  .links-toggle {
-    display: none;
-  }
 }
 
 .city-section {
@@ -1131,6 +1127,12 @@ a:hover {
   cursor: pointer;
   font: inherit;
   text-align: left;
+}
+
+@media (min-width: 900px) {
+  .links-toggle {
+    display: none;
+  }
 }
 
 .links-toggle-bar {

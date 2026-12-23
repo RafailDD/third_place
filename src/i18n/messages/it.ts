@@ -64,6 +64,19 @@ export const it: Messages = {
   "cat.coworking": "Spazio di coworking",
   "cat.other": "Altro",
   backMap: "Torna alla mappa del mondo",
+  notFoundMeta: "Pagina non trovata — Third Places",
+  notFoundTitle: "Pagina non trovata",
+  notFoundCopy:
+    "Questo indirizzo non corrisponde a nessuna pagina qui. Potrebbe essere stato spostato o il link potrebbe essere digitato male.",
+  offlineMeta: "Offline — Third Places",
+  offlineTitle: "Sei offline",
+  offlineCopy:
+    "Riconnettiti per aprire nuove pagine. Le pagine delle città già aperte restano disponibili su questo dispositivo.",
+  "places.openingMap": "Apertura della mappa…",
+  "places.centered": "Mappa centrata su questo luogo.",
+  "places.mapLoadFailed":
+    "Impossibile caricare la mappa. I dettagli dei luoghi restano disponibili.",
+  "places.shown": "{count} luoghi mostrati.",
   cityFacts: "Informazioni sulla città",
   shareCityLabel: "Condividi questa pagina della città",
   share: "Condividi",

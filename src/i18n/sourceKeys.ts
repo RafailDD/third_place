@@ -60,6 +60,17 @@ export const sourceKeys: Record<string, string> = {
   Club: "cat.club",
   Coworking: "cat.coworking",
   "Back to the world map": "backMap",
+  "Page not found — Third Places": "notFoundMeta",
+  "Page not found": "notFoundTitle",
+  "This address doesn’t match any page here. It may have moved, or the link may be mistyped.":
+    "notFoundCopy",
+  "Offline — Third Places": "offlineMeta",
+  "You’re offline": "offlineTitle",
+  "Reconnect to open new pages. City pages you have already opened remain available on this device.":
+    "offlineCopy",
+  "Opening the map…": "places.openingMap",
+  "Map centered on this place.": "places.centered",
+  "Map could not be loaded. Place details remain available.": "places.mapLoadFailed",
   "City facts": "cityFacts",
   "Share this city page": "shareCityLabel",
   Share: "share",

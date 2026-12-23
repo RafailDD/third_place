@@ -40,3 +40,11 @@
   Google Calendar ID appears inside an OSM-sourced URL in `data/places-osm/at/vienna.geojson`
   (public calendar embed address, not a personal account); noted for the owner.
 - Final state: 135 Vitest tests, 81 Playwright tests, lint, typecheck and build all green.
+- Merged the fixes into `develop` (`7837035`) and opened PR #50 "First release (third_place T20)"
+  from `develop` to `main` with summary, known limits and owner steps.
+- PR #50 was merged by the owner (`d2de039`). CI on `main` passed; the Deploy to GitHub Pages
+  run failed at `actions/configure-pages@v5` with "Get Pages site failed ... Not Found" because
+  GitHub Pages is not enabled on the repository yet (verified: the Pages API returns 404 and
+  https://rafaildd.github.io/third_place/ returns 404). Remaining step is the owner's: set
+  Settings → Pages → Source to GitHub Actions, then re-run the deploy workflow (or push to
+  `main`); no code change is needed.

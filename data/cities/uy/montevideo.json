@@ -6,22 +6,13 @@
   "lon": -56.1645,
   "links": [
     {
-      "title": "Agenda cultural — Intendencia de Montevideo",
-      "url": "https://montevideo.gub.uy/ciudad-y-cultura/agenda-cultural",
-      "type": "official",
-      "language": "es",
-      "description": "Official cultural agenda of Montevideo: shows, exhibitions and activities across the city.",
-      "free": true,
-      "verified": "2026-12-18"
-    },
-    {
       "title": "Portal de eventos — Intendencia de Montevideo",
       "url": "https://eventos.montevideo.gub.uy/",
       "type": "official",
       "language": "es",
       "description": "Events portal of the Montevideo city government.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda semanal — Descubrí Montevideo",
@@ -30,7 +21,7 @@
       "language": "es",
       "description": "Official tourism site's weekly agenda of unmissable events in Montevideo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "La Gestoría Cultural — agenda cultural de Montevideo",
@@ -39,16 +30,16 @@
       "language": "es",
       "description": "Independent cultural agenda of Montevideo with concerts, theatre and exhibitions.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Montevideo",
-      "url": "https://www.meetup.com/cities/uy/montevideo/",
+      "url": "https://www.meetup.com/find/uy--montevideo/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Montevideo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Catálogo de Bibliotecas Públicas — Intendencia de Montevideo",
@@ -57,7 +48,7 @@
       "language": "es",
       "description": "Catalogue of Montevideo's municipal public libraries with addresses and hours.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Sumate al Programa de voluntariado ambiental — Intendencia de Montevideo",
@@ -66,7 +57,7 @@
       "language": "es",
       "description": "The city's environmental volunteering programme: join clean-ups and care for public spaces.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats in Montevideo",
@@ -75,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats and internationals living in Montevideo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Eventos Udelar (Indico) — Universidad de la República",
@@ -84,7 +75,16 @@
       "language": "es",
       "description": "Public events agenda of the University of the República, including cultural and academic activities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Qué hacer en Montevideo — Vamos Eventos",
+      "url": "https://www.vamoseventos.com/montevideo/que-hacer",
+      "type": "events",
+      "language": "es",
+      "description": "Montevideo events agenda with things to do today and this weekend: concerts, theatre and plans across the city.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

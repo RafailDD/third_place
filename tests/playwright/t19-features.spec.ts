@@ -1,6 +1,12 @@
 import { expect, test, type Page } from "@playwright/test";
-import { LOCALES } from "../../src/i18n/config";
+import { LOCALES, type Locale } from "../../src/i18n/config";
+import { messages } from "../../src/i18n/messages";
+import type { Messages } from "../../src/i18n/messages/types";
 import { serveDist, type StaticSite } from "./server";
+
+function copy(locale: Locale, key: keyof Messages, english: string): string {
+  return locale === "en" ? english : messages[locale][key];
+}
 
 let site: StaticSite;
 
@@ -111,6 +117,13 @@ for (const scenario of [
   });
 }
 
+test("Near me status follows the selected language", async ({ page }) => {
+  await mockGeolocation(page, "refused");
+  await page.goto(`${site.siteUrl}?lang=fr`, { waitUntil: "domcontentloaded" });
+  await page.locator("[data-near-me-button]").click();
+  await expect(page.locator("[data-near-me-status]")).toHaveText(messages.fr.nearMeRefused);
+});
+
 test("Near me uses coordinates locally and never stores or sends them", async ({ page }) => {
   const requests: string[] = [];
   page.on("request", (request) => requests.push(request.url()));
@@ -160,6 +173,15 @@ test("OSM tags are visible on cards and work as keyboard-accessible filters", as
   await expect(untagged.first()).not.toContainText("not accessible");
   await expect(page.locator("#place-list")).not.toContainText("not accessible");
   await expect(page.locator("#places-status")).toHaveAttribute("role", "status");
+
+  await page.goto(`${site.siteUrl}city/ch/geneva/?lang=fr`, { waitUntil: "domcontentloaded" });
+  await expect(page.locator('[data-tag="wheelchair"]')).toHaveText(messages.fr["tag.wheelchair"]);
+  await expect(
+    page
+      .locator(".place-item-osm .place-tags .badge")
+      .filter({ hasText: messages.fr["tag.wheelchair"] })
+      .first(),
+  ).toBeVisible();
 });
 
 for (const width of [360, 390]) {
@@ -174,6 +196,22 @@ for (const width of [360, 390]) {
         });
         await expect(page.locator("html")).toHaveAttribute("lang", locale);
         await page.waitForTimeout(50);
+        if (path === "") {
+          await expect(page.locator("[data-near-me-button]")).toHaveText(
+            copy(locale, "nearMe", "Near me"),
+          );
+        } else if (path.startsWith("city/")) {
+          await expect(page.locator('[data-suggest-kind="link"]')).toHaveText(
+            copy(locale, "suggestLink", "Suggest a link"),
+          );
+          await expect(page.locator('[data-tag="wheelchair"]')).toHaveText(
+            copy(locale, "tag.wheelchair", "wheelchair accessible"),
+          );
+        } else {
+          await expect(page.locator(".empty-suggest")).toHaveText(
+            copy(locale, "suggestLink", "Suggest a link"),
+          );
+        }
         await expectNoSidewaysScroll(page);
       }
     });

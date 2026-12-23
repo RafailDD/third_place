@@ -1,11 +1,13 @@
 # Candidates — Lagos (NG)
 
-Links found but NOT verified by opening them in this session (2026-12-18). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://www.eventbrite.com/d/nigeria--lagos/events/ — Eventbrite Lagos events. Could not be opened: blocks automated access.
-- https://libraryboard.lagosstate.gov.ng/ — Lagos State Library Board (12 public libraries). Could not be opened: network failure.
-- https://lagosfoodbank.org/become-a-volunteer/ — Lagos Food Bank volunteering. Could not be opened: verification challenge.
-- https://lagossdg.com/ — Lagos State SDG office / Lagos Volunteer Corps. Could not be opened: bot verification (ALTCHA).
-- https://teachfornigeria.org/ — Teach For Nigeria fellowship and volunteering, Lagos-based. Could not be opened: verification challenge.
-- https://www.discoverlagos.ng/events — Discover Lagos events guide. Could not be opened: HTTP 404.
-- http://ulsu.unilag.edu.ng/ — University of Lagos Student Union news site. Not usable: http-only (https required).
+- https://www.eventbrite.com/d/nigeria--lagos/events/ — Eventbrite Lagos events; still "Human Verification" challenge on 2026-12-23 (HTTP 405), could not be verified.
+- https://libraryboard.lagosstate.gov.ng/ — Lagos State Library Board; still unreachable on 2026-12-23 (connection failure / Cloudflare challenge), could not be verified.
+- https://lagossdg.com/ — Lagos State SDG office / Lagos Volunteer Corps; still serves a bot-verification page (ALTCHA) on 2026-12-23, could not be verified.
+
+Promoted on 2026-12-23: https://lagosfoodbank.org/become-a-volunteer/ (Lagos Food Bank
+volunteering, HTTP 200) and https://teachfornigeria.org/ (Teach For Nigeria, HTTP 200).
+
+Dropped on 2026-12-23: https://www.discoverlagos.ng/events — confirmed dead (HTTP 404 Wix
+"ConnectYourDomain Error"; the domain is no longer connected).

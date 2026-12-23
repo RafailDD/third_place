@@ -12,7 +12,7 @@
       "language": "en",
       "description": "The City of Stockholm's news and event calendar in English.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Kalendarium — Stockholms stad kultur",
@@ -21,7 +21,7 @@
       "language": "sv",
       "description": "Stockholm city culture calendar: events across the city's cultural venues.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events in Stockholm — Visit Stockholm",
@@ -30,16 +30,16 @@
       "language": "en",
       "description": "Visit Stockholm's events calendar: concerts, shows, exhibitions and festivals.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Stockholm",
-      "url": "https://www.meetup.com/find/?location=Stockholm%2C%20Sweden",
+      "url": "https://www.meetup.com/find/se--stockholm/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Stockholm.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Studiefrämjandet",
@@ -48,7 +48,7 @@
       "language": "sv",
       "description": "One of Sweden's largest study associations: study circles, courses and lectures across the country.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Stockholms stadsbibliotek",
@@ -57,7 +57,7 @@
       "language": "sv",
       "description": "Stockholm city library network: around 40 libraries across the city, opening hours and events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Stockholm Federation of Student Unions (SSCO)",
@@ -66,7 +66,7 @@
       "language": "sv",
       "description": "The joint organisation of Stockholm's student unions, working for a better student life.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Stockholm",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "InterNations community for expats in Stockholm: groups, events and guides.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Find volunteer opportunities — Volontärbyrån",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Volontärbyrån (Volunteer Bureau): search volunteer assignments across Sweden, including Stockholm.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

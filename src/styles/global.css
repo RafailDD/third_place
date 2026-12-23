@@ -89,7 +89,9 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: var(--s-3);
+  row-gap: var(--s-2);
   padding: var(--s-2) var(--s-4);
   border-bottom: 1px solid var(--border);
   background: color-mix(in srgb, var(--bg-raised) 88%, transparent);
@@ -131,6 +133,8 @@ a:hover {
   display: flex;
   align-items: center;
   gap: var(--s-4);
+  margin-left: auto;
+  max-width: 100%;
 }
 
 .nav-link {
@@ -168,6 +172,31 @@ a:hover {
 .theme-toggle:hover {
   transform: scale(1.08);
   background: var(--accent-soft);
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    gap: var(--s-2);
+    padding: var(--s-2) var(--s-3);
+  }
+
+  .site-nav {
+    gap: var(--s-2);
+  }
+
+  .nav-link {
+    padding: var(--s-1) var(--s-2);
+    font-size: 0.9rem;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+  }
 }
 
 .site-footer {

@@ -2,6 +2,8 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WorldMap from "../components/WorldMap.astro";
 import CitySearch from "../components/CitySearch.astro";
+import Landing from "../components/landing/Landing.astro";
+import { computeLandingStats } from "../components/landing/stats";
 import { loadCuratedCityFiles } from "../lib/cities";
 import { computeSiteStats, pickFeaturedCities } from "../lib/stats";
 import { countryCodeToFlag } from "../lib/flags";
@@ -19,10 +21,12 @@ const mapCities = files.map((f) => ({
   nPlaces: f.city.places.length,
 }));
 const stats = computeSiteStats(files.map((f) => f.city));
+const landingStats = computeLandingStats(files.map((f) => f.city));
 const featured = pickFeaturedCities(files.map((f) => f.city), 6);
 ---
 
 <BaseLayout title="Third Places — find a third place in any city">
+  <Landing stats={landingStats} home />
   <div class="home-wrap">
     <WorldMap cities={mapCities} />
     <div class="map-overlay">

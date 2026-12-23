@@ -6,6 +6,8 @@
   "description": "A free, global, map-based website to find third places and local event agendas in cities worldwide.",
   "scripts": {
     "dev": "astro dev",
+    "preview": "astro preview",
+    "screenshots": "tsx scripts/screenshots.ts",
     "build": "npm run fetch-cities && astro build && npm run og-images",
     "og-images": "tsx scripts/og-images.ts",
     "validate": "tsx scripts/validate-data.ts && tsx scripts/validate-countries.ts",
@@ -32,6 +34,7 @@
     "eslint": "^9.0.0",
     "prettier": "^3.4.0",
     "satori": "^0.67.1",
+    "sharp": "^0.35.6",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0",
     "typescript-eslint": "^8.0.0",

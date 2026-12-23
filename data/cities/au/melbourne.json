@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official City of Melbourne events guide: what's on in the city.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Melbourne",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Guide to Melbourne events, attractions and things to do.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's on — The Age",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "News, reviews and guides for what's on in Melbourne.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Melbourne",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Melbourne.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Melbourne",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Community, guides and events for expats and newcomers in Melbourne.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteering in Victoria — vic.gov.au",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Official Victorian government page on finding a volunteer role.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "State Library Victoria",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Victoria's state library in Melbourne: collections, exhibitions, events and reading rooms.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "VCOSS — Victorian Council of Social Service",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Peak body for Victoria's social and community sector, with a member directory of community organisations.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Clubs & Societies — UMSU (University of Melbourne Student Union)",
@@ -84,7 +84,25 @@
       "language": "en",
       "description": "Student clubs and societies at the University of Melbourne, including international student communities.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "International Students — Monash Student Association",
+      "url": "https://msa.monash.edu/support/support-for-specific-communities/international-students/",
+      "type": "students",
+      "language": "en",
+      "description": "Monash Student Association support and community page for international students at Monash University, Melbourne.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Community Directory — Residents 3000 Melbourne",
+      "url": "https://residents3000.org.au/community-directory/",
+      "type": "community",
+      "language": "en",
+      "description": "Residents 3000 community directory listing local groups, services and community organisations in Melbourne.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

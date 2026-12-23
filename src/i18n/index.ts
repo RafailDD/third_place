@@ -16,6 +16,11 @@ let scheduled = false;
 function shouldSkip(element: Element | null): boolean {
   if (!element) return true;
   if (element.hasAttribute("data-city-id")) return false;
+  if (
+    element.hasAttribute("data-i18n-source") ||
+    element.hasAttribute("data-i18n-aria-label-source")
+  )
+    return false;
   return Boolean(
     element.closest(
       `${skippedTrees}, .link-title, .link-desc, .place-name, .place-note, .place-tags, .print-url, .print-meta`,

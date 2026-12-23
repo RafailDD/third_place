@@ -8,6 +8,7 @@ import {
   normalize,
   rankCities,
   scoreEntry,
+  slugifyCityName,
   type CityIndexEntry,
 } from "../src/lib/search";
 
@@ -36,6 +37,14 @@ describe("normalize", () => {
   it("strips diacritics and lowercases", () => {
     expect(normalize("  Saint-Étienne ")).toBe("saint-etienne");
     expect(normalize("MÜNCHEN")).toBe("munchen");
+  });
+});
+
+describe("slugifyCityName", () => {
+  it("creates valid slugs from accented and multi-word city names", () => {
+    expect(slugifyCityName("São Paulo")).toBe("sao-paulo");
+    expect(slugifyCityName("Saint-Étienne")).toBe("saint-etienne");
+    expect(slugifyCityName("  Kraków  ")).toBe("krakow");
   });
 });
 

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CitySearch from "../components/CitySearch.astro";
+import SuggestButton from "../components/suggest/SuggestButton.astro";
 import { UI_ICONS } from "../lib/icons";
 
 const base = import.meta.env.BASE_URL;
@@ -16,9 +17,7 @@ const base = import.meta.env.BASE_URL;
       No links here yet — this city has not been added so far. If you know a good third place or a
       local event agenda there, you can suggest it on GitHub.
     </p>
-    <button type="button" class="btn btn-disabled" disabled aria-disabled="true" data-i18n-source="Suggest a link (coming soon)">
-      Suggest a link (coming soon)
-    </button>
+    <SuggestButton kind="link" class="btn empty-suggest" />
     <CitySearch />
     <div id="empty-city-map" class="mini-map" role="group" aria-label="Map showing the city location" data-i18n-aria-label-source="Map showing the city location">
       <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
@@ -35,6 +34,7 @@ const base = import.meta.env.BASE_URL;
 
   <script>
     import { distanceKm } from "../lib/geo";
+    import { slugifyCityName } from "../lib/search";
     import { loadMaplibre } from "../lib/loadMaplibre";
     import type { CuratedCityRef } from "../lib/search";
 
@@ -48,6 +48,15 @@ const base = import.meta.env.BASE_URL;
       const lon = Number(params.get("lon") ?? "0");
       const heading = document.getElementById("empty-city-name");
       if (heading) heading.textContent = cc ? `${name}, ${cc}` : name;
+
+      const suggest = root.querySelector<HTMLAnchorElement>(".empty-suggest");
+      if (suggest) {
+        const href = new URL(suggest.href);
+        if (cc) href.searchParams.set("country-code", cc);
+        const citySlug = params.has("name") ? slugifyCityName(name) : "";
+        if (citySlug) href.searchParams.set("city-slug", citySlug);
+        suggest.href = href.toString();
+      }
 
       const mapEl = document.getElementById("empty-city-map");
       const theme = () => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");

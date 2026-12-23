@@ -38,6 +38,12 @@ export const de: Messages = {
     "Keine Orte entsprechen diesen Filtern — entferne einen Tag oder eine Kategorie.",
   noCityLinks: "Für diese Stadt wurden noch keine Links hinzugefügt.",
   free: "kostenlos",
+  "tag.quiet": "ruhig",
+  "tag.laptop": "Internetzugang",
+  "tag.openLate": "spät geöffnet",
+  "tag.family": "familienfreundlich",
+  "tag.wheelchair": "rollstuhlgerecht",
+  "tag.outdoorSeating": "Außenplätze",
   verified: "geprüft",
   "type.events": "Veranstaltungen und Kalender",
   "type.community": "Treffen und Communities",
@@ -68,6 +74,25 @@ export const de: Messages = {
   emptyCopy:
     "Noch keine Links — diese Stadt wurde noch nicht hinzugefügt. Wenn du einen guten Drittort oder einen lokalen Veranstaltungskalender kennst, kannst du ihn auf GitHub vorschlagen.",
   suggestSoon: "Link vorschlagen (demnächst)",
+  suggestLink: "Link vorschlagen",
+  suggestPlace: "Ort vorschlagen",
+  reportLink: "Link melden",
+  requestCity: "Stadt anfragen",
+  suggestActions: "Eine Ressource für diese Stadt vorschlagen oder melden",
+  nearMe: "In meiner Nähe",
+  nearMePrivacy:
+    "Dein Standort wird nur in diesem Browser verwendet und von Third Places niemals gespeichert oder gesendet.",
+  nearMeFinding: "Die nächstgelegene kuratierte Stadt wird gesucht…",
+  nearMeUnavailableBrowser:
+    "Die Standortermittlung ist in diesem Browser nicht verfügbar. Du kannst weiterhin nach einer Stadt suchen.",
+  nearMeRefused:
+    "Die Standortfreigabe wurde abgelehnt. Du kannst weiterhin nach einer Stadt suchen.",
+  nearMeUnavailable:
+    "Dein Standort ist momentan nicht verfügbar. Versuche es erneut oder suche nach einer Stadt.",
+  nearMeNoNearby:
+    "Es ist noch keine kuratierte Stadt in der Nähe. Suche stattdessen nach einer Stadt.",
+  nearMeLoadError:
+    "Die nächstgelegene Stadt konnte nicht geladen werden. Bitte versuche es erneut.",
   emptyMapLabel: "Karte mit dem Standort der Stadt",
   nearestCurated: "Nächstgelegene kuratierte Städte",
   aboutMeta: "Über — Third Places",
@@ -82,8 +107,7 @@ export const de: Messages = {
   aboutIntroStart: "Third Places ist eine kostenlose, weltweite Website auf Kartenbasis, um",
   aboutIntroEnd:
     "— Orte, an denen sich Menschen außerhalb von Zuhause und Arbeit treffen: Cafés, Bibliotheken, Gemeinschaftszentren, Makerspaces, Brettspielcafés, Parks, Clubs und Vereine — sowie Websites mit lokalen Veranstaltungen jeder Stadt.",
-  aboutStaticStart:
-    "Alles funktioniert in deinem Browser: keine Konten, kein Tracking. Öffne die",
+  aboutStaticStart: "Alles funktioniert in deinem Browser: keine Konten, kein Tracking. Öffne die",
   aboutStaticEnd: ", suche nach einer Stadt und öffne ihre Seite.",
   aboutGeoStart: "Die Stadtsuche verwendet den Datensatz",
   aboutGeoMid: ", ©",

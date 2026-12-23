@@ -38,6 +38,12 @@ export const it: Messages = {
     "Nessun luogo corrisponde a questi filtri: prova a rimuovere un tag o una categoria.",
   noCityLinks: "Non ci sono ancora link aggiunti per questa città.",
   free: "gratuito",
+  "tag.quiet": "tranquillo",
+  "tag.laptop": "accesso a internet",
+  "tag.openLate": "aperto fino a tardi",
+  "tag.family": "adatto alle famiglie",
+  "tag.wheelchair": "accessibile in sedia a rotelle",
+  "tag.outdoorSeating": "posti all’aperto",
   verified: "verificato",
   "type.events": "Eventi e agende",
   "type.community": "Incontri e comunità",
@@ -68,6 +74,23 @@ export const it: Messages = {
   emptyCopy:
     "Non ci sono ancora link — questa città non è ancora stata aggiunta. Se conosci un buon terzo luogo o un’agenda locale, puoi segnalarlo su GitHub.",
   suggestSoon: "Suggerisci un link (prossimamente)",
+  suggestLink: "Suggerisci un link",
+  suggestPlace: "Suggerisci un luogo",
+  reportLink: "Segnala un link",
+  requestCity: "Richiedi una città",
+  suggestActions: "Suggerisci o segnala una risorsa per questa città",
+  nearMe: "Vicino a me",
+  nearMePrivacy:
+    "La tua posizione viene usata solo in questo browser e non viene mai salvata o inviata da Third Places.",
+  nearMeFinding: "Ricerca della città selezionata più vicina…",
+  nearMeUnavailableBrowser:
+    "La geolocalizzazione non è disponibile in questo browser. Puoi comunque cercare una città.",
+  nearMeRefused:
+    "Il permesso di geolocalizzazione è stato rifiutato. Puoi comunque cercare una città.",
+  nearMeUnavailable: "La tua posizione non è disponibile al momento. Riprova o cerca una città.",
+  nearMeNoNearby:
+    "Non ci sono ancora città selezionate nelle vicinanze. Prova a cercare una città.",
+  nearMeLoadError: "Impossibile caricare la città più vicina. Riprova.",
   emptyMapLabel: "Mappa con la posizione della città",
   nearestCurated: "Città selezionate più vicine",
   aboutMeta: "Informazioni — Third Places",
@@ -83,8 +106,7 @@ export const it: Messages = {
   aboutIntroStart: "Third Places è un sito globale, gratuito e basato su mappe per trovare",
   aboutIntroEnd:
     "— i luoghi in cui le persone si incontrano fuori da casa e dal lavoro: caffè, biblioteche, centri comunitari, makerspace, caffè con giochi da tavolo, parchi, club e associazioni — oltre ai siti con gli eventi locali di ogni città.",
-  aboutStaticStart:
-    "Tutto funziona nel tuo browser: nessun account, nessun tracciamento. Apri la",
+  aboutStaticStart: "Tutto funziona nel tuo browser: nessun account, nessun tracciamento. Apri la",
   aboutStaticEnd: ", cerca una città e apri la sua pagina.",
   aboutGeoStart: "La ricerca delle città usa il set di dati",
   aboutGeoMid: ", ©",

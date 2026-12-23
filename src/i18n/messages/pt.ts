@@ -38,6 +38,12 @@ export const pt: Messages = {
     "Nenhum lugar corresponde a estes filtros — experimente remover uma etiqueta ou categoria.",
   noCityLinks: "Ainda não há ligações adicionadas para esta cidade.",
   free: "grátis",
+  "tag.quiet": "calmo",
+  "tag.laptop": "acesso à internet",
+  "tag.openLate": "aberto até tarde",
+  "tag.family": "familiar",
+  "tag.wheelchair": "acessível a cadeiras de rodas",
+  "tag.outdoorSeating": "lugares ao ar livre",
   verified: "verificado",
   "type.events": "Eventos e agendas",
   "type.community": "Encontros e comunidades",
@@ -68,6 +74,23 @@ export const pt: Messages = {
   emptyCopy:
     "Ainda não há ligações — esta cidade ainda não foi adicionada. Se conhecer um bom terceiro lugar ou uma agenda local, pode sugeri-lo no GitHub.",
   suggestSoon: "Sugerir uma ligação (em breve)",
+  suggestLink: "Sugerir uma ligação",
+  suggestPlace: "Sugerir um lugar",
+  reportLink: "Comunicar uma ligação",
+  requestCity: "Pedir uma cidade",
+  suggestActions: "Sugerir ou comunicar um recurso desta cidade",
+  nearMe: "Perto de mim",
+  nearMePrivacy:
+    "A sua localização é usada apenas neste navegador e nunca é armazenada ou enviada pelo Third Places.",
+  nearMeFinding: "A procurar a cidade selecionada mais próxima…",
+  nearMeUnavailableBrowser:
+    "A localização não está disponível neste navegador. Pode continuar a pesquisar uma cidade.",
+  nearMeRefused: "A permissão de localização foi recusada. Pode continuar a pesquisar uma cidade.",
+  nearMeUnavailable:
+    "A sua localização está indisponível neste momento. Tente novamente ou pesquise uma cidade.",
+  nearMeNoNearby:
+    "Ainda não há uma cidade selecionada por perto. Experimente pesquisar uma cidade.",
+  nearMeLoadError: "Não foi possível carregar a cidade mais próxima. Tente novamente.",
   emptyMapLabel: "Mapa com a localização da cidade",
   nearestCurated: "Cidades selecionadas mais próximas",
   aboutMeta: "Sobre — Third Places",
@@ -82,8 +105,7 @@ export const pt: Messages = {
   aboutIntroStart: "O Third Places é um site global, gratuito e baseado em mapas para encontrar",
   aboutIntroEnd:
     "— os locais onde as pessoas se encontram fora de casa e do trabalho: cafés, bibliotecas, centros comunitários, makerspaces, cafés de jogos de tabuleiro, parques, clubes e associações — além dos sites com os eventos locais de cada cidade.",
-  aboutStaticStart:
-    "Tudo funciona no seu navegador: sem contas, sem rastreamento. Abra o",
+  aboutStaticStart: "Tudo funciona no seu navegador: sem contas, sem rastreamento. Abra o",
   aboutStaticEnd: ", pesquise uma cidade e abra a sua página.",
   aboutGeoStart: "A pesquisa de cidades usa o conjunto de dados",
   aboutGeoMid: ", ©",

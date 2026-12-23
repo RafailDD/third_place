@@ -291,7 +291,8 @@ a:hover {
   min-height: calc(100vh - 110px);
 }
 
-.map {
+.map,
+.map.maplibregl-map {
   position: absolute;
   inset: 0;
 }

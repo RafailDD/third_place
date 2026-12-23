@@ -5,3 +5,4 @@ Each session writes its log to its own file in [`progress/`](progress/) as `prog
 - [Session logs](progress/)
 - [Autopilot log](progress/autopilot.md)
 - [R1: CI and progress-log fix](progress/third_place-R1.md)
+- [Map rendering and translation fixes](progress/third_place-map-fixes.md) — third_place map-fixes

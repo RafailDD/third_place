@@ -23,6 +23,7 @@ function shouldSkip(element: Element | null): boolean {
 }
 
 function translateTextNode(node: Text): void {
+  if (!node.data.trim()) return;
   const parent = node.parentElement;
   if (shouldSkip(parent)) return;
   let source = textSources.get(node);

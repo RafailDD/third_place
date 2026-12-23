@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Official portal of the Metropolitan District of Quito with city services and news.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Quito Informa — noticias y agenda del Municipio",
@@ -21,7 +21,7 @@
       "language": "es",
       "description": "Official news portal of the Municipality of Quito, with the city's cultural agenda and announcements.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda cultural — Quito Informa",
@@ -30,7 +30,7 @@
       "language": "es",
       "description": "Tag page collecting all cultural agenda posts of the city of Quito.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Cultura — Quito Informa",
@@ -39,16 +39,16 @@
       "language": "es",
       "description": "Culture category of Quito Informa: exhibitions, theatre, music and heritage news from the city.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — grupos y eventos en Quito",
-      "url": "https://www.meetup.com/es/cities/ec/quito/",
+      "url": "https://www.meetup.com/find/ec--quito/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Quito.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Voluntariado Quito Acción — Zonales Quito",
@@ -57,7 +57,7 @@
       "language": "es",
       "description": "Volunteering programme of Quito's zonal administrations: join community projects across the city.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats in Quito",
@@ -66,16 +66,16 @@
       "language": "en",
       "description": "Community, guides and events for expats and internationals living in Quito.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Calendarios — Universidad San Francisco de Quito",
       "url": "https://www.usfq.edu.ec/en/calendars",
       "type": "students",
-      "language": "es",
+      "language": "en",
       "description": "Events and academic calendars of the Universidad San Francisco de Quito.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

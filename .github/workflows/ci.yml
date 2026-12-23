@@ -56,12 +56,19 @@ jobs:
           tar xzf /tmp/lychee.tar.gz -C /tmp
           echo "/tmp/lychee-x86_64-unknown-linux-gnu" >> "${GITHUB_PATH}"
       - name: Run lychee (JSON report)
+        id: lychee
         if: steps.changed.outputs.count != '0'
-        continue-on-error: true
+        env:
+          CHANGED_FILES: ${{ steps.changed.outputs.files }}
         run: |
+          set +e
           lychee --verbose --no-progress --max-retries 5 --retry-wait-time 5 --timeout 45 \
             --accept '200..=299' --format json --output /tmp/lychee-report.json \
-            ${{ steps.changed.outputs.files }}
+            ${CHANGED_FILES}
+          echo "exitcode=$?" >> "${GITHUB_OUTPUT}"
+          exit 0
       - name: Report link check results
         if: steps.changed.outputs.count != '0'
+        env:
+          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exitcode }}
         run: node scripts/link-report.mjs /tmp/lychee-report.json

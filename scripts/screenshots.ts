@@ -30,15 +30,27 @@ export interface MapRenderStats {
   entropy: number;
 }
 
-export async function measureMapRender(png: Buffer): Promise<MapRenderStats> {
+export async function measureMapRender(
+  png: Buffer,
+  region: "map" | "world" = "map",
+): Promise<MapRenderStats> {
   const metadata = await sharp(png).metadata();
   const width = metadata.width ?? 0;
   const height = metadata.height ?? 0;
   if (width <= 20 || height <= 60) {
     throw new Error(`Map capture is too small to verify: ${width}x${height}`);
   }
+  const crop =
+    region === "world"
+      ? {
+          left: 5,
+          top: Math.floor(height * 0.25),
+          width: width - 10,
+          height: Math.floor(height * 0.55),
+        }
+      : { left: 5, top: 5, width: width - 10, height: height - 55 };
   const { data, info } = await sharp(png)
-    .extract({ left: 5, top: 5, width: width - 10, height: height - 55 })
+    .extract(crop)
     .removeAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true });
@@ -73,15 +85,7 @@ function tileResponse(page: Page, label: string) {
 }
 
 async function mapScreenshot(page: Page, selector: string): Promise<Buffer> {
-  const overlays = await page.addStyleTag({
-    content:
-      ".site-header, .map-overlay, .home-bottom, #city-list { visibility: hidden !important; }",
-  });
-  try {
-    return await page.locator(selector).screenshot({ timeout: 15_000 });
-  } finally {
-    await overlays.evaluate((element) => element.parentNode?.removeChild(element));
-  }
+  return page.locator(selector).screenshot({ timeout: 15_000 });
 }
 
 async function waitForRenderedMap(page: Page, selector: string, label: string): Promise<void> {
@@ -91,7 +95,10 @@ async function waitForRenderedMap(page: Page, selector: string, label: string): 
   const deadline = Date.now() + 60_000;
   let latest = "no pixel measurements";
   while (Date.now() < deadline) {
-    const stats = await measureMapRender(await mapScreenshot(page, selector));
+    const stats = await measureMapRender(
+      await mapScreenshot(page, selector),
+      selector === "#world-map" ? "world" : "map",
+    );
     latest = `dominant=${stats.dominantRatio.toFixed(3)}, entropy=${stats.entropy.toFixed(3)}`;
     if (hasRenderedMapTiles(stats)) return;
     await page.waitForTimeout(250);

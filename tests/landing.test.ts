@@ -113,6 +113,26 @@ describe("screenshot tile guard", () => {
     expect(hasRenderedMapTiles(stats)).toBe(true);
   });
 
+  it("excludes world-map overlays from the rendered-pixel measurement", async () => {
+    const width = 390;
+    const height = 734;
+    const pixels = Buffer.alloc(width * height * 3);
+    for (let y = 0; y < height; y += 1) {
+      for (let x = 0; x < width; x += 1) {
+        const offset = (y * width + x) * 3;
+        const overlay = y < 180 || y >= 600;
+        pixels.set(
+          overlay ? [(x * 17) % 256, (y * 29) % 256, (x + y) % 256] : [238, 231, 217],
+          offset,
+        );
+      }
+    }
+    const capture = await sharp(pixels, { raw: { width, height, channels: 3 } })
+      .png()
+      .toBuffer();
+    expect(hasRenderedMapTiles(await measureMapRender(capture, "world"))).toBe(false);
+  });
+
   it("rejects captures too small to contain a readable map", async () => {
     const tiny = await sharp({
       create: { width: 2, height: 200, channels: 3, background: "#ffffff" },

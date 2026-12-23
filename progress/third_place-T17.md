@@ -12,3 +12,8 @@
 - PWA: every build emits a unique worker version; activation replaces superseded shell/asset caches while preserving visited pages.
 - PWA: added an offline shell, network-first visited-page caching, versioned static caches, stale-while-revalidate assets, and a 240-entry OpenFreeMap tile cache.
 - Verification: production build emitted all PWA files under `/third_place/`; 97 unit tests and 2 production Playwright PWA tests passed, including offline navigation and version replacement.
+- Accessibility: search now has polite loading/result/empty/error announcements, click-compatible options, and correct active-descendant handling for recent searches.
+- Accessibility: mobile links sheet has modal semantics, Tab containment, Escape close, and focus restoration; desktop remains a sidebar.
+- Accessibility: interactive map canvases have keyboard instructions and text alternatives; mini maps are images; place filters work before map load and place details are announced.
+- Accessibility: home city list supports Escape; reduced-motion mode disables CSS animation/transition and map movement checks the current preference.
+- Verification: `npm run check` passed; 3 focused production Playwright accessibility tests passed.

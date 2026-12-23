@@ -23,7 +23,15 @@ const base = import.meta.env.BASE_URL;
       data-i18n-placeholder-source="Search any city in the world…"
     />
   </div>
-  <ul id="city-search-results" class="search-results" role="listbox" aria-label="City results" data-i18n-aria-label-source="City results"></ul>
+  <ul
+    id="city-search-results"
+    class="search-results"
+    role="listbox"
+    aria-label="City results"
+    aria-busy="false"
+    data-i18n-aria-label-source="City results"
+  ></ul>
+  <p id="city-search-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
 </div>
 
 <script>
@@ -74,6 +82,10 @@ const base = import.meta.env.BASE_URL;
     const base = wrap.dataset.base ?? "/";
     const input = wrap.querySelector("#city-search-input") as HTMLInputElement;
     const results = wrap.querySelector("#city-search-results") as HTMLUListElement;
+    const status = wrap.querySelector("#city-search-status");
+    const announce = (message: string) => {
+      if (status) status.textContent = message;
+    };
 
     let index: CityIndexEntry[] = [];
     let curated: CuratedCityRef[] = [];
@@ -104,12 +116,18 @@ const base = import.meta.env.BASE_URL;
         .catch(() => false)
         .finally(() => {
           loading = null;
+          results.setAttribute("aria-busy", "false");
         });
       return loading;
     }
 
     async function go(e: CityIndexEntry) {
-      if (!(await ensureLoaded()) || !searchLib) return;
+      if (!(await ensureLoaded()) || !searchLib) {
+        results.textContent = "";
+        input.setAttribute("aria-expanded", "false");
+        announce("City results could not be loaded. Reconnect and try again.");
+        return;
+      }
       const [name, , cc, , lat, lon] = e;
       const c = searchLib.findCurated(cc, name, curated);
       saveRecent({ name, cc, lat, lon });
@@ -145,12 +163,15 @@ const base = import.meta.env.BASE_URL;
 
     function setActive(i: number) {
       activeIndex = i;
-      [...results.children].forEach((li, j) => {
-        (li as HTMLElement).setAttribute("aria-selected", String(j === i));
+      const options = [...results.querySelectorAll<HTMLElement>('[role="option"]')];
+      options.forEach((option, j) => {
+        option.setAttribute("aria-selected", String(j === i));
       });
-      input.setAttribute("aria-activedescendant", i >= 0 ? `city-option-${i}` : "");
-      if (i >= 0) {
-        (results.children[i] as HTMLElement | undefined)?.scrollIntoView({ block: "nearest" });
+      if (i >= 0 && options[i]) {
+        input.setAttribute("aria-activedescendant", options[i].id);
+        options[i].scrollIntoView({ block: "nearest" });
+      } else {
+        input.removeAttribute("aria-activedescendant");
       }
     }
 
@@ -173,6 +194,8 @@ const base = import.meta.env.BASE_URL;
       li.append(label, sub);
       li.addEventListener("mousedown", (ev) => {
         ev.preventDefault();
+      });
+      li.addEventListener("click", () => {
         void go(e);
       });
       li.addEventListener("mousemove", () => {
@@ -183,6 +206,8 @@ const base = import.meta.env.BASE_URL;
 
     function renderSkeleton() {
       results.textContent = "";
+      results.setAttribute("aria-busy", "true");
+      announce("Loading city results…");
       const sk = document.createElement("li");
       sk.className = "search-skeleton";
       sk.setAttribute("aria-hidden", "true");
@@ -202,6 +227,7 @@ const base = import.meta.env.BASE_URL;
       if (recents.length === 0) {
         current = [];
         input.setAttribute("aria-expanded", "false");
+        announce("No recent city searches.");
         return;
       }
       const label = document.createElement("li");
@@ -216,6 +242,7 @@ const base = import.meta.env.BASE_URL;
         results.appendChild(resultRow(current[i], i, r.cc.toUpperCase()));
       });
       input.setAttribute("aria-expanded", "true");
+      announce(`${recents.length} recent ${recents.length === 1 ? "city" : "cities"} available.`);
     }
 
     function render() {
@@ -223,13 +250,26 @@ const base = import.meta.env.BASE_URL;
         renderRecents();
         return;
       }
-      current = searchLib ? searchLib.rankCities(input.value, index, 8) : [];
+      if (!searchLib) {
+        current = [];
+        setActive(-1);
+        results.textContent = "";
+        input.setAttribute("aria-expanded", "false");
+        announce("City results could not be loaded. Reconnect and try again.");
+        return;
+      }
+      current = searchLib.rankCities(input.value, index, 8);
       setActive(-1);
       results.textContent = "";
       input.setAttribute("aria-expanded", String(current.length > 0));
       current.forEach((e, i) => {
         results.appendChild(resultRow(e, i));
       });
+      announce(
+        current.length > 0
+          ? `${current.length} ${current.length === 1 ? "city result" : "city results"} available.`
+          : "No city results found.",
+      );
     }
 
     input.addEventListener("input", () => {

@@ -82,13 +82,17 @@ const featured = pickFeaturedCities(files.map((f) => f.city), 6);
   <script>
     const toggle = document.getElementById("city-list-toggle");
     const list = document.getElementById("city-list");
-    toggle?.addEventListener("click", () => {
-      const open = list?.hasAttribute("hidden") ?? false;
-      if (list) {
-        if (open) list.removeAttribute("hidden");
-        else list.setAttribute("hidden", "");
-      }
+    const setListOpen = (open: boolean) => {
+      if (list) list.hidden = !open;
       toggle?.setAttribute("aria-expanded", String(open));
+    };
+    toggle?.addEventListener("click", () => {
+      setListOpen(list?.hasAttribute("hidden") ?? false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !list || list.hasAttribute("hidden")) return;
+      setListOpen(false);
+      toggle?.focus();
     });
 
     // Featured chips fly the map to the city, then open its page.

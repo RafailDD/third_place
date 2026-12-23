@@ -72,8 +72,8 @@ const country = loadCountry(city.country);
         <div
           id="mini-map"
           class="mini-map"
-          role="application"
-          aria-label={`Mini map showing ${city.name}`}
+          role="img"
+          aria-label={`Map showing the location of ${city.name}. The city facts and place list provide the same information.`}
           data-base={base}
           data-lat={city.lat}
           data-lon={city.lon}
@@ -157,7 +157,8 @@ const country = loadCountry(city.country);
       const base = mini.dataset.base ?? "/";
       const lat = Number(mini.dataset.lat);
       const lon = Number(mini.dataset.lon);
-      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+      const reduceMotion = () => motionPreference.matches;
       const theme = () => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
       let started = false;
       const initMini = async () => {
@@ -174,6 +175,8 @@ const country = loadCountry(city.country);
           interactive: false,
           attributionControl: false,
         });
+        map.getCanvas().setAttribute("aria-hidden", "true");
+        map.getCanvas().setAttribute("tabindex", "-1");
         map.addControl(new ml.AttributionControl({ compact: true }), "bottom-right");
         map.on("load", () => {
           mini.querySelector(".map-skeleton")?.classList.add("done");
@@ -181,7 +184,7 @@ const country = loadCountry(city.country);
             getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() ||
             "#c14e24";
           new ml.Marker({ color: accent }).setLngLat([lon, lat]).addTo(map);
-          if (reduceMotion) map.jumpTo({ center: [lon, lat], zoom: 11 });
+          if (reduceMotion()) map.jumpTo({ center: [lon, lat], zoom: 11 });
           else
             map.flyTo({
               center: [lon, lat],
@@ -212,30 +215,72 @@ const country = loadCountry(city.country);
 
     // Links panel: bottom sheet on mobile, sticky sidebar on desktop.
     const panel = document.getElementById("links-panel");
-    const toggle = document.getElementById("links-toggle");
+    const toggle = document.getElementById("links-toggle") as HTMLButtonElement | null;
     const body = document.getElementById("links-panel-body");
     const mq = window.matchMedia("(min-width: 900px)");
+    const isModal = () => !mq.matches && (panel?.classList.contains("open") ?? false);
+    const focusable = () =>
+      panel
+        ? [
+            ...panel.querySelectorAll<HTMLElement>(
+              'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), summary, [tabindex]:not([tabindex="-1"])',
+            ),
+          ].filter((element) => element.getClientRects().length > 0 && !element.closest("[hidden]"))
+        : [];
     const sync = () => {
-      const desktop = mq.matches;
-      if (desktop) {
-        body?.removeAttribute("hidden");
-        toggle?.setAttribute("aria-expanded", "true");
-        panel?.classList.add("open");
-      } else {
-        const open = panel?.classList.contains("open") ?? false;
-        if (open) body?.removeAttribute("hidden");
-        else body?.setAttribute("hidden", "");
-        toggle?.setAttribute("aria-expanded", String(open));
+      if (mq.matches) panel?.classList.add("open");
+      const open = panel?.classList.contains("open") ?? false;
+      const modal = isModal();
+      if (body) body.hidden = !open;
+      toggle?.setAttribute("aria-expanded", String(open));
+      toggle?.setAttribute("aria-label", modal ? "Close links panel" : "Open links panel");
+      panel?.setAttribute("role", modal ? "dialog" : "complementary");
+      if (modal) panel?.setAttribute("aria-modal", "true");
+      else panel?.removeAttribute("aria-modal");
+      if (!open && panel?.contains(document.activeElement) && document.activeElement !== toggle) {
+        toggle?.focus();
       }
     };
     toggle?.addEventListener("click", () => {
-      if (mq.matches) return;
-      const open = panel?.classList.toggle("open") ?? false;
-      if (open) body?.removeAttribute("hidden");
-      else body?.setAttribute("hidden", "");
-      toggle?.setAttribute("aria-expanded", String(open));
+      if (mq.matches || !panel) return;
+      const open = panel.classList.toggle("open");
+      sync();
+      if (open) {
+        const first = body?.querySelector<HTMLElement>("a[href], button:not([disabled])");
+        (first ?? toggle)?.focus();
+      }
     });
-    mq.addEventListener("change", sync);
+    document.addEventListener("keydown", (event) => {
+      if (!isModal() || !panel) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        panel.classList.remove("open");
+        sync();
+        toggle?.focus();
+        return;
+      }
+      if (event.key !== "Tab") return;
+      const items = focusable();
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (!first || !last) {
+        event.preventDefault();
+        toggle?.focus();
+        return;
+      }
+      const active = document.activeElement;
+      if (event.shiftKey && (active === first || !panel.contains(active))) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (active === last || !panel.contains(active))) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+    mq.addEventListener("change", () => {
+      if (!mq.matches) panel?.classList.remove("open");
+      sync();
+    });
     sync();
   </script>
 </BaseLayout>

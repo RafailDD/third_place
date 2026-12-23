@@ -127,6 +127,8 @@ test("built site assets and maps are healthy", async ({ page }) => {
   await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
   await page.locator("#world-map").scrollIntoViewIfNeeded();
   await page.waitForSelector("#world-map.maplibregl-map canvas", { timeout: 30_000 });
+  await expect(page.locator("#world-map")).toHaveAttribute("role", "region");
+  await expect(page.locator("#world-map canvas")).toHaveAttribute("tabindex", "0");
   await page.waitForFunction(() => {
     const map = document.querySelector("#world-map");
     return map instanceof HTMLElement && map.getBoundingClientRect().height > 300;
@@ -140,6 +142,7 @@ test("built site assets and maps are healthy", async ({ page }) => {
 
   await page.goto(`${siteUrl}city/jp/tokyo/`, { waitUntil: "domcontentloaded" });
   await page.waitForSelector(".maplibregl-map canvas", { timeout: 30_000 });
+  await expect(page.locator("#mini-map")).toHaveAttribute("role", "img");
   await expect(page.getByText("Back to the world map", { exact: true })).toHaveCount(1);
   await expectNoDoubleSlashes(page);
   await page.waitForTimeout(1500);
@@ -236,4 +239,79 @@ test("PWA updates versioned caches without clearing visited pages", async ({ pag
     return pages.match("visited-city-sentinel");
   });
   expect(sentinel).toBeTruthy();
+});
+
+test("search announcements and keyboard options stay aligned", async ({ page }) => {
+  await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
+  const input = page.locator("#city-search-input");
+  await input.scrollIntoViewIfNeeded();
+  await input.fill("Tokyo");
+  const options = page.locator('#city-search-results [role="option"]');
+  await expect(options.first()).toBeVisible();
+  await expect(page.locator("#city-search-status")).toHaveText(
+    /[1-9]\d* city results? available\./,
+  );
+
+  await input.press("ArrowDown");
+  await expect(input).toHaveAttribute("aria-activedescendant", "city-option-0");
+  await expect(options.first()).toHaveAttribute("aria-selected", "true");
+
+  await page.evaluate(() => {
+    localStorage.setItem(
+      "tp-recent-cities",
+      JSON.stringify([{ name: "Tokyo", cc: "JP", lat: 35.6762, lon: 139.6503 }]),
+    );
+  });
+  await input.fill("");
+  await expect(page.locator(".recent-label")).toBeVisible();
+  await input.press("ArrowDown");
+  await expect(input).toHaveAttribute("aria-activedescendant", "city-option-0");
+  await expect(options.first()).toHaveAttribute("aria-selected", "true");
+});
+
+test("mobile links sheet traps focus and restores it on Escape", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(`${siteUrl}city/jp/tokyo/`, { waitUntil: "domcontentloaded" });
+  const toggle = page.locator("#links-toggle");
+  const panel = page.locator("#links-panel");
+  await toggle.click();
+  await expect(panel).toHaveAttribute("role", "dialog");
+  await expect(panel).toHaveAttribute("aria-modal", "true");
+  await expect(toggle).toHaveAttribute("aria-expanded", "true");
+  expect(
+    await page.evaluate(() =>
+      document.querySelector("#links-panel")?.contains(document.activeElement),
+    ),
+  ).toBe(true);
+
+  const items = panel.locator("a[href]:visible, button:visible");
+  await items.last().focus();
+  await page.keyboard.press("Tab");
+  await expect(items.first()).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(panel).toHaveAttribute("role", "complementary");
+  await expect(panel).not.toHaveAttribute("aria-modal", "true");
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await expect(toggle).toBeFocused();
+});
+
+test("map alternatives and reduced motion are exposed", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto(`${siteUrl}empty-city/?name=Test&cc=FR&lat=45&lon=4`, {
+    waitUntil: "domcontentloaded",
+  });
+  await expect(page.locator("#empty-city-map")).toHaveAttribute("role", "img");
+  expect(
+    await page.locator(".empty-art").evaluate((element) => getComputedStyle(element).animationName),
+  ).toBe("none");
+
+  await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
+  await expect(page.locator("#world-map")).toHaveAttribute("role", "region");
+  const toggle = page.locator("#city-list-toggle");
+  await toggle.scrollIntoViewIfNeeded();
+  await toggle.click();
+  await expect(page.locator("#city-list")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#city-list")).toBeHidden();
+  await expect(toggle).toBeFocused();
 });

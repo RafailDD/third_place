@@ -1,10 +1,11 @@
 # Candidates — Istanbul (TR)
 
-Links found but NOT verified by opening them in this session (2026-12-18). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://ibb.istanbul/gundem/etkinlikler/ — IBB events agenda; could not be reached from this session.
-- https://kutuphane.ibb.istanbul/ — Istanbul Metropolitan Municipality library network; could not be reached.
-- https://ataturkkitapligi.ibb.gov.tr/en/Kitaplik/Kutuphanelerimiz — IBB Atatürk Library branch list (also at ataturkkitapligitest.ibb.gov.tr); could not be reached.
-- https://dernekler.gov.tr/en/ — Directorate General for Relations with Civil Society associations portal; could not be reached.
-- https://visit.istanbul/whats-happening — official Istanbul tourism "what's happening"; answered HTTP 502.
-- https://kultursanat.istanbul/ — IBB Culture and Arts portal; could not be reached.
+## T18e recheck (2026-12-23)
+
+- https://ibb.istanbul/gundem/etkinlikler/ and https://kutuphane.ibb.istanbul/ — IBB events agenda and library network; still return 502 today.
+- https://dernekler.gov.tr/en/ — Directorate General for Relations with Civil Society; still returns 504 today.
+- https://visit.istanbul/whats-happening — official Istanbul tourism; still returns 502 today.
+- https://ataturkkitapligi.ibb.gov.tr/en/Kitaplik/Kutuplanelerimiz — IBB Atatürk Library; not reachable today.
+- https://kultursanat.istanbul/ — IBB Culture and Arts portal; not reachable today.

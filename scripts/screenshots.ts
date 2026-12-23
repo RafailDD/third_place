@@ -3,7 +3,7 @@ import { copyFile, mkdir, mkdtemp, readdir } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { chromium, type Browser, type Page } from "@playwright/test";
+import { chromium, type Browser, type Page, type Response } from "@playwright/test";
 import sharp from "sharp";
 
 const DESKTOP = { width: 1440, height: 900 };
@@ -74,14 +74,51 @@ export function hasRenderedMapTiles(stats: MapRenderStats): boolean {
   return stats.dominantRatio <= 0.8;
 }
 
-function tileResponse(page: Page, label: string) {
-  return page
-    .waitForResponse((response) => isMapTileResponse(response.url(), response.status()), {
-      timeout: 60_000,
-    })
-    .catch(() => {
-      throw new Error(`No OpenFreeMap vector tile loaded for ${label}`);
-    });
+interface TileResponseWaiter extends Promise<void> {
+  startTimeout: () => void;
+}
+
+function tileResponse(page: Page, label: string): TileResponseWaiter {
+  let timeout: ReturnType<typeof setTimeout> | undefined;
+  let settled = false;
+  let resolveWaiter!: () => void;
+  let rejectWaiter!: (error: Error) => void;
+  const waiter = new Promise<void>((resolve, reject) => {
+    resolveWaiter = resolve;
+    rejectWaiter = reject;
+  }) as TileResponseWaiter;
+  const onResponse = (response: Response) => {
+    if (settled || !isMapTileResponse(response.url(), response.status())) return;
+    settled = true;
+    if (timeout) clearTimeout(timeout);
+    page.off("response", onResponse);
+    resolveWaiter();
+  };
+  page.on("response", onResponse);
+  waiter.startTimeout = () => {
+    if (settled || timeout) return;
+    timeout = setTimeout(() => {
+      settled = true;
+      page.off("response", onResponse);
+      rejectWaiter(new Error(`No OpenFreeMap vector tile loaded for ${label}`));
+    }, 60_000);
+  };
+  return waiter;
+}
+
+async function waitForMapStart(
+  page: Page,
+  selector: string,
+  label: string,
+  tile: TileResponseWaiter,
+): Promise<void> {
+  try {
+    await page.waitForSelector(`${selector}.maplibregl-map canvas`, { timeout: 60_000 });
+  } catch {
+    throw new Error(`map did not start for ${label}`);
+  }
+  tile.startTimeout();
+  await tile;
 }
 
 async function mapScreenshot(page: Page, selector: string): Promise<Buffer> {
@@ -119,8 +156,7 @@ async function newMapPage(
   await page.goto(url, { waitUntil: "domcontentloaded" });
   await page.locator(selector).scrollIntoViewIfNeeded();
   await page.locator(`${selector} [data-map-load]`).click();
-  await page.waitForSelector(`${selector}.maplibregl-map canvas`, { timeout: 60_000 });
-  await tile;
+  await waitForMapStart(page, selector, label, tile);
   await waitForRenderedMap(page, selector, label);
   return page;
 }
@@ -184,8 +220,7 @@ async function captureVideo(browser: Browser, baseUrl: string, staging: string):
   await page.goto(baseUrl, { waitUntil: "domcontentloaded" });
   await page.locator("#world-map").scrollIntoViewIfNeeded();
   await page.locator("#world-map [data-map-load]").click();
-  await page.waitForSelector("#world-map.maplibregl-map canvas", { timeout: 60_000 });
-  await tile;
+  await waitForMapStart(page, "#world-map", "search video", tile);
   await waitForRenderedMap(page, "#world-map", "search video");
   await page.locator("#city-search-input").fill("Tokyo");
   const option = page
@@ -198,8 +233,7 @@ async function captureVideo(browser: Browser, baseUrl: string, staging: string):
   const cityTile = tileResponse(page, "city video");
   await page.locator("#places-map").scrollIntoViewIfNeeded();
   await page.locator("#places-map [data-map-load]").click();
-  await page.waitForSelector("#places-map.maplibregl-map canvas", { timeout: 60_000 });
-  await cityTile;
+  await waitForMapStart(page, "#places-map", "city video", cityTile);
   await waitForRenderedMap(page, "#places-map", "city video");
   await page.waitForTimeout(500);
   await page.close();

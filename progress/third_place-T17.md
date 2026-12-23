@@ -28,3 +28,5 @@
 - Reran `npm run optimize-images` against the real captures and regenerated every 720 px AVIF/WebP/JPEG variant.
 - Final integrated verification: preserved T16b number formatting with build-time `formatNumber` plus locale-switching raw values; added assertions for every initial `data-i18n-number`.
 - `npm run check`, all 29 Playwright tests, and Lighthouse CI pass after integration. Final mobile scores are 100/100/100/100 for first home, returning home, and Tokyo (performance/accessibility/best-practices/SEO).
+- Capture fix: centred `.map-load` with `inset: 0` and `margin: auto` so `.btn:hover` cannot move it away from the pointer; audited other transform rules for similar conflicts.
+- Added eight home/places/mini/empty-city hover-and-canvas regressions with reduced motion on and off. Capture now reports `map did not start` before starting the tile timeout, while retaining early tile listening and all tile/pixel checks.

@@ -903,10 +903,11 @@ a:hover {
 
 .map-load {
   position: absolute;
-  top: 50%;
-  left: 50%;
+  inset: 0;
   z-index: 3;
-  transform: translate(-50%, -50%);
+  width: fit-content;
+  height: fit-content;
+  margin: auto;
   white-space: nowrap;
 }
 

@@ -342,3 +342,55 @@ test("print card mounts once when printing begins", async ({ page }) => {
   await page.evaluate(() => window.dispatchEvent(new Event("beforeprint")));
   await expect(printed).toHaveCount(1);
 });
+
+async function expectStableMapLoad(page: Page, selector: string): Promise<void> {
+  const container = page.locator(selector);
+  const button = container.locator("[data-map-load]");
+  await button.scrollIntoViewIfNeeded();
+  await page.mouse.move(0, 0);
+  await page.waitForTimeout(150);
+  const offset = () =>
+    button.evaluate((element, mapSelector) => {
+      const map = document.querySelector(mapSelector);
+      if (!map) throw new Error("Map container missing");
+      const buttonRect = element.getBoundingClientRect();
+      const mapRect = map.getBoundingClientRect();
+      return {
+        x: buttonRect.left + buttonRect.width / 2 - mapRect.left - mapRect.width / 2,
+        y: buttonRect.top + buttonRect.height / 2 - mapRect.top - mapRect.height / 2,
+      };
+    }, selector);
+  const before = await offset();
+  await button.hover();
+  await page.waitForTimeout(250);
+  const after = await offset();
+  for (const axis of ["x", "y"] as const) {
+    expect(Math.abs(after[axis] - before[axis])).toBeLessThanOrEqual(2);
+    expect(Math.abs(after[axis])).toBeLessThanOrEqual(2);
+  }
+  await button.click();
+  await expect(container.locator("canvas")).toHaveCount(1, { timeout: 30_000 });
+}
+
+const mapLoadScenarios = [
+  { name: "home", path: "", selector: "#world-map" },
+  { name: "places", path: "city/jp/tokyo/", selector: "#places-map" },
+  { name: "mini", path: "city/jp/tokyo/", selector: "#mini-map" },
+  {
+    name: "empty-city",
+    path: "empty-city/?name=Test&cc=FR&lat=45&lon=4",
+    selector: "#empty-city-map",
+  },
+];
+
+for (const reducedMotion of ["reduce", "no-preference"] as const) {
+  for (const scenario of mapLoadScenarios) {
+    test(`${scenario.name} map load is stable with reduced motion ${reducedMotion}`, async ({
+      page,
+    }) => {
+      await page.emulateMedia({ reducedMotion });
+      await page.goto(`${siteUrl}${scenario.path}`, { waitUntil: "domcontentloaded" });
+      await expectStableMapLoad(page, scenario.selector);
+    });
+  }
+}

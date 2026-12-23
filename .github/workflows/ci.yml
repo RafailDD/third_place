@@ -16,6 +16,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run built-site regressions
+        run: npm run test:playwright
 
   link-check:
     runs-on: ubuntu-latest

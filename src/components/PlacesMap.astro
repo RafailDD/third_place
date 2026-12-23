@@ -269,10 +269,14 @@ const tags = placeTags(places);
         const cssVar = (name: string) =>
           getComputedStyle(document.documentElement).getPropertyValue(name).trim();
         const stroke = cssVar("--bg-raised") || "#fffdf8";
+        const categories = [...new Set([...places, ...osmPlaces].map((p) => p.category))];
         const colorMatch = [
           "match",
           ["get", "category"],
-          ...[...places, ...osmPlaces].flatMap((p) => [p.category, cssVar(`--cat-${p.category}`) || CATEGORY_COLORS[p.category] || "#616161"]),
+          ...categories.flatMap((category) => [
+            category,
+            cssVar(`--cat-${category}`) || CATEGORY_COLORS[category] || "#616161",
+          ]),
           cssVar("--cat-other") || "#616161",
         ] as unknown as maplibregl.ExpressionSpecification;
         map.addLayer({

@@ -10,6 +10,7 @@ const distRoot = path.resolve(process.cwd(), "dist");
 let server: Server;
 let origin: string;
 let siteUrl: string;
+let serviceWorkerOverride: string | null = null;
 
 function contentType(file: string): string {
   const types: Record<string, string> = {
@@ -22,6 +23,10 @@ function contentType(file: string): string {
     ".txt": "text/plain",
     ".woff2": "font/woff2",
     ".xml": "application/xml",
+    ".webmanifest": "application/manifest+json",
+    ".webm": "video/webm",
+    ".avif": "image/avif",
+    ".webp": "image/webp",
   };
   return types[path.extname(file)] ?? "application/octet-stream";
 }
@@ -39,6 +44,14 @@ test.beforeAll(async () => {
       const file = relative.endsWith("/") ? path.join(resolved, "index.html") : resolved;
       if (!file.startsWith(`${distRoot}${path.sep}`)) {
         response.writeHead(403).end("Forbidden");
+        return;
+      }
+      if (relative === "sw.js" && serviceWorkerOverride) {
+        response.writeHead(200, {
+          "Content-Type": "text/javascript",
+          "Cache-Control": "no-cache",
+        });
+        response.end(serviceWorkerOverride);
         return;
       }
       const body = await readFile(file);
@@ -60,6 +73,10 @@ test.afterAll(async () => {
   await new Promise<void>((resolve, reject) => {
     server.close((error) => (error ? reject(error) : resolve()));
   });
+});
+
+test.afterEach(() => {
+  serviceWorkerOverride = null;
 });
 
 async function expectNoDoubleSlashes(page: Page): Promise<void> {
@@ -145,4 +162,78 @@ test("landing remembers visits and translates new copy", async ({ page }) => {
   await page.locator("[data-locale-switcher]").selectOption("fr");
   await expect(page.locator("h1").first()).toHaveText(landingMessages.fr.heroTitle);
   await expect(page.getByText(landingMessages.fr.openMap, { exact: true }).first()).toBeVisible();
+});
+
+test("PWA opens the shell and visited city pages offline", async ({ page, context }) => {
+  const cityUrl = `${siteUrl}city/jp/tokyo/`;
+  await page.goto(siteUrl, { waitUntil: "load" });
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
+
+  const manifestUrl = await page.locator('link[rel="manifest"]').getAttribute("href");
+  if (!manifestUrl) throw new Error("Manifest link missing");
+  expect(manifestUrl).toBe("/third_place/manifest.webmanifest");
+  const manifest = await page.evaluate(async (url) => {
+    const response = await fetch(url);
+    return response.json();
+  }, manifestUrl);
+  expect(manifest.start_url).toBe("./");
+  expect(manifest.scope).toBe("./");
+
+  await page.goto(cityUrl, { waitUntil: "load" });
+  await page.waitForFunction(async (url) => {
+    const pages = await caches.open("third-places-pages");
+    return Boolean(await pages.match(url));
+  }, cityUrl);
+
+  await context.setOffline(true);
+  await page.goto(cityUrl, { waitUntil: "domcontentloaded" });
+  await expect(page.getByRole("heading", { name: "Tokyo", exact: true })).toBeVisible();
+
+  await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
+  await expect(page.locator("#world-map")).toBeVisible();
+
+  await page.goto(`${siteUrl}city/fr/not-visited/`, { waitUntil: "domcontentloaded" });
+  await expect(page.getByRole("heading", { name: "You’re offline" })).toBeVisible();
+});
+
+test("PWA updates versioned caches without clearing visited pages", async ({ page }) => {
+  await page.goto(siteUrl, { waitUntil: "load" });
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
+
+  const previousShell = await page.evaluate(async () => {
+    const keys = await caches.keys();
+    const key = keys.find((name) => name.startsWith("third-places-shell-"));
+    const pages = await caches.open("third-places-pages");
+    await pages.put("visited-city-sentinel", new Response("keep", { status: 200 }));
+    return key;
+  });
+  if (!previousShell) throw new Error("Versioned shell cache missing");
+
+  const source = await readFile(path.join(distRoot, "sw.js"), "utf8");
+  serviceWorkerOverride = source.replace(
+    /const VERSION = "[^"]+";/,
+    'const VERSION = "test-update";',
+  );
+  expect(serviceWorkerOverride).not.toBe(source);
+
+  await page.evaluate(async () => {
+    const registration = await navigator.serviceWorker.ready;
+    await registration.update();
+  });
+  await page.waitForFunction(async (previous) => {
+    const keys = await caches.keys();
+    return keys.includes("third-places-shell-test-update") && !keys.includes(previous);
+  }, previousShell);
+
+  const sentinel = await page.evaluate(async () => {
+    const pages = await caches.open("third-places-pages");
+    return pages.match("visited-city-sentinel");
+  });
+  expect(sentinel).toBeTruthy();
 });

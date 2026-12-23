@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official Lisbon City Council schedule of what is happening in the city.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda LX — Agenda Cultural de Lisboa",
@@ -21,7 +21,7 @@
       "language": "pt",
       "description": "Lisbon cultural agenda in English: concerts, theatre, cinema, exhibitions and free events.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Lisbon",
@@ -30,16 +30,16 @@
       "language": "en",
       "description": "English-language guide to events, attractions and things to do in Lisbon.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Lisbon",
-      "url": "https://www.meetup.com/find/?location=Lisbon%2C%20Portugal",
+      "url": "https://www.meetup.com/find/pt--lisbon/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Lisbon.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliotecas Municipais de Lisboa (BLX)",
@@ -48,7 +48,7 @@
       "language": "pt",
       "description": "Lisbon's municipal library network: catalogue, opening hours and branch addresses.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Lisboa",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Erasmus Student Network Lisboa: events and support for international students.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Lisbon",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Lisbon.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bolsa do Voluntariado",
@@ -75,7 +75,7 @@
       "language": "pt",
       "description": "Portugal's national volunteering platform: register and find opportunities near Lisbon.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

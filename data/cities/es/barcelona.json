@@ -7,12 +7,12 @@
   "links": [
     {
       "title": "Guia BCN — agenda of activities",
-      "url": "https://guia.barcelona.cat/en/agenda",
+      "url": "https://guia.barcelona.cat/en",
       "type": "official",
       "language": "en",
       "description": "Official Barcelona City Council guide: agenda of activities, directories and courses.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's On — Barcelona Metropolitan",
@@ -21,43 +21,43 @@
       "language": "en",
       "description": "Long-running English-language magazine guide: this week's events and things to do in Barcelona.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Barcelona",
-      "url": "https://www.meetup.com/find/?location=Barcelona%2C%20Spain",
+      "url": "https://www.meetup.com/find/es--barcelona/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Barcelona.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Couchsurfing — Barcelona",
-      "url": "https://www.couchsurfing.com/places/barcelona",
+      "url": "https://www.couchsurfing.com/c/locations/barcelona-catalonia-spain",
       "type": "community",
       "language": "en",
       "description": "Couchsurfing hangouts and community events in Barcelona to meet locals and travellers.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Guia BCN — associations directory",
-      "url": "https://guia.barcelona.cat/en/directoris/temes/associations?code0=0062001002&tr=620&c=00620*",
+      "url": "https://guia.barcelona.cat/en/directoris/temes/associations?code0=0062001002&tr=620&c=00620",
       "type": "associations",
       "language": "en",
       "description": "Barcelona City Council directory of associations and civic entities in the city.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Barcelona",
       "url": "https://esnbarcelona.org/",
       "type": "students",
-      "language": "en",
+      "language": "es",
       "description": "Erasmus Student Network Barcelona: events, trips and support for international students.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Barcelona",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Barcelona.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Idealist",
@@ -75,7 +75,25 @@
       "language": "en",
       "description": "Global platform listing volunteering opportunities and non-profit organisations, including in Barcelona.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Libraries — Barcelona.cat (Ajuntament de Barcelona)",
+      "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/culture/libraries",
+      "type": "libraries",
+      "language": "en",
+      "description": "City Council page listing Barcelona's public libraries, opening hours and services.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Get involved — Barcelona.cat (city volunteering)",
+      "url": "https://www.barcelona.cat/en/getinvolved",
+      "type": "volunteering",
+      "language": "en",
+      "description": "City Council volunteering page: how to get involved and volunteer in Barcelona.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

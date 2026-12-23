@@ -12,25 +12,25 @@
       "language": "en",
       "description": "English-language guide to events and things to do in Milan.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Milan",
-      "url": "https://www.meetup.com/find/?location=Milan%2C%20Italy",
+      "url": "https://www.meetup.com/find/it--milano/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Milan.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Couchsurfing — Milan",
-      "url": "https://www.couchsurfing.com/places/milan",
+      "url": "https://www.couchsurfing.com/c/locations/milan-lombardy-italy",
       "type": "community",
       "language": "en",
       "description": "Couchsurfing hangouts and community events in Milan to meet locals and travellers.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Italia non profit",
@@ -39,7 +39,7 @@
       "language": "it",
       "description": "Directory of over 270,000 Italian non-profit organisations, searchable by city including Milan.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Milano IULM",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Erasmus Student Network section at IULM Milan: events and support for international students.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Students — Politecnico di Milano",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Student life at Politecnico di Milano: enrolment, student services and organisations.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Milan",
@@ -66,16 +66,43 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Milan.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "CSVnet",
-      "url": "https://www.csvnet.it/",
+      "url": "https://csvnet.it/",
       "type": "volunteering",
       "language": "it",
       "description": "Italian network of Volunteer Service Centres: find volunteering opportunities in Milan.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "What's On — Yes Milano (official city tourism)",
+      "url": "https://www.yesmilano.it/en/whats-on",
+      "type": "events",
+      "language": "en",
+      "description": "Official Milan tourism what's-on page: not-to-be-missed events, exhibitions and city programmes.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Comune di Milano — official municipal portal",
+      "url": "https://www.comune.milano.it/en/home",
+      "type": "official",
+      "language": "en",
+      "description": "Official portal of the Municipality of Milan: services, news and city information.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Online catalogues of Milan's public libraries — Comune di Milano",
+      "url": "https://www.comune.milano.it/en/servizi/cultura/cataloghi-online-delle-biblioteche-di-pubblica-lettura",
+      "type": "libraries",
+      "language": "en",
+      "description": "City page with online catalogues of Milan's public reading libraries.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

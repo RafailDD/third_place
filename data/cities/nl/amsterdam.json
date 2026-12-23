@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official city events calendar of Amsterdam: exhibitions, concerts, festivals and markets.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Amsterdam",
@@ -21,16 +21,16 @@
       "language": "en",
       "description": "English-language guide to the best things to do in Amsterdam right now.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Amsterdam",
-      "url": "https://www.meetup.com/find/?location=Amsterdam%2C%20Netherlands",
+      "url": "https://www.meetup.com/find/nl--amsterdam/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Amsterdam.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Amsterdamse Kamer van Verenigingen (AKVV)",
@@ -39,7 +39,7 @@
       "language": "nl",
       "description": "Umbrella organisation connecting Amsterdam's associations and volunteers.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliotheek.nl — Dutch public libraries",
@@ -48,7 +48,7 @@
       "language": "nl",
       "description": "National portal of Dutch public libraries, including Amsterdam's OBA branches and catalogue.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Amsterdam",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Erasmus Student Network Amsterdam: events and support for international students.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Amsterdam",
@@ -66,16 +66,16 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Amsterdam.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "ACCESS",
-      "url": "https://www.access-nl.org/",
+      "url": "https://access-nl.org/",
       "type": "expats",
       "language": "en",
       "description": "Local not-for-profit supporting internationals relocating to the Amsterdam area.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Voluntary work in the Amsterdam Area — I amsterdam",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Official guide to volunteering opportunities in and around Amsterdam.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

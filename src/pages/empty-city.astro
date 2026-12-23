@@ -20,8 +20,11 @@ const base = import.meta.env.BASE_URL;
       Suggest a link (coming soon)
     </button>
     <CitySearch />
-    <div id="empty-city-map" class="mini-map" role="img" aria-label="Map showing the city location" data-i18n-aria-label-source="Map showing the city location">
+    <div id="empty-city-map" class="mini-map" role="group" aria-label="Map showing the city location" data-i18n-aria-label-source="Map showing the city location">
       <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
+      <button class="btn map-load" type="button" data-map-load data-i18n-source="Open the map">
+        Open the map
+      </button>
     </div>
     <section class="nearest-cities" aria-labelledby="nearest-heading">
       <h2 id="nearest-heading" data-i18n-source="Nearest curated cities">Nearest curated cities</h2>
@@ -68,27 +71,25 @@ const base = import.meta.env.BASE_URL;
           map.setStyle(`${base}styles/map-${theme()}.json`);
         });
         map.on("load", () => {
+          mapEl?.classList.remove("map-loading");
           mapEl?.querySelector(".map-skeleton")?.classList.add("done");
           const accent =
             getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() ||
-            "#c14e24";
+            "#b54720";
           new ml.Marker({ color: accent }).setLngLat([lon, lat]).addTo(map);
         });
       };
-      if ("IntersectionObserver" in window && mapEl) {
-        const io = new IntersectionObserver(
-          (entries) => {
-            if (entries.some((en) => en.isIntersecting)) {
-              void initMap();
-              io.disconnect();
-            }
-          },
-          { rootMargin: "200px" },
-        );
-        io.observe(mapEl);
-      } else {
-        void initMap();
-      }
+      const loadButton = mapEl?.querySelector<HTMLButtonElement>("[data-map-load]");
+      loadButton?.addEventListener("click", () => {
+        mapEl?.classList.add("map-loading");
+        if (loadButton) loadButton.hidden = true;
+        void initMap().catch(() => {
+          mapStarted = false;
+          mapEl?.classList.remove("map-loading");
+          mapEl?.setAttribute("role", "group");
+          if (loadButton) loadButton.hidden = false;
+        });
+      });
 
       const nearestList = document.getElementById("nearest-list");
       if (nearestList && Number.isFinite(lat) && Number.isFinite(lon)) {

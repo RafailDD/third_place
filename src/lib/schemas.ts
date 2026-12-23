@@ -1,54 +1,13 @@
 import { z } from "zod";
+import { LINK_TYPES, PLACE_CATEGORIES, PLACE_TAGS } from "./constants";
 
-export const LINK_TYPES = [
-  "events",
-  "community",
-  "official",
-  "associations",
-  "libraries",
-  "students",
-  "expats",
-  "volunteering",
-  "other",
-] as const;
-
-export const PLACE_CATEGORIES = [
-  "cafe",
-  "library",
-  "community-centre",
-  "makerspace",
-  "boardgames",
-  "park",
-  "club",
-  "coworking",
-  "other",
-] as const;
-
-export const PLACE_TAGS = ["free", "quiet", "laptop-friendly", "open-late", "family"] as const;
-
-export const LINK_TYPE_LABELS: Record<(typeof LINK_TYPES)[number], string> = {
-  events: "Events & agendas",
-  community: "Meetups & community",
-  official: "Official city agenda",
-  associations: "Associations",
-  libraries: "Libraries",
-  students: "Students",
-  expats: "Expats",
-  volunteering: "Volunteering",
-  other: "Other",
-};
-
-export const PLACE_CATEGORY_LABELS: Record<(typeof PLACE_CATEGORIES)[number], string> = {
-  cafe: "Café",
-  library: "Library",
-  "community-centre": "Community centre",
-  makerspace: "Makerspace",
-  boardgames: "Board-game café",
-  park: "Park",
-  club: "Club",
-  coworking: "Coworking",
-  other: "Other",
-};
+export {
+  LINK_TYPES,
+  LINK_TYPE_LABELS,
+  PLACE_CATEGORIES,
+  PLACE_CATEGORY_LABELS,
+  PLACE_TAGS,
+} from "./constants";
 
 export const httpsUrl = z
   .string()

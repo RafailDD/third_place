@@ -17,3 +17,9 @@
 - Accessibility: interactive map canvases have keyboard instructions and text alternatives; mini maps are images; place filters work before map load and place details are announced.
 - Accessibility: home city list supports Escape; reduced-motion mode disables CSS animation/transition and map movement checks the current preference.
 - Verification: `npm run check` passed; 3 focused production Playwright accessibility tests passed.
+- Performance: heavy maps now use an accessible on-demand facade; search, featured cities, and place buttons still initialize and navigate/center the map.
+- Performance: default-English pages skip translation, non-English traversal prunes inert subtrees, client constants no longer import Zod, print QR cards mount only for printing, and idle skeleton/mass entrance animations are disabled.
+- Accessibility: light accent contrast increased to 4.73:1; place link touch targets are at least 28 px.
+- Lighthouse CI: added independent mobile first-home, returning-home, and Tokyo runs with all four category thresholds at 90; local scores before the final touch-target fix were 99/100/100 performance and 100/100/96 accessibility, with best practices and SEO at 100.
+- Coordination: T16b was not open as of the latest check. Do not merge T17 until T16b merges into `develop`; then merge `develop`, preserve T16b content/screenshots, regenerate 720 px images, and rerun all checks.
+- Final local verification: `npm run check`, all 8 Playwright tests, and Lighthouse CI passed. Latest mobile scores: first home 100/100/100/100, returning home 96/100/100/100, Tokyo 100/100/100/100 (performance/accessibility/best-practices/SEO).

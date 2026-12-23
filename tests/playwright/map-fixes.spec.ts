@@ -126,6 +126,9 @@ test("built site assets and maps are healthy", async ({ page }) => {
 
   await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
   await page.locator("#world-map").scrollIntoViewIfNeeded();
+  await expect(page.locator("#world-map [data-map-load]")).toBeVisible();
+  await expect(page.locator("#world-map canvas")).toHaveCount(0);
+  await page.locator("#world-map [data-map-load]").click();
   await page.waitForSelector("#world-map.maplibregl-map canvas", { timeout: 30_000 });
   await expect(page.locator("#world-map")).toHaveAttribute("role", "region");
   await expect(page.locator("#world-map canvas")).toHaveAttribute("tabindex", "0");
@@ -141,8 +144,11 @@ test("built site assets and maps are healthy", async ({ page }) => {
   await page.waitForTimeout(1500);
 
   await page.goto(`${siteUrl}city/jp/tokyo/`, { waitUntil: "domcontentloaded" });
-  await page.waitForSelector(".maplibregl-map canvas", { timeout: 30_000 });
-  await expect(page.locator("#mini-map")).toHaveAttribute("role", "img");
+  await page.locator("#mini-map [data-map-load]").click();
+  await page.locator("#places-map [data-map-load]").click();
+  await expect(page.locator(".maplibregl-map canvas")).toHaveCount(2, { timeout: 30_000 });
+  await expect(page.locator("#mini-map")).toHaveAttribute("role", "group");
+  await expect(page.locator("#mini-map canvas")).toHaveAttribute("aria-hidden", "true");
   await expect(page.getByText("Back to the world map", { exact: true })).toHaveCount(1);
   await expectNoDoubleSlashes(page);
   await page.waitForTimeout(1500);
@@ -300,7 +306,8 @@ test("map alternatives and reduced motion are exposed", async ({ page }) => {
   await page.goto(`${siteUrl}empty-city/?name=Test&cc=FR&lat=45&lon=4`, {
     waitUntil: "domcontentloaded",
   });
-  await expect(page.locator("#empty-city-map")).toHaveAttribute("role", "img");
+  await expect(page.locator("#empty-city-map")).toHaveAttribute("role", "group");
+  await expect(page.locator("#empty-city-map [data-map-load]")).toBeVisible();
   expect(
     await page.locator(".empty-art").evaluate((element) => getComputedStyle(element).animationName),
   ).toBe("none");
@@ -314,4 +321,15 @@ test("map alternatives and reduced motion are exposed", async ({ page }) => {
   await page.keyboard.press("Escape");
   await expect(page.locator("#city-list")).toBeHidden();
   await expect(toggle).toBeFocused();
+});
+
+test("print card mounts once when printing begins", async ({ page }) => {
+  await page.goto(`${siteUrl}city/jp/tokyo/`, { waitUntil: "domcontentloaded" });
+  const printed = page.locator("[data-print-card-mount] .print-card");
+  await expect(printed).toHaveCount(0);
+  await page.evaluate(() => window.dispatchEvent(new Event("beforeprint")));
+  await expect(printed).toHaveCount(1);
+  await expect(printed.locator("svg").first()).toBeAttached();
+  await page.evaluate(() => window.dispatchEvent(new Event("beforeprint")));
+  await expect(printed).toHaveCount(1);
 });

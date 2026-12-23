@@ -3,7 +3,7 @@
  * One icon per link type, one per place category, plus shared UI icons.
  * Pure data so it can be used from both Astro frontmatter and client scripts.
  */
-import type { LINK_TYPES, PLACE_CATEGORIES } from "./schemas";
+import type { LINK_TYPES, PLACE_CATEGORIES } from "./constants";
 
 export type LinkType = (typeof LINK_TYPES)[number];
 export type PlaceCategory = (typeof PLACE_CATEGORIES)[number];

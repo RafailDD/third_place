@@ -17,7 +17,7 @@ properties under `[data-theme="dark"]` (set on `<html>` before first paint by an
 | `--bg-raised`    | #fffdf8 | #211a15 | cards, header, popups                |
 | `--text`         | #2e2419 | #f1e8dc | primary text                         |
 | `--text-muted`   | #6f6152 | #b3a496 | secondary text                       |
-| `--accent`       | #c14e24 | #e8794f | brand, links, active chips, map pins |
+| `--accent`       | #b54720 | #e8794f | brand, links, active chips, map pins |
 | `--accent-hover` | #9c3c17 | #f2946b | hover state                          |
 | `--accent-soft`  | #f6ddcd | #3a2a20 | selected/hover wash                  |
 | `--on-accent`    | #fff8f2 | #2a1408 | text on accent fills                 |

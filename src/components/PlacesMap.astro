@@ -1,5 +1,6 @@
 ---
-import { PLACE_CATEGORY_LABELS, PLACE_CATEGORIES, type Place } from "../lib/schemas";
+import { PLACE_CATEGORY_LABELS, PLACE_CATEGORIES } from "../lib/constants";
+import type { Place } from "../lib/schemas";
 import { placeCategories, placeTags } from "../lib/filters";
 import { PLACE_CATEGORY_ICONS } from "../lib/icons";
 import type { OsmPlace } from "../lib/places";
@@ -54,6 +55,9 @@ const tags = placeTags(places);
   <div class="places-layout">
     <div id="places-map" class="places-map" role="region" aria-label="Map of places in this city. The list next to it is a text alternative." data-i18n-aria-label-source="Map of places in this city. The list next to it is a text alternative.">
       <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
+      <button class="btn map-load" type="button" data-map-load data-i18n-source="Open the map">
+        Open the map
+      </button>
     </div>
     <ul class="place-list" id="place-list" aria-label="List of places" data-i18n-aria-label-source="List of places"></ul>
     <p id="places-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
@@ -63,7 +67,8 @@ const tags = placeTags(places);
 
 <script>
   import type * as maplibregl from "maplibre-gl";
-  import { PLACE_CATEGORY_LABELS, type Place } from "../lib/schemas";
+  import { PLACE_CATEGORY_LABELS } from "../lib/constants";
+  import type { Place } from "../lib/schemas";
   import { filterPlaces, ALL_CATEGORIES } from "../lib/filters";
   import { PLACE_CATEGORY_ICONS } from "../lib/icons";
   import type { OsmPlace } from "../lib/places";
@@ -100,6 +105,8 @@ const tags = placeTags(places);
     const activeTags = new Set<string>();
     let ml: typeof import("maplibre-gl") | null = null;
     let activeMap: maplibregl.Map | null = null;
+    let started = false;
+    let pendingFocus: (() => void) | null = null;
 
     const theme = () => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
     const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -205,10 +212,14 @@ const tags = placeTags(places);
       osm: boolean,
     ) {
       const details = `${name}, ${label}${note ? `, ${note}` : ""}${osm ? ", OpenStreetMap" : ""}`;
-      if (status) {
-        status.textContent = map && mlgl ? `${details}. Map centered on this place.` : `${details}. Map is still loading.`;
+      if (!map || !mlgl) {
+        if (status) status.textContent = `${details}. Opening the map…`;
+        pendingFocus = () =>
+          focusPlace(activeMap ?? undefined, ml, lon, lat, name, label, note, osm);
+        startMap();
+        return;
       }
-      if (!map || !mlgl) return;
+      if (status) status.textContent = `${details}. Map centered on this place.`;
       map.flyTo({
         center: [lon, lat],
         zoom: 15,
@@ -306,7 +317,29 @@ const tags = placeTags(places);
       });
     }
 
+    const flushPendingFocus = () => {
+      if (!activeMap || !pendingFocus) return;
+      const focus = pendingFocus;
+      pendingFocus = null;
+      focus();
+    };
+    function startMap() {
+      if (started) return;
+      mapEl.classList.add("map-loading");
+      const loadButton = mapEl.querySelector<HTMLButtonElement>("[data-map-load]");
+      if (loadButton) loadButton.hidden = true;
+      void init().catch(() => {
+        started = false;
+        mapEl.classList.remove("map-loading");
+        pendingFocus = null;
+        if (loadButton) loadButton.hidden = false;
+        if (status) status.textContent = "Map could not be loaded. Place details remain available.";
+      });
+    }
+
     async function init() {
+      if (started) return;
+      started = true;
       const mlgl = await loadMaplibre();
       ml = mlgl;
 
@@ -331,6 +364,7 @@ const tags = placeTags(places);
       });
 
       map.on("load", () => {
+        mapEl.classList.remove("map-loading");
         skeleton?.classList.add("done");
         map.addSource("places", {
           type: "geojson",
@@ -397,23 +431,11 @@ const tags = placeTags(places);
 
         activeMap = map;
         applyFilter();
+        flushPendingFocus();
       });
     }
 
     renderList();
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver(
-        (entries) => {
-          if (entries.some((en) => en.isIntersecting)) {
-            void init();
-            io.disconnect();
-          }
-        },
-        { rootMargin: "200px" },
-      );
-      io.observe(mapEl);
-    } else {
-      void init();
-    }
+    mapEl.querySelector<HTMLButtonElement>("[data-map-load]")?.addEventListener("click", startMap);
   }
 </script>

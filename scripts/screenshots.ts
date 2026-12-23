@@ -118,6 +118,7 @@ async function newMapPage(
   const tile = tileResponse(page, label);
   await page.goto(url, { waitUntil: "domcontentloaded" });
   await page.locator(selector).scrollIntoViewIfNeeded();
+  await page.locator(`${selector} [data-map-load]`).click();
   await page.waitForSelector(`${selector}.maplibregl-map canvas`, { timeout: 60_000 });
   await tile;
   await waitForRenderedMap(page, selector, label);
@@ -182,6 +183,7 @@ async function captureVideo(browser: Browser, baseUrl: string, staging: string):
   const tile = tileResponse(page, "search video");
   await page.goto(baseUrl, { waitUntil: "domcontentloaded" });
   await page.locator("#world-map").scrollIntoViewIfNeeded();
+  await page.locator("#world-map [data-map-load]").click();
   await page.waitForSelector("#world-map.maplibregl-map canvas", { timeout: 60_000 });
   await tile;
   await waitForRenderedMap(page, "#world-map", "search video");
@@ -195,6 +197,7 @@ async function captureVideo(browser: Browser, baseUrl: string, staging: string):
   await page.waitForURL(/\/city\/jp\/tokyo\//, { timeout: 60_000 });
   const cityTile = tileResponse(page, "city video");
   await page.locator("#places-map").scrollIntoViewIfNeeded();
+  await page.locator("#places-map [data-map-load]").click();
   await page.waitForSelector("#places-map.maplibregl-map canvas", { timeout: 60_000 });
   await cityTile;
   await waitForRenderedMap(page, "#places-map", "city video");

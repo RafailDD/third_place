@@ -22,6 +22,7 @@ const base = import.meta.env.BASE_URL;
   class="map"
   role="application"
   aria-label="World map with clustered markers for curated cities. Use the city search or the curated cities list as a text alternative."
+  data-i18n-aria-label-source="World map with clustered markers for curated cities. Use the city search or the curated cities list as a text alternative."
   data-base={base}
   data-cities={JSON.stringify(cities)}
 >
@@ -216,7 +217,11 @@ const base = import.meta.env.BASE_URL;
         title.className = "map-popup-title";
         const flag = countryCodeToFlag(p.country);
         if (flag) title.append(document.createTextNode(`${flag} `));
-        title.append(document.createTextNode(`${p.name}, ${p.country}`));
+        const name = document.createElement("span");
+        name.dataset.cityId = `${p.country.toLowerCase()}/${p.slug}`;
+        name.dataset.cityName = p.name;
+        name.textContent = p.name;
+        title.append(name, document.createTextNode(`, ${p.country}`));
         const meta = document.createElement("div");
         meta.className = "map-popup-meta";
         meta.textContent = `${p.nLinks} links · ${p.nPlaces} places`;

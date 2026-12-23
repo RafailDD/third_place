@@ -68,6 +68,10 @@ export const de: Messages = {
   emptyCopy:
     "Noch keine Links — diese Stadt wurde noch nicht hinzugefügt. Wenn du einen guten Drittort oder einen lokalen Veranstaltungskalender kennst, kannst du ihn auf GitHub vorschlagen.",
   suggestSoon: "Link vorschlagen (demnächst)",
+  suggestLink: "Link vorschlagen",
+  suggestPlace: "Ort vorschlagen",
+  reportLink: "Link melden",
+  suggestActions: "Eine Ressource für diese Stadt vorschlagen oder melden",
   emptyMapLabel: "Karte mit dem Standort der Stadt",
   nearestCurated: "Nächstgelegene kuratierte Städte",
   aboutMeta: "Über — Third Places",
@@ -82,8 +86,7 @@ export const de: Messages = {
   aboutIntroStart: "Third Places ist eine kostenlose, weltweite Website auf Kartenbasis, um",
   aboutIntroEnd:
     "— Orte, an denen sich Menschen außerhalb von Zuhause und Arbeit treffen: Cafés, Bibliotheken, Gemeinschaftszentren, Makerspaces, Brettspielcafés, Parks, Clubs und Vereine — sowie Websites mit lokalen Veranstaltungen jeder Stadt.",
-  aboutStaticStart:
-    "Alles funktioniert in deinem Browser: keine Konten, kein Tracking. Öffne die",
+  aboutStaticStart: "Alles funktioniert in deinem Browser: keine Konten, kein Tracking. Öffne die",
   aboutStaticEnd: ", suche nach einer Stadt und öffne ihre Seite.",
   aboutGeoStart: "Die Stadtsuche verwendet den Datensatz",
   aboutGeoMid: ", ©",

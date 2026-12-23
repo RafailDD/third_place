@@ -68,6 +68,10 @@ export const pt: Messages = {
   emptyCopy:
     "Ainda não há ligações — esta cidade ainda não foi adicionada. Se conhecer um bom terceiro lugar ou uma agenda local, pode sugeri-lo no GitHub.",
   suggestSoon: "Sugerir uma ligação (em breve)",
+  suggestLink: "Sugerir uma ligação",
+  suggestPlace: "Sugerir um lugar",
+  reportLink: "Comunicar uma ligação",
+  suggestActions: "Sugerir ou comunicar um recurso desta cidade",
   emptyMapLabel: "Mapa com a localização da cidade",
   nearestCurated: "Cidades selecionadas mais próximas",
   aboutMeta: "Sobre — Third Places",
@@ -82,8 +86,7 @@ export const pt: Messages = {
   aboutIntroStart: "O Third Places é um site global, gratuito e baseado em mapas para encontrar",
   aboutIntroEnd:
     "— os locais onde as pessoas se encontram fora de casa e do trabalho: cafés, bibliotecas, centros comunitários, makerspaces, cafés de jogos de tabuleiro, parques, clubes e associações — além dos sites com os eventos locais de cada cidade.",
-  aboutStaticStart:
-    "Tudo funciona no seu navegador: sem contas, sem rastreamento. Abra o",
+  aboutStaticStart: "Tudo funciona no seu navegador: sem contas, sem rastreamento. Abra o",
   aboutStaticEnd: ", pesquise uma cidade e abra a sua página.",
   aboutGeoStart: "A pesquisa de cidades usa o conjunto de dados",
   aboutGeoMid: ", ©",

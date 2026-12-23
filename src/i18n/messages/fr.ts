@@ -67,6 +67,10 @@ export const fr = {
   emptyCopy:
     "Pas encore de liens — cette ville n’a pas encore été ajoutée. Si vous connaissez un bon tiers-lieu ou un agenda local, vous pouvez le suggérer sur GitHub.",
   suggestSoon: "Suggérer un lien (bientôt disponible)",
+  suggestLink: "Suggérer un lien",
+  suggestPlace: "Suggérer un lieu",
+  reportLink: "Signaler un lien",
+  suggestActions: "Suggérer ou signaler une ressource pour cette ville",
   emptyMapLabel: "Carte montrant la position de la ville",
   nearestCurated: "Villes référencées les plus proches",
   aboutMeta: "À propos — Third Places",
@@ -81,8 +85,7 @@ export const fr = {
   aboutIntroStart: "Third Places est un site mondial, gratuit et cartographique pour trouver des",
   aboutIntroEnd:
     "— les lieux où l’on se rencontre en dehors du domicile et du travail : cafés, bibliothèques, centres communautaires, ateliers partagés, cafés de jeux de société, parcs, clubs et associations — ainsi que les sites qui répertorient les événements locaux de chaque ville.",
-  aboutStaticStart:
-    "Tout fonctionne dans votre navigateur : aucun compte, aucun suivi. Ouvrez la",
+  aboutStaticStart: "Tout fonctionne dans votre navigateur : aucun compte, aucun suivi. Ouvrez la",
   aboutStaticEnd: ", recherchez une ville et ouvrez sa page.",
   aboutGeoStart: "La recherche de villes utilise le jeu de données",
   aboutGeoMid: ", ©",

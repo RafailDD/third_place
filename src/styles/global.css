@@ -879,6 +879,20 @@ a:hover {
   align-self: flex-start;
 }
 
+.suggest-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  align-items: center;
+  max-width: 100%;
+}
+
+.suggest-actions .btn {
+  min-width: 0;
+  white-space: normal;
+  text-align: center;
+}
+
 .share-status {
   font-size: 0.85rem;
   color: var(--text-muted);

@@ -6,6 +6,7 @@ import PlacesMap from "../../../components/PlacesMap.astro";
 import CountryLinks from "../../../components/city/CountryLinks.astro";
 import Favourites from "../../../components/city/Favourites.astro";
 import PrintCityCard from "../../../components/city/PrintCityCard.astro";
+import SuggestButton from "../../../components/suggest/SuggestButton.astro";
 import { loadCountry } from "../../../components/city/country";
 import { loadCuratedCityFiles, loadOsmPlaces } from "../../../lib/cities";
 import { dedupeOsmPlaces } from "../../../lib/places";
@@ -92,6 +93,16 @@ const country = loadCountry(city.country);
         <span id="share-status" class="share-status" role="status" aria-live="polite"></span>
         <button class="btn btn-ghost" type="button" data-print-city>Print city card</button>
         <a class="btn btn-ghost" href={`${base}city/compare/`}>Compare cities</a>
+        <div
+          class="suggest-actions"
+          role="group"
+          aria-label="Suggest or report a city resource"
+          data-i18n-aria-label-source="Suggest or report a city resource"
+        >
+          <SuggestButton kind="link" cc={cc} slug={slug} cityName={city.name} class="btn btn-ghost" />
+          <SuggestButton kind="place" cc={cc} slug={slug} cityName={city.name} class="btn btn-ghost" />
+          <SuggestButton kind="report" cc={cc} slug={slug} cityName={city.name} class="btn btn-ghost" />
+        </div>
         <Favourites city={{ cc, slug, name: city.name, country: city.country }} />
       </div>
     </section>

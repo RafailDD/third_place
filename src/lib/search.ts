@@ -23,6 +23,13 @@ export function normalize(s: string): string {
     .trim();
 }
 
+export function slugifyCityName(name: string): string {
+  return normalize(name)
+    .replace(/[łđ]/g, (character) => (character === "ł" ? "l" : "d"))
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
 /** Levenshtein distance, early-exiting with `max + 1` when the distance exceeds `max`. */
 export function levenshteinWithin(a: string, b: string, max: number): number {
   if (Math.abs(a.length - b.length) > max) return max + 1;

@@ -64,6 +64,10 @@ export const sourceKeys: Record<string, string> = {
   "No links here yet — this city has not been added so far. If you know a good third place or a local event agenda there, you can suggest it on GitHub.":
     "emptyCopy",
   "Suggest a link (coming soon)": "suggestSoon",
+  "Suggest a link": "suggestLink",
+  "Suggest a place": "suggestPlace",
+  "Report a link": "reportLink",
+  "Suggest or report a city resource": "suggestActions",
   "Map showing the city location": "emptyMapLabel",
   "Nearest curated cities": "nearestCurated",
   "About — Third Places": "aboutMeta",

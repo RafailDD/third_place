@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official website of the City of Johannesburg: services, news and city information.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's happening in Joburg — joburg.co.za",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Events in Johannesburg: concerts, festivals, markets and community happenings.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's On Right Now — Joburg Tourism Company",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Official Joburg tourism what's-on guide for visitors and residents.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Johannesburg",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Johannesburg.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Find causes and NGOs in Johannesburg — forgood",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Directory of charities, causes and NGOs operating in Johannesburg.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "NPO Directory — Trialogue Knowledge Hub",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Searchable list of non-profit organisations in South Africa, including Gauteng.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student Representative Council — Wits University",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "The Wits SRC represents students of the University of the Witwatersrand in Johannesburg.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Johannesburg",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Johannesburg.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer — Ladles of Love",
@@ -84,7 +84,25 @@
       "language": "en",
       "description": "Johannesburg-based charity: sign up to volunteer time at community kitchens and warehouses.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Cojelearning — City of Johannesburg Library e-learning portal",
+      "url": "https://www.cojelearning.org.za/",
+      "type": "libraries",
+      "language": "en",
+      "description": "City of Johannesburg Library and Information Services e-learning portal: membership, libraries and free digital content.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "City of Johannesburg Library Services — OverDrive",
+      "url": "https://cojlibrary.overdrive.com/",
+      "type": "libraries",
+      "language": "en",
+      "description": "City of Johannesburg Library Services digital collection on OverDrive: e-books and audiobooks for members.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

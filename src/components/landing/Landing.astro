@@ -1,6 +1,7 @@
 ---
 import Screenshot from "./Screenshot.astro";
 import type { LandingStats } from "./stats";
+import { formatNumber } from "../../i18n/translate";
 
 interface Props {
   stats: LandingStats;
@@ -74,10 +75,10 @@ const issuesUrl = "https://github.com/RafailDD/third_place/issues";
   <section class="landing-stats" aria-labelledby="stats-title">
     <h2 id="stats-title" data-i18n-source="Site statistics">Site statistics</h2>
     <dl>
-      <div><dt data-i18n-source="cities">cities</dt><dd data-i18n-number={stats.cities}>{stats.cities}</dd></div>
-      <div><dt data-i18n-source="links">links</dt><dd data-i18n-number={stats.links}>{stats.links}</dd></div>
-      <div><dt data-i18n-source="places">places</dt><dd data-i18n-number={stats.places}>{stats.places}</dd></div>
-      <div><dt data-i18n-source="countries">countries</dt><dd data-i18n-number={stats.countries}>{stats.countries}</dd></div>
+      <div><dt data-i18n-source="cities">cities</dt><dd data-i18n-number={stats.cities}>{formatNumber(stats.cities, "en")}</dd></div>
+      <div><dt data-i18n-source="links">links</dt><dd data-i18n-number={stats.links}>{formatNumber(stats.links, "en")}</dd></div>
+      <div><dt data-i18n-source="places">places</dt><dd data-i18n-number={stats.places}>{formatNumber(stats.places, "en")}</dd></div>
+      <div><dt data-i18n-source="countries">countries</dt><dd data-i18n-number={stats.countries}>{formatNumber(stats.countries, "en")}</dd></div>
     </dl>
   </section>
 

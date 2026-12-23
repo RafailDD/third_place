@@ -161,6 +161,15 @@ test("landing remembers visits and translates new copy", async ({ page }) => {
   await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
   await expect(page.locator("#welcome")).toBeVisible();
   await expect(page.locator("h1").first()).toHaveText("Find your third place, anywhere");
+  const numbers = page.locator("[data-i18n-number]");
+  const numberCount = await numbers.count();
+  expect(numberCount).toBeGreaterThan(0);
+  for (let index = 0; index < numberCount; index += 1) {
+    const element = numbers.nth(index);
+    const raw = await element.getAttribute("data-i18n-number");
+    if (raw === null) throw new Error("Number source missing");
+    await expect(element).toHaveText(Number(raw).toLocaleString("en"));
+  }
   expect(await page.evaluate(() => localStorage.getItem("third-places:welcome-seen"))).toBe("1");
 
   await page.reload({ waitUntil: "domcontentloaded" });

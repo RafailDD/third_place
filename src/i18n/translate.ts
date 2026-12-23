@@ -1,5 +1,6 @@
 import { DEFAULT_LOCALE, type Locale } from "./config";
 import { messages } from "./messages";
+import { landingSourceKeys } from "./landing";
 import { sourceKeys } from "./sourceKeys";
 
 const patterns: { regex: RegExp; key: string }[] = [
@@ -35,7 +36,7 @@ export function translateText(source: string, locale: Locale): string {
   const normalized = normalizeSource(source);
   if (!normalized) return source;
   const dictionary = messages[locale] as Record<string, string>;
-  const exactKey = sourceKeys[normalized];
+  const exactKey = sourceKeys[normalized] ?? landingSourceKeys[normalized];
   if (exactKey) return dictionary[exactKey] ?? source;
   for (const { regex, key } of patterns) {
     const match = regex.exec(normalized);

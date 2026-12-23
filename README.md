@@ -1,10 +1,30 @@
 # Third Places
 
+![Third Places world map](public/screenshots/home-light.jpg)
+
 A free, global, map-based website for finding **third places** — cafés, libraries, community
 centres, makerspaces, board-game cafés, parks, clubs and associations — plus the websites where
 each city's local events are listed.
 
 Fully static (Astro, static output): no server, no database, no API keys, no running costs.
+
+## Screenshots
+
+| World map, light                                              | World map, dark                                             |
+| ------------------------------------------------------------- | ----------------------------------------------------------- |
+| ![World map in light mode](public/screenshots/home-light.jpg) | ![World map in dark mode](public/screenshots/home-dark.jpg) |
+
+| City page                                             | Places and filters                                                |
+| ----------------------------------------------------- | ----------------------------------------------------------------- |
+| ![Tokyo city page](public/screenshots/city-tokyo.jpg) | ![Places map with filters](public/screenshots/places-filters.jpg) |
+
+| Search                                                  | Mobile                                                  |
+| ------------------------------------------------------- | ------------------------------------------------------- |
+| ![City search in action](public/screenshots/search.jpg) | ![Mobile city page](public/screenshots/mobile-city.jpg) |
+
+[Watch the search, fly-to and city demo](public/screenshots/search-demo.webm). Real captures are
+produced in GitHub Actions with Playwright after vector tile responses are verified. AVIF and WebP
+versions are generated alongside JPEG fallbacks.
 
 ## Quick start
 
@@ -17,23 +37,33 @@ npm run check         # validate + lint + typecheck + test + build
 
 ## Scripts
 
-| Script                 | What it does                                                                    |
-| ---------------------- | ------------------------------------------------------------------------------- |
-| `npm run dev`          | Start the Astro dev server                                                      |
-| `npm run build`        | Download the GeoNames cities index, then build the static site to `dist/`       |
-| `npm run validate`     | Validate every file in `data/cities/` against the zod schemas and quality rules |
-| `npm run fetch-cities` | Rebuild `public/cities-index.json` from GeoNames `cities15000` (CC BY 4.0)      |
-| `npm run fetch-osm`    | Refresh `data/places-osm/` from OpenStreetMap via Overpass (one city at a time) |
-| `npm run lint`         | ESLint                                                                          |
-| `npm run typecheck`    | `astro check` (strict TypeScript)                                               |
-| `npm run test`         | Vitest unit tests                                                               |
-| `npm run check`        | All of the above plus the production build                                      |
+| Script                    | What it does                                                                    |
+| ------------------------- | ------------------------------------------------------------------------------- |
+| `npm run dev`             | Start the Astro dev server                                                      |
+| `npm run preview`         | Serve the production build locally                                              |
+| `npm run build`           | Build the static site and social images to `dist/`                              |
+| `npm run screenshots`     | Capture real maps and interactions with Playwright after `npm run build`        |
+| `npm run validate`        | Validate every file in `data/cities/` against the zod schemas and quality rules |
+| `npm run fetch-cities`    | Rebuild `public/cities-index.json` from GeoNames `cities15000` (CC BY 4.0)      |
+| `npm run fetch-osm`       | Refresh `data/places-osm/` from OpenStreetMap via Overpass (one city at a time) |
+| `npm run lint`            | ESLint                                                                          |
+| `npm run typecheck`       | `astro check` (strict TypeScript)                                               |
+| `npm run test`            | Vitest unit tests                                                               |
+| `npm run test:playwright` | Built-site browser regressions                                                  |
+| `npm run check`           | All of the above plus the production build                                      |
 
 ## How it works
 
 - **Home page**: a world map (MapLibre GL + OpenFreeMap vector tiles, no key) with clustered
   markers for curated cities, a client-side search over a pre-built world-cities index, and a
   text list of curated cities.
+- **Welcome and About**: a localized landing hero, device-framed product captures, three-step
+  guide, build-time statistics, contribution and privacy notes, FAQ, and attributions. First-time
+  visitors see the welcome; returning visitors can skip directly to the map.
+- **City extras**: country links, favourites, city comparison, printable QR cards and social
+  sharing metadata with generated Open Graph images.
+- **Suggestions**: GitHub issue forms and an approval-gated path from a suggestion to a pull request.
+- **Languages**: English, French, Spanish, German, Italian, Portuguese and Greek interface text.
 - **City page** (`/city/<cc>/<slug>/`): curated links grouped by type, and a places map
   (curated places highlighted, OSM places lighter, deduplicated by osmId or name within
   30 m) filterable by category and tags, with a list alternative.
@@ -100,6 +130,17 @@ One file per curated city: `data/cities/<country-code>/<city-slug>.json`
    - `verified` dates must be real ISO dates (`YYYY-MM-DD`).
 3. Strip any `utm_*` tracking parameters from URLs. Prefer stable, official sources.
 4. Run `npm run check` and open a pull request.
+
+## Contribute
+
+- **Suggest a place or agenda**: use the [GitHub issues](https://github.com/RafailDD/third_place/issues)
+  forms. Suggestions are reviewed before data changes are merged.
+- **Improve code or copy**: fork the repository, create a focused branch and open a pull request into
+  `develop`. Interface copy belongs in `src/i18n/` and must include all seven languages.
+- **Refresh screenshots**: run `npm run build` followed by `npm run screenshots` in an environment
+  that can reach OpenFreeMap. The script fails rather than publishing images when vector tiles do
+  not load. In GitHub, use **Actions → Screenshots → Run workflow** once the workflow is available
+  on the default branch, then review the automated pull request into `develop`.
 
 ## Attributions
 

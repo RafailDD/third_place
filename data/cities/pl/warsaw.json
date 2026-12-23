@@ -12,16 +12,16 @@
       "language": "pl",
       "description": "Agenda of free and low-cost events in Warsaw.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Warsaw",
-      "url": "https://www.meetup.com/find/?location=Warsaw%2C%20Poland",
+      "url": "https://www.meetup.com/find/pl--warsaw/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Warsaw.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Warsaw International | Meetup",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Meetup group for internationals in Warsaw.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Warszawa — ngo.pl",
@@ -39,16 +39,16 @@
       "language": "pl",
       "description": "Portal of non-governmental organisations in Warsaw.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Ochotnicy warszawscy",
-      "url": "https://ochotnicy.waw.pl/",
+      "url": "https://ochotnicy.waw.pl/pl/",
       "type": "volunteering",
       "language": "pl",
       "description": "Warsaw volunteering portal with offers from local organisations.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "wolontariat.org.pl",
@@ -57,7 +57,7 @@
       "language": "pl",
       "description": "National Polish volunteering portal.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Warsaw",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community and guides for expats living in Warsaw.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Poland",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Erasmus Student Network Poland, with sections at Warsaw universities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

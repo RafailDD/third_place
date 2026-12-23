@@ -2,6 +2,8 @@
 import "../styles/global.css";
 import LanguageSwitcher from "../components/LanguageSwitcher.astro";
 import { UI_ICONS } from "../lib/icons";
+import { serializeStructuredData, structuredData } from "../seo/metadata";
+import { absoluteUrl, alternateLinks, robotsForPath, socialImagePath } from "../seo/urls";
 
 interface Props {
   title: string;
@@ -12,6 +14,22 @@ interface Props {
 
 const { title, description = "A free, global map of third places: cafés, libraries, parks, community spaces and local event agendas.", cityId, cityName } = Astro.props;
 const base = import.meta.env.BASE_URL;
+if (!Astro.site) throw new Error("Absolute SEO URLs require `site` in astro.config.mjs");
+const site = Astro.site;
+const canonical = absoluteUrl(site, base, Astro.url.pathname);
+const alternates = alternateLinks(site, base, Astro.url.pathname);
+const homeUrl = absoluteUrl(site, base, "/");
+const socialImage = absoluteUrl(site, base, socialImagePath(cityId));
+const socialImageAlt = cityName ? `${cityName} — Third Places` : "Third Places — find a third place in any city";
+const robots = robotsForPath(base, Astro.url.pathname);
+const jsonLd = serializeStructuredData(structuredData({
+  title,
+  description,
+  canonical,
+  homeUrl,
+  city: cityId && cityName ? { id: cityId, name: cityName } : undefined,
+}));
+const ogLocaleAlternates = { fr: "fr_FR", es: "es_ES", de: "de_DE", it: "it_IT", pt: "pt_PT", el: "el_GR" } as const;
 ---
 
 <!doctype html>
@@ -21,6 +39,27 @@ const base = import.meta.env.BASE_URL;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content={robots} />
+    {alternates.map((alternate) => <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />)}
+    <meta property="og:site_name" content="Third Places" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={socialImageAlt} />
+    <meta property="og:locale" content="en_US" />
+    {Object.entries(ogLocaleAlternates).map(([locale, ogLocale]) => <meta property="og:locale:alternate" content={ogLocale} data-locale={locale} />)}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+    <meta name="twitter:image:alt" content={socialImageAlt} />
+    <script is:inline type="application/ld+json" set:html={jsonLd} />
     <meta name="theme-color" content="#f6efe3" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />

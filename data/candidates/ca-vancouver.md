@@ -15,3 +15,7 @@ Never shown on the site. Verify manually before promoting to `data/cities/ca/van
 - https://www.ams.ubc.ca/student-life/clubs/ — AMS clubs page; served a Cloudflare bot-check page, could not be verified (the UBC Wiki club list was verified and is listed instead).
 - https://mosaicbc.org/ — MOSAIC newcomer services; served a Cloudflare bot-check page, could not be verified.
 - https://www.eventbrite.ca/d/canada--vancouver/ — Eventbrite's Vancouver event listing; blocks automated access, could not be verified.
+
+## T18f recheck (2026-12-23)
+
+- Re-checked today; no candidates could be promoted (Eventbrite and the listed organisation/library pages still block automated access or return bot-challenge content). See city data for the verified links.

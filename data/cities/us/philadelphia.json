@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official calendar of events of the City of Philadelphia.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Philly Mag — Events",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Events calendar of Philadelphia Magazine.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Philadelphia Weekly — Events",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Calendar of concerts, events and things to do in Philadelphia.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Philadelphia",
@@ -39,16 +39,16 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Philadelphia.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Community Partners — United Way of Greater Philadelphia and Southern New Jersey",
-      "url": "https://unitedforimpact.org/growing-the-movement/community-partners",
+      "url": "https://www.unitedforimpact.org/grants/community-partners/",
       "type": "associations",
       "language": "en",
       "description": "Directory of nonprofit community partners across Greater Philadelphia.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Groups & Organizations — University of Pennsylvania",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Directory of registered student groups and organizations at Penn.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Philadelphia",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Philadelphia.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer opportunities — Philadelphia Parks & Recreation",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Official City of Philadelphia volunteer opportunities, including Parks & Recreation.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

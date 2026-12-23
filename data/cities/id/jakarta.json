@@ -21,7 +21,7 @@
       "language": "en",
       "description": "English-language calendar of concerts, festivals, exhibitions and markets in Jakarta.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Jakarta",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Guide to the best things to do, events and attractions in Jakarta.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Jakarta",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Jakarta.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Registered libraries — DISPUSIP DKI Jakarta",
@@ -48,7 +48,7 @@
       "language": "id",
       "description": "Official list of registered library locations from the Jakarta Library and Archives Agency (DISPUSIP).",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "International Office — Universitas Indonesia",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "International Office of Universitas Indonesia: exchange programmes, international class and life at UI.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Jakarta",
@@ -66,16 +66,16 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Jakarta.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat clubs and organizations — Living in Indonesia",
-      "url": "https://expat.or.id/orgs/listorg.html",
+      "url": "https://expat.or.id/directory_cat/social-clubs-orgs/",
       "type": "associations",
       "language": "en",
       "description": "Directory of expatriate community organizations and clubs in Jakarta and other Indonesian cities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer — Palang Merah Indonesia (Red Cross)",
@@ -84,7 +84,7 @@
       "language": "id",
       "description": "Volunteer programmes of the Indonesian Red Cross (PMI), including its DKI Jakarta chapter.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

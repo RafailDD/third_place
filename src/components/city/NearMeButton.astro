@@ -3,25 +3,33 @@ const base = import.meta.env.BASE_URL;
 ---
 
 <div class="near-me" data-near-me data-base={base}>
-  <button class="btn btn-ghost" type="button" data-near-me-button>Near me</button>
-  <p class="near-me-copy">Your location is used only in this browser and is never stored or sent by Third Places.</p>
-  <p role="status" aria-live="polite" data-near-me-status></p>
+  <button class="btn btn-ghost" type="button" data-near-me-button data-i18n-source="Near me">Near me</button>
+  <p class="near-me-copy" data-i18n-source="Your location is used only in this browser and is never stored or sent by Third Places.">Your location is used only in this browser and is never stored or sent by Third Places.</p>
+  <p role="status" aria-live="polite" aria-atomic="true" data-near-me-status></p>
 </div>
 
 <script>
+  import { distanceKm } from "../../lib/geo";
   import { nearestCities, type LocatedCity } from "./nearest";
   import type { CuratedCityRef } from "../../lib/search";
 
+  const NEAR_ME_RADIUS_KM = 100;
   const root = document.querySelector<HTMLElement>("[data-near-me]");
   const button = root?.querySelector<HTMLButtonElement>("[data-near-me-button]");
   const status = root?.querySelector<HTMLElement>("[data-near-me-status]");
+  const setStatus = (message: string) => {
+    if (!status) return;
+    status.dataset.i18nSource = message;
+    status.textContent = message;
+  };
   button?.addEventListener("click", () => {
-    if (!root || !button || !navigator.geolocation) {
-      if (status) status.textContent = "Location is not available in this browser.";
+    if (!root || !button) return;
+    if (!navigator.geolocation) {
+      setStatus("Location is not available in this browser. You can still search for a city.");
       return;
     }
     button.disabled = true;
-    if (status) status.textContent = "Finding the nearest curated city…";
+    setStatus("Finding the nearest curated city…");
     navigator.geolocation.getCurrentPosition(
       async (position) => {
         try {
@@ -37,15 +45,31 @@ const base = import.meta.env.BASE_URL;
             position.coords.longitude,
             located,
           )[0];
-          if (!nearest) throw new Error("No curated cities");
+          if (
+            !nearest ||
+            distanceKm(
+              position.coords.latitude,
+              position.coords.longitude,
+              nearest.lat,
+              nearest.lon,
+            ) > NEAR_ME_RADIUS_KM
+          ) {
+            setStatus("No curated city is nearby yet. Try searching for a city.");
+            button.disabled = false;
+            return;
+          }
           window.location.href = `${root.dataset.base ?? "/"}city/${nearest.cc}/${nearest.slug}/`;
         } catch {
-          if (status) status.textContent = "The nearest city could not be loaded. Please try again.";
+          setStatus("The nearest city could not be loaded. Please try again.");
           button.disabled = false;
         }
       },
-      () => {
-        if (status) status.textContent = "Location permission was not granted. You can still search for a city.";
+      (error) => {
+        if (error.code === 1) {
+          setStatus("Location permission was refused. You can still search for a city.");
+        } else {
+          setStatus("Your location is unavailable right now. Please try again or search for a city.");
+        }
         button.disabled = false;
       },
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 0 },
@@ -65,5 +89,6 @@ const base = import.meta.env.BASE_URL;
     margin: 0;
     color: var(--text-muted);
     font-size: 0.8rem;
+    overflow-wrap: anywhere;
   }
 </style>

@@ -1,7 +1,12 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { citySchema, type City } from "./schemas";
-import { osmFeatureToPlace, type OsmGeojsonFeature, type OsmPlace } from "./places";
+import { citySchema, isLinkVisible, type City } from "./schemas";
+import {
+  dedupeOsmPlaces,
+  osmFeatureToPlace,
+  type OsmGeojsonFeature,
+  type OsmPlace,
+} from "./places";
 
 export interface CuratedCityFile {
   cc: string;
@@ -30,6 +35,7 @@ export function loadCuratedCityFiles(
       const slug = entry.name.replace(/\.json$/, "");
       const raw = JSON.parse(readFileSync(filePath, "utf8")) as unknown;
       const city = citySchema.parse(raw);
+      city.links = city.links.filter(isLinkVisible);
       out.push({ cc, slug, path: filePath, city });
     }
   }
@@ -38,6 +44,20 @@ export function loadCuratedCityFiles(
 
 export function loadCuratedCities(dataRoot?: string): City[] {
   return loadCuratedCityFiles(dataRoot).map((f) => f.city);
+}
+
+/**
+ * Total OSM places across all curated cities, deduplicated against the curated
+ * places and within each city's OSM list (same rules as the city pages).
+ */
+export function countDedupedOsmPlaces(
+  files: CuratedCityFile[],
+  dataRoot = path.join(process.cwd(), "data", "places-osm"),
+): number {
+  return files.reduce(
+    (n, f) => n + dedupeOsmPlaces(f.city.places, loadOsmPlaces(f.cc, f.slug, dataRoot)).length,
+    0,
+  );
 }
 
 /**

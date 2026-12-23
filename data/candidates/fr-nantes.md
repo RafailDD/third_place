@@ -1,10 +1,9 @@
 # Candidates — Nantes (FR)
 
-Links found but NOT verified by opening them in this session (2026-12-18). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://bibliotheque.nantes.fr/ — Portal of the Nantes municipal library network (4 médiathèques, 4 bibliothèques); network failure when opening in-session.
-- https://bm.nantes.fr/ — Alternate domain of the Bibliothèque municipale de Nantes; network failure when opening in-session.
+## T18a recheck (2026-12-23)
 
-## R1 recheck (2026-12-22)
-
-- https://www.crous-nantes.fr/ — Crous Nantes Pays de la Loire student services; previously verified on 2026-12-18, but R1 direct opening attempts failed with 502/network errors on 2026-12-22. Current search results still identify the official page; removed from city data pending owner verification.
+- Promoted to city data (verified today): https://www.crous-nantes.fr/ (students).
+- https://bibliotheque.nantes.fr/ — Portal of the Nantes municipal library network; still unreachable today (502/network failure on repeated attempts).
+- https://bm.nantes.fr/ — Alternate domain of the Bibliothèque municipale de Nantes; still unreachable today (502/network failure).

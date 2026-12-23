@@ -9,3 +9,7 @@ Never shown on the site. Verify manually before promoting to `data/cities/us/aus
 - https://www.handsonatx.org/ — Hands On Central Texas (United Way Capital Area); network failure when opening twice, could not be verified.
 - https://www.unitedwayaustin.org/ — United Way for Greater Austin; served a Cloudflare bot-check page, could not be verified.
 - https://www.kut.org/events — KUT events calendar; served HTTP 404, could not be verified.
+
+## T18f recheck (2026-12-23)
+
+- Re-checked today; no candidates could be promoted (Eventbrite and the listed organisation/library pages still block automated access or return bot-challenge content). See city data for the verified links.

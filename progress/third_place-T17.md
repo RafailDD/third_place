@@ -1,0 +1,32 @@
+# third_place T17
+
+- Verified PR #31 is merged and `develop` is at merge commit `8f5391f`.
+- Branched from latest `develop` as `vibe/performance-a11y-offline-f234af`.
+- Auditing performance, offline behavior, accessibility, and CI without changing features or curated data.
+- Baseline `npm run check`: passed with zero errors.
+- Performance: MapLibre JS and CSS now load through a shared on-demand loader; map CSS is no longer render-blocking.
+- Performance: search code and the 2 MB city index load only for a query or selection, not on mere focus.
+- Performance: all screenshots are lazy with responsive 720 px variants; video poster/source load within 300 px of the viewport.
+- Verification: lint, typecheck, 92 unit tests, and production build passed; built HTML has no MapLibre stylesheet link.
+- PWA: added a relative-URL installable manifest, generated PNG/maskable icons, and post-load service-worker registration.
+- PWA: every build emits a unique worker version; activation replaces superseded shell/asset caches while preserving visited pages.
+- PWA: added an offline shell, network-first visited-page caching, versioned static caches, stale-while-revalidate assets, and a 240-entry OpenFreeMap tile cache.
+- Verification: production build emitted all PWA files under `/third_place/`; 97 unit tests and 2 production Playwright PWA tests passed, including offline navigation and version replacement.
+- Accessibility: search now has polite loading/result/empty/error announcements, click-compatible options, and correct active-descendant handling for recent searches.
+- Accessibility: mobile links sheet has modal semantics, Tab containment, Escape close, and focus restoration; desktop remains a sidebar.
+- Accessibility: interactive map canvases have keyboard instructions and text alternatives; mini maps are images; place filters work before map load and place details are announced.
+- Accessibility: home city list supports Escape; reduced-motion mode disables CSS animation/transition and map movement checks the current preference.
+- Verification: `npm run check` passed; 3 focused production Playwright accessibility tests passed.
+- Performance: heavy maps now use an accessible on-demand facade; search, featured cities, and place buttons still initialize and navigate/center the map.
+- Performance: default-English pages skip translation, non-English traversal prunes inert subtrees, client constants no longer import Zod, print QR cards mount only for printing, and idle skeleton/mass entrance animations are disabled.
+- Accessibility: light accent contrast increased to 4.73:1; place link touch targets are at least 28 px.
+- Lighthouse CI: added independent mobile first-home, returning-home, and Tokyo runs with all four category thresholds at 90; local scores before the final touch-target fix were 99/100/100 performance and 100/100/96 accessibility, with best practices and SEO at 100.
+- Coordination: T16b was not open as of the latest check. Do not merge T17 until T16b merges into `develop`; then merge `develop`, preserve T16b content/screenshots, regenerate 720 px images, and rerun all checks.
+- Final local verification: `npm run check`, all 8 Playwright tests, and Lighthouse CI passed. Latest mobile scores: first home 100/100/100/100, returning home 96/100/100/100, Tokyo 100/100/100/100 (performance/accessibility/best-practices/SEO).
+- Coordination blocker: T16b is PR #41 (`Real screenshots, correct statistics, phone header`). Its `check` and `link-check` jobs are green and GitHub reports `CLEAN`, but it remains an open draft. T17 is verified and pushed at `d6744f9`; no T17 PR has been opened and nothing has been merged while waiting for T16b to merge into `develop`.
+- Integrated T16b PR #41 after it merged into `develop` at `58515a1`. Resolved the sole `Landing.astro` conflict by keeping T16b copy/labeling with T17 lazy video behavior; retained T16b statistics, header fix, and real screenshots.
+- Reran `npm run optimize-images` against the real captures and regenerated every 720 px AVIF/WebP/JPEG variant.
+- Final integrated verification: preserved T16b number formatting with build-time `formatNumber` plus locale-switching raw values; added assertions for every initial `data-i18n-number`.
+- `npm run check`, all 29 Playwright tests, and Lighthouse CI pass after integration. Final mobile scores are 100/100/100/100 for first home, returning home, and Tokyo (performance/accessibility/best-practices/SEO).
+- Capture fix: centred `.map-load` with `inset: 0` and `margin: auto` so `.btn:hover` cannot move it away from the pointer; audited other transform rules for similar conflicts.
+- Added eight home/places/mini/empty-city hover-and-canvas regressions with reduced motion on and off. Capture now reports `map did not start` before starting the tile timeout, while retaining early tile listening and all tile/pixel checks.

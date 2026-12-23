@@ -58,10 +58,22 @@ a:hover {
   *,
   *::before,
   *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
+    animation: none !important;
+    transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .skip-link {
@@ -89,7 +101,9 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: var(--s-3);
+  row-gap: var(--s-2);
   padding: var(--s-2) var(--s-4);
   border-bottom: 1px solid var(--border);
   background: color-mix(in srgb, var(--bg-raised) 88%, transparent);
@@ -131,6 +145,8 @@ a:hover {
   display: flex;
   align-items: center;
   gap: var(--s-4);
+  margin-left: auto;
+  max-width: 100%;
 }
 
 .nav-link {
@@ -168,6 +184,31 @@ a:hover {
 .theme-toggle:hover {
   transform: scale(1.08);
   background: var(--accent-soft);
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    gap: var(--s-2);
+    padding: var(--s-2) var(--s-3);
+  }
+
+  .site-nav {
+    gap: var(--s-2);
+  }
+
+  .nav-link {
+    padding: var(--s-1) var(--s-2);
+    font-size: 0.9rem;
+  }
+
+  .brand {
+    font-size: 1.05rem;
+  }
+
+  .brand-mark {
+    width: 30px;
+    height: 30px;
+  }
 }
 
 .site-footer {
@@ -494,8 +535,23 @@ a:hover {
 /* top-right actions */
 .home-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--s-2);
+  align-items: flex-start;
   margin-left: auto;
+  max-width: 100%;
+}
+
+.home-actions .near-me {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  max-width: min(24rem, calc(100vw - 2 * var(--s-3)));
+}
+
+.home-actions .near-me [data-near-me-status] {
+  max-width: 100%;
 }
 
 .pill-btn {
@@ -838,6 +894,20 @@ a:hover {
   align-self: flex-start;
 }
 
+.suggest-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  align-items: center;
+  max-width: 100%;
+}
+
+.suggest-actions .btn {
+  min-width: 0;
+  white-space: normal;
+  text-align: center;
+}
+
 .share-status {
   font-size: 0.85rem;
   color: var(--text-muted);
@@ -846,6 +916,7 @@ a:hover {
 
 .mini-map {
   position: relative;
+  width: 100%;
   height: 180px;
   border-radius: var(--r-lg);
   overflow: hidden;
@@ -857,6 +928,20 @@ a:hover {
   position: absolute;
   inset: 0;
   z-index: 1;
+}
+
+.map-load {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: fit-content;
+  height: fit-content;
+  margin: auto;
+  white-space: nowrap;
+}
+
+.map-load[hidden] {
+  display: none;
 }
 
 @media (min-width: 900px) {
@@ -899,10 +984,6 @@ a:hover {
     border-radius: var(--r-lg);
     box-shadow: var(--shadow-md);
     padding: var(--s-4);
-  }
-
-  .links-toggle {
-    display: none;
   }
 }
 
@@ -1048,6 +1129,12 @@ a:hover {
   text-align: left;
 }
 
+@media (min-width: 900px) {
+  .links-toggle {
+    display: none;
+  }
+}
+
 .links-toggle-bar {
   width: 36px;
   height: 4px;
@@ -1130,7 +1217,10 @@ a:hover {
 
 .filter-chip {
   display: inline-flex;
+  max-width: 100%;
   align-items: center;
+  white-space: normal;
+  text-align: left;
   gap: var(--s-1);
   border: 1px solid var(--border);
   background: var(--bg-raised);
@@ -1244,6 +1334,16 @@ a:hover {
   }
 }
 
+.map-skeleton .sk::after,
+.map-skeleton .sk-pin {
+  animation-play-state: paused;
+}
+
+.map-loading .map-skeleton .sk::after,
+.map-loading .map-skeleton .sk-pin {
+  animation-play-state: running;
+}
+
 .place-list {
   list-style: none;
   margin: 0;
@@ -1256,11 +1356,12 @@ a:hover {
 }
 
 .place-item {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 120px;
   background: var(--bg-raised);
   border: 1px solid var(--border);
   border-radius: var(--r-md);
   padding: var(--s-2) var(--s-3);
-  animation: fade-up var(--dur-med) var(--ease-out) both;
   transition:
     border-color var(--dur-fast) ease,
     transform var(--dur-fast) ease;
@@ -1283,6 +1384,7 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: var(--s-2);
+  min-height: 28px;
 }
 
 .place-name-btn:focus-visible {
@@ -1304,8 +1406,18 @@ a:hover {
   margin-top: var(--s-2);
 }
 
+.place-tags .badge {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .place-url {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
   margin-left: var(--s-2);
+  padding-inline: var(--s-1);
   font-size: 0.85rem;
 }
 
@@ -1458,6 +1570,12 @@ a:hover {
 
   .home-actions {
     margin-left: 0;
+    width: 100%;
+  }
+
+  .home-actions .near-me {
+    flex-basis: 100%;
+    max-width: 100%;
   }
 
   .city-list {

@@ -12,16 +12,16 @@
       "language": "de",
       "description": "Official event calendar of the city of Berlin, available in several languages.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Berlin",
-      "url": "https://www.meetup.com/find/?location=Berlin%2C%20Germany",
+      "url": "https://www.meetup.com/find/de--berlin/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Berlin.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "nebenan.de",
@@ -30,7 +30,7 @@
       "language": "de",
       "description": "Neighbourhood network to meet people around you, active in Berlin districts.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Berliner Vereine — Vereinsverzeichnis",
@@ -39,7 +39,7 @@
       "language": "de",
       "description": "Directory of associations (Vereine) in Berlin.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Zentral- und Landesbibliothek Berlin (ZLB)",
@@ -48,7 +48,7 @@
       "language": "de",
       "description": "Berlin's central and state library: catalogue, events and branch locations.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Berlin",
@@ -57,16 +57,34 @@
       "language": "en",
       "description": "Community and guides for expats living in Berlin.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "betterplace.org",
-      "url": "https://www.betterplace.org/",
+      "url": "https://www.betterplace.org/de",
       "type": "volunteering",
       "language": "de",
       "description": "Germany's largest donation and engagement platform, founded in Berlin; many local volunteering projects.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Events calendar — visitBerlin (official tourism)",
+      "url": "https://www.visitberlin.de/en/event-calendar-berlin",
+      "type": "events",
+      "language": "en",
+      "description": "Official Berlin tourism event calendar: concerts, festivals, exhibitions and city events.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "ESN Berlin — Erasmus Student Network",
+      "url": "https://berlin.esn-germany.de/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Berlin: events, buddy programme and community for international students in Berlin.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": [
@@ -75,7 +93,10 @@
       "category": "park",
       "lat": 52.4733,
       "lon": 13.4035,
-      "tags": ["free", "family"],
+      "tags": [
+        "free",
+        "family"
+      ],
       "note": "Huge former airport turned public park: BBQ areas, gardens, kite sports and a runway to walk on.",
       "source": "curated",
       "verified": "2026-12-11"
@@ -85,7 +106,10 @@
       "category": "park",
       "lat": 52.4887,
       "lon": 13.4217,
-      "tags": ["free", "family"],
+      "tags": [
+        "free",
+        "family"
+      ],
       "note": "Hilltop park in Kreuzberg with a waterfall and views over the city.",
       "source": "curated",
       "verified": "2026-12-11"
@@ -96,7 +120,11 @@
       "lat": 52.5074,
       "lon": 13.3691,
       "url": "https://www.zlb.de/",
-      "tags": ["free", "quiet", "laptop-friendly"],
+      "tags": [
+        "free",
+        "quiet",
+        "laptop-friendly"
+      ],
       "note": "Large public library on the Kurfürstendamm, popular with students and remote workers.",
       "source": "curated",
       "verified": "2026-12-11"

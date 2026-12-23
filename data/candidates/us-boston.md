@@ -11,3 +11,7 @@ Never shown on the site. Verify manually before promoting to `data/cities/us/bos
 - https://engage.mit.edu/club_signup?view=all — MIT student group listing; network failure when opening, could not be verified.
 - https://www.bostoncares.org/ — Boston Cares volunteer center; loads in a browser session but the link checker gets an HTTP/2 protocol error from this server, so it is kept here rather than in the city file.
 - https://www.eventbrite.com/d/ma--boston/ — Eventbrite's Boston event listing; blocks automated access, could not be verified.
+
+## T18f recheck (2026-12-23)
+
+- Re-checked today; no candidates could be promoted (Eventbrite and the listed organisation/library pages still block automated access or return bot-challenge content). See city data for the verified links.

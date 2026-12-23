@@ -35,8 +35,14 @@ export const fr = {
   website: "Site web",
   noPlacesFilters:
     "Aucun lieu ne correspond à ces filtres — essayez de retirer une étiquette ou une catégorie.",
-  noCityLinks: "Aucun lien référencé pour cette ville pour le moment.",
+  noCityLinks: "Aucun lien ajouté pour cette ville pour le moment.",
   free: "gratuit",
+  "tag.quiet": "calme",
+  "tag.laptop": "accès internet",
+  "tag.openLate": "ouvert tard",
+  "tag.family": "familial",
+  "tag.wheelchair": "accessible en fauteuil roulant",
+  "tag.outdoorSeating": "places assises en extérieur",
   verified: "vérifié",
   "type.events": "Événements et agendas",
   "type.community": "Rencontres et communautés",
@@ -57,6 +63,19 @@ export const fr = {
   "cat.coworking": "Espace de coworking",
   "cat.other": "Autre",
   backMap: "Retour à la carte du monde",
+  notFoundMeta: "Page introuvable — Third Places",
+  notFoundTitle: "Page introuvable",
+  notFoundCopy:
+    "Cette adresse ne correspond à aucune page ici. Elle a peut-être été déplacée, ou le lien est mal saisi.",
+  offlineMeta: "Hors ligne — Third Places",
+  offlineTitle: "Vous êtes hors ligne",
+  offlineCopy:
+    "Reconnectez-vous pour ouvrir de nouvelles pages. Les pages de villes déjà ouvertes restent disponibles sur cet appareil.",
+  "places.openingMap": "Ouverture de la carte…",
+  "places.centered": "Carte centrée sur ce lieu.",
+  "places.mapLoadFailed":
+    "La carte n’a pas pu être chargée. Les détails des lieux restent disponibles.",
+  "places.shown": "{count} lieux affichés.",
   cityFacts: "Informations sur la ville",
   shareCityLabel: "Partager cette page de ville",
   share: "Partager",
@@ -65,8 +84,26 @@ export const fr = {
   emptyTitle: "Pas encore de liens — Third Places",
   thisCity: "Cette ville",
   emptyCopy:
-    "Pas encore de liens — cette ville n’a pas encore été référencée. Si vous connaissez un bon tiers-lieu ou un agenda local, vous pouvez l’ajouter par une pull request sur GitHub.",
+    "Pas encore de liens — cette ville n’a pas encore été ajoutée. Si vous connaissez un bon tiers-lieu ou un agenda local, vous pouvez le suggérer sur GitHub.",
   suggestSoon: "Suggérer un lien (bientôt disponible)",
+  suggestLink: "Suggérer un lien",
+  suggestPlace: "Suggérer un lieu",
+  reportLink: "Signaler un lien",
+  requestCity: "Demander une ville",
+  suggestActions: "Suggérer ou signaler une ressource pour cette ville",
+  nearMe: "Près de moi",
+  nearMePrivacy:
+    "Votre position est utilisée uniquement dans ce navigateur et n’est jamais stockée ni envoyée par Third Places.",
+  nearMeFinding: "Recherche de la ville référencée la plus proche…",
+  nearMeUnavailableBrowser:
+    "La localisation n’est pas disponible dans ce navigateur. Vous pouvez toujours rechercher une ville.",
+  nearMeRefused:
+    "L’autorisation de localisation a été refusée. Vous pouvez toujours rechercher une ville.",
+  nearMeUnavailable:
+    "Votre position est indisponible pour le moment. Réessayez ou recherchez une ville.",
+  nearMeNoNearby:
+    "Aucune ville référencée n’est proche pour le moment. Essayez de rechercher une ville.",
+  nearMeLoadError: "La ville la plus proche n’a pas pu être chargée. Veuillez réessayer.",
   emptyMapLabel: "Carte montrant la position de la ville",
   nearestCurated: "Villes référencées les plus proches",
   aboutMeta: "À propos — Third Places",
@@ -81,8 +118,7 @@ export const fr = {
   aboutIntroStart: "Third Places est un site mondial, gratuit et cartographique pour trouver des",
   aboutIntroEnd:
     "— les lieux où l’on se rencontre en dehors du domicile et du travail : cafés, bibliothèques, centres communautaires, ateliers partagés, cafés de jeux de société, parcs, clubs et associations — ainsi que les sites qui répertorient les événements locaux de chaque ville.",
-  aboutStaticStart:
-    "Le site est entièrement statique : aucun serveur, aucune base de données, aucune clé API et aucun suivi. Ouvrez la",
+  aboutStaticStart: "Tout fonctionne dans votre navigateur : aucun compte, aucun suivi. Ouvrez la",
   aboutStaticEnd: ", recherchez une ville et ouvrez sa page.",
   aboutGeoStart: "La recherche de villes utilise le jeu de données",
   aboutGeoMid: ", ©",
@@ -106,7 +142,7 @@ export const fr = {
   "map.meta": "{links} liens · {places} lieux",
   "empty.away": "{cc} · à {km} km",
   "places.emptyCity":
-    "Aucun lieu référencé pour {city} pour le moment — consultez le panneau de liens pour les agendas et les communautés.",
+    "Aucun lieu ajouté pour {city} pour le moment — consultez les liens pour les agendas et les communautés.",
   "city.miniMap": "Mini-carte montrant {city}",
   "meta.cityDescription": "Tiers-lieux et agendas locaux à {city}.",
   "compare.status": "Comparaison de {count} villes.",

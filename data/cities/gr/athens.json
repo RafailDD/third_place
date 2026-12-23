@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official English-language events calendar of the Municipality of Athens.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events — The Official Athens Guide",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Events listings from the official Athens visitors guide: festivals, exhibitions and concerts.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Athens",
@@ -30,16 +30,16 @@
       "language": "en",
       "description": "English-language guide to where to go, eat and what to see in Athens.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Athens",
-      "url": "https://www.meetup.com/find/?location=Athens%2C%20Greece",
+      "url": "https://www.meetup.com/find/gr--athens/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Athens.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "SynAthina — Municipality of Athens civic platform",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "The Municipality of Athens' platform bringing together citizens, associations and civic initiatives.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Libraries — Culture is Athens",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "City of Athens library listings, including the City of Athens Central Library.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student Clubs — Athens University of Economics and Business",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "List of student organisations and clubs at AUEB in Athens.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Athens",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Athens.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "volunteer.org.gr",
@@ -84,7 +84,25 @@
       "language": "en",
       "description": "Volunteering platform active in Athens and across Greece: local and online actions.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "ESN Athens — Erasmus Student Network",
+      "url": "https://www.esnathens.gr/",
+      "type": "students",
+      "language": "en",
+      "description": "ESN Athens (AUEB section): events and community for international and Erasmus students in Athens.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Volunteer Program — Municipality of Athens",
+      "url": "https://www.cityofathens.gr/en/volunteer-program/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official volunteering programme of the Municipality of Athens: how to volunteer in city programmes.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -36,8 +36,14 @@ export const pt: Messages = {
   website: "Site",
   noPlacesFilters:
     "Nenhum lugar corresponde a estes filtros — experimente remover uma etiqueta ou categoria.",
-  noCityLinks: "Ainda não há ligações selecionadas para esta cidade.",
+  noCityLinks: "Ainda não há ligações adicionadas para esta cidade.",
   free: "grátis",
+  "tag.quiet": "calmo",
+  "tag.laptop": "acesso à internet",
+  "tag.openLate": "aberto até tarde",
+  "tag.family": "familiar",
+  "tag.wheelchair": "acessível a cadeiras de rodas",
+  "tag.outdoorSeating": "lugares ao ar livre",
   verified: "verificado",
   "type.events": "Eventos e agendas",
   "type.community": "Encontros e comunidades",
@@ -58,6 +64,19 @@ export const pt: Messages = {
   "cat.coworking": "Espaço de coworking",
   "cat.other": "Outros",
   backMap: "Voltar ao mapa-múndi",
+  notFoundMeta: "Página não encontrada — Third Places",
+  notFoundTitle: "Página não encontrada",
+  notFoundCopy:
+    "Este endereço não corresponde a nenhuma página aqui. Pode ter sido movido ou o link pode estar mal escrito.",
+  offlineMeta: "Offline — Third Places",
+  offlineTitle: "Está offline",
+  offlineCopy:
+    "Volta a ligar-te para abrires novas páginas. As páginas de cidades que já abriste continuam disponíveis neste dispositivo.",
+  "places.openingMap": "A abrir o mapa…",
+  "places.centered": "Mapa centrado neste local.",
+  "places.mapLoadFailed":
+    "Não foi possível carregar o mapa. Os detalhes dos locais continuam disponíveis.",
+  "places.shown": "{count} locais mostrados.",
   cityFacts: "Informações da cidade",
   shareCityLabel: "Partilhar esta página da cidade",
   share: "Partilhar",
@@ -66,8 +85,25 @@ export const pt: Messages = {
   emptyTitle: "Ainda sem ligações — Third Places",
   thisCity: "Esta cidade",
   emptyCopy:
-    "Ainda sem ligações — esta cidade ainda não foi selecionada. Se conhece um bom terceiro lugar ou uma agenda local, pode adicioná-lo através de um pull request no GitHub.",
+    "Ainda não há ligações — esta cidade ainda não foi adicionada. Se conhecer um bom terceiro lugar ou uma agenda local, pode sugeri-lo no GitHub.",
   suggestSoon: "Sugerir uma ligação (em breve)",
+  suggestLink: "Sugerir uma ligação",
+  suggestPlace: "Sugerir um lugar",
+  reportLink: "Comunicar uma ligação",
+  requestCity: "Pedir uma cidade",
+  suggestActions: "Sugerir ou comunicar um recurso desta cidade",
+  nearMe: "Perto de mim",
+  nearMePrivacy:
+    "A sua localização é usada apenas neste navegador e nunca é armazenada ou enviada pelo Third Places.",
+  nearMeFinding: "A procurar a cidade selecionada mais próxima…",
+  nearMeUnavailableBrowser:
+    "A localização não está disponível neste navegador. Pode continuar a pesquisar uma cidade.",
+  nearMeRefused: "A permissão de localização foi recusada. Pode continuar a pesquisar uma cidade.",
+  nearMeUnavailable:
+    "A sua localização está indisponível neste momento. Tente novamente ou pesquise uma cidade.",
+  nearMeNoNearby:
+    "Ainda não há uma cidade selecionada por perto. Experimente pesquisar uma cidade.",
+  nearMeLoadError: "Não foi possível carregar a cidade mais próxima. Tente novamente.",
   emptyMapLabel: "Mapa com a localização da cidade",
   nearestCurated: "Cidades selecionadas mais próximas",
   aboutMeta: "Sobre — Third Places",
@@ -82,8 +118,7 @@ export const pt: Messages = {
   aboutIntroStart: "O Third Places é um site global, gratuito e baseado em mapas para encontrar",
   aboutIntroEnd:
     "— os locais onde as pessoas se encontram fora de casa e do trabalho: cafés, bibliotecas, centros comunitários, makerspaces, cafés de jogos de tabuleiro, parques, clubes e associações — além dos sites com os eventos locais de cada cidade.",
-  aboutStaticStart:
-    "O site é totalmente estático: sem servidor, base de dados, chaves API ou rastreamento. Abra o",
+  aboutStaticStart: "Tudo funciona no seu navegador: sem contas, sem rastreamento. Abra o",
   aboutStaticEnd: ", pesquise uma cidade e abra a sua página.",
   aboutGeoStart: "A pesquisa de cidades usa o conjunto de dados",
   aboutGeoMid: ", ©",
@@ -107,7 +142,7 @@ export const pt: Messages = {
   "map.meta": "{links} ligações · {places} lugares",
   "empty.away": "{cc} · a {km} km",
   "places.emptyCity":
-    "Ainda não há lugares selecionados para {city} — consulte o painel de ligações para agendas e comunidades.",
+    "Ainda não há lugares adicionados para {city} — consulte as ligações para agendas e comunidades.",
   "city.miniMap": "Mini-mapa de {city}",
   "meta.cityDescription": "Terceiros lugares e agendas locais em {city}.",
   "compare.status": "A comparar {count} cidades.",

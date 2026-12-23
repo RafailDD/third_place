@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official Seoul tourism guide: ongoing events and upcoming festivals in Seoul.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Seoul",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Guide to the best things to do, events and attractions in Seoul.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events Calendar — SeoulEat",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Events calendar for Seoul: concerts, festivals and cultural events happening now.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Seoul",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Seoul.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Seoul",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Seoul.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Seoul Metropolitan Library",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "English pages of the Seoul Metropolitan Library network: branches, hours and services.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer Opportunities in Seoul — Expat Guide Korea",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "English-language listing of non-profit and volunteer organisations in Seoul.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Seoul Volunteer Center (서울시자원봉사센터)",
@@ -75,7 +75,7 @@
       "language": "ko",
       "description": "Official Seoul Metropolitan Government volunteer center: find and register volunteer activities.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Korea Volunteer Center (1365)",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "English pages of the national 1365 volunteer portal run by the Korean government.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Registered non-profit organisations — Seoul Open Data Plaza",
@@ -93,7 +93,7 @@
       "language": "ko",
       "description": "Official Seoul open-data list of registered non-profit organisations in Seoul.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "SISA — SNU International Students Association",
@@ -102,7 +102,34 @@
       "language": "en",
       "description": "International student association at Seoul National University: events, clubs and community.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Monthly Cultural Event Calendar — Seoul Metropolitan Government",
+      "url": "https://english.seoul.go.kr/category/service/amusement/cultural-event/",
+      "type": "events",
+      "language": "en",
+      "description": "Official Seoul Metropolitan Government monthly calendar of cultural events, in English.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Monthly Event Calendar — Seoul Global Center",
+      "url": "https://world.seoul.go.kr/monthly-event-calendar/",
+      "type": "expats",
+      "language": "en",
+      "description": "Seoul Global Center monthly event calendar for the international community, with events and support for foreign residents.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "NGOs, Charities and Nonprofits in Seoul — NGO Base",
+      "url": "https://ngobase.org/st/KR.SE/seoul-ngos-charities",
+      "type": "associations",
+      "language": "en",
+      "description": "Browsable directory of NGOs, charities and nonprofit organisations in Seoul.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

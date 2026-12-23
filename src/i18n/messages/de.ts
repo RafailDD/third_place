@@ -36,8 +36,14 @@ export const de: Messages = {
   website: "Webseite",
   noPlacesFilters:
     "Keine Orte entsprechen diesen Filtern — entferne einen Tag oder eine Kategorie.",
-  noCityLinks: "Für diese Stadt sind noch keine Links kuratiert.",
+  noCityLinks: "Für diese Stadt wurden noch keine Links hinzugefügt.",
   free: "kostenlos",
+  "tag.quiet": "ruhig",
+  "tag.laptop": "Internetzugang",
+  "tag.openLate": "spät geöffnet",
+  "tag.family": "familienfreundlich",
+  "tag.wheelchair": "rollstuhlgerecht",
+  "tag.outdoorSeating": "Außenplätze",
   verified: "geprüft",
   "type.events": "Veranstaltungen und Kalender",
   "type.community": "Treffen und Communities",
@@ -58,6 +64,19 @@ export const de: Messages = {
   "cat.coworking": "Coworking-Space",
   "cat.other": "Sonstiges",
   backMap: "Zurück zur Weltkarte",
+  notFoundMeta: "Seite nicht gefunden — Third Places",
+  notFoundTitle: "Seite nicht gefunden",
+  notFoundCopy:
+    "Diese Adresse passt zu keiner Seite hier. Sie wurde möglicherweise verschoben oder der Link ist falsch geschrieben.",
+  offlineMeta: "Offline — Third Places",
+  offlineTitle: "Du bist offline",
+  offlineCopy:
+    "Verbinde dich wieder, um neue Seiten zu öffnen. Bereits geöffnete Stadtseiten bleiben auf diesem Gerät verfügbar.",
+  "places.openingMap": "Karte wird geöffnet…",
+  "places.centered": "Karte auf diesen Ort zentriert.",
+  "places.mapLoadFailed":
+    "Die Karte konnte nicht geladen werden. Die Ortsdetails bleiben verfügbar.",
+  "places.shown": "{count} Orte angezeigt.",
   cityFacts: "Stadtinformationen",
   shareCityLabel: "Diese Stadtseite teilen",
   share: "Teilen",
@@ -66,8 +85,27 @@ export const de: Messages = {
   emptyTitle: "Noch keine Links — Third Places",
   thisCity: "Diese Stadt",
   emptyCopy:
-    "Noch keine Links — diese Stadt wurde noch nicht kuratiert. Wenn du einen guten Drittort oder einen lokalen Veranstaltungskalender kennst, kannst du ihn über einen Pull Request auf GitHub hinzufügen.",
+    "Noch keine Links — diese Stadt wurde noch nicht hinzugefügt. Wenn du einen guten Drittort oder einen lokalen Veranstaltungskalender kennst, kannst du ihn auf GitHub vorschlagen.",
   suggestSoon: "Link vorschlagen (demnächst)",
+  suggestLink: "Link vorschlagen",
+  suggestPlace: "Ort vorschlagen",
+  reportLink: "Link melden",
+  requestCity: "Stadt anfragen",
+  suggestActions: "Eine Ressource für diese Stadt vorschlagen oder melden",
+  nearMe: "In meiner Nähe",
+  nearMePrivacy:
+    "Dein Standort wird nur in diesem Browser verwendet und von Third Places niemals gespeichert oder gesendet.",
+  nearMeFinding: "Die nächstgelegene kuratierte Stadt wird gesucht…",
+  nearMeUnavailableBrowser:
+    "Die Standortermittlung ist in diesem Browser nicht verfügbar. Du kannst weiterhin nach einer Stadt suchen.",
+  nearMeRefused:
+    "Die Standortfreigabe wurde abgelehnt. Du kannst weiterhin nach einer Stadt suchen.",
+  nearMeUnavailable:
+    "Dein Standort ist momentan nicht verfügbar. Versuche es erneut oder suche nach einer Stadt.",
+  nearMeNoNearby:
+    "Es ist noch keine kuratierte Stadt in der Nähe. Suche stattdessen nach einer Stadt.",
+  nearMeLoadError:
+    "Die nächstgelegene Stadt konnte nicht geladen werden. Bitte versuche es erneut.",
   emptyMapLabel: "Karte mit dem Standort der Stadt",
   nearestCurated: "Nächstgelegene kuratierte Städte",
   aboutMeta: "Über — Third Places",
@@ -82,8 +120,7 @@ export const de: Messages = {
   aboutIntroStart: "Third Places ist eine kostenlose, weltweite Website auf Kartenbasis, um",
   aboutIntroEnd:
     "— Orte, an denen sich Menschen außerhalb von Zuhause und Arbeit treffen: Cafés, Bibliotheken, Gemeinschaftszentren, Makerspaces, Brettspielcafés, Parks, Clubs und Vereine — sowie Websites mit lokalen Veranstaltungen jeder Stadt.",
-  aboutStaticStart:
-    "Die Website ist vollständig statisch: kein Server, keine Datenbank, keine API-Schlüssel, kein Tracking. Öffne die",
+  aboutStaticStart: "Alles funktioniert in deinem Browser: keine Konten, kein Tracking. Öffne die",
   aboutStaticEnd: ", suche nach einer Stadt und öffne ihre Seite.",
   aboutGeoStart: "Die Stadtsuche verwendet den Datensatz",
   aboutGeoMid: ", ©",
@@ -107,7 +144,7 @@ export const de: Messages = {
   "map.meta": "{links} Links · {places} Orte",
   "empty.away": "{cc} · {km} km entfernt",
   "places.emptyCity":
-    "Für {city} sind noch keine Orte kuratiert — sieh im Linkbereich nach Veranstaltungskalendern und Communities.",
+    "Für {city} wurden noch keine Orte hinzugefügt — siehe die Links für Veranstaltungskalender und Communities.",
   "city.miniMap": "Mini-Karte von {city}",
   "meta.cityDescription": "Drittorte und lokale Veranstaltungskalender in {city}.",
   "compare.status": "{count} Städte werden verglichen.",

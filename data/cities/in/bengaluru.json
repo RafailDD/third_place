@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Listing board of upcoming events in Bengaluru.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events in Bengaluru this week — Oh BLR!",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "One calendar for gigs, comedy shows, festivals, pop-ups and workshops in Bengaluru.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "BookMyShow — Bengaluru events",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Music, comedy, theatre, sports and workshops happening in Bengaluru.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "AllEvents — Bangalore/Bengaluru events",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Upcoming events and things to do in Bengaluru (Bangalore).",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Bangalore",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Bengaluru.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Bangalore",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Bengaluru (Bangalore).",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "International Club of Bangalore",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community for internationals new to Bengaluru: events, guides and networking.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "J.R.D. Tata Memorial Library — IISc",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Library of the Indian Institute of Science in Bengaluru: journals, books and databases.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "British Council India Library (digital)",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "British Council India's digital library with e-books, audiobooks, films and learning resources.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Office of International Relations — IISc Bangalore",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "Exchange, visiting and international programmes of the Indian Institute of Science.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteering — United Way Bengaluru",
@@ -102,7 +102,7 @@
       "language": "en",
       "description": "Volunteering programmes of United Way Bengaluru for individuals and corporates.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "B.PAC — Bangalore Political Action Committee",
@@ -111,7 +111,25 @@
       "language": "en",
       "description": "Non-partisan citizens' group working for a better Bengaluru: civic engagement and community programmes.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Event Calendar — Bangalore International Centre",
+      "url": "https://bangaloreinternationalcentre.org/events/event-calendar/",
+      "type": "events",
+      "language": "en",
+      "description": "Event calendar of the Bangalore International Centre: lectures, discussions, film screenings and cultural programmes.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Time Out Bengaluru",
+      "url": "https://www.timeout.com/bengaluru",
+      "type": "events",
+      "language": "en",
+      "description": "Time Out guide to Bengaluru: things to do, events, restaurants and nightlife in the city.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

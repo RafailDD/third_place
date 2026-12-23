@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import CitySearch from "../components/CitySearch.astro";
+import SuggestButton from "../components/suggest/SuggestButton.astro";
 import { UI_ICONS } from "../lib/icons";
 
 const base = import.meta.env.BASE_URL;
@@ -13,15 +14,16 @@ const base = import.meta.env.BASE_URL;
     </span>
     <h1 id="empty-city-name">This city</h1>
     <p class="empty-copy">
-      No links here yet — this city hasn't been curated so far. If you know a good third place or a
-      local event agenda there, it can be added through a pull request on GitHub.
+      No links here yet — this city has not been added so far. If you know a good third place or a
+      local event agenda there, you can suggest it on GitHub.
     </p>
-    <button type="button" class="btn btn-disabled" disabled aria-disabled="true" data-i18n-source="Suggest a link (coming soon)">
-      Suggest a link (coming soon)
-    </button>
+    <SuggestButton kind="link" class="btn empty-suggest" />
     <CitySearch />
-    <div id="empty-city-map" class="mini-map" role="application" aria-label="Map showing the city location" data-i18n-aria-label-source="Map showing the city location">
+    <div id="empty-city-map" class="mini-map" role="group" aria-label="Map showing the city location" data-i18n-aria-label-source="Map showing the city location">
       <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
+      <button class="btn map-load" type="button" data-map-load data-i18n-source="Open the map">
+        Open the map
+      </button>
     </div>
     <section class="nearest-cities" aria-labelledby="nearest-heading">
       <h2 id="nearest-heading" data-i18n-source="Nearest curated cities">Nearest curated cities</h2>
@@ -32,6 +34,8 @@ const base = import.meta.env.BASE_URL;
 
   <script>
     import { distanceKm } from "../lib/geo";
+    import { slugifyCityName } from "../lib/search";
+    import { loadMaplibre } from "../lib/loadMaplibre";
     import type { CuratedCityRef } from "../lib/search";
 
     const root = document.getElementById("empty-city");
@@ -45,14 +49,22 @@ const base = import.meta.env.BASE_URL;
       const heading = document.getElementById("empty-city-name");
       if (heading) heading.textContent = cc ? `${name}, ${cc}` : name;
 
+      const suggest = root.querySelector<HTMLAnchorElement>(".empty-suggest");
+      if (suggest) {
+        const href = new URL(suggest.href);
+        if (cc) href.searchParams.set("country-code", cc);
+        const citySlug = params.has("name") ? slugifyCityName(name) : "";
+        if (citySlug) href.searchParams.set("city-slug", citySlug);
+        suggest.href = href.toString();
+      }
+
       const mapEl = document.getElementById("empty-city-map");
       const theme = () => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
       let mapStarted = false;
       const initMap = async () => {
         if (mapStarted || !mapEl || !Number.isFinite(lat) || !Number.isFinite(lon)) return;
         mapStarted = true;
-        const ml = await import("maplibre-gl");
-        await import("maplibre-gl/dist/maplibre-gl.css");
+        const ml = await loadMaplibre();
         const map = new ml.Map({
           container: mapEl,
           style: `${base}styles/map-${theme()}.json`,
@@ -61,32 +73,32 @@ const base = import.meta.env.BASE_URL;
           attributionControl: false,
           interactive: false,
         });
+        map.getCanvas().setAttribute("aria-hidden", "true");
+        map.getCanvas().setAttribute("tabindex", "-1");
         map.addControl(new ml.AttributionControl({ compact: true }), "bottom-right");
         window.addEventListener("tp:theme", () => {
           map.setStyle(`${base}styles/map-${theme()}.json`);
         });
         map.on("load", () => {
+          mapEl?.classList.remove("map-loading");
           mapEl?.querySelector(".map-skeleton")?.classList.add("done");
           const accent =
             getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() ||
-            "#c14e24";
+            "#b54720";
           new ml.Marker({ color: accent }).setLngLat([lon, lat]).addTo(map);
         });
       };
-      if ("IntersectionObserver" in window && mapEl) {
-        const io = new IntersectionObserver(
-          (entries) => {
-            if (entries.some((en) => en.isIntersecting)) {
-              void initMap();
-              io.disconnect();
-            }
-          },
-          { rootMargin: "200px" },
-        );
-        io.observe(mapEl);
-      } else {
-        void initMap();
-      }
+      const loadButton = mapEl?.querySelector<HTMLButtonElement>("[data-map-load]");
+      loadButton?.addEventListener("click", () => {
+        mapEl?.classList.add("map-loading");
+        if (loadButton) loadButton.hidden = true;
+        void initMap().catch(() => {
+          mapStarted = false;
+          mapEl?.classList.remove("map-loading");
+          mapEl?.setAttribute("role", "group");
+          if (loadButton) loadButton.hidden = false;
+        });
+      });
 
       const nearestList = document.getElementById("nearest-list");
       if (nearestList && Number.isFinite(lat) && Number.isFinite(lon)) {

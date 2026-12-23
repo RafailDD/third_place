@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Government-run community events across Singapore: arts, culture, dialogues and festivities.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Sport Events — ActiveSG Circle (Sport Singapore)",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Official listing of sporting events, competitions and community activities in Singapore.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Singapore Events Calendar — Singapore Tourism Board",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Official tourism-board events calendar: festivals, shows and free events by month.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Singapore",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Singapore.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Singapore",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Singapore.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Communities SG — Singapore Global Network",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Government-run community directory to make friends and find support in Singapore.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "volunteer.gov.sg",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Official national volunteering portal: search volunteer opportunities across Singapore.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Charity Portal — Charities Commissioner (ACRA)",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Official register: search registered charities and Institutions of a Public Character in Singapore.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "International Student Experience — NUS Office of Student Affairs",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Support, communities and student life resources for international students at NUS.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Community Clubs — People's Association",
@@ -93,7 +93,16 @@
       "language": "en",
       "description": "Network of neighbourhood community clubs offering courses, sports, study areas and programmes.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "NUS Libraries Portal — National University of Singapore",
+      "url": "https://nus.edu.sg/nuslibraries",
+      "type": "libraries",
+      "language": "en",
+      "description": "NUS Libraries portal with locations, opening hours and services of the National University of Singapore libraries.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -155,4 +155,17 @@ One file per curated city: `data/cities/<country-code>/<city-slug>.json`
 GitHub Actions (`.github/workflows/`): on every push and PR, `npm run check` plus a lychee link
 check over changed city and country data files. A monthly advisory workflow uploads a full-link
 report without blocking merges, and the weekly link-health robot opens data-update PRs. On `main`,
-the site is built and deployed to GitHub Pages.
+`.github/workflows/deploy-pages.yml` builds the site and publishes it to GitHub Pages at
+<https://rafaildd.github.io/third_place/>. Publishing requires the owner to set **Settings →
+Pages → Source** to **GitHub Actions** once; every later push to `main` deploys automatically.
+
+## Known limits
+
+- OpenStreetMap place data was refreshed for only some cities (26 of 115 curated cities have
+  `data/places-osm/` files); the rest show curated links only.
+- Link health is checked weekly by a robot; links that fail three runs in a row are marked
+  `"status": "broken"` and hidden from the site until they load again.
+- Interface languages are English, French, Spanish, German, Italian, Portuguese and Greek;
+  city names are localized for curated cities, other search results keep their local names.
+- Place notes and opening hours come from the data sources and are shown in their original
+  language.

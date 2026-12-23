@@ -8,6 +8,17 @@ export default tseslint.config(
     ignores: ["node_modules/**", "dist/**", ".astro/**"],
   },
   {
+    files: ["**/*.cjs", "scripts/**/*.mjs"],
+    languageOptions: {
+      globals: {
+        console: "readonly",
+        localStorage: "readonly",
+        module: "readonly",
+        URL: "readonly",
+      },
+    },
+  },
+  {
     rules: {
       "@typescript-eslint/no-unused-vars": ["error", { argsIgnorePattern: "^_" }],
     },

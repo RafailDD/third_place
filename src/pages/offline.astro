@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Offline — Third Places"
+  description="Third Places is offline. Reconnect to open new pages or return to a city page you have already opened."
+  noindex
+>
+  <section class="empty-state" aria-labelledby="offline-title">
+    <h1 id="offline-title" data-i18n-source="You’re offline">You’re offline</h1>
+    <p class="empty-copy" data-i18n-source="Reconnect to open new pages. City pages you have already opened remain available on this device.">
+      Reconnect to open new pages. City pages you have already opened remain available on this device.
+    </p>
+    <p><a class="btn" href={base} data-i18n-source="Back to the world map">Back to the world map</a></p>
+  </section>
+</BaseLayout>

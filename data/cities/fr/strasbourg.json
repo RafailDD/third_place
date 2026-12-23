@@ -12,7 +12,7 @@
       "language": "fr",
       "description": "Agenda officiel de la Ville de Strasbourg : sorties, culture, sport et événements.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Tout l'agenda culturel — Strasbourg Culture",
@@ -21,7 +21,7 @@
       "language": "fr",
       "description": "Agenda culturel complet de Strasbourg : concerts, spectacles, expositions, ateliers et conférences.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "OnVaSortir! Strasbourg",
@@ -30,7 +30,7 @@
       "language": "fr",
       "description": "Agenda communautaire de sorties et de rencontres amicales à Strasbourg.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Annuaire — Maison des associations de Strasbourg",
@@ -39,7 +39,7 @@
       "language": "fr",
       "description": "Annuaire associatif de la Maison des associations de Strasbourg (MDAS).",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Strasbourg aime ses étudiants",
@@ -48,7 +48,7 @@
       "language": "fr",
       "description": "Dispositif de la Ville de Strasbourg pour les étudiants : logement, transport, santé et vie étudiante.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "JeVeuxAider.gouv.fr — bénévolat à Strasbourg",
@@ -57,7 +57,7 @@
       "language": "fr",
       "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Strasbourg.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats à Strasbourg",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Communauté InterNations des expatriés à Strasbourg : événements, groupes, guides pratiques.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat.com — réseau des expats à Strasbourg",
@@ -75,16 +75,25 @@
       "language": "en",
       "description": "Rencontrez et échangez avec la communauté d'expatriés de Strasbourg.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groupes et événements à Strasbourg",
-      "url": "https://www.meetup.com/fr-FR/cities/fr/strasbourg/",
+      "url": "https://www.meetup.com/find/fr--strasbourg/",
       "type": "community",
       "language": "en",
       "description": "Trouvez des groupes Meetup et des événements à Strasbourg.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Crous de Strasbourg",
+      "url": "https://www.crous-strasbourg.fr/",
+      "type": "students",
+      "language": "fr",
+      "description": "Services aux étudiants du Crous de Strasbourg : logement, restauration, bourses et vie étudiante.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

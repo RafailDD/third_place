@@ -12,7 +12,7 @@
       "language": "fr",
       "description": "Official tourism office agenda of events and outings in Marseille.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "OnVaSortir Marseille",
@@ -21,25 +21,25 @@
       "language": "fr",
       "description": "Community agenda of concerts, parties and outings in Marseille.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
-      "title": "Time Out Marseille",
-      "url": "https://www.timeout.com/marseille",
+      "title": "Time Out Marseille (timeout.fr)",
+      "url": "https://www.timeout.fr/marseille",
       "type": "events",
-      "language": "en",
-      "description": "English-language guide to the best things to do in Marseille right now.",
+      "language": "fr",
+      "description": "Time Out guide to Marseille (French): things to do, events, restaurants and nightlife.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Marseille",
-      "url": "https://www.meetup.com/find/?location=Marseille%2C%20France",
+      "url": "https://www.meetup.com/find/fr--marseille/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Marseille.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Annuaire — Maison des associations de Marseille",
@@ -48,7 +48,7 @@
       "language": "fr",
       "description": "Official directory of associations in Marseille, searchable by activity and district.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliothèques de Marseille (BMVR)",
@@ -57,7 +57,7 @@
       "language": "fr",
       "description": "The Marseille public library network: catalogue, opening hours and branch addresses.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Marseille",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Erasmus Student Network Marseille: events and support for international students.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Marseille",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Marseille.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "France Bénévolat",

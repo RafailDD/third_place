@@ -1,6 +1,6 @@
 # Candidates — Thessaloniki (GR)
 
-Links found but NOT verified by opening them in this session (2026-12-11). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://lib.thessaloniki.gr/ — Online catalogue of the Thessaloniki municipal library network; returned "Access Denied".
-- https://www.eventbrite.com/d/greece--thessaloniki/ — Eventbrite's Thessaloniki event listing; blocks automated access (confirmed on other Eventbrite city pages).
+- https://lib.thessaloniki.gr/ — Online catalogue of the Thessaloniki municipal library network; on 2026-12-23 it serves an Anubis bot-check page ("Making sure you're not a bot!") — could not be verified (the Central Library page on thessaloniki.gr is published instead).
+- https://www.eventbrite.com/d/greece--thessaloniki/ — still "Human Verification" challenge on 2026-12-23 (HTTP 405), could not be verified.

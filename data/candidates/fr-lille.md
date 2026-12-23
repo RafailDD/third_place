@@ -1,10 +1,9 @@
 # Candidates — Lille (FR)
 
-Links found but NOT verified by opening them in this session (2026-12-18). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://bm-lille.fr/ — Portal of the Bibliothèque municipale de Lille (bmL) and its 9 médiathèques; blocks automated access. The Métropole library network page is verified instead.
-- https://lille.evous.fr/agenda/ — Local events agenda for Lille; network failure when opening in-session.
+## T18a recheck (2026-12-23)
 
-## R1 recheck (2026-12-22)
-
-- https://www.crous-lille.fr/ — Crous Lille student services; previously verified on 2026-12-18, but R1 direct opening attempts failed with 502/network errors on 2026-12-22. Current search results still identify the official page; removed from city data pending owner verification.
+- Promoted to city data (verified today): https://www.crous-lille.fr/ (students).
+- https://bm-lille.fr/ — Portal of the Bibliothèque municipale de Lille; still blocks automated access (403) today. The Métropole library network page is verified in city data instead.
+- Dropped: https://lille.evous.fr/agenda/ — local events agenda; unreachable again today (network failure on repeated attempts, second session in a row). Lille already has two verified events agendas.

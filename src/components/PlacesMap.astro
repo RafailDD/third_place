@@ -1,5 +1,6 @@
 ---
-import { PLACE_CATEGORY_LABELS, PLACE_CATEGORIES, type Place } from "../lib/schemas";
+import { PLACE_CATEGORY_LABELS, PLACE_CATEGORIES, PLACE_TAG_LABELS } from "../lib/constants";
+import type { Place } from "../lib/schemas";
 import { placeCategories, placeTags } from "../lib/filters";
 import { PLACE_CATEGORY_ICONS } from "../lib/icons";
 import type { OsmPlace } from "../lib/places";
@@ -15,7 +16,7 @@ const { places, osmPlaces = [], cityLat, cityLon } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const osmCategories = new Set(osmPlaces.map((p) => p.category));
 const categories = PLACE_CATEGORIES.filter((c) => placeCategories(places).includes(c) || osmCategories.has(c));
-const tags = placeTags(places);
+const tags = placeTags([...places, ...osmPlaces]);
 ---
 
 <div
@@ -44,28 +45,40 @@ const tags = placeTags(places);
     tags.length > 0 && (
       <div class="filter-chips filter-chips-tags" role="group" aria-label="Filter places by tag" data-i18n-aria-label-source="Filter places by tag">
         {tags.map((t) => (
-          <button type="button" class="filter-chip tag-chip" data-tag={t} aria-pressed="false">
-            {t}
+          <button
+            type="button"
+            class="filter-chip tag-chip"
+            data-tag={t}
+            data-i18n-source={PLACE_TAG_LABELS[t]}
+            aria-pressed="false"
+          >
+            {PLACE_TAG_LABELS[t]}
           </button>
         ))}
       </div>
     )
   }
   <div class="places-layout">
-    <div id="places-map" class="places-map" role="application" aria-label="Map of places in this city. The list next to it is a text alternative." data-i18n-aria-label-source="Map of places in this city. The list next to it is a text alternative.">
+    <div id="places-map" class="places-map" role="region" aria-label="Map of places in this city. The list next to it is a text alternative." data-i18n-aria-label-source="Map of places in this city. The list next to it is a text alternative.">
       <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
+      <button class="btn map-load" type="button" data-map-load data-i18n-source="Open the map">
+        Open the map
+      </button>
     </div>
     <ul class="place-list" id="place-list" aria-label="List of places" data-i18n-aria-label-source="List of places"></ul>
+    <p id="places-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
   </div>
   {osmPlaces.length > 0 && <p class="osm-attribution">OSM places © OpenStreetMap contributors</p>}
 </div>
 
 <script>
   import type * as maplibregl from "maplibre-gl";
-  import { PLACE_CATEGORY_LABELS, type Place } from "../lib/schemas";
+  import { PLACE_CATEGORY_LABELS, PLACE_TAG_LABELS } from "../lib/constants";
+  import type { Place } from "../lib/schemas";
   import { filterPlaces, ALL_CATEGORIES } from "../lib/filters";
   import { PLACE_CATEGORY_ICONS } from "../lib/icons";
   import type { OsmPlace } from "../lib/places";
+  import { loadMaplibre } from "../lib/loadMaplibre";
 
   const CATEGORY_COLORS: Record<string, string> = {
     cafe: "var(--cat-cafe)",
@@ -90,15 +103,20 @@ const tags = placeTags(places);
     const mapEl = block.querySelector("#places-map") as HTMLElement;
     const skeleton = mapEl.querySelector(".map-skeleton");
     const list = block.querySelector("#place-list") as HTMLUListElement;
+    const status = block.querySelector("#places-status");
     const categoryChips = [...block.querySelectorAll(".filter-chip[data-category]")] as HTMLButtonElement[];
     const tagChips = [...block.querySelectorAll(".filter-chip[data-tag]")] as HTMLButtonElement[];
 
     let activeCategory = ALL_CATEGORIES;
     const activeTags = new Set<string>();
     let ml: typeof import("maplibre-gl") | null = null;
+    let activeMap: maplibregl.Map | null = null;
+    let started = false;
+    let pendingFocus: (() => void) | null = null;
 
     const theme = () => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const reduceMotion = () => motionPreference.matches;
 
     function toFeature(p: Place, osm: boolean) {
       return {
@@ -117,7 +135,7 @@ const tags = placeTags(places);
           lat: o.lat,
           lon: o.lon,
           url: o.url,
-          tags: [] as string[],
+          tags: o.tags ?? [],
           note: o.openingHours ?? "",
           source: "osm",
           osmId: o.osmId,
@@ -146,7 +164,7 @@ const tags = placeTags(places);
       category: Place["category"],
       label: string,
       note: string,
-      tags: string[],
+      tags: readonly string[],
       url: string | undefined,
       isOsm: boolean,
     ) {
@@ -158,7 +176,11 @@ const tags = placeTags(places);
       li.appendChild(btn);
       const meta = document.createElement("div");
       meta.className = "place-note";
-      meta.textContent = `${label}${note ? ` · ${note}` : ""}`;
+      const labelEl = document.createElement("span");
+      labelEl.dataset.i18nSource = label;
+      labelEl.textContent = label;
+      meta.appendChild(labelEl);
+      if (note) meta.appendChild(document.createTextNode(` · ${note}`));
       li.appendChild(meta);
       if (isOsm) {
         const b = document.createElement("span");
@@ -172,7 +194,9 @@ const tags = placeTags(places);
         for (const t of tags) {
           const b = document.createElement("span");
           b.className = "badge";
-          b.textContent = t;
+          const label = PLACE_TAG_LABELS[t as keyof typeof PLACE_TAG_LABELS] ?? t;
+          b.dataset.i18nSource = label;
+          b.textContent = label;
           tagsEl.appendChild(b);
         }
         li.appendChild(tagsEl);
@@ -189,42 +213,104 @@ const tags = placeTags(places);
       return btn;
     }
 
+    function popupContent(name: string, label: string, osm: boolean): HTMLElement {
+      const content = document.createElement("div");
+      const nameEl = document.createElement("span");
+      nameEl.className = "place-name";
+      nameEl.textContent = name;
+      const labelEl = document.createElement("span");
+      labelEl.dataset.i18nSource = label;
+      labelEl.textContent = label;
+      content.append(nameEl, document.createTextNode(" — "), labelEl);
+      if (osm) content.appendChild(document.createTextNode(" (OSM)"));
+      return content;
+    }
+
+    function setPlaceStatus(name: string, label: string, note: string, osm: boolean, suffix: string) {
+      if (!status) return;
+      const nameEl = document.createElement("span");
+      nameEl.className = "place-name";
+      nameEl.textContent = name;
+      const labelEl = document.createElement("span");
+      labelEl.dataset.i18nSource = label;
+      labelEl.textContent = label;
+      const suffixEl = document.createElement("span");
+      suffixEl.dataset.i18nSource = suffix;
+      suffixEl.textContent = suffix;
+      status.textContent = "";
+      status.append(nameEl, document.createTextNode(", "), labelEl);
+      if (note) status.appendChild(document.createTextNode(`, ${note}`));
+      if (osm) status.appendChild(document.createTextNode(", OpenStreetMap"));
+      status.append(document.createTextNode(". "), suffixEl);
+    }
+
+    function focusPlace(
+      map: maplibregl.Map | undefined,
+      mlgl: typeof import("maplibre-gl") | null,
+      lon: number,
+      lat: number,
+      name: string,
+      label: string,
+      note: string,
+      osm: boolean,
+    ) {
+      if (!map || !mlgl) {
+        setPlaceStatus(name, label, note, osm, "Opening the map…");
+        pendingFocus = () =>
+          focusPlace(activeMap ?? undefined, ml, lon, lat, name, label, note, osm);
+        startMap();
+        return;
+      }
+      setPlaceStatus(name, label, note, osm, "Map centered on this place.");
+      map.flyTo({
+        center: [lon, lat],
+        zoom: 15,
+        duration: reduceMotion() ? 0 : 700,
+      });
+      new mlgl.Popup().setLngLat([lon, lat]).setDOMContent(popupContent(name, label, osm)).addTo(map);
+    }
+
     function renderList(map?: maplibregl.Map) {
       const visibleCurated = filterPlaces(places, { category: activeCategory, tags: [...activeTags] });
-      const visibleOsm = osmPlaces.filter((o) => activeCategory === ALL_CATEGORIES || o.category === activeCategory);
+      const visibleOsm = filterPlaces(osmPlaces, {
+        category: activeCategory,
+        tags: [...activeTags],
+      });
       list.textContent = "";
       for (const p of visibleCurated) {
         const li = document.createElement("li");
         li.className = "place-item place-item-curated";
         const btn = placeItem(li, p.name, p.category, PLACE_CATEGORY_LABELS[p.category], p.note, p.tags, p.url, false);
-        if (map && ml) {
-          const mlgl = ml;
-          btn.addEventListener("click", () => {
-            map.flyTo({
-              center: [p.lon, p.lat],
-              zoom: 15,
-              duration: reduceMotion ? 0 : 700,
-            });
-            new mlgl.Popup().setLngLat([p.lon, p.lat]).setText(`${p.name} — ${PLACE_CATEGORY_LABELS[p.category]}`).addTo(map);
-          });
-        }
+        btn.addEventListener("click", () => {
+          focusPlace(
+            map,
+            ml,
+            p.lon,
+            p.lat,
+            p.name,
+            PLACE_CATEGORY_LABELS[p.category],
+            p.note,
+            false,
+          );
+        });
         list.appendChild(li);
       }
       for (const o of visibleOsm) {
         const li = document.createElement("li");
         li.className = "place-item place-item-osm";
-        const btn = placeItem(li, o.name, o.category, PLACE_CATEGORY_LABELS[o.category], o.openingHours ?? "", [], o.url, true);
-        if (map && ml) {
-          const mlgl = ml;
-          btn.addEventListener("click", () => {
-            map.flyTo({
-              center: [o.lon, o.lat],
-              zoom: 15,
-              duration: reduceMotion ? 0 : 700,
-            });
-            new mlgl.Popup().setLngLat([o.lon, o.lat]).setText(`${o.name} — ${PLACE_CATEGORY_LABELS[o.category]} (OSM)`).addTo(map);
-          });
-        }
+        const btn = placeItem(li, o.name, o.category, PLACE_CATEGORY_LABELS[o.category], o.openingHours ?? "", o.tags ?? [], o.url, true);
+        btn.addEventListener("click", () => {
+          focusPlace(
+            map,
+            ml,
+            o.lon,
+            o.lat,
+            o.name,
+            PLACE_CATEGORY_LABELS[o.category],
+            o.openingHours ?? "",
+            true,
+          );
+        });
         list.appendChild(li);
       }
       const count = document.getElementById("places-count");
@@ -235,12 +321,69 @@ const tags = placeTags(places);
         li.textContent = "No places match these filters yet — try removing a tag or category.";
         list.appendChild(li);
       }
+      if (status) {
+        const visible = visibleCurated.length + visibleOsm.length;
+        status.textContent = `${visible} ${visible === 1 ? "place" : "places"} shown.`;
+      }
+    }
+
+    const layerFilter = (isOsm: boolean) => {
+      const parts: unknown[] = [["==", ["get", "osm"], isOsm]];
+      if (activeCategory !== ALL_CATEGORIES) {
+        parts.push(["==", ["get", "category"], activeCategory]);
+      }
+      for (const t of activeTags) parts.push(["in", t, ["get", "tags"]]);
+      return (parts.length === 1 ? parts[0] : ["all", ...parts]) as maplibregl.FilterSpecification;
+    };
+    const applyFilter = () => {
+      if (activeMap?.getLayer("place-points") && activeMap.getLayer("osm-points")) {
+        activeMap.setFilter("place-points", layerFilter(false));
+        activeMap.setFilter("osm-points", layerFilter(true));
+      }
+      renderList(activeMap ?? undefined);
+    };
+    for (const chip of categoryChips) {
+      chip.addEventListener("click", () => {
+        activeCategory = chip.dataset.category ?? ALL_CATEGORIES;
+        for (const c of categoryChips) c.setAttribute("aria-pressed", String(c === chip));
+        applyFilter();
+      });
+    }
+    for (const chip of tagChips) {
+      chip.addEventListener("click", () => {
+        const t = chip.dataset.tag ?? "";
+        if (activeTags.has(t)) activeTags.delete(t);
+        else activeTags.add(t);
+        chip.setAttribute("aria-pressed", String(activeTags.has(t)));
+        applyFilter();
+      });
+    }
+
+    const flushPendingFocus = () => {
+      if (!activeMap || !pendingFocus) return;
+      const focus = pendingFocus;
+      pendingFocus = null;
+      focus();
+    };
+    function startMap() {
+      if (started) return;
+      mapEl.classList.add("map-loading");
+      const loadButton = mapEl.querySelector<HTMLButtonElement>("[data-map-load]");
+      if (loadButton) loadButton.hidden = true;
+      void init().catch(() => {
+        started = false;
+        mapEl.classList.remove("map-loading");
+        pendingFocus = null;
+        if (loadButton) loadButton.hidden = false;
+        if (status) status.textContent = "Map could not be loaded. Place details remain available.";
+      });
     }
 
     async function init() {
-      const mlgl = await import("maplibre-gl");
+      if (started) return;
+      started = true;
+      const mlgl = await loadMaplibre();
       ml = mlgl;
-      await import("maplibre-gl/dist/maplibre-gl.css");
 
       const map = new mlgl.Map({
         container: mapEl,
@@ -251,13 +394,19 @@ const tags = placeTags(places);
       });
       map.addControl(new mlgl.AttributionControl({ compact: true }), "bottom-right");
       map.addControl(new mlgl.NavigationControl({ showCompass: false }), "top-right");
-      map.getCanvas().setAttribute("aria-label", "Map of places in this city.");
+      map.getCanvas().setAttribute("tabindex", "0");
+      map.getCanvas().setAttribute("role", "application");
+      map.getCanvas().setAttribute(
+        "aria-label",
+        "Interactive map of places. Use arrow keys to pan and plus or minus to zoom. The adjacent place list provides every place and website link.",
+      );
 
       window.addEventListener("tp:theme", () => {
         map.setStyle(`${base}styles/map-${theme()}.json`);
       });
 
       map.on("load", () => {
+        mapEl.classList.remove("map-loading");
         skeleton?.classList.add("done");
         map.addSource("places", {
           type: "geojson",
@@ -311,7 +460,7 @@ const tags = placeTags(places);
             const coords = (f.geometry as GeoJSON.Point).coordinates.slice() as [number, number];
             new mlgl.Popup()
               .setLngLat(coords)
-              .setText(`${p.name} — ${PLACE_CATEGORY_LABELS[p.category]}${isOsm ? " (OSM)" : ""}`)
+              .setDOMContent(popupContent(p.name, PLACE_CATEGORY_LABELS[p.category], isOsm))
               .addTo(map);
           });
           map.on("mouseenter", layerId, () => {
@@ -322,51 +471,13 @@ const tags = placeTags(places);
           });
         }
 
-        const layerFilter = (isOsm: boolean) => {
-          const parts: unknown[] = [["==", ["get", "osm"], isOsm]];
-          if (activeCategory !== ALL_CATEGORIES) parts.push(["==", ["get", "category"], activeCategory]);
-          if (!isOsm) for (const t of activeTags) parts.push(["in", t, ["get", "tags"]]);
-          return (parts.length === 1 ? parts[0] : ["all", ...parts]) as maplibregl.FilterSpecification;
-        };
-        const applyFilter = () => {
-          map.setFilter("place-points", layerFilter(false));
-          map.setFilter("osm-points", layerFilter(true));
-          renderList(map);
-        };
-        for (const chip of categoryChips) {
-          chip.addEventListener("click", () => {
-            activeCategory = chip.dataset.category ?? ALL_CATEGORIES;
-            for (const c of categoryChips) c.setAttribute("aria-pressed", String(c === chip));
-            applyFilter();
-          });
-        }
-        for (const chip of tagChips) {
-          chip.addEventListener("click", () => {
-            const t = chip.dataset.tag ?? "";
-            if (activeTags.has(t)) activeTags.delete(t);
-            else activeTags.add(t);
-            chip.setAttribute("aria-pressed", String(activeTags.has(t)));
-            applyFilter();
-          });
-        }
-        renderList(map);
+        activeMap = map;
+        applyFilter();
+        flushPendingFocus();
       });
     }
 
     renderList();
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver(
-        (entries) => {
-          if (entries.some((en) => en.isIntersecting)) {
-            void init();
-            io.disconnect();
-          }
-        },
-        { rootMargin: "200px" },
-      );
-      io.observe(mapEl);
-    } else {
-      void init();
-    }
+    mapEl.querySelector<HTMLButtonElement>("[data-map-load]")?.addEventListener("click", startMap);
   }
 </script>

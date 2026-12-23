@@ -21,6 +21,23 @@ jobs:
       - name: Run built-site regressions
         run: npm run test:playwright
 
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run mobile Lighthouse CI
+        run: |
+          export CHROME_PATH="$(node -p "require('playwright').chromium.executablePath()")"
+          npm run lighthouse
+
   link-check:
     runs-on: ubuntu-latest
     steps:
@@ -56,12 +73,19 @@ jobs:
           tar xzf /tmp/lychee.tar.gz -C /tmp
           echo "/tmp/lychee-x86_64-unknown-linux-gnu" >> "${GITHUB_PATH}"
       - name: Run lychee (JSON report)
+        id: lychee
         if: steps.changed.outputs.count != '0'
-        continue-on-error: true
+        env:
+          CHANGED_FILES: ${{ steps.changed.outputs.files }}
         run: |
+          set +e
           lychee --verbose --no-progress --max-retries 5 --retry-wait-time 5 --timeout 45 \
             --accept '200..=299' --format json --output /tmp/lychee-report.json \
-            ${{ steps.changed.outputs.files }}
+            ${CHANGED_FILES}
+          echo "exitcode=$?" >> "${GITHUB_OUTPUT}"
+          exit 0
       - name: Report link check results
         if: steps.changed.outputs.count != '0'
+        env:
+          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exitcode }}
         run: node scripts/link-report.mjs /tmp/lychee-report.json

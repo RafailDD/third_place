@@ -10,9 +10,10 @@ interface Props {
   description?: string;
   cityId?: string;
   cityName?: string;
+  noindex?: boolean;
 }
 
-const { title, description = "A free, global map of third places: cafés, libraries, parks, community spaces and local event agendas.", cityId, cityName } = Astro.props;
+const { title, description = "A free, global map of third places: cafés, libraries, parks, community spaces and local event agendas.", cityId, cityName, noindex = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 if (!Astro.site) throw new Error("Absolute SEO URLs require `site` in astro.config.mjs");
 const site = Astro.site;
@@ -21,7 +22,7 @@ const alternates = alternateLinks(site, base, Astro.url.pathname);
 const homeUrl = absoluteUrl(site, base, "/");
 const socialImage = absoluteUrl(site, base, socialImagePath(cityId));
 const socialImageAlt = cityName ? `${cityName} — Third Places` : "Third Places — find a third place in any city";
-const robots = robotsForPath(base, Astro.url.pathname);
+const robots = noindex ? "noindex, nofollow" : robotsForPath(base, Astro.url.pathname);
 const jsonLd = serializeStructuredData(structuredData({
   title,
   description,
@@ -63,6 +64,8 @@ const ogLocaleAlternates = { fr: "fr_FR", es: "es_ES", de: "de_DE", it: "it_IT",
     <meta name="theme-color" content="#f6efe3" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="manifest" href={`${base}manifest.webmanifest`} />
+    <link rel="apple-touch-icon" href={`${base}icons/apple-touch-icon.png`} />
     <link
       rel="preload"
       href={`${base}fonts/inter-latin-400.woff2`}
@@ -203,6 +206,29 @@ const ogLocaleAlternates = { fr: "fr_FR", es: "es_ES", de: "de_DE", it: "it_IT",
         window.dispatchEvent(new CustomEvent("tp:theme", { detail: { theme: next } }));
       });
       sync();
+    </script>
+    <script is:inline define:vars={{ base }}>
+      (function () {
+        if (!("serviceWorker" in navigator)) return;
+        window.addEventListener("load", async function () {
+          try {
+            const registration = await navigator.serviceWorker.register(base + "sw.js", {
+              scope: base,
+            });
+            await registration.update().catch(function () {});
+            const ready = await navigator.serviceWorker.ready;
+            const worker = navigator.serviceWorker.controller || ready.active;
+            if (!worker) return;
+            worker.postMessage({
+              type: "CACHE_VISIT",
+              url: window.location.href,
+              resources: performance.getEntriesByType("resource").map(function (entry) {
+                return entry.name;
+              }),
+            });
+          } catch {}
+        });
+      })();
     </script>
   </body>
 </html>

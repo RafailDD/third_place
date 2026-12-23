@@ -7,12 +7,12 @@
   "links": [
     {
       "title": "Denver Public Library — Events calendar",
-      "url": "https://www.denverlibrary.org/events/",
+      "url": "https://denverlibrary.libcal.com/calendar",
       "type": "events",
       "language": "en",
       "description": "Events calendar of the Denver Public Library: workshops, story times, talks and community programs.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Denver",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Denver.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Colorado Nonprofit Association",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Statewide association of Colorado nonprofits, with a member directory covering Denver organizations.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Denver Public Library",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "The Denver library network: catalogue, opening hours and addresses of all branches.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "CU Boulder — Student Organizations directory",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Directory of student organizations at the University of Colorado Boulder.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Denver",
@@ -57,16 +57,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Denver.",
       "free": true,
-      "verified": "2026-12-18"
-    },
-    {
-      "title": "Volunteers for Outdoor Colorado",
-      "url": "https://www.voc.org/",
-      "type": "volunteering",
-      "language": "en",
-      "description": "Volunteer stewardship opportunities for Colorado's parks and trails, based in Denver.",
-      "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "VOC — Volunteer opportunities",
@@ -75,7 +66,16 @@
       "language": "en",
       "description": "Current volunteer projects with Volunteers for Outdoor Colorado in the Denver area.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Upcoming Events — City and County of Denver",
+      "url": "https://www.denvergov.org/Events-directory",
+      "type": "official",
+      "language": "en",
+      "description": "Official events directory of the City and County of Denver: city-sponsored events and calendars.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

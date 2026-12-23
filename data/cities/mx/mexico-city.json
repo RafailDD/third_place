@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Official national cultural agenda of the Secretaría de Cultura; filter by Ciudad de México for concerts, exhibitions and festivals.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Mexico City — Things to Do",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Curated agenda of the best events, festivals and attractions in Mexico City.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Chilango — Ciudad de México",
@@ -30,16 +30,16 @@
       "language": "es",
       "description": "Long-running Mexico City magazine with news, restaurants and cultural events in the capital.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Mexico City",
-      "url": "https://www.meetup.com/find/?location=Mexico+City%2C+Mexico",
+      "url": "https://www.meetup.com/find/mx--mexico-city/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Mexico City.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Red de Bibliotecas Públicas de la CDMX",
@@ -48,7 +48,7 @@
       "language": "es",
       "description": "The network of 200+ public libraries across the 16 alcaldías of Mexico City.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Cultura UNAM — agenda cultural",
@@ -57,7 +57,7 @@
       "language": "es",
       "description": "Cultural agenda of the National Autonomous University of Mexico: exhibitions, theatre, music and talks, many free.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Mexico City",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Mexico City.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "EnCausa — plataforma de voluntariado",
@@ -75,7 +75,7 @@
       "language": "es",
       "description": "Mexican volunteering platform: find a cause and sign up for volunteer opportunities, including in Mexico City.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -12,7 +12,8 @@
       "language": "en",
       "description": "Official events page of the Lagos State Government portal.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-18",
+      "status": "broken"
     },
     {
       "title": "AllEvents — Lagos",
@@ -21,7 +22,7 @@
       "language": "en",
       "description": "Upcoming events in Lagos: concerts, parties, conferences, performances and exhibitions.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Lagos",
@@ -30,7 +31,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Lagos.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "NGO Directory by State — NNNGO",
@@ -39,7 +40,7 @@
       "language": "en",
       "description": "Directory of Nigerian NGOs and civil society organisations, filterable by state including Lagos.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "British Council Nigeria",
@@ -48,7 +49,7 @@
       "language": "en",
       "description": "British Council office in Lagos (Ikoyi) with library, study and English-language resources.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "National Association of Nigerian Students (NANS)",
@@ -57,7 +58,7 @@
       "language": "en",
       "description": "Apex student association representing Nigerian students nationwide, with campus chapters in Lagos.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Lagos",
@@ -66,7 +67,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Lagos.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "UN Volunteers in Nigeria — UNDP",
@@ -75,7 +76,25 @@
       "language": "en",
       "description": "United Nations Volunteer opportunities based in Nigeria, including Lagos.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Become a Volunteer — Lagos Food Bank",
+      "url": "https://lagosfoodbank.org/become-a-volunteer/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteering with the Lagos Food Bank Initiative: how to support food distribution and community programmes in Lagos.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Teach For Nigeria — fellowship and volunteering",
+      "url": "https://teachfornigeria.org/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Teach For Nigeria fellowship and volunteering opportunities with the Lagos-based education nonprofit.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

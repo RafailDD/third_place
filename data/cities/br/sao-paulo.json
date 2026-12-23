@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Ultimate guide to where to go, eat and sleep in São Paulo, with a curated events agenda.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "VEJA SÃO PAULO",
@@ -21,16 +21,16 @@
       "language": "pt",
       "description": "Long-running São Paulo magazine with culture, concerts and city events coverage.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in São Paulo",
-      "url": "https://www.meetup.com/find/?location=Sao+Paulo%2C+Brazil",
+      "url": "https://www.meetup.com/find/br--sao-paulo/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in São Paulo.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Cadastro Único de Entidades (CENTS) — Prefeitura de São Paulo",
@@ -39,16 +39,16 @@
       "language": "pt",
       "description": "The City of São Paulo's unified registry of partner civil society organizations (terceiro setor).",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliotecas — Secretaria Municipal de Cultura e Economia Criativa",
-      "url": "https://www2.prefeitura.sp.gov.br/web/cultura/w/bibliotecas/",
+      "url": "https://prefeitura.sp.gov.br/web/cultura/bibliotecas/",
       "type": "libraries",
       "language": "pt",
       "description": "The Sistema Municipal de Bibliotecas: 54 public libraries across São Paulo with addresses and hours.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Eventos — Jornal da USP",
@@ -57,7 +57,7 @@
       "language": "pt",
       "description": "Events agenda of the University of São Paulo's newspaper, covering campus and city cultural life.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations São Paulo",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in São Paulo.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Atados — plataforma de voluntariado em São Paulo",
@@ -75,7 +75,25 @@
       "language": "pt",
       "description": "Brazilian volunteering platform: browse and join volunteer projects in São Paulo.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "SP Mais Cultura — agenda cultural da Prefeitura de São Paulo",
+      "url": "https://spmaiscultura.prefeitura.sp.gov.br/",
+      "type": "official",
+      "language": "pt",
+      "description": "Official cultural agenda platform of the City of São Paulo (Prefeitura): cultural programmes and events across the city (page in Portuguese).",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Agenda — Secretaria Municipal de Cultura de São Paulo",
+      "url": "https://prefeitura.sp.gov.br/web/cultura/acesso_a_informacao/agenda",
+      "type": "events",
+      "language": "pt",
+      "description": "Events agenda of the São Paulo Municipal Secretariat of Culture (page in Portuguese).",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

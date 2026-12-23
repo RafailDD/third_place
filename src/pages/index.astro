@@ -2,12 +2,14 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WorldMap from "../components/WorldMap.astro";
 import CitySearch from "../components/CitySearch.astro";
+import NearMeButton from "../components/city/NearMeButton.astro";
 import Landing from "../components/landing/Landing.astro";
 import { computeLandingStats } from "../components/landing/stats";
-import { loadCuratedCityFiles } from "../lib/cities";
+import { countDedupedOsmPlaces, loadCuratedCityFiles } from "../lib/cities";
 import { computeSiteStats, pickFeaturedCities } from "../lib/stats";
 import { countryCodeToFlag } from "../lib/flags";
 import { UI_ICONS } from "../lib/icons";
+import { formatNumber } from "../i18n/translate";
 
 const base = import.meta.env.BASE_URL;
 const files = loadCuratedCityFiles();
@@ -20,8 +22,9 @@ const mapCities = files.map((f) => ({
   nLinks: f.city.links.length,
   nPlaces: f.city.places.length,
 }));
-const stats = computeSiteStats(files.map((f) => f.city));
-const landingStats = computeLandingStats(files.map((f) => f.city));
+const osmPlaces = countDedupedOsmPlaces(files);
+const stats = computeSiteStats(files.map((f) => f.city), osmPlaces);
+const landingStats = computeLandingStats(files.map((f) => f.city), osmPlaces);
 const featured = pickFeaturedCities(files.map((f) => f.city), 6);
 ---
 
@@ -32,6 +35,7 @@ const featured = pickFeaturedCities(files.map((f) => f.city), 6);
     <div class="map-overlay">
       <CitySearch />
       <div class="home-actions">
+        <NearMeButton />
         <button id="city-list-toggle" class="pill-btn" type="button" aria-expanded="false" aria-controls="city-list" data-i18n-source="Cities">
           <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
             <path fill="currentColor" d={UI_ICONS.list} />
@@ -73,22 +77,26 @@ const featured = pickFeaturedCities(files.map((f) => f.city), 6);
         ))}
       </div>
       <div class="stats-strip" aria-label="Site statistics" data-i18n-aria-label-source="Site statistics">
-        <div class="stat"><b>{stats.cities}</b><span data-i18n-source="cities">cities</span></div>
-        <div class="stat"><b>{stats.links}</b><span data-i18n-source="links">links</span></div>
-        <div class="stat"><b>{stats.places}</b><span data-i18n-source="places">places</span></div>
+        <div class="stat"><b data-i18n-number={stats.cities}>{formatNumber(stats.cities, "en")}</b><span data-i18n-source="cities">cities</span></div>
+        <div class="stat"><b data-i18n-number={stats.links}>{formatNumber(stats.links, "en")}</b><span data-i18n-source="links">links</span></div>
+        <div class="stat"><b data-i18n-number={stats.places}>{formatNumber(stats.places, "en")}</b><span data-i18n-source="places">places</span></div>
       </div>
     </div>
   </div>
   <script>
     const toggle = document.getElementById("city-list-toggle");
     const list = document.getElementById("city-list");
-    toggle?.addEventListener("click", () => {
-      const open = list?.hasAttribute("hidden") ?? false;
-      if (list) {
-        if (open) list.removeAttribute("hidden");
-        else list.setAttribute("hidden", "");
-      }
+    const setListOpen = (open: boolean) => {
+      if (list) list.hidden = !open;
       toggle?.setAttribute("aria-expanded", String(open));
+    };
+    toggle?.addEventListener("click", () => {
+      setListOpen(list?.hasAttribute("hidden") ?? false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !list || list.hasAttribute("hidden")) return;
+      setListOpen(false);
+      toggle?.focus();
     });
 
     // Featured chips fly the map to the city, then open its page.

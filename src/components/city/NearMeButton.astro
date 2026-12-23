@@ -1,0 +1,69 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+
+<div class="near-me" data-near-me data-base={base}>
+  <button class="btn btn-ghost" type="button" data-near-me-button>Near me</button>
+  <p class="near-me-copy">Your location is used only in this browser and is never stored or sent by Third Places.</p>
+  <p role="status" aria-live="polite" data-near-me-status></p>
+</div>
+
+<script>
+  import { nearestCities, type LocatedCity } from "./nearest";
+  import type { CuratedCityRef } from "../../lib/search";
+
+  const root = document.querySelector<HTMLElement>("[data-near-me]");
+  const button = root?.querySelector<HTMLButtonElement>("[data-near-me-button]");
+  const status = root?.querySelector<HTMLElement>("[data-near-me-status]");
+  button?.addEventListener("click", () => {
+    if (!root || !button || !navigator.geolocation) {
+      if (status) status.textContent = "Location is not available in this browser.";
+      return;
+    }
+    button.disabled = true;
+    if (status) status.textContent = "Finding the nearest curated city…";
+    navigator.geolocation.getCurrentPosition(
+      async (position) => {
+        try {
+          const response = await fetch(`${root.dataset.base ?? "/"}curated-cities.json`);
+          if (!response.ok) throw new Error("City data unavailable");
+          const cities = (await response.json()) as CuratedCityRef[];
+          const located = cities.filter(
+            (city): city is CuratedCityRef & LocatedCity =>
+              typeof city.lat === "number" && typeof city.lon === "number",
+          );
+          const nearest = nearestCities(
+            position.coords.latitude,
+            position.coords.longitude,
+            located,
+          )[0];
+          if (!nearest) throw new Error("No curated cities");
+          window.location.href = `${root.dataset.base ?? "/"}city/${nearest.cc}/${nearest.slug}/`;
+        } catch {
+          if (status) status.textContent = "The nearest city could not be loaded. Please try again.";
+          button.disabled = false;
+        }
+      },
+      () => {
+        if (status) status.textContent = "Location permission was not granted. You can still search for a city.";
+        button.disabled = false;
+      },
+      { enableHighAccuracy: false, timeout: 10000, maximumAge: 0 },
+    );
+  });
+</script>
+
+<style>
+  .near-me {
+    display: grid;
+    gap: var(--s-1);
+    justify-items: start;
+  }
+  .near-me-copy,
+  .near-me p {
+    max-width: 24rem;
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+  }
+</style>

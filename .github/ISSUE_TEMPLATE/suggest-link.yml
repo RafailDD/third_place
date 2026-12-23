@@ -1,0 +1,77 @@
+name: Suggest a link
+description: Suggest a useful city or country-level resource
+title: "Suggest a link: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve Third Places. The owner reviews every submission; nothing is published until the approved pull request is merged."
+  - type: input
+    id: country-code
+    attributes:
+      label: Country code
+      description: Two-letter ISO country code, for example FR.
+      placeholder: FR
+    validations:
+      required: true
+  - type: input
+    id: city-slug
+    attributes:
+      label: City slug (optional for country-level links)
+      description: The data file slug, for example lyon. Leave blank for a national resource.
+      placeholder: lyon
+    validations:
+      required: false
+  - type: input
+    id: link-title
+    attributes:
+      label: Link title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      placeholder: https://example.org/useful-resource
+    validations:
+      required: true
+  - type: dropdown
+    id: link-type
+    attributes:
+      label: Link type
+      options:
+        - events
+        - community
+        - official
+        - associations
+        - libraries
+        - students
+        - expats
+        - volunteering
+        - other
+    validations:
+      required: true
+  - type: input
+    id: language-code
+    attributes:
+      label: Language code
+      description: ISO 639 code, for example en or fr.
+      placeholder: en
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One neutral sentence explaining why this resource is useful.
+    validations:
+      required: true
+  - type: dropdown
+    id: free
+    attributes:
+      label: Free to access
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true

@@ -1,0 +1,47 @@
+name: Report a broken or wrong link
+description: Report a published resource that needs attention
+title: "Report a broken or wrong link: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting a problem. The owner reviews every report before any data changes are merged."
+  - type: input
+    id: country-code
+    attributes:
+      label: Country code
+      placeholder: FR
+    validations:
+      required: true
+  - type: input
+    id: city-slug
+    attributes:
+      label: City slug (optional for country-level links)
+      placeholder: lyon
+    validations:
+      required: false
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: The exact published URL that needs attention.
+      placeholder: https://example.org/resource
+    validations:
+      required: true
+  - type: dropdown
+    id: report-type
+    attributes:
+      label: Report type
+      options:
+        - Broken link
+        - Wrong or outdated link
+    validations:
+      required: true
+  - type: input
+    id: correct-url
+    attributes:
+      label: Correct URL (optional)
+      description: Required for a wrong or outdated link when you know the replacement.
+      placeholder: https://example.org/new-resource
+    validations:
+      required: false

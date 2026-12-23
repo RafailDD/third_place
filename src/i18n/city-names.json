@@ -1,0 +1,912 @@
+{
+  "ae/dubai": {
+    "fr": "Dubaï",
+    "es": "Dubái",
+    "de": "Dubai",
+    "it": "Dubai",
+    "pt": "Dubai",
+    "el": "Ντουμπάι"
+  },
+  "ar/buenos-aires": {
+    "fr": "Buenos Aires",
+    "es": "Buenos Aires",
+    "de": "Buenos Aires",
+    "it": "Buenos Aires",
+    "pt": "Buenos Aires",
+    "el": "Μπουένος Άιρες"
+  },
+  "at/vienna": {
+    "fr": "Vienne",
+    "es": "Viena",
+    "de": "Wien",
+    "it": "Vienna",
+    "pt": "Viena",
+    "el": "Βιέννη"
+  },
+  "au/brisbane": {
+    "fr": "Brisbane",
+    "es": "Brisbane",
+    "de": "Brisbane",
+    "it": "Brisbane",
+    "pt": "Brisbane",
+    "el": "Μπρίσμπεϊν"
+  },
+  "au/melbourne": {
+    "fr": "Melbourne",
+    "es": "Melbourne",
+    "de": "Melbourne",
+    "it": "Melbourne",
+    "pt": "Melbourne",
+    "el": "Μελβούρνη"
+  },
+  "au/perth": {
+    "fr": "Perth",
+    "es": "Perth",
+    "de": "Perth",
+    "it": "Perth",
+    "pt": "Perth",
+    "el": "Περθ"
+  },
+  "au/sydney": {
+    "fr": "Sydney",
+    "es": "Sídney",
+    "de": "Sydney",
+    "it": "Sydney",
+    "pt": "Sydney",
+    "el": "Σίδνεϋ"
+  },
+  "be/antwerp": {
+    "fr": "Anvers",
+    "es": "Amberes",
+    "de": "Antwerpen",
+    "it": "Anversa",
+    "pt": "Antuérpia",
+    "el": "Αμβέρσα"
+  },
+  "be/brussels": {
+    "fr": "Bruxelles",
+    "es": "Bruselas",
+    "de": "Brüssel",
+    "it": "Bruxelles",
+    "pt": "Bruxelas",
+    "el": "Βρυξέλλες"
+  },
+  "bg/sofia": {
+    "fr": "Sofia",
+    "es": "Sofía",
+    "de": "Sofia",
+    "it": "Sofia",
+    "pt": "Sófia",
+    "el": "Σόφια"
+  },
+  "br/rio-de-janeiro": {
+    "fr": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "de": "Rio de Janeiro",
+    "it": "Rio de Janeiro",
+    "pt": "Rio de Janeiro",
+    "el": "Ρίο ντε Τζανέιρο"
+  },
+  "br/sao-paulo": {
+    "fr": "São Paulo",
+    "es": "São Paulo",
+    "de": "São Paulo",
+    "it": "San Paolo",
+    "pt": "São Paulo",
+    "el": "Σάο Πάολο"
+  },
+  "ca/montreal": {
+    "fr": "Montréal",
+    "es": "Montreal",
+    "de": "Montreal",
+    "it": "Montréal",
+    "pt": "Montreal",
+    "el": "Μοντρεαλ"
+  },
+  "ca/toronto": {
+    "fr": "Toronto",
+    "es": "Toronto",
+    "de": "Toronto",
+    "it": "Toronto",
+    "pt": "Toronto",
+    "el": "Τορόντο"
+  },
+  "ca/vancouver": {
+    "fr": "Vancouver",
+    "es": "Vancouver",
+    "de": "Vancouver",
+    "it": "Vancouver",
+    "pt": "Vancôver",
+    "el": "Βανκούβερ"
+  },
+  "ch/geneva": {
+    "fr": "Genève",
+    "es": "Ginebra",
+    "de": "Genf",
+    "it": "Ginevra",
+    "pt": "Genebra",
+    "el": "Γενέβη"
+  },
+  "ch/zurich": {
+    "fr": "Zurich",
+    "es": "Zúrich",
+    "de": "Zürich",
+    "it": "Zurigo",
+    "pt": "Zurique",
+    "el": "Ζυρίχη"
+  },
+  "cl/santiago": {
+    "fr": "Santiago",
+    "es": "Santiago de Chile",
+    "de": "Santiago",
+    "it": "Santiago del Cile",
+    "pt": "Santiago do Chile",
+    "el": "Σαντιάγο"
+  },
+  "co/bogota": {
+    "fr": "Bogota",
+    "es": "Bogotá",
+    "de": "Bogota",
+    "it": "Bogotá",
+    "pt": "Bogotá",
+    "el": "Μπογκοτά"
+  },
+  "co/medellin": {
+    "fr": "Medellín",
+    "es": "Medellín",
+    "de": "Medellín",
+    "it": "Medellín",
+    "pt": "Medelim",
+    "el": "Μεδεγίν"
+  },
+  "cy/nicosia": {
+    "fr": "Nicosie",
+    "es": "Nicosia",
+    "de": "Nikosia",
+    "it": "Nicosia",
+    "pt": "Nicósia",
+    "el": "Λευκωσία"
+  },
+  "cz/prague": {
+    "fr": "Prague",
+    "es": "Praga",
+    "de": "Prag",
+    "it": "Praga",
+    "pt": "Praga",
+    "el": "Πράγα"
+  },
+  "de/berlin": {
+    "fr": "Berlin",
+    "es": "Berlín",
+    "de": "Berlin",
+    "it": "Berlino",
+    "pt": "Berlim",
+    "el": "Βερολίνο"
+  },
+  "de/cologne": {
+    "fr": "Cologne",
+    "es": "Colonia",
+    "de": "Köln",
+    "it": "Colonia",
+    "pt": "Colônia",
+    "el": "Κολωνία"
+  },
+  "de/frankfurt": {
+    "fr": "Francfort-sur-le-Main",
+    "es": "Fráncfort del Meno",
+    "de": "Frankfurt am Main",
+    "it": "Francoforte sul Meno",
+    "pt": "Frankfurt am Main",
+    "el": "Φρανκφούρτη"
+  },
+  "de/hamburg": {
+    "fr": "Hambourg",
+    "es": "Hamburgo",
+    "de": "Hamburg",
+    "it": "Amburgo",
+    "pt": "Hamburgo",
+    "el": "Αμβούργο"
+  },
+  "de/munich": {
+    "fr": "Munich",
+    "es": "Múnich",
+    "de": "München",
+    "it": "Monaco di Baviera",
+    "pt": "Munique",
+    "el": "Μόναχο"
+  },
+  "dk/copenhagen": {
+    "fr": "Copenhague",
+    "es": "Copenhague",
+    "de": "Kopenhagen",
+    "it": "Copenaghen",
+    "pt": "Copenhaga",
+    "el": "Κοπεγχάγη"
+  },
+  "ec/quito": {
+    "fr": "Quito",
+    "es": "Quito",
+    "de": "Quito",
+    "it": "Quito",
+    "pt": "Quito",
+    "el": "Κίτο"
+  },
+  "eg/cairo": {
+    "fr": "Le Caire",
+    "es": "El Cairo",
+    "de": "Kairo",
+    "it": "Il Cairo",
+    "pt": "Cairo",
+    "el": "Κάιρο"
+  },
+  "es/barcelona": {
+    "fr": "Barcelone",
+    "es": "Barcelona",
+    "de": "Barcelona",
+    "it": "Barcellona",
+    "pt": "Barcelona",
+    "el": "Βαρκελώνη"
+  },
+  "es/bilbao": {
+    "es": "Bilbao",
+    "pt": "Bilbau",
+    "el": "Μπιλμπάο"
+  },
+  "es/madrid": {
+    "fr": "Madrid",
+    "es": "Madrid",
+    "de": "Madrid",
+    "it": "Madrid",
+    "pt": "Madrid",
+    "el": "Μαδρίτη"
+  },
+  "es/malaga": {
+    "fr": "Málaga",
+    "es": "Málaga",
+    "de": "Malaga",
+    "it": "Málaga",
+    "pt": "Málaga",
+    "el": "Μάλαγα"
+  },
+  "es/seville": {
+    "fr": "Séville",
+    "es": "Sevilla",
+    "de": "Sevilla",
+    "it": "Siviglia",
+    "pt": "Sevilha",
+    "el": "Σεβίλλη"
+  },
+  "es/valencia": {
+    "fr": "Valence",
+    "es": "Valencia",
+    "de": "Valencia",
+    "it": "Valencia",
+    "pt": "Valência",
+    "el": "Βαλένθια"
+  },
+  "fi/helsinki": {
+    "fr": "Helsinki",
+    "es": "Helsinki",
+    "de": "Helsinki",
+    "it": "Helsinki",
+    "pt": "Helsínquia",
+    "el": "Ελσίνκι"
+  },
+  "fr/bordeaux": {
+    "fr": "Bordeaux",
+    "es": "Burdeos",
+    "de": "Bordeaux",
+    "it": "Bordeaux",
+    "pt": "Bordéus",
+    "el": "Μπορντό"
+  },
+  "fr/grenoble": {
+    "fr": "Grenoble",
+    "es": "Grenoble",
+    "de": "Grenoble",
+    "it": "Grenoble",
+    "pt": "Grenoble",
+    "el": "Γκρενόμπλ"
+  },
+  "fr/lille": {
+    "fr": "Lille",
+    "es": "Lille",
+    "de": "Lille",
+    "it": "Lilla",
+    "pt": "Lille",
+    "el": "Λιλ"
+  },
+  "fr/lyon": {
+    "fr": "Lyon",
+    "es": "Lyon",
+    "de": "Lyon",
+    "it": "Lione",
+    "pt": "Lyon",
+    "el": "Λυών"
+  },
+  "fr/marseille": {
+    "fr": "Marseille",
+    "es": "Marsella",
+    "de": "Marseille",
+    "it": "Marsiglia",
+    "pt": "Marselha",
+    "el": "Μασσαλία"
+  },
+  "fr/montpellier": {
+    "fr": "Montpellier",
+    "es": "Montpellier",
+    "de": "Montpellier",
+    "it": "Montpellier",
+    "pt": "Montpellier",
+    "el": "Μονπελιέ"
+  },
+  "fr/nantes": {
+    "fr": "Nantes",
+    "es": "Nantes",
+    "de": "Nantes",
+    "it": "Nantes",
+    "pt": "Nantes",
+    "el": "Νάντη"
+  },
+  "fr/paris": {
+    "fr": "Paris",
+    "es": "París",
+    "de": "Paris",
+    "it": "Parigi",
+    "pt": "Paris",
+    "el": "Παρίσι"
+  },
+  "fr/rennes": {
+    "fr": "Rennes",
+    "es": "Rennes",
+    "de": "Rennes",
+    "it": "Rennes",
+    "pt": "Rennes",
+    "el": "Ρεν"
+  },
+  "fr/strasbourg": {
+    "fr": "Strasbourg",
+    "es": "Estrasburgo",
+    "de": "Straßburg",
+    "it": "Strasburgo",
+    "pt": "Estrasburgo",
+    "el": "Στρασβούργο"
+  },
+  "fr/toulouse": {
+    "fr": "Toulouse",
+    "es": "Tolosa",
+    "de": "Toulouse",
+    "it": "Tolosa",
+    "pt": "Toulouse",
+    "el": "Τουλούζη"
+  },
+  "gb/edinburgh": {
+    "fr": "Édimbourg",
+    "es": "Edimburgo",
+    "de": "Edinburgh",
+    "it": "Edimburgo",
+    "pt": "Edimburgo",
+    "el": "Εδιμβούργο"
+  },
+  "gb/london": {
+    "fr": "Londres",
+    "es": "Londres",
+    "de": "London",
+    "it": "Londra",
+    "pt": "Londres",
+    "el": "Λονδίνο"
+  },
+  "gb/manchester": {
+    "fr": "Manchester",
+    "es": "Mánchester",
+    "de": "Manchester",
+    "it": "Manchester",
+    "pt": "Manchester",
+    "el": "Μάντσεστερ"
+  },
+  "gh/accra": {
+    "fr": "Accra",
+    "es": "Accra",
+    "de": "Accra",
+    "it": "Accra",
+    "pt": "Acra",
+    "el": "Άκκρα"
+  },
+  "gr/athens": {
+    "fr": "Athènes",
+    "es": "Atenas",
+    "de": "Athen",
+    "it": "Atene",
+    "pt": "Atenas",
+    "el": "Αθήνα"
+  },
+  "gr/thessaloniki": {
+    "fr": "Thessalonique",
+    "es": "Salónica",
+    "de": "Thessaloniki",
+    "it": "Salonicco",
+    "pt": "Salónica",
+    "el": "Θεσσαλονίκη"
+  },
+  "hk/hong-kong": {
+    "fr": "Hong Kong",
+    "es": "Hong Kong",
+    "de": "Hongkong",
+    "it": "Hong Kong",
+    "pt": "Victoria",
+    "el": "Hong Kong"
+  },
+  "hr/zagreb": {
+    "fr": "Zagreb",
+    "es": "Zagreb",
+    "de": "Zagreb",
+    "it": "Zagabria",
+    "pt": "Zagreb",
+    "el": "Ζάγκρεμπ"
+  },
+  "hu/budapest": {
+    "fr": "Budapest",
+    "es": "Budapest",
+    "de": "Budapest",
+    "it": "Budapest",
+    "pt": "Budapeste",
+    "el": "Βουδαπέστη"
+  },
+  "id/jakarta": {
+    "fr": "Jakarta",
+    "es": "Yakarta",
+    "de": "Jakarta",
+    "it": "Giacarta",
+    "pt": "Jakarta",
+    "el": "Τζακάρτα"
+  },
+  "ie/dublin": {
+    "fr": "Dublin",
+    "es": "Dublín",
+    "de": "Dublin",
+    "it": "Dublino",
+    "pt": "Dublin",
+    "el": "Δουβλίνο"
+  },
+  "il/tel-aviv": {
+    "fr": "Tel-Aviv",
+    "es": "Tel Aviv",
+    "de": "Tel Aviv",
+    "it": "Tel Aviv",
+    "pt": "Tel Aviv",
+    "el": "Τελ Αβίβ"
+  },
+  "in/bengaluru": {
+    "fr": "Bangalore",
+    "es": "Bengaluru",
+    "de": "Bengaluru",
+    "it": "Bengaluru",
+    "pt": "Bengaluru",
+    "el": "Μπανγκαλόρ"
+  },
+  "in/delhi": {
+    "fr": "Delhi",
+    "es": "Delhi",
+    "de": "Delhi",
+    "pt": "Deli",
+    "el": "Δελχί"
+  },
+  "in/mumbai": {
+    "fr": "Mumbai",
+    "es": "Mumbai",
+    "de": "Mumbai",
+    "it": "Mumbai",
+    "pt": "Mumbai",
+    "el": "Βομβάη"
+  },
+  "is/reykjavik": {
+    "fr": "Reykjavik",
+    "es": "Reikiavik",
+    "de": "Reykjavík",
+    "it": "Reykjavík",
+    "pt": "Reiquiavique",
+    "el": "Ρέικιαβικ"
+  },
+  "it/bologna": {
+    "fr": "Bologne",
+    "es": "Bolonia",
+    "de": "Bologna",
+    "it": "Bologna",
+    "pt": "Bolonha"
+  },
+  "it/florence": {
+    "fr": "Florence",
+    "es": "Florencia",
+    "de": "Florenz",
+    "it": "Firenze",
+    "pt": "Florença",
+    "el": "Φλωρεντία"
+  },
+  "it/milan": {
+    "fr": "Milan",
+    "es": "Milán",
+    "de": "Mailand",
+    "it": "Milano",
+    "pt": "Milão"
+  },
+  "it/naples": {
+    "fr": "Naples",
+    "es": "Nápoles",
+    "de": "Neapel",
+    "it": "Napoli",
+    "pt": "Nápoles",
+    "el": "Νάπολη"
+  },
+  "it/rome": {
+    "fr": "Rome",
+    "es": "Roma",
+    "de": "Rom",
+    "it": "Roma",
+    "pt": "Roma",
+    "el": "Ρώμη"
+  },
+  "it/turin": {
+    "fr": "Turin",
+    "es": "Turín",
+    "de": "Turin",
+    "it": "Torino",
+    "pt": "Turim",
+    "el": "Τορίνο"
+  },
+  "jo/amman": {
+    "fr": "Amman",
+    "es": "Ammán",
+    "de": "Amman",
+    "it": "Amman",
+    "pt": "Amã",
+    "el": "Αμμάν"
+  },
+  "jp/osaka": {
+    "fr": "Osaka",
+    "es": "Osaka",
+    "de": "Ōsaka",
+    "it": "Osaka",
+    "pt": "Osaka"
+  },
+  "jp/tokyo": {
+    "fr": "Tokyo",
+    "es": "Tokio",
+    "de": "Tokio",
+    "it": "Tokyo",
+    "pt": "Tóquio",
+    "el": "Τόκιο"
+  },
+  "ke/nairobi": {
+    "fr": "Nairobi",
+    "es": "Nairobi",
+    "de": "Nairobi",
+    "it": "Nairobi",
+    "pt": "Nairóbi",
+    "el": "Ναϊρόμπι"
+  },
+  "kr/seoul": {
+    "fr": "Séoul",
+    "es": "Seúl",
+    "de": "Seoul",
+    "it": "Seul",
+    "pt": "Seul",
+    "el": "Σεούλ"
+  },
+  "lu/luxembourg": {
+    "fr": "Luxembourg",
+    "es": "Luxemburgo",
+    "de": "Luxemburg",
+    "it": "Lussemburgo",
+    "pt": "Luxemburgo",
+    "el": "Λουξεμβούργο"
+  },
+  "ma/casablanca": {
+    "fr": "Casablanca",
+    "es": "Casablanca",
+    "de": "Casablanca",
+    "it": "Casablanca",
+    "pt": "Casablanca",
+    "el": "Καζαμπλάνκα"
+  },
+  "mx/guadalajara": {
+    "fr": "Guadalajara",
+    "es": "Guadalajara",
+    "de": "Guadalajara",
+    "it": "Guadalajara",
+    "pt": "Guadalajara",
+    "el": "Γουαδαλαχάρα"
+  },
+  "mx/mexico-city": {
+    "fr": "Mexico",
+    "es": "Ciudad de México",
+    "de": "Mexiko-Stadt",
+    "it": "Città del Messico",
+    "pt": "Cidade do México",
+    "el": "Πόλη του Μεξικού"
+  },
+  "my/kuala-lumpur": {
+    "fr": "Kuala Lumpur",
+    "es": "Kuala Lumpur",
+    "de": "Kuala Lumpur",
+    "it": "Kuala Lumpur",
+    "pt": "Kuala Lumpur",
+    "el": "Κουάλα Λουμπούρ"
+  },
+  "ng/lagos": {
+    "fr": "Lagos",
+    "es": "Lagos",
+    "de": "Lagos",
+    "it": "Lagos",
+    "pt": "Lagos",
+    "el": "Λάγος"
+  },
+  "nl/amsterdam": {
+    "fr": "Amsterdam",
+    "es": "Ámsterdam",
+    "de": "Amsterdam",
+    "pt": "Amsterdã",
+    "el": "Ámsterdam"
+  },
+  "nl/rotterdam": {
+    "fr": "Rotterdam",
+    "es": "Róterdam",
+    "de": "Rotterdam",
+    "it": "Rotterdam",
+    "pt": "Roterdão",
+    "el": "Ρότερνταμ"
+  },
+  "no/oslo": {
+    "fr": "Oslo",
+    "es": "Oslo",
+    "de": "Oslo",
+    "it": "Oslo",
+    "pt": "Oslo",
+    "el": "Όσλο"
+  },
+  "nz/auckland": {
+    "fr": "Auckland",
+    "es": "Auckland",
+    "de": "Auckland",
+    "pt": "Auckland",
+    "el": "Ώκλαντ"
+  },
+  "pe/lima": {
+    "fr": "Lima",
+    "es": "Lima",
+    "de": "Lima",
+    "it": "Lima",
+    "pt": "Lima",
+    "el": "Λίμα"
+  },
+  "ph/manila": {
+    "fr": "Manille",
+    "es": "Manila",
+    "de": "Manila",
+    "it": "Manila",
+    "pt": "Manila",
+    "el": "Μανίλα"
+  },
+  "pl/krakow": {
+    "fr": "Cracovie",
+    "es": "Cracovia",
+    "de": "Krakau",
+    "it": "Cracovia",
+    "pt": "Cracóvia",
+    "el": "Κρακοβία"
+  },
+  "pl/warsaw": {
+    "fr": "Varsovie",
+    "es": "Varsovia",
+    "de": "Warschau",
+    "it": "Varsavia",
+    "pt": "Varsóvia",
+    "el": "Βαρσοβία"
+  },
+  "pt/lisbon": {
+    "fr": "Lisbonne",
+    "es": "Lisboa",
+    "de": "Lissabon",
+    "it": "Lisbona",
+    "pt": "Lisboa",
+    "el": "Λισαβώνα"
+  },
+  "pt/porto": {
+    "fr": "Porto",
+    "es": "Oporto",
+    "de": "Porto",
+    "it": "Porto",
+    "pt": "Porto",
+    "el": "Πορτο"
+  },
+  "ro/bucharest": {
+    "fr": "Bucarest",
+    "es": "Bucarest",
+    "de": "Bukarest",
+    "it": "Bucarest",
+    "pt": "Bucareste",
+    "el": "Βουκουρέστι"
+  },
+  "rs/belgrade": {
+    "fr": "Belgrade",
+    "es": "Belgrado",
+    "de": "Belgrad",
+    "it": "Belgrado",
+    "pt": "Belgrado",
+    "el": "Βελιγράδι"
+  },
+  "rw/kigali": {
+    "fr": "Kigali",
+    "es": "Kigali",
+    "de": "Kigali",
+    "it": "Kigali",
+    "pt": "Kigali",
+    "el": "Κιγκάλι"
+  },
+  "se/stockholm": {
+    "fr": "Stockholm",
+    "es": "Estocolmo",
+    "de": "Stockholm",
+    "it": "Stoccolma",
+    "pt": "Estocolmo",
+    "el": "Στοκχόλμη"
+  },
+  "sg/singapore": {
+    "fr": "Singapour",
+    "es": "Singapur",
+    "de": "Singapur",
+    "it": "Singapore",
+    "pt": "Singapura",
+    "el": "Σιγκαπούρη"
+  },
+  "si/ljubljana": {
+    "fr": "Ljubljana",
+    "es": "Liubliana",
+    "de": "Ljubljana",
+    "it": "Lubiana",
+    "pt": "Liubliana",
+    "el": "Λιουμπλιάνα"
+  },
+  "th/bangkok": {
+    "fr": "Bangkok",
+    "es": "Bangkok",
+    "de": "Bangkok",
+    "it": "Bangkok",
+    "pt": "Banguecoque",
+    "el": "Μπανγκόκ"
+  },
+  "tr/istanbul": {
+    "fr": "Istanbul",
+    "es": "Estambul",
+    "de": "Istanbul",
+    "it": "Istanbul",
+    "pt": "Istambul",
+    "el": "Ισταμπούλ"
+  },
+  "tw/taipei": {
+    "fr": "Taipei",
+    "es": "Taipéi",
+    "de": "Taipeh",
+    "it": "Taipei",
+    "pt": "Taipé",
+    "el": "Ταϊπέι"
+  },
+  "us/austin": {
+    "fr": "Austin",
+    "es": "Austin",
+    "de": "Austin",
+    "it": "Austin",
+    "pt": "Austin",
+    "el": "Ώστιν"
+  },
+  "us/boston": {
+    "fr": "Boston",
+    "es": "Boston",
+    "de": "Boston",
+    "it": "Boston",
+    "pt": "Boston",
+    "el": "Boston"
+  },
+  "us/chicago": {
+    "fr": "Chicago",
+    "es": "Chicago",
+    "de": "Chicago",
+    "it": "Chicago",
+    "pt": "Chicago",
+    "el": "Σικάγο"
+  },
+  "us/denver": {
+    "fr": "Denver",
+    "es": "Denver",
+    "de": "Denver",
+    "it": "Denver",
+    "pt": "Denver",
+    "el": "Ντένβερ"
+  },
+  "us/los-angeles": {
+    "fr": "Los Angeles",
+    "es": "Los Ángeles",
+    "de": "Los Angeles",
+    "it": "Los Angeles",
+    "pt": "Los Angeles",
+    "el": "Λος Άντζελες"
+  },
+  "us/miami": {
+    "fr": "Miami",
+    "es": "Miami",
+    "de": "Miami",
+    "it": "Miami",
+    "pt": "Miami",
+    "el": "Μαϊάμι"
+  },
+  "us/new-york": {
+    "fr": "New York",
+    "es": "Nueva York",
+    "de": "New York City",
+    "it": "New York",
+    "pt": "Nova Iorque",
+    "el": "Νέα Υόρκη"
+  },
+  "us/philadelphia": {
+    "fr": "Philadelphie",
+    "es": "Filadelfia",
+    "de": "Philadelphia",
+    "it": "Filadelfia",
+    "pt": "Filadélfia",
+    "el": "Φιλαδέλφεια"
+  },
+  "us/san-francisco": {
+    "fr": "San Francisco",
+    "es": "San Francisco",
+    "de": "San Francisco",
+    "it": "San Francisco",
+    "pt": "São Francisco",
+    "el": "Σαν Φρανσίσκο"
+  },
+  "us/seattle": {
+    "fr": "Seattle",
+    "es": "Seattle",
+    "de": "Seattle",
+    "it": "Seattle",
+    "pt": "Seattle",
+    "el": "Σιάτλ"
+  },
+  "us/washington": {
+    "fr": "Washington",
+    "es": "Washington",
+    "de": "Washington",
+    "it": "Washington",
+    "pt": "Washington",
+    "el": "Ουάσιγκτον"
+  },
+  "uy/montevideo": {
+    "fr": "Montevideo",
+    "es": "Montevideo",
+    "de": "Montevideo",
+    "it": "Montevideo",
+    "pt": "Montevidéu",
+    "el": "Μοντεβιδέο"
+  },
+  "vn/ho-chi-minh-city": {
+    "fr": "Hô Chi Minh Ville",
+    "es": "Ciudad Ho Chi Minh",
+    "de": "Ho-Chi-Minh-Stadt",
+    "it": "Ho Chi Minh",
+    "pt": "Cidade de Ho Chi Minh"
+  },
+  "za/cape-town": {
+    "fr": "Le Cap",
+    "es": "El Cabo",
+    "de": "Kapstadt",
+    "it": "Città del Capo",
+    "pt": "Cidade do Cabo",
+    "el": "Κέιπ Τάουν"
+  },
+  "za/johannesburg": {
+    "fr": "Johannesbourg",
+    "es": "Johannesburgo",
+    "de": "Johannesburg",
+    "it": "Johannesburg",
+    "pt": "Joanesburgo",
+    "el": "Γιοχάνεσμπουργκ"
+  }
+}

@@ -1,0 +1,31 @@
+---
+import LinksPanel from "../LinksPanel.astro";
+import type { Country } from "../../data/country-schema";
+
+interface Props {
+  country: Country;
+}
+
+const { country } = Astro.props;
+---
+
+<section class="country-links" aria-labelledby="country-links-heading">
+  <h2 id="country-links-heading">Newcomer links across {country.name}</h2>
+  <p>National resources that are useful anywhere in {country.name}.</p>
+  <LinksPanel links={country.links} />
+</section>
+
+<style>
+  .country-links {
+    margin-top: var(--s-5);
+    padding-top: var(--s-4);
+    border-top: 1px solid var(--border);
+  }
+  .country-links h2 {
+    font-size: 1.15rem;
+  }
+  .country-links > p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+</style>

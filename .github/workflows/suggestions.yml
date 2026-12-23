@@ -1,0 +1,76 @@
+name: Approved suggestions
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: suggestion-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  suggestion:
+    if: github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - id: validate
+        continue-on-error: true
+        run: npx tsx scripts/suggestions.ts
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SUGGESTION_SUMMARY: ${{ runner.temp }}/suggestion-summary.md
+          SUGGESTION_ERROR: ${{ runner.temp }}/suggestion-error.md
+      - name: Comment on an invalid submission
+        if: steps.validate.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ERROR_FILE: ${{ runner.temp }}/suggestion-error.md
+        run: |
+          if [ -f "$ERROR_FILE" ]; then
+            gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$ERROR_FILE"
+          else
+            gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body "Thanks for your submission. It could not be processed automatically, and no data was changed. Please contact the owner for review."
+          fi
+      - id: pull-request
+        if: steps.validate.outcome == 'success'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          base: develop
+          branch: suggestions/issue-${{ github.event.issue.number }}
+          title: "Approved suggestion from issue #${{ github.event.issue.number }}"
+          commit-message: "Add approved suggestion from issue #${{ github.event.issue.number }}"
+          body-path: ${{ runner.temp }}/suggestion-summary.md
+          labels: automated
+      - name: Link the pull request to the issue
+        if: steps.validate.outcome == 'success' && steps.pull-request.outputs.pull-request-url != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          PR_URL: ${{ steps.pull-request.outputs.pull-request-url }}
+        run: gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body "The approved submission is ready in $PR_URL. Nothing is published until the owner merges that pull request."
+
+  rejected:
+    if: github.event.label.name == 'rejected'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment on a rejected submission
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body "Thanks for your submission. The owner has declined this suggestion, so no data was changed. We appreciate you taking the time to contribute."

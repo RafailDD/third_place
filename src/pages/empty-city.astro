@@ -16,18 +16,18 @@ const base = import.meta.env.BASE_URL;
       No links here yet — this city hasn't been curated so far. If you know a good third place or a
       local event agenda there, it can be added through a pull request on GitHub.
     </p>
-    <button type="button" class="btn btn-disabled" disabled aria-disabled="true">
+    <button type="button" class="btn btn-disabled" disabled aria-disabled="true" data-i18n-source="Suggest a link (coming soon)">
       Suggest a link (coming soon)
     </button>
     <CitySearch />
-    <div id="empty-city-map" class="mini-map" role="application" aria-label="Map showing the city location">
+    <div id="empty-city-map" class="mini-map" role="application" aria-label="Map showing the city location" data-i18n-aria-label-source="Map showing the city location">
       <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
     </div>
     <section class="nearest-cities" aria-labelledby="nearest-heading">
-      <h2 id="nearest-heading">Nearest curated cities</h2>
+      <h2 id="nearest-heading" data-i18n-source="Nearest curated cities">Nearest curated cities</h2>
       <ul id="nearest-list" class="nearest-list"></ul>
     </section>
-    <p><a class="btn" href={`${base}`}>Back to the world map</a></p>
+    <p><a class="btn" href={`${base}`} data-i18n-source="Back to the world map">Back to the world map</a></p>
   </div>
 
   <script>
@@ -106,6 +106,8 @@ const base = import.meta.env.BASE_URL;
               const li = document.createElement("li");
               const a = document.createElement("a");
               a.href = `${base}city/${c.cc}/${c.slug}/`;
+              a.dataset.cityId = `${c.cc}/${c.slug}`;
+              a.dataset.cityName = c.name;
               a.textContent = c.name;
               const meta = document.createElement("span");
               meta.className = "city-meta";

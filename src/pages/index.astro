@@ -28,7 +28,7 @@ const featured = pickFeaturedCities(files.map((f) => f.city), 6);
     <div class="map-overlay">
       <CitySearch />
       <div class="home-actions">
-        <button id="city-list-toggle" class="pill-btn" type="button" aria-expanded="false" aria-controls="city-list">
+        <button id="city-list-toggle" class="pill-btn" type="button" aria-expanded="false" aria-controls="city-list" data-i18n-source="Cities">
           <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
             <path fill="currentColor" d={UI_ICONS.list} />
           </svg>
@@ -36,14 +36,14 @@ const featured = pickFeaturedCities(files.map((f) => f.city), 6);
         </button>
       </div>
     </div>
-    <aside id="city-list" class="city-list" hidden aria-label="List of curated cities">
-      <h2>Curated cities</h2>
+    <aside id="city-list" class="city-list" hidden aria-label="List of curated cities" data-i18n-aria-label-source="List of curated cities">
+      <h2 data-i18n-source="Curated cities">Curated cities</h2>
       <ul>
         {
           files.map((f) => (
             <li>
               <a href={`${base}city/${f.cc}/${f.slug}/`}>
-                {countryCodeToFlag(f.city.country)} {f.city.name}, {f.city.country}
+                {countryCodeToFlag(f.city.country)} <span data-city-id={`${f.cc}/${f.slug}`} data-city-name={f.city.name}>{f.city.name}</span>, {f.city.country}
                 <span class="city-meta">
                   {f.city.links.length} links · {f.city.places.length} places
                 </span>
@@ -54,7 +54,7 @@ const featured = pickFeaturedCities(files.map((f) => f.city), 6);
       </ul>
     </aside>
     <div class="home-bottom">
-      <div class="featured-chips" aria-label="Featured cities">
+      <div class="featured-chips" aria-label="Featured cities" data-i18n-aria-label-source="Featured cities">
         {featured.map((c) => (
           <button
             type="button"
@@ -64,14 +64,14 @@ const featured = pickFeaturedCities(files.map((f) => f.city), 6);
             data-href={`${base}city/${c.country.toLowerCase()}/${c.slug}/`}
           >
             <span class="flag" aria-hidden="true">{countryCodeToFlag(c.country)}</span>
-            {c.name}
+            <span data-city-id={`${c.country.toLowerCase()}/${c.slug}`} data-city-name={c.name}>{c.name}</span>
           </button>
         ))}
       </div>
-      <div class="stats-strip" aria-label="Site statistics">
-        <div class="stat"><b>{stats.cities}</b><span>cities</span></div>
-        <div class="stat"><b>{stats.links}</b><span>links</span></div>
-        <div class="stat"><b>{stats.places}</b><span>places</span></div>
+      <div class="stats-strip" aria-label="Site statistics" data-i18n-aria-label-source="Site statistics">
+        <div class="stat"><b>{stats.cities}</b><span data-i18n-source="cities">cities</span></div>
+        <div class="stat"><b>{stats.links}</b><span data-i18n-source="links">links</span></div>
+        <div class="stat"><b>{stats.places}</b><span data-i18n-source="places">places</span></div>
       </div>
     </div>
   </div>

@@ -33,7 +33,7 @@ export const sourceKeys: Record<string, string> = {
   "OSM places © OpenStreetMap contributors": "osmAttribution",
   Website: "website",
   "No places match these filters yet — try removing a tag or category.": "noPlacesFilters",
-  "No links curated for this city yet.": "noCityLinks",
+  "No links added for this city yet.": "noCityLinks",
   free: "free",
   verified: "verified",
   "Events & agendas": "type.events",
@@ -61,7 +61,7 @@ export const sourceKeys: Record<string, string> = {
   "Places map": "placesMap",
   "No links here yet — Third Places": "emptyTitle",
   "This city": "thisCity",
-  "No links here yet — this city hasn't been curated so far. If you know a good third place or a local event agenda there, it can be added through a pull request on GitHub.":
+  "No links here yet — this city has not been added so far. If you know a good third place or a local event agenda there, you can suggest it on GitHub.":
     "emptyCopy",
   "Suggest a link (coming soon)": "suggestSoon",
   "Map showing the city location": "emptyMapLabel",
@@ -78,7 +78,7 @@ export const sourceKeys: Record<string, string> = {
   "Third Places is a free, global, map-based website for finding": "aboutIntroStart",
   "— the spots where people meet outside home and work: cafés, libraries, community centres, makerspaces, board-game cafés, parks, clubs and associations — plus the websites where each city's local events are listed.":
     "aboutIntroEnd",
-  "The site is fully static: no server, no database, no API keys, no tracking. Open the":
+  "Everything works in your browser: no accounts, no tracking. Open the":
     "aboutStaticStart",
   ", search for any city, and open its page.": "aboutStaticEnd",
   "City search uses the": "aboutGeoStart",

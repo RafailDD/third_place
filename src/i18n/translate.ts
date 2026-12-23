@@ -12,7 +12,7 @@ const patterns: { regex: RegExp; key: string }[] = [
   { regex: /^(?<cc>[A-Z]{2}) · (?<km>\d+) km away$/, key: "empty.away" },
   {
     regex:
-      /^No places curated for (?<city>.+) yet — check the links panel for event agendas and community platforms\.$/,
+      /^No places added for (?<city>.+) yet — check the links for event agendas and community platforms\.$/,
     key: "places.emptyCity",
   },
   { regex: /^Mini map showing (?<city>.+)$/, key: "city.miniMap" },

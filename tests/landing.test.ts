@@ -48,6 +48,32 @@ describe("landing translations", () => {
       expect(translateText("Open the map", locale)).toBe(landingMessages[locale].openMap);
     }
   });
+
+  it("translates the plain-language rewrite in every locale", () => {
+    for (const locale of Object.keys(landingMessages) as Exclude<Locale, "en">[]) {
+      expect(translateText("Type any city in the world", locale)).toBe(
+        landingMessages[locale].stepOneBody,
+      );
+      expect(translateText("Missing a place or agenda? Suggest it on GitHub.", locale)).toBe(
+        landingMessages[locale].contributeBody,
+      );
+      expect(
+        translateText("No tracking, no accounts. Your searches stay in your browser.", locale),
+      ).toBe(landingMessages[locale].privacyBody);
+      expect(translateText("Suggest links and places on GitHub.", locale)).toBe(
+        landingMessages[locale].faqAddAnswer,
+      );
+    }
+  });
+
+  it("translates the rewritten empty-places sentence with the city name", () => {
+    const fr = translateText(
+      "No places added for Lyon yet — check the links for event agendas and community platforms.",
+      "fr",
+    );
+    expect(fr).toContain("Lyon");
+    expect(fr).not.toContain("No places added");
+  });
 });
 
 describe("screenshot tile guard", () => {

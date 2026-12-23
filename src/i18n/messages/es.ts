@@ -36,7 +36,7 @@ export const es: Messages = {
   website: "Sitio web",
   noPlacesFilters:
     "Ningún lugar coincide con estos filtros; prueba a quitar una etiqueta o categoría.",
-  noCityLinks: "Todavía no hay enlaces seleccionados para esta ciudad.",
+  noCityLinks: "Todavía no hay enlaces añadidos para esta ciudad.",
   free: "gratis",
   verified: "verificado",
   "type.events": "Eventos y agendas",
@@ -66,7 +66,7 @@ export const es: Messages = {
   emptyTitle: "Aún no hay enlaces — Third Places",
   thisCity: "Esta ciudad",
   emptyCopy:
-    "Aún no hay enlaces: esta ciudad todavía no se ha seleccionado. Si conoces un buen tercer lugar o una agenda local, puedes añadirlo mediante una pull request en GitHub.",
+    "Aún no hay enlaces: esta ciudad todavía no se ha añadido. Si conoces un buen tercer lugar o una agenda local, puedes sugerirlo en GitHub.",
   suggestSoon: "Sugerir un enlace (próximamente)",
   emptyMapLabel: "Mapa con la ubicación de la ciudad",
   nearestCurated: "Ciudades seleccionadas más cercanas",
@@ -83,7 +83,7 @@ export const es: Messages = {
   aboutIntroEnd:
     "— los lugares donde la gente se encuentra fuera de casa y del trabajo: cafeterías, bibliotecas, centros comunitarios, espacios maker, cafeterías de juegos de mesa, parques, clubes y asociaciones — además de los sitios web con los eventos locales de cada ciudad.",
   aboutStaticStart:
-    "El sitio es completamente estático: sin servidor, base de datos, claves API ni seguimiento. Abre el",
+    "Todo funciona en tu navegador: sin cuentas ni seguimiento. Abre el",
   aboutStaticEnd: ", busca cualquier ciudad y abre su página.",
   aboutGeoStart: "La búsqueda de ciudades usa el conjunto de datos",
   aboutGeoMid: ", ©",
@@ -107,7 +107,7 @@ export const es: Messages = {
   "map.meta": "{links} enlaces · {places} lugares",
   "empty.away": "{cc} · a {km} km",
   "places.emptyCity":
-    "Todavía no hay lugares seleccionados para {city}; consulta el panel de enlaces para ver agendas y comunidades.",
+    "Todavía no hay lugares añadidos para {city}; consulta los enlaces para ver agendas y comunidades.",
   "city.miniMap": "Minimapa de {city}",
   "meta.cityDescription": "Terceres lugares y agendas locales en {city}.",
   "compare.status": "Comparando {count} ciudades.",

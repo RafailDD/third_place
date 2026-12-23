@@ -65,7 +65,12 @@ export const fr = {
   backMap: "Retour à la carte du monde",
   notFoundMeta: "Page introuvable — Third Places",
   notFoundTitle: "Page introuvable",
-  notFoundCopy: "Cette adresse ne correspond à aucune page ici. Elle a peut-être été déplacée, ou le lien est mal saisi.",
+  notFoundCopy:
+    "Cette adresse ne correspond à aucune page ici. Elle a peut-être été déplacée, ou le lien est mal saisi.",
+  offlineMeta: "Hors ligne — Third Places",
+  offlineTitle: "Vous êtes hors ligne",
+  offlineCopy:
+    "Reconnectez-vous pour ouvrir de nouvelles pages. Les pages de villes déjà ouvertes restent disponibles sur cet appareil.",
   cityFacts: "Informations sur la ville",
   shareCityLabel: "Partager cette page de ville",
   share: "Partager",

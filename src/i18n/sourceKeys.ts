@@ -64,6 +64,10 @@ export const sourceKeys: Record<string, string> = {
   "Page not found": "notFoundTitle",
   "This address doesn’t match any page here. It may have moved, or the link may be mistyped.":
     "notFoundCopy",
+  "Offline — Third Places": "offlineMeta",
+  "You’re offline": "offlineTitle",
+  "Reconnect to open new pages. City pages you have already opened remain available on this device.":
+    "offlineCopy",
   "City facts": "cityFacts",
   "Share this city page": "shareCityLabel",
   Share: "share",

@@ -66,7 +66,12 @@ export const es: Messages = {
   backMap: "Volver al mapa mundial",
   notFoundMeta: "Página no encontrada — Third Places",
   notFoundTitle: "Página no encontrada",
-  notFoundCopy: "Esta dirección no corresponde a ninguna página aquí. Puede que se haya movido o que el enlace esté mal escrito.",
+  notFoundCopy:
+    "Esta dirección no corresponde a ninguna página aquí. Puede que se haya movido o que el enlace esté mal escrito.",
+  offlineMeta: "Sin conexión — Third Places",
+  offlineTitle: "Estás sin conexión",
+  offlineCopy:
+    "Vuelve a conectarte para abrir páginas nuevas. Las páginas de ciudades que ya abriste siguen disponibles en este dispositivo.",
   cityFacts: "Datos de la ciudad",
   shareCityLabel: "Compartir esta página de la ciudad",
   share: "Compartir",

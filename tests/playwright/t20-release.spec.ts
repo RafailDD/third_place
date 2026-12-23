@@ -33,9 +33,10 @@ test("unknown addresses serve the friendly 404 page with a 404 status", async ({
   });
   expect(response?.status()).toBe(404);
   await expect(page.locator("#not-found-title")).toHaveText("Page not found");
-  await expect(
-    page.getByRole("link", { name: "Back to the world map" }),
-  ).toHaveAttribute("href", "/third_place/");
+  await expect(page.getByRole("link", { name: "Back to the world map" })).toHaveAttribute(
+    "href",
+    "/third_place/",
+  );
   await expect(page.locator(".search-card")).toHaveCount(1);
 });
 
@@ -55,8 +56,26 @@ for (const locale of LOCALES) {
         "This address doesn’t match any page here. It may have moved, or the link may be mistyped.",
       ),
     );
-    await expect(page.getByRole("link", { name: copy(locale, "backMap", "Back to the world map") })).toHaveCount(1);
+    await expect(
+      page.getByRole("link", { name: copy(locale, "backMap", "Back to the world map") }),
+    ).toHaveCount(1);
     await expectNoSidewaysScroll(page);
+  });
+}
+
+for (const locale of LOCALES) {
+  test(`offline page is translated in ${locale}`, async ({ page }) => {
+    await page.goto(`${site.siteUrl}offline/?lang=${locale}`, { waitUntil: "domcontentloaded" });
+    await expect(page.locator("#offline-title")).toHaveText(
+      copy(locale, "offlineTitle", "You’re offline"),
+    );
+    await expect(page.locator(".empty-copy")).toHaveText(
+      copy(
+        locale,
+        "offlineCopy",
+        "Reconnect to open new pages. City pages you have already opened remain available on this device.",
+      ),
+    );
   });
 }
 

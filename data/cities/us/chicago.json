@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official tourism office calendar of shows, festivals, concerts and sports events in Chicago.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Chicago — Things to Do",
@@ -21,25 +21,25 @@
       "language": "en",
       "description": "Curated guide to the best events, food and culture in Chicago.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Chicago Reader",
-      "url": "https://www.chicagoreader.com/",
+      "url": "https://chicagoreader.com/",
       "type": "events",
       "language": "en",
       "description": "Long-running alternative weekly with Chicago news, music listings (Early Warnings) and events (EverOut).",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Chicago",
-      "url": "https://www.meetup.com/find/?location=Chicago%2C%20IL",
+      "url": "https://www.meetup.com/find/us--chicago/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Chicago.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Associations & Organizations — Choose Chicago",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Official tourism directory of associations, clubs and organizations in and around Chicago.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Blueprint — University of Chicago student organizations",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "UChicago's platform to browse, join and find events from 400+ recognized student organizations.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat.com — Chicago expat network",
@@ -66,16 +66,52 @@
       "language": "en",
       "description": "Social network and forums to connect with the expat community in Chicago.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Idealist — volunteering and nonprofit opportunities",
-      "url": "https://www.idealist.org/",
+      "url": "https://www.idealist.org/en",
       "type": "volunteering",
       "language": "en",
       "description": "Search volunteering opportunities and nonprofit organizations, including in Chicago.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "DCASE Calendar — City of Chicago Department of Cultural Affairs",
+      "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/events2.html",
+      "type": "official",
+      "language": "en",
+      "description": "Official events calendar of the Chicago Department of Cultural Affairs and Special Events (DCASE).",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "City of Chicago Volunteers — Mayor's Volunteer Network",
+      "url": "https://www.chicago.gov/city/en/ofinterest/res/vol.html",
+      "type": "volunteering",
+      "language": "en",
+      "description": "City of Chicago volunteering page: Mayor's Volunteer Network and city volunteer programmes.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Chicago Public Library — City of Chicago department page",
+      "url": "https://www.chicago.gov/city/en/depts/cpl.html",
+      "type": "libraries",
+      "language": "en",
+      "description": "City of Chicago department page for the Chicago Public Library system: branches, services and programmes.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations Chicago",
+      "url": "https://www.internations.org/chicago-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats and internationals living in Chicago.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

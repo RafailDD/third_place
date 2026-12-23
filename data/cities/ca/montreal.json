@@ -12,16 +12,16 @@
       "language": "fr",
       "description": "Official agenda of the City of Montréal: festivals, exhibitions, workshops and neighbourhood events.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Cult MTL",
-      "url": "https://cultmtl.com/",
+      "url": "https://cultmtl.com/events/",
       "type": "events",
       "language": "fr",
       "description": "Long-running Montréal media with a curated agenda of concerts, parties and cultural events.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Montréal",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Montréal.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Répertoire des organismes de l'Île de Montréal — 211 Grand Montréal",
@@ -39,7 +39,8 @@
       "language": "fr",
       "description": "Directory of community, public and non-profit organizations on the Island of Montréal.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-11",
+      "status": "broken"
     },
     {
       "title": "Bibliothèques — Ville de Montréal",
@@ -48,7 +49,7 @@
       "language": "fr",
       "description": "The City of Montréal's network of 46 public libraries across the 19 boroughs.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student groups — Concordia University",
@@ -57,7 +58,7 @@
       "language": "en",
       "description": "Directory of Concordia University's student groups, clubs and associations in Montréal.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Montréal",
@@ -66,7 +67,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Montréal.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Centre d'action bénévole de Montréal (CABM)",
@@ -75,7 +76,7 @@
       "language": "fr",
       "description": "Volunteer Bureau of Montréal: browse volunteering opportunities and initiatives across the city.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

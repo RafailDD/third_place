@@ -25,6 +25,43 @@ export function isMapTileResponse(url: string, status: number): boolean {
   return parsed.pathname.endsWith(".pbf") || /^\/planet\/\d+\/\d+\/\d+/.test(parsed.pathname);
 }
 
+export interface MapRenderStats {
+  dominantRatio: number;
+  entropy: number;
+}
+
+export async function measureMapRender(png: Buffer): Promise<MapRenderStats> {
+  const metadata = await sharp(png).metadata();
+  const width = metadata.width ?? 0;
+  const height = metadata.height ?? 0;
+  if (width <= 20 || height <= 60) {
+    throw new Error(`Map capture is too small to verify: ${width}x${height}`);
+  }
+  const { data, info } = await sharp(png)
+    .extract({ left: 5, top: 5, width: width - 10, height: height - 55 })
+    .removeAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const counts = new Map<number, number>();
+  for (let offset = 0; offset < data.length; offset += info.channels) {
+    const key =
+      ((data[offset] >> 4) << 8) | ((data[offset + 1] >> 4) << 4) | (data[offset + 2] >> 4);
+    counts.set(key, (counts.get(key) ?? 0) + 1);
+  }
+  const pixels = info.width * info.height;
+  const frequencies = [...counts.values()].map((count) => count / pixels);
+  const dominantRatio = Math.max(...frequencies);
+  const entropy = -frequencies.reduce(
+    (sum, frequency) => sum + frequency * Math.log2(frequency),
+    0,
+  );
+  return { dominantRatio, entropy };
+}
+
+export function hasRenderedMapTiles(stats: MapRenderStats): boolean {
+  return stats.dominantRatio <= 0.8 && stats.entropy >= 1.5;
+}
+
 function tileResponse(page: Page, label: string) {
   return page
     .waitForResponse((response) => isMapTileResponse(response.url(), response.status()), {
@@ -35,6 +72,33 @@ function tileResponse(page: Page, label: string) {
     });
 }
 
+async function mapScreenshot(page: Page, selector: string): Promise<Buffer> {
+  const overlays = await page.addStyleTag({
+    content:
+      ".site-header, .map-overlay, .home-bottom, #city-list { visibility: hidden !important; }",
+  });
+  try {
+    return await page.locator(selector).screenshot({ timeout: 15_000 });
+  } finally {
+    await overlays.evaluate((element) => element.parentNode?.removeChild(element));
+  }
+}
+
+async function waitForRenderedMap(page: Page, selector: string, label: string): Promise<void> {
+  if (await page.locator(`${selector} .map-skeleton`).count()) {
+    await page.waitForSelector(`${selector} .map-skeleton.done`, { timeout: 60_000 });
+  }
+  const deadline = Date.now() + 60_000;
+  let latest = "no pixel measurements";
+  while (Date.now() < deadline) {
+    const stats = await measureMapRender(await mapScreenshot(page, selector));
+    latest = `dominant=${stats.dominantRatio.toFixed(3)}, entropy=${stats.entropy.toFixed(3)}`;
+    if (hasRenderedMapTiles(stats)) return;
+    await page.waitForTimeout(250);
+  }
+  throw new Error(`Map tiles did not render for ${label}: ${latest}`);
+}
+
 async function newMapPage(
   browser: Browser,
   url: string,
@@ -43,13 +107,13 @@ async function newMapPage(
   viewport = DESKTOP,
   colorScheme: "light" | "dark" = "light",
 ): Promise<Page> {
-  const page = await browser.newPage({ viewport, colorScheme });
+  const page = await browser.newPage({ viewport, colorScheme, reducedMotion: "reduce" });
   const tile = tileResponse(page, label);
   await page.goto(url, { waitUntil: "domcontentloaded" });
   await page.locator(selector).scrollIntoViewIfNeeded();
   await page.waitForSelector(`${selector}.maplibregl-map canvas`, { timeout: 60_000 });
   await tile;
-  await page.waitForTimeout(800);
+  await waitForRenderedMap(page, selector, label);
   return page;
 }
 
@@ -67,13 +131,15 @@ async function captureImages(browser: Browser, baseUrl: string, staging: string)
   const homeDark = await newMapPage(browser, baseUrl, "#world-map", "home dark", DESKTOP, "dark");
   await saveScreenshot(homeDark, staging, "home-dark");
 
-  const city = await newMapPage(browser, `${baseUrl}city/jp/tokyo/`, "#mini-map", "Tokyo city");
+  const city = await newMapPage(browser, `${baseUrl}city/jp/tokyo/`, "#places-map", "Tokyo city");
   await saveScreenshot(city, staging, "city-tokyo");
 
-  const places = await newMapPage(browser, `${baseUrl}city/jp/tokyo/`, "#mini-map", "Tokyo places");
-  await places.locator("#places-map").scrollIntoViewIfNeeded();
-  await places.waitForSelector("#places-map.maplibregl-map canvas", { timeout: 60_000 });
-  await places.waitForSelector("#places-map .map-skeleton.done", { timeout: 60_000 });
+  const places = await newMapPage(
+    browser,
+    `${baseUrl}city/jp/tokyo/`,
+    "#places-map",
+    "Tokyo places",
+  );
   const filter = places.locator("[data-category]:not([data-category='all'])").first();
   if (await filter.count()) await filter.click();
   await places.waitForTimeout(500);
@@ -111,6 +177,7 @@ async function captureVideo(browser: Browser, baseUrl: string, staging: string):
   await page.locator("#world-map").scrollIntoViewIfNeeded();
   await page.waitForSelector("#world-map.maplibregl-map canvas", { timeout: 60_000 });
   await tile;
+  await waitForRenderedMap(page, "#world-map", "search video");
   await page.locator("#city-search-input").fill("Tokyo");
   const option = page
     .locator("#city-search-results [role='option']")
@@ -119,8 +186,12 @@ async function captureVideo(browser: Browser, baseUrl: string, staging: string):
   await option.waitFor({ timeout: 60_000 });
   await option.click();
   await page.waitForURL(/\/city\/jp\/tokyo\//, { timeout: 60_000 });
-  await page.waitForSelector("#mini-map.maplibregl-map canvas", { timeout: 60_000 });
-  await page.waitForTimeout(1000);
+  const cityTile = tileResponse(page, "city video");
+  await page.locator("#places-map").scrollIntoViewIfNeeded();
+  await page.waitForSelector("#places-map.maplibregl-map canvas", { timeout: 60_000 });
+  await cityTile;
+  await waitForRenderedMap(page, "#places-map", "city video");
+  await page.waitForTimeout(500);
   await page.close();
   await context.close();
   const video = page.video();

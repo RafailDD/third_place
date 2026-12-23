@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
+import sharp from "sharp";
 import { computeLandingStats } from "../src/components/landing/stats";
 import { landingMessages, landingSourceKeys } from "../src/i18n/landing";
 import { translateText } from "../src/i18n/translate";
-import { isMapTileResponse } from "../scripts/screenshots";
+import { hasRenderedMapTiles, isMapTileResponse, measureMapRender } from "../scripts/screenshots";
 import type { City } from "../src/lib/schemas";
 import type { Locale } from "../src/i18n/config";
 
@@ -53,5 +54,53 @@ describe("screenshot tile guard", () => {
     expect(isMapTileResponse("https://tiles.openfreemap.org/sprites/ofm/ofm.png", 200)).toBe(false);
     expect(isMapTileResponse("https://tiles.openfreemap.org/planet/1/2/3.pbf", 404)).toBe(false);
     expect(isMapTileResponse("https://example.org/planet/1/2/3.pbf", 200)).toBe(false);
+  });
+
+  it("rejects a blank map and accepts varied rendered pixels", async () => {
+    const blank = await sharp({
+      create: {
+        width: 358,
+        height: 180,
+        channels: 3,
+        background: { r: 238, g: 231, b: 217 },
+      },
+    })
+      .png()
+      .toBuffer();
+    expect(hasRenderedMapTiles(await measureMapRender(blank))).toBe(false);
+
+    const width = 358;
+    const height = 180;
+    const pixels = Buffer.alloc(width * height * 3);
+    const colours = [
+      [238, 231, 217],
+      [221, 214, 195],
+      [190, 216, 230],
+      [213, 229, 207],
+      [245, 239, 223],
+      [182, 174, 158],
+      [230, 205, 172],
+      [201, 190, 215],
+    ];
+    for (let y = 0; y < height; y += 1) {
+      for (let x = 0; x < width; x += 1) {
+        const offset = (y * width + x) * 3;
+        const colour = colours[(Math.floor(x / 17) + Math.floor(y / 13) * 3) % colours.length];
+        pixels.set(colour, offset);
+      }
+    }
+    const rendered = await sharp(pixels, { raw: { width, height, channels: 3 } })
+      .png()
+      .toBuffer();
+    expect(hasRenderedMapTiles(await measureMapRender(rendered))).toBe(true);
+  });
+
+  it("rejects captures too small to contain a readable map", async () => {
+    const tiny = await sharp({
+      create: { width: 2, height: 200, channels: 3, background: "#ffffff" },
+    })
+      .png()
+      .toBuffer();
+    await expect(measureMapRender(tiny)).rejects.toThrow("too small");
   });
 });

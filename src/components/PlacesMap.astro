@@ -66,6 +66,7 @@ const tags = placeTags(places);
   import { filterPlaces, ALL_CATEGORIES } from "../lib/filters";
   import { PLACE_CATEGORY_ICONS } from "../lib/icons";
   import type { OsmPlace } from "../lib/places";
+  import { loadMaplibre } from "../lib/loadMaplibre";
 
   const CATEGORY_COLORS: Record<string, string> = {
     cafe: "var(--cat-cafe)",
@@ -238,9 +239,8 @@ const tags = placeTags(places);
     }
 
     async function init() {
-      const mlgl = await import("maplibre-gl");
+      const mlgl = await loadMaplibre();
       ml = mlgl;
-      await import("maplibre-gl/dist/maplibre-gl.css");
 
       const map = new mlgl.Map({
         container: mapEl,

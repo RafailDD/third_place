@@ -10,6 +10,7 @@
     "screenshots": "tsx scripts/screenshots.ts",
     "build": "npm run fetch-cities && astro build && npm run og-images",
     "og-images": "tsx scripts/og-images.ts",
+    "optimize-images": "tsx scripts/optimize-images.ts",
     "validate": "tsx scripts/validate-data.ts && tsx scripts/validate-countries.ts",
     "fetch-cities": "tsx scripts/build-cities-index.ts",
     "lint": "eslint .",

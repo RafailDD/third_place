@@ -37,7 +37,7 @@ const issuesUrl = "https://github.com/RafailDD/third_place/issues";
       </div>
     </div>
     <div class="hero-visual">
-      <Screenshot name="home-light" caption="World map, light" eager />
+      <Screenshot name="home-light" caption="World map, light" />
       <Screenshot name="mobile-home" caption="World map, light" mobile />
     </div>
   </div>
@@ -121,11 +121,12 @@ const issuesUrl = "https://github.com/RafailDD/third_place/issues";
       loop
       playsinline
       preload="none"
-      poster={`${base}screenshots/search.jpg`}
+      data-lazy-video
+      data-poster={`${base}screenshots/search.jpg`}
       aria-label="Search, fly-to and city"
       data-i18n-aria-label-source="Search, fly-to and city"
     >
-      <source src={`${base}screenshots/search-demo.webm`} type="video/webm" />
+      <source data-src={`${base}screenshots/search-demo.webm`} type="video/webm" />
     </video>
   </section>
 
@@ -153,6 +154,32 @@ const issuesUrl = "https://github.com/RafailDD/third_place/issues";
 </section>
 
 <script>
+  const lazyVideos = document.querySelectorAll<HTMLVideoElement>("[data-lazy-video]");
+  const loadVideo = (video: HTMLVideoElement) => {
+    if (video.dataset.loaded) return;
+    video.dataset.loaded = "true";
+    if (video.dataset.poster) video.poster = video.dataset.poster;
+    video.querySelectorAll<HTMLSourceElement>("source[data-src]").forEach((source) => {
+      source.src = source.dataset.src ?? "";
+    });
+    video.load();
+  };
+  if ("IntersectionObserver" in window) {
+    const videoObserver = new IntersectionObserver(
+      (entries, observer) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          loadVideo(entry.target as HTMLVideoElement);
+          observer.unobserve(entry.target);
+        }
+      },
+      { rootMargin: "300px 0px" },
+    );
+    lazyVideos.forEach((video) => videoObserver.observe(video));
+  } else {
+    lazyVideos.forEach(loadVideo);
+  }
+
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reducedMotion) {
     let scheduled = false;

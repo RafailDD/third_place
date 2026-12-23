@@ -3,13 +3,19 @@ interface Props {
   name: string;
   caption: string;
   mobile?: boolean;
-  eager?: boolean;
 }
 
-const { name, caption, mobile = false, eager = false } = Astro.props;
+const { name, caption, mobile = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const width = mobile ? 390 : 1440;
 const height = mobile ? 844 : 900;
+const sizes = mobile
+  ? "(max-width: 640px) 260px, 260px"
+  : "(max-width: 640px) calc(100vw - 48px), (max-width: 960px) 80vw, 560px";
+const srcset = (extension: string) =>
+  mobile
+    ? `${base}screenshots/${name}.${extension} ${width}w`
+    : `${base}screenshots/${name}-720.${extension} 720w, ${base}screenshots/${name}.${extension} ${width}w`;
 ---
 
 <figure
@@ -20,16 +26,17 @@ const height = mobile ? 844 : 900;
   <div class="device-frame" aria-hidden="true">
     <div class="device-speaker"></div>
     <picture>
-      <source type="image/avif" srcset={`${base}screenshots/${name}.avif`} />
-      <source type="image/webp" srcset={`${base}screenshots/${name}.webp`} />
+      <source type="image/avif" srcset={srcset("avif")} sizes={sizes} />
+      <source type="image/webp" srcset={srcset("webp")} sizes={sizes} />
       <img
         src={`${base}screenshots/${name}.jpg`}
+        srcset={srcset("jpg")}
+        sizes={sizes}
         alt=""
         width={width}
         height={height}
-        loading={eager ? "eager" : "lazy"}
+        loading="lazy"
         decoding="async"
-        fetchpriority={eager ? "high" : "auto"}
       />
     </picture>
   </div>

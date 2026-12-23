@@ -32,6 +32,7 @@ const base = import.meta.env.BASE_URL;
 
   <script>
     import { distanceKm } from "../lib/geo";
+    import { loadMaplibre } from "../lib/loadMaplibre";
     import type { CuratedCityRef } from "../lib/search";
 
     const root = document.getElementById("empty-city");
@@ -51,8 +52,7 @@ const base = import.meta.env.BASE_URL;
       const initMap = async () => {
         if (mapStarted || !mapEl || !Number.isFinite(lat) || !Number.isFinite(lon)) return;
         mapStarted = true;
-        const ml = await import("maplibre-gl");
-        await import("maplibre-gl/dist/maplibre-gl.css");
+        const ml = await loadMaplibre();
         const map = new ml.Map({
           container: mapEl,
           style: `${base}styles/map-${theme()}.json`,

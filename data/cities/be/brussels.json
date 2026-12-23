@@ -21,25 +21,25 @@
       "language": "en",
       "description": "Official regional tourism agenda of festivals and events in Brussels.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
-      "title": "Time Out Brussels",
-      "url": "https://www.timeout.com/brussels",
+      "title": "Time Out Brussels — things to do guide",
+      "url": "https://www.timeout.com/belgium/things-to-do/best-things-to-do-in-brussels",
       "type": "events",
       "language": "en",
-      "description": "English-language guide to the best things to do in Brussels right now.",
+      "description": "Time Out guide to the best things to do in Brussels: attractions, food and local tips.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Brussels",
-      "url": "https://www.meetup.com/find/?location=Brussels%2C%20Belgium",
+      "url": "https://www.meetup.com/find/be--brussels/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Brussels.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Associations — Ville de Bruxelles",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Belgium's national library in central Brussels: catalogues, exhibitions and reading rooms.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN ULB Brussels",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Erasmus Student Network section at ULB Brussels: buddy programme and events for international students.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Brussels",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Brussels.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "La Plateforme francophone du Volontariat",
@@ -84,7 +84,7 @@
       "language": "fr",
       "description": "French-speaking Belgian volunteering platform: find a mission with an organisation in Brussels.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

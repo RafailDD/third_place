@@ -12,16 +12,16 @@
       "language": "nl",
       "description": "Officiële evenementenkalender van de gemeente Rotterdam.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda — Uitagenda Rotterdam",
-      "url": "https://www.uitagendarotterdam.nl/en/agenda/",
+      "url": "https://www.uitagendarotterdam.nl/en/things-to-do/",
       "type": "events",
       "language": "en",
       "description": "Uitagenda Rotterdam: fun activities, concerts, festivals and exhibitions in Rotterdam.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Upcoming Rotterdam events — Rotterdam.info",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Official tourism events finder for Rotterdam: music, festivals, art exhibitions and theatre.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "RKvV — Rotterdamse Kamer van Verenigingen",
@@ -39,7 +39,7 @@
       "language": "nl",
       "description": "Rotterdamse Kamer van Verenigingen: het adresboek van sport- en cultuurverenigingen in Rotterdam.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliotheek Rotterdam",
@@ -48,7 +48,7 @@
       "language": "nl",
       "description": "Openbare bibliotheek van Rotterdam: catalogus, locaties en digitale diensten.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student life — Erasmus University Rotterdam",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Student life at Erasmus University Rotterdam: student organisations, housing and campus services.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Vrijwilligerswerk — Gemeente Rotterdam",
@@ -66,7 +66,7 @@
       "language": "nl",
       "description": "Officiële pagina van de gemeente Rotterdam over vrijwilligerswerk in de stad.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Zorgzaam010 — vrijwilligerswerk platform Rotterdam",
@@ -75,7 +75,7 @@
       "language": "nl",
       "description": "Platform van de gemeente Rotterdam om vrijwilligerswerk te vinden of hulp te vragen.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "NLvoorelkaar — vrijwilligerswerk in Nederland",
@@ -84,7 +84,7 @@
       "language": "nl",
       "description": "Grootste vrijwilligersplatform van Nederland, met vrijwilligersvacatures in o.a. Rotterdam.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats in Rotterdam",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "InterNations expat community in Rotterdam: events, groups and practical guides.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat.com — Rotterdam expat network",
@@ -102,16 +102,16 @@
       "language": "en",
       "description": "Meet and connect with the expat community in Rotterdam.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — events and groups in Rotterdam",
-      "url": "https://www.meetup.com/cities/nl/rotterdam/",
+      "url": "https://www.meetup.com/find/nl--rotterdam/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events in Rotterdam, NL.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

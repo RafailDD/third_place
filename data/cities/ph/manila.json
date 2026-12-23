@@ -1,0 +1,91 @@
+{
+  "name": "Manila",
+  "country": "PH",
+  "slug": "manila",
+  "lat": 14.5995,
+  "lon": 120.9842,
+  "links": [
+    {
+      "title": "Events — Department of Tourism Philippines",
+      "url": "https://www.tourism.gov.ph/events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official national tourism events listing covering Manila and the rest of the Philippines.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's On Manila — events calendar",
+      "url": "https://whatsonmnl.com/events",
+      "type": "events",
+      "language": "en",
+      "description": "English-language calendar of concerts, food, art and sport events in Manila.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events & Nightlife — When In Manila",
+      "url": "https://www.wheninmanila.com/category/events-nightlife/",
+      "type": "events",
+      "language": "en",
+      "description": "Events and nightlife listings from When In Manila, a long-running Manila events guide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Manila",
+      "url": "https://www.meetup.com/find/ph--manila/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Manila.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Manila City Library",
+      "url": "https://sites.google.com/view/manilacitylibrary/home",
+      "type": "libraries",
+      "language": "en",
+      "description": "Official site of the Manila City Library, serving the city since 1946.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Inbound Student Exchange — UP Office of International Linkages",
+      "url": "https://oil.up.edu.ph/?knowledgebase=inbound",
+      "type": "students",
+      "language": "en",
+      "description": "Guidelines for inbound international and exchange students at the University of the Philippines.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Manila",
+      "url": "https://www.internations.org/manila-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Manila.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "iVolunteer Philippines",
+      "url": "https://www.ivolunteer.com.ph/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteer hub connecting Filipinos and expats with NGOs and causes in Manila and nationwide.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "American Chamber of Commerce of the Philippines",
+      "url": "https://amchamphilippines.com/",
+      "type": "associations",
+      "language": "en",
+      "description": "AmCham Philippines, a business association in Manila since 1920, with events and a membership directory.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Zagreb",
+  "country": "HR",
+  "slug": "zagreb",
+  "lat": 45.815,
+  "lon": 15.9819,
+  "links": [
+    {
+      "title": "City of Zagreb — official portal",
+      "url": "https://www.zagreb.hr/en",
+      "type": "official",
+      "language": "en",
+      "description": "Official portal of the City of Zagreb with city news, events and services.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Događanja u Zagrebu — Kultura Zagreb",
+      "url": "https://kultura.zagreb.hr/dogadanja",
+      "type": "events",
+      "language": "hr",
+      "description": "City culture portal's agenda of what's on in Zagreb: concerts, exhibitions, theatre and festivals.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Events — Infozagreb (Zagreb Tourist Board)",
+      "url": "https://www.infozagreb.hr/en/events",
+      "type": "events",
+      "language": "en",
+      "description": "Zagreb Tourist Board's events calendar for the city.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Events — Meet in Zagreb",
+      "url": "https://www.meetinzagreb.hr/events",
+      "type": "events",
+      "language": "en",
+      "description": "Events listings from the official Zagreb convention and visitors bureau.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Meetup — groups and events in Zagreb",
+      "url": "https://www.meetup.com/find/hr--zagreb/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Zagreb.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations Zagreb",
+      "url": "https://www.internations.org/zagreb-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Zagreb.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Zagreb City Libraries (KGZ)",
+      "url": "https://www.kgz.hr/en/about-us/zagreb-city-libraries-today/523",
+      "type": "libraries",
+      "language": "en",
+      "description": "Knjižnice grada Zagreba: a network of 13 public libraries with 54 units across the city.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "ESN Zagreb — University of Zagreb",
+      "url": "https://www.unizg.hr/homepage/international-exchange/exchange-students/student-services/student-organizations/erasmus-student-network/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Zagreb, run by University of Zagreb students for exchange students.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Volonterski centar Zagreb (Volunteer Centre)",
+      "url": "https://www.vcz.hr/",
+      "type": "volunteering",
+      "language": "hr",
+      "description": "Zagreb volunteer centre promoting volunteering and running the Volonteka matching platform.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Volonteka — volunteering in Zagreb",
+      "url": "https://volonteka.hr/zagreb-i-okolica/volonterske-aktivnosti",
+      "type": "volunteering",
+      "language": "hr",
+      "description": "Online platform listing current volunteering opportunities in Zagreb and the surrounding area.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Udruge i zaklade — City of Zagreb",
+      "url": "https://zagreb.hr/en/udruge-i-zaklade/180246",
+      "type": "associations",
+      "language": "en",
+      "description": "City of Zagreb's associations and foundations (udruge i zaklade) section on the official portal.",
+      "free": true,
+      "verified": "2026-12-23"
+    }
+  ],
+  "places": []
+}

@@ -12,7 +12,7 @@
       "language": "pl",
       "description": "Official city portal of Kraków.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Calendar — KrakówCulture",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Official Kraków culture events calendar.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Biblioteka Kraków",
@@ -30,7 +30,7 @@
       "language": "pl",
       "description": "Kraków's public library network: branches, catalogue and events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ngo.pl — portal organizacji pozarządowych",
@@ -39,7 +39,7 @@
       "language": "pl",
       "description": "National portal of non-governmental organisations in Poland.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Wolontariat Kraków — ngo.pl",
@@ -48,7 +48,7 @@
       "language": "pl",
       "description": "Volunteering offers from organisations in Kraków.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Krakow",
@@ -57,16 +57,16 @@
       "language": "en",
       "description": "Community and guides for expats living in Kraków.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Kraków",
-      "url": "https://www.meetup.com/find/?location=Krakow%2C%20Poland",
+      "url": "https://www.meetup.com/find/pl--krakow/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Kraków.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Poland",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Erasmus Student Network Poland, with sections at Kraków universities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

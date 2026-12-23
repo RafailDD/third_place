@@ -1,0 +1,170 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { loadCuratedCityFiles, loadOsmPlaces } from "../../lib/cities";
+import { dedupeOsmPlaces } from "../../lib/places";
+import { makeCompareCity } from "../../components/city/compare";
+
+const cities = loadCuratedCityFiles()
+  .map((file) =>
+    makeCompareCity(
+      file.city,
+      file.cc,
+      file.slug,
+      dedupeOsmPlaces(file.city.places, loadOsmPlaces(file.cc, file.slug)),
+    ),
+  )
+  .sort((a, b) => a.name.localeCompare(b.name));
+---
+
+<BaseLayout
+  title="Compare cities — Third Places"
+  description="Compare curated links and third places in two or three cities side by side."
+>
+  <div class="compare-page" data-compare data-cities={JSON.stringify(cities)}>
+    <h1>Compare cities</h1>
+    <p>Choose two or three cities to compare their links and places side by side.</p>
+    <div class="compare-selectors">
+      {
+        [0, 1, 2].map((index) => (
+          <label>
+            <span>{index === 2 ? "Third city (optional)" : `City ${index + 1}`}</span>
+            <select data-compare-select>
+              {index === 2 && <option value="">None</option>}
+              {cities.map((city) => (
+                <option value={city.id} selected={index < 2 && cities[index]?.id === city.id}>
+                  {city.name}, {city.country}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))
+      }
+    </div>
+    <p role="status" aria-live="polite" data-compare-status></p>
+    <div class="compare-table" data-compare-table></div>
+    <noscript><p>Enable JavaScript to compare cities. Individual city pages remain available without JavaScript.</p></noscript>
+  </div>
+
+  <script>
+    import { LINK_TYPES, LINK_TYPE_LABELS, PLACE_CATEGORIES, PLACE_CATEGORY_LABELS } from "../../lib/schemas";
+    import { normalizeSelection, type CompareCity } from "../../components/city/compare";
+
+    const root = document.querySelector<HTMLElement>("[data-compare]");
+    if (root) {
+      const cities = JSON.parse(root.dataset.cities ?? "[]") as CompareCity[];
+      const selects = [...root.querySelectorAll<HTMLSelectElement>("[data-compare-select]")];
+      const status = root.querySelector<HTMLElement>("[data-compare-status]");
+      const container = root.querySelector<HTMLElement>("[data-compare-table]");
+
+      const cell = (text: string, header = false, scope: "row" | "col" = "row") => {
+        const element = document.createElement(header ? "th" : "td");
+        element.textContent = text;
+        if (header) element.scope = scope;
+        return element;
+      };
+
+      const render = () => {
+        if (!container) return;
+        const ids = normalizeSelection(selects.map((select) => select.value));
+        const selected = ids
+          .map((id) => cities.find((city) => city.id === id))
+          .filter((city): city is CompareCity => city !== undefined);
+        container.textContent = "";
+        if (selected.length < 2) {
+          if (status) status.textContent = "Choose at least two different cities.";
+          return;
+        }
+        if (status) status.textContent = `Comparing ${selected.length} cities.`;
+        const table = document.createElement("table");
+        const caption = document.createElement("caption");
+        caption.textContent = "Link counts by type and place counts by category";
+        table.appendChild(caption);
+        const thead = document.createElement("thead");
+        const heading = document.createElement("tr");
+        heading.appendChild(cell("Measure", true, "col"));
+        for (const city of selected) heading.appendChild(cell(`${city.name}, ${city.country}`, true, "col"));
+        thead.appendChild(heading);
+        table.appendChild(thead);
+        const tbody = document.createElement("tbody");
+        const addRow = (label: string, values: number[]) => {
+          const row = document.createElement("tr");
+          row.appendChild(cell(label, true));
+          values.forEach((value) => row.appendChild(cell(String(value))));
+          tbody.appendChild(row);
+        };
+        addRow("All links", selected.map((city) => city.totalLinks));
+        for (const type of LINK_TYPES) {
+          addRow(LINK_TYPE_LABELS[type], selected.map((city) => city.links[type] ?? 0));
+        }
+        addRow("All places", selected.map((city) => city.totalPlaces));
+        for (const category of PLACE_CATEGORIES) {
+          addRow(PLACE_CATEGORY_LABELS[category], selected.map((city) => city.places[category] ?? 0));
+        }
+        table.appendChild(tbody);
+        container.appendChild(table);
+      };
+
+      selects.forEach((select) => select.addEventListener("change", render));
+      render();
+    }
+  </script>
+</BaseLayout>
+
+<style>
+  .compare-page {
+    width: min(70rem, 100%);
+    margin: 0 auto;
+    padding: var(--s-5) var(--s-4);
+  }
+  .compare-selectors {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--s-3);
+    margin: var(--s-4) 0;
+  }
+  .compare-selectors label {
+    display: grid;
+    gap: var(--s-1);
+    font-weight: 600;
+  }
+  .compare-selectors select {
+    width: 100%;
+    padding: var(--s-2);
+    border: 1px solid var(--border);
+    border-radius: var(--r-sm);
+    background: var(--bg-raised);
+    color: var(--text);
+    font: inherit;
+  }
+  .compare-table {
+    overflow-x: auto;
+  }
+  .compare-table table {
+    width: 100%;
+    min-width: 36rem;
+    border-collapse: collapse;
+    background: var(--bg-raised);
+  }
+  .compare-table caption {
+    padding: var(--s-2);
+    color: var(--text-muted);
+    text-align: left;
+  }
+  .compare-table th,
+  .compare-table td {
+    padding: var(--s-2) var(--s-3);
+    border: 1px solid var(--border);
+    text-align: right;
+  }
+  .compare-table th:first-child {
+    text-align: left;
+  }
+  .compare-table thead th {
+    background: var(--chip);
+  }
+  @media (max-width: 700px) {
+    .compare-selectors {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

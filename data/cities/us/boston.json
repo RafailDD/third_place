@@ -1,0 +1,82 @@
+{
+  "name": "Boston",
+  "country": "US",
+  "slug": "boston",
+  "lat": 42.3601,
+  "lon": -71.0589,
+  "links": [
+    {
+      "title": "Events — City of Boston",
+      "url": "https://www.boston.gov/events",
+      "type": "official",
+      "language": "en",
+      "description": "Official calendar of events of the City of Boston.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Boston's Official Calendar of Events — Meet Boston",
+      "url": "https://www.meetboston.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Official visitor calendar of events for Boston, run by the city's visitor bureau.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "The Boston Calendar",
+      "url": "https://www.thebostoncalendar.com/",
+      "type": "events",
+      "language": "en",
+      "description": "Community calendar of Boston events: concerts, parties and things to do.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Boston",
+      "url": "https://www.meetup.com/find/?location=Boston%2C%20MA",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Boston.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Greater Boston Chamber of Commerce",
+      "url": "https://www.bostonchamber.com/",
+      "type": "associations",
+      "language": "en",
+      "description": "Chamber of commerce for the Greater Boston region, with a directory of member businesses and organizations.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "MIT — Association of Student Activities",
+      "url": "https://asa.mit.edu/",
+      "type": "students",
+      "language": "en",
+      "description": "Directory of student groups and activities at MIT, in the Boston area.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Boston",
+      "url": "https://www.internations.org/boston-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Boston.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Getting involved — City of Boston",
+      "url": "https://www.boston.gov/getting-involved",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Official City of Boston page on volunteering and civic engagement opportunities.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

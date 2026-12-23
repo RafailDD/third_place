@@ -1,12 +1,17 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Landing from "../components/landing/Landing.astro";
+import { computeLandingStats } from "../components/landing/stats";
+import { loadCuratedCityFiles } from "../lib/cities";
 
 const base = import.meta.env.BASE_URL;
+const landingStats = computeLandingStats(loadCuratedCityFiles().map((file) => file.city));
 ---
 
 <BaseLayout title="About — Third Places" description="What Third Places is, where the data comes from, and how it is licensed.">
+  <Landing stats={landingStats} />
   <div class="about-page">
-    <h1>About Third Places</h1>
+    <h2>About Third Places</h2>
     <p>
       Third Places is a free, global, map-based website for finding <em>third places</em> — the
       spots where people meet outside home and work: cafés, libraries, community centres,

@@ -1,0 +1,91 @@
+{
+  "name": "Florence",
+  "country": "IT",
+  "slug": "florence",
+  "lat": 43.7696,
+  "lon": 11.2558,
+  "links": [
+    {
+      "title": "Eventi — Città di Firenze",
+      "url": "https://www.comune.firenze.it/vivere-il-comune/eventi",
+      "type": "official",
+      "language": "it",
+      "description": "Official City of Florence events page with the programme of shows and exhibitions.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Tutti gli eventi a Firenze — FirenzeToday",
+      "url": "https://www.firenzetoday.it/eventi/",
+      "type": "events",
+      "language": "it",
+      "description": "Daily-updated agenda of all events in Florence: concerts, theatre, exhibitions and weekend plans.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Le Biblioteche comunali fiorentine",
+      "url": "https://cultura.comune.fi.it/pagina/le-biblioteche-comunali-fiorentine",
+      "type": "libraries",
+      "language": "it",
+      "description": "Florence's municipal library network: branches, opening hours and free access to services.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Associazioni — Città di Firenze",
+      "url": "https://www.comune.firenze.it/argomenti/associazioni",
+      "type": "associations",
+      "language": "it",
+      "description": "City of Florence page on associations and third-sector organisations working in the city.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Volontariato — Città di Firenze",
+      "url": "https://www.comune.firenze.it/partecipazione/volontariato",
+      "type": "volunteering",
+      "language": "it",
+      "description": "City of Florence volunteering page: how to become a volunteer and the solidarity networks.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Meetup — groups and events in Florence",
+      "url": "https://www.meetup.com/find/it--firenze/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Florence.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Couchsurfing — Florence",
+      "url": "https://www.couchsurfing.com/c/locations/florence-tuscany-italy",
+      "type": "community",
+      "language": "en",
+      "description": "Couchsurfing hangouts and community events in Florence to meet locals and travellers.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "ESN Florentia",
+      "url": "https://firenze.esn.it/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Florentia (Florence): events, trips and support for international students.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations Florence",
+      "url": "https://www.internations.org/florence-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Florence.",
+      "free": true,
+      "verified": "2026-12-23"
+    }
+  ],
+  "places": []
+}

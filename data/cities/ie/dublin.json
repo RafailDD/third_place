@@ -1,0 +1,100 @@
+{
+  "name": "Dublin",
+  "country": "IE",
+  "slug": "dublin",
+  "lat": 53.3498,
+  "lon": -6.2603,
+  "links": [
+    {
+      "title": "Events — Dublin City Council",
+      "url": "https://www.dublincity.ie/events",
+      "type": "official",
+      "language": "en",
+      "description": "Dublin City Council's official events listing.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "What's on in Dublin — Dublin.ie",
+      "url": "https://dublin.ie/whats-on/",
+      "type": "events",
+      "language": "en",
+      "description": "Dublin.ie's what's on: curated events, festivals, food and drink across the city.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Things to do in Dublin — Time Out",
+      "url": "https://www.timeout.com/dublin/things-to-do",
+      "type": "events",
+      "language": "en",
+      "description": "Time Out Dublin's guide to the best things to do in the city.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Meetup — groups and events in Dublin",
+      "url": "https://www.meetup.com/find/ie--dublin/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Dublin.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "The Wheel — Ireland's national charity network",
+      "url": "https://www.wheel.ie/",
+      "type": "associations",
+      "language": "en",
+      "description": "The Wheel champions, connects and supports thousands of charities, community and voluntary organisations across Ireland.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Libraries — Dublin City Council",
+      "url": "https://www.dublincity.ie/dublin-city-libraries",
+      "type": "libraries",
+      "language": "en",
+      "description": "Dublin City Libraries and Archive: services, collections and branch information.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Dublin — Libraries Ireland",
+      "url": "https://www.librariesireland.ie/dublin",
+      "type": "libraries",
+      "language": "en",
+      "description": "Libraries Ireland: find Dublin public library branches, opening hours and services.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Clubs & societies — Trinity College Dublin",
+      "url": "https://www.tcd.ie/students/clubs-societies/",
+      "type": "students",
+      "language": "en",
+      "description": "Trinity College Dublin's clubs and societies: over 100 recognised student organisations.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations Dublin",
+      "url": "https://www.internations.org/dublin-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations community for expats in Dublin: groups, events and guides.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Volunteer Ireland",
+      "url": "https://www.volunteer.ie/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteer Ireland, the national volunteer development organisation and support body for local volunteer centres.",
+      "free": true,
+      "verified": "2026-12-23"
+    }
+  ],
+  "places": []
+}

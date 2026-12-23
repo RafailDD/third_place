@@ -16,7 +16,7 @@ const grouped = LINK_TYPES.map((type) => ({
 {
   grouped.length === 0 ? (
     <div class="places-empty">
-      <p>No links curated for this city yet.</p>
+      <p data-i18n-source="No links curated for this city yet.">No links curated for this city yet.</p>
     </div>
   ) : (
     grouped.map((g) => (
@@ -39,7 +39,7 @@ const grouped = LINK_TYPES.map((type) => ({
               </a>
               <p class="link-desc">{l.description}</p>
               <div class="link-meta">
-                {l.free && <span class="badge badge-free">free</span>}
+                {l.free && <span class="badge badge-free" data-i18n-source="free">free</span>}
                 <span class="badge badge-lang">{l.language.toUpperCase()}</span>
                 <span class="badge">
                   <svg viewBox="0 0 24 24" width="11" height="11" aria-hidden="true" focusable="false">

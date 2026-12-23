@@ -1,0 +1,100 @@
+{
+  "name": "Sofia",
+  "country": "BG",
+  "slug": "sofia",
+  "lat": 42.6977,
+  "lon": 23.3219,
+  "links": [
+    {
+      "title": "National Palace of Culture (NDK)",
+      "url": "https://ndk.bg/en/",
+      "type": "events",
+      "language": "en",
+      "description": "Programme and events of the National Palace of Culture, Sofia's main congress and events venue.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Meetup — groups and events in Sofia",
+      "url": "https://www.meetup.com/find/bg--sofia/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Sofia.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Sofia Expats | Meetup",
+      "url": "https://www.meetup.com/sofia-expats/",
+      "type": "community",
+      "language": "en",
+      "description": "Meetup group for expats and internationals living in Sofia.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Sofia Expats Meetups",
+      "url": "https://sofiaexpats.com/meetups",
+      "type": "expats",
+      "language": "en",
+      "description": "Free international mixers and meetups for expats and locals in Sofia.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations Sofia",
+      "url": "https://www.internations.org/sofia-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Sofia.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Stolichna biblioteka — Sofia City Library",
+      "url": "https://www.libsofia.bg/",
+      "type": "libraries",
+      "language": "bg",
+      "description": "Sofia's municipal library network: central library and dozens of branch libraries across the city.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "ESN — Sofia University Erasmus Student Network",
+      "url": "https://erasmus.uni-sofia.bg/site/income/ersasmus-students-network-esn/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network section at Sofia University 'St. Kliment Ohridski'.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Become a Volunteer — Bulgarian Red Cross",
+      "url": "https://en.redcross.bg/become_volunteer",
+      "type": "volunteering",
+      "language": "en",
+      "description": "How to become a volunteer with the Bulgarian Red Cross, including its Sofia branches.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Bulgarian Red Cross Youth",
+      "url": "https://youth.redcross.bg/en",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Youth wing of the Bulgarian Red Cross: first-aid and psychosocial support volunteering.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "NGO Bulgaria — Information Portal for NGOs",
+      "url": "https://www.ngobg.info/en/",
+      "type": "associations",
+      "language": "en",
+      "description": "Database of Bulgarian NGOs, searchable by city and field — browse organisations based in Sofia.",
+      "free": true,
+      "verified": "2026-12-23"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Montevideo",
+  "country": "UY",
+  "slug": "montevideo",
+  "lat": -34.9011,
+  "lon": -56.1645,
+  "links": [
+    {
+      "title": "Agenda cultural — Intendencia de Montevideo",
+      "url": "https://montevideo.gub.uy/ciudad-y-cultura/agenda-cultural",
+      "type": "official",
+      "language": "es",
+      "description": "Official cultural agenda of Montevideo: shows, exhibitions and activities across the city.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Portal de eventos — Intendencia de Montevideo",
+      "url": "https://eventos.montevideo.gub.uy/",
+      "type": "official",
+      "language": "es",
+      "description": "Events portal of the Montevideo city government.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Agenda semanal — Descubrí Montevideo",
+      "url": "https://www.descubrimontevideo.uy/agenda-semanal",
+      "type": "official",
+      "language": "es",
+      "description": "Official tourism site's weekly agenda of unmissable events in Montevideo.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "La Gestoría Cultural — agenda cultural de Montevideo",
+      "url": "https://lagestoriacultural.uy/",
+      "type": "events",
+      "language": "es",
+      "description": "Independent cultural agenda of Montevideo with concerts, theatre and exhibitions.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Montevideo",
+      "url": "https://www.meetup.com/cities/uy/montevideo/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Montevideo.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Catálogo de Bibliotecas Públicas — Intendencia de Montevideo",
+      "url": "https://montevideo.gub.uy/areas-tematicas/cultura-y-tiempo-libre/bibliotecas/catalogo-de-bibliotecas-publicas",
+      "type": "libraries",
+      "language": "es",
+      "description": "Catalogue of Montevideo's municipal public libraries with addresses and hours.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Sumate al Programa de voluntariado ambiental — Intendencia de Montevideo",
+      "url": "https://montevideo.gub.uy/noticias/medio-ambiente-y-sostenibilidad/sumate-al-programa-de-voluntariado-ambiental",
+      "type": "volunteering",
+      "language": "es",
+      "description": "The city's environmental volunteering programme: join clean-ups and care for public spaces.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations — expats in Montevideo",
+      "url": "https://www.internations.org/montevideo-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats and internationals living in Montevideo.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Eventos Udelar (Indico) — Universidad de la República",
+      "url": "https://eventos.udelar.edu.uy/",
+      "type": "students",
+      "language": "es",
+      "description": "Public events agenda of the University of the República, including cultural and academic activities.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

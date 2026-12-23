@@ -26,8 +26,8 @@ const tags = placeTags(places);
   data-lat={cityLat}
   data-lon={cityLon}
 >
-  <div class="filter-chips" role="group" aria-label="Filter places by category">
-    <button type="button" class="filter-chip" data-category="all" aria-pressed="true">All</button>
+  <div class="filter-chips" role="group" aria-label="Filter places by category" data-i18n-aria-label-source="Filter places by category">
+    <button type="button" class="filter-chip" data-category="all" aria-pressed="true" data-i18n-source="All">All</button>
     {
       categories.map((c) => (
         <button type="button" class="filter-chip" data-category={c} aria-pressed="false">
@@ -42,7 +42,7 @@ const tags = placeTags(places);
   </div>
   {
     tags.length > 0 && (
-      <div class="filter-chips filter-chips-tags" role="group" aria-label="Filter places by tag">
+      <div class="filter-chips filter-chips-tags" role="group" aria-label="Filter places by tag" data-i18n-aria-label-source="Filter places by tag">
         {tags.map((t) => (
           <button type="button" class="filter-chip tag-chip" data-tag={t} aria-pressed="false">
             {t}
@@ -52,10 +52,10 @@ const tags = placeTags(places);
     )
   }
   <div class="places-layout">
-    <div id="places-map" class="places-map" role="application" aria-label="Map of places in this city. The list next to it is a text alternative.">
+    <div id="places-map" class="places-map" role="application" aria-label="Map of places in this city. The list next to it is a text alternative." data-i18n-aria-label-source="Map of places in this city. The list next to it is a text alternative.">
       <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
     </div>
-    <ul class="place-list" id="place-list" aria-label="List of places"></ul>
+    <ul class="place-list" id="place-list" aria-label="List of places" data-i18n-aria-label-source="List of places"></ul>
   </div>
   {osmPlaces.length > 0 && <p class="osm-attribution">OSM places © OpenStreetMap contributors</p>}
 </div>
@@ -269,10 +269,14 @@ const tags = placeTags(places);
         const cssVar = (name: string) =>
           getComputedStyle(document.documentElement).getPropertyValue(name).trim();
         const stroke = cssVar("--bg-raised") || "#fffdf8";
+        const categories = [...new Set([...places, ...osmPlaces].map((p) => p.category))];
         const colorMatch = [
           "match",
           ["get", "category"],
-          ...[...places, ...osmPlaces].flatMap((p) => [p.category, cssVar(`--cat-${p.category}`) || CATEGORY_COLORS[p.category] || "#616161"]),
+          ...categories.flatMap((category) => [
+            category,
+            cssVar(`--cat-${category}`) || CATEGORY_COLORS[category] || "#616161",
+          ]),
           cssVar("--cat-other") || "#616161",
         ] as unknown as maplibregl.ExpressionSpecification;
         map.addLayer({

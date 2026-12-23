@@ -1,0 +1,91 @@
+{
+  "name": "Ljubljana",
+  "country": "SI",
+  "slug": "ljubljana",
+  "lat": 46.0569,
+  "lon": 14.5058,
+  "links": [
+    {
+      "title": "City of Ljubljana — official portal",
+      "url": "https://www.ljubljana.si/sl",
+      "type": "official",
+      "language": "sl",
+      "description": "Uradni portal Mestne občine Ljubljana: novice, dogodki in mestne storitve (v slovenščini).",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Dogodki — City of Ljubljana events",
+      "url": "https://www.ljubljana.si/sl/aktualno/dogodki",
+      "type": "events",
+      "language": "sl",
+      "description": "Municipal events listing for Ljubljana: cultural, sports and community events.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Events in Ljubljana — Visit Ljubljana",
+      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana",
+      "type": "events",
+      "language": "en",
+      "description": "Official tourism events calendar for Ljubljana and the Central Slovenia region.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Meetup — groups and events in Ljubljana",
+      "url": "https://www.meetup.com/find/si--ljubljana/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Ljubljana.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Ljubljana International | Meetup",
+      "url": "https://www.meetup.com/ljubljana-international/",
+      "type": "community",
+      "language": "en",
+      "description": "Meetup community for internationals and newcomers in Ljubljana.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations Ljubljana",
+      "url": "https://www.internations.org/ljubljana-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Ljubljana.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Mestna knjižnica Ljubljana — Ljubljana City Library",
+      "url": "https://www.mklj.si/en/about/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Ljubljana City Library: 35 branches and 47 mobile library stops across the city and nearby areas.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Student associations — University of Ljubljana",
+      "url": "https://www.uni-lj.si/en/study/international-students/student-associations",
+      "type": "students",
+      "language": "en",
+      "description": "Student associations at the University of Ljubljana, including the Erasmus Student Network (ESN).",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "CNVOS — Slovenian NGO umbrella network",
+      "url": "https://cnvos.si/en/",
+      "type": "associations",
+      "language": "en",
+      "description": "CNVOS unites over 1600 Slovenian associations and serves as the national NGO information centre.",
+      "free": true,
+      "verified": "2026-12-23"
+    }
+  ],
+  "places": []
+}

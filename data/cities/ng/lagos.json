@@ -1,0 +1,82 @@
+{
+  "name": "Lagos",
+  "country": "NG",
+  "slug": "lagos",
+  "lat": 6.52438,
+  "lon": 3.37922,
+  "links": [
+    {
+      "title": "Events — Lagos State Government",
+      "url": "https://lagosstate.gov.ng/events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official events page of the Lagos State Government portal.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "AllEvents — Lagos",
+      "url": "https://allevents.in/lagos/all",
+      "type": "events",
+      "language": "en",
+      "description": "Upcoming events in Lagos: concerts, parties, conferences, performances and exhibitions.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Lagos",
+      "url": "https://www.meetup.com/find/ng--lagos/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Lagos.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "NGO Directory by State — NNNGO",
+      "url": "https://nnngo.org/ngos-directory-by-state/",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of Nigerian NGOs and civil society organisations, filterable by state including Lagos.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "British Council Nigeria",
+      "url": "https://www.britishcouncil.org.ng/",
+      "type": "libraries",
+      "language": "en",
+      "description": "British Council office in Lagos (Ikoyi) with library, study and English-language resources.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "National Association of Nigerian Students (NANS)",
+      "url": "https://nanshq.org/",
+      "type": "students",
+      "language": "en",
+      "description": "Apex student association representing Nigerian students nationwide, with campus chapters in Lagos.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Lagos",
+      "url": "https://www.internations.org/lagos-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Lagos.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "UN Volunteers in Nigeria — UNDP",
+      "url": "https://www.undp.org/nigeria/united-nations-volunteers",
+      "type": "volunteering",
+      "language": "en",
+      "description": "United Nations Volunteer opportunities based in Nigeria, including Lagos.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

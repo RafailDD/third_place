@@ -1,0 +1,148 @@
+import { expect, test, type Page } from "@playwright/test";
+import { readFile } from "node:fs/promises";
+import { createServer, type Server } from "node:http";
+import type { AddressInfo } from "node:net";
+import path from "node:path";
+import { landingMessages } from "../../src/i18n/landing";
+
+const basePath = "/third_place/";
+const distRoot = path.resolve(process.cwd(), "dist");
+let server: Server;
+let origin: string;
+let siteUrl: string;
+
+function contentType(file: string): string {
+  const types: Record<string, string> = {
+    ".css": "text/css",
+    ".html": "text/html",
+    ".js": "text/javascript",
+    ".json": "application/json",
+    ".png": "image/png",
+    ".svg": "image/svg+xml",
+    ".txt": "text/plain",
+    ".woff2": "font/woff2",
+    ".xml": "application/xml",
+  };
+  return types[path.extname(file)] ?? "application/octet-stream";
+}
+
+test.beforeAll(async () => {
+  server = createServer(async (request, response) => {
+    try {
+      const url = new URL(request.url ?? "/", "http://127.0.0.1");
+      if (!url.pathname.startsWith(basePath)) {
+        response.writeHead(404).end("Not found");
+        return;
+      }
+      const relative = decodeURIComponent(url.pathname.slice(basePath.length));
+      const resolved = path.resolve(distRoot, relative || "index.html");
+      const file = relative.endsWith("/") ? path.join(resolved, "index.html") : resolved;
+      if (!file.startsWith(`${distRoot}${path.sep}`)) {
+        response.writeHead(403).end("Forbidden");
+        return;
+      }
+      const body = await readFile(file);
+      response.writeHead(200, { "Content-Type": contentType(file) }).end(body);
+    } catch {
+      response.writeHead(404).end("Not found");
+    }
+  });
+  await new Promise<void>((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  const address = server.address() as AddressInfo;
+  origin = `http://127.0.0.1:${address.port}`;
+  siteUrl = `${origin}${basePath}`;
+});
+
+test.afterAll(async () => {
+  await new Promise<void>((resolve, reject) => {
+    server.close((error) => (error ? reject(error) : resolve()));
+  });
+});
+
+async function expectNoDoubleSlashes(page: Page): Promise<void> {
+  const doubles = await page.locator("[href], [src]").evaluateAll((elements) =>
+    elements.flatMap((element) => {
+      const value = element.getAttribute("href") ?? element.getAttribute("src") ?? "";
+      if (!value.startsWith("/")) return [];
+      const pathname = new URL(value, window.location.origin).pathname;
+      return pathname.includes("//") ? [value] : [];
+    }),
+  );
+  expect(doubles).toEqual([]);
+}
+
+function isExternalTileFetch(text: string): boolean {
+  return (
+    text.includes("AJAXError: Failed to fetch") && text.includes("https://tiles.openfreemap.org/")
+  );
+}
+
+test("built site assets and maps are healthy", async ({ page }) => {
+  const notFound: string[] = [];
+  const styleErrors: string[] = [];
+  page.on("response", (response) => {
+    const url = new URL(response.url());
+    if (url.origin === origin && url.pathname.startsWith(basePath) && response.status() === 404) {
+      notFound.push(url.pathname);
+    }
+  });
+  page.on("console", (message) => {
+    const text = message.text();
+    if (
+      message.type() === "error" &&
+      !isExternalTileFetch(text) &&
+      /maplibre|style|sprite|glyph|expression|layers\.|circle-/i.test(text)
+    ) {
+      styleErrors.push(text);
+    }
+  });
+  page.on("pageerror", (error) => {
+    if (
+      !isExternalTileFetch(error.message) &&
+      /maplibre|style|expression|layers\.|circle-/i.test(error.message)
+    )
+      styleErrors.push(error.message);
+  });
+
+  await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
+  await page.locator("#world-map").scrollIntoViewIfNeeded();
+  await page.waitForSelector("#world-map.maplibregl-map canvas", { timeout: 30_000 });
+  await page.waitForFunction(() => {
+    const map = document.querySelector("#world-map");
+    return map instanceof HTMLElement && map.getBoundingClientRect().height > 300;
+  });
+  const height = await page
+    .locator("#world-map")
+    .evaluate((map) => map.getBoundingClientRect().height);
+  expect(height).toBeGreaterThan(300);
+  await expectNoDoubleSlashes(page);
+  await page.waitForTimeout(1500);
+
+  await page.goto(`${siteUrl}city/jp/tokyo/`, { waitUntil: "domcontentloaded" });
+  await page.waitForSelector(".maplibregl-map canvas", { timeout: 30_000 });
+  await expect(page.getByText("Back to the world map", { exact: true })).toHaveCount(1);
+  await expectNoDoubleSlashes(page);
+  await page.waitForTimeout(1500);
+
+  expect(notFound).toEqual([]);
+  expect(styleErrors).toEqual([]);
+});
+
+test("landing remembers visits and translates new copy", async ({ page }) => {
+  await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
+  await expect(page.locator("#welcome")).toBeVisible();
+  await expect(page.locator("h1").first()).toHaveText("Find your third place, anywhere");
+  expect(await page.evaluate(() => localStorage.getItem("third-places:welcome-seen"))).toBe("1");
+
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(page.locator("#welcome")).toBeHidden();
+
+  await page.evaluate(() => localStorage.removeItem("third-places:welcome-seen"));
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.locator("[data-locale-switcher]").selectOption("fr");
+  await expect(page.locator("h1").first()).toHaveText(landingMessages.fr.heroTitle);
+  await expect(page.getByText(landingMessages.fr.openMap, { exact: true }).first()).toBeVisible();
+});

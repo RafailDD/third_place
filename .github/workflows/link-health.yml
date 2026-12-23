@@ -1,0 +1,54 @@
+name: Link health
+
+on:
+  schedule:
+    # Weekly, Mondays at 07:00 UTC
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  link-health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Consecutive-failure counts live outside the repo, persisted between runs
+      # via the actions cache, so a link needs three failed runs in a row.
+      - name: Restore link-health state
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/link-health-state.json
+          key: link-health-state-v1-${{ github.run_id }}
+          restore-keys: link-health-state-v1-
+      # Checks every published link in data/cities/ politely (rate-limited,
+      # retries, clear User-Agent), updates verified dates, marks links failing
+      # three runs in a row with "status": "broken".
+      - name: Check links
+        run: npx tsx scripts/link-health.ts
+        env:
+          LINK_HEALTH_STATE: ${{ runner.temp }}/link-health-state.json
+          LINK_HEALTH_SUMMARY: ${{ runner.temp }}/link-health-summary.md
+      - name: Save link-health state
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/link-health-state.json
+          key: link-health-state-v1-${{ github.run_id }}
+      # One pull request per run on a fixed branch: reopened runs update the
+      # same PR instead of stacking new ones. No changes -> no PR.
+      - name: Open pull request with the changes
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: chore/link-health
+          title: "Weekly link-health robot (third_place T10)"
+          commit-message: "chore: weekly link-health check"
+          body-path: ${{ runner.temp }}/link-health-summary.md
+          labels: automated
+          delete-branch: true

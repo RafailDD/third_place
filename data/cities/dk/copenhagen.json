@@ -1,0 +1,100 @@
+{
+  "name": "Copenhagen",
+  "country": "DK",
+  "slug": "copenhagen",
+  "lat": 55.6761,
+  "lon": 12.5683,
+  "links": [
+    {
+      "title": "What's on — Copenhagen Visitor Service",
+      "url": "https://visitorservice.kk.dk/en/whats-on",
+      "type": "official",
+      "language": "en",
+      "description": "City of Copenhagen visitor service: events in Copenhagen and Greater Copenhagen.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Events in Copenhagen — Visit Copenhagen",
+      "url": "https://www.visitcopenhagen.com/copenhagen/things-to-do/events/events-in-copenhagen",
+      "type": "events",
+      "language": "en",
+      "description": "The official guide to Copenhagen: year-round events, from local traditions to international performances.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Meetup — groups and events in Copenhagen",
+      "url": "https://www.meetup.com/find/dk--copenhagen/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Copenhagen.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Copenhagen events — Luma",
+      "url": "https://luma.com/copenhagen",
+      "type": "community",
+      "language": "en",
+      "description": "Luma's events calendar for Copenhagen: talks, meetups and community events.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Folkeoplysende foreninger — Københavns Kommune",
+      "url": "https://www.kk.dk/brug-byen/foreninger-og-fritidsliv/folkeoplysende-forening",
+      "type": "associations",
+      "language": "da",
+      "description": "City of Copenhagen information on publicly funded associations (folkeoplysende foreninger) and how to get recognised.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Copenhagen Public Libraries — Københavns Biblioteker",
+      "url": "https://bibliotek.kk.dk/english",
+      "type": "libraries",
+      "language": "en",
+      "description": "Copenhagen's 20 public libraries — the main library and 19 branches — in English.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "ESN Copenhagen",
+      "url": "https://esn-cph.dk/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Copenhagen: a student non-profit for international and local students.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations Copenhagen",
+      "url": "https://www.internations.org/copenhagen-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "InterNations community for expats in Copenhagen: groups, events and guides.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "International Community Copenhagen",
+      "url": "https://internationalcommunity.dk/",
+      "type": "expats",
+      "language": "en",
+      "description": "Community for internationals living in Copenhagen: upcoming events and support.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "frivilligjob.dk — find a volunteer job",
+      "url": "https://frivilligjob.dk/",
+      "type": "volunteering",
+      "language": "da",
+      "description": "The national Danish platform for volunteer work: search opportunities in Copenhagen and across Denmark.",
+      "free": true,
+      "verified": "2026-12-23"
+    }
+  ],
+  "places": []
+}

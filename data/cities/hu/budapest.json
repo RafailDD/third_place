@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official tourist information website of Budapest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events calendar — Budapest Info",
@@ -21,25 +21,25 @@
       "language": "en",
       "description": "Official events calendar of Budapest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "We Love Budapest",
-      "url": "https://www.welovebudapest.com/en",
+      "url": "https://welovebudapest.com/en",
       "type": "events",
       "language": "en",
       "description": "News, restaurants and events guide for Budapest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Budapest",
-      "url": "https://www.meetup.com/find/?location=Budapest%2C%20Hungary",
+      "url": "https://www.meetup.com/find/hu--budapest/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Budapest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "NGOs, charities and nonprofits in Budapest — ngobase",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Directory of NGOs, charities and nonprofits based in Budapest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Budapest",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community and guides for expats living in Budapest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Hungary — sections incl. Budapest",
@@ -66,16 +66,16 @@
       "language": "en",
       "description": "Erasmus Student Network sections at Budapest universities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "betterplace.org",
-      "url": "https://www.betterplace.org/",
+      "url": "https://www.betterplace.org/de",
       "type": "volunteering",
       "language": "de",
-      "description": "Large donation and engagement platform with many local volunteering projects.",
+      "description": "Deutschsprachige Spenden- und Engagementplattform mit Volunteering-Projekten, auch internationalen.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

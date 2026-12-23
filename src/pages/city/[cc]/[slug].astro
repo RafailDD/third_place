@@ -3,6 +3,10 @@ import type { GetStaticPaths } from "astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import LinksPanel from "../../../components/LinksPanel.astro";
 import PlacesMap from "../../../components/PlacesMap.astro";
+import CountryLinks from "../../../components/city/CountryLinks.astro";
+import Favourites from "../../../components/city/Favourites.astro";
+import PrintCityCard from "../../../components/city/PrintCityCard.astro";
+import { loadCountry } from "../../../components/city/country";
 import { loadCuratedCityFiles, loadOsmPlaces } from "../../../lib/cities";
 import { dedupeOsmPlaces } from "../../../lib/places";
 import { countryCodeToFlag } from "../../../lib/flags";
@@ -28,23 +32,24 @@ const flag = countryCodeToFlag(city.country);
 const verified = city.links[0]?.verified ?? city.places[0]?.verified ?? "—";
 const osmPlaces = dedupeOsmPlaces(city.places, loadOsmPlaces(cc, slug));
 const totalPlaces = city.places.length + osmPlaces.length;
+const country = loadCountry(city.country);
 ---
 
-<BaseLayout title={`${city.name} — Third Places`} description={`Third places and local event agendas in ${city.name}.`}>
+<BaseLayout title={`${city.name} — Third Places`} description={`Third places and local event agendas in ${city.name}.`} cityId={`${cc}/${slug}`} cityName={city.name}>
   <div class="city-page">
     <section class="city-hero fade-up" aria-labelledby="city-name">
       <div>
         <p class="city-back">
-          <a href={`${base}`}>
+          <a href={`${base}`} data-i18n-source="Back to the world map">
             <svg class="icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d={UI_ICONS.arrowLeft} /></svg>
             Back to the world map
           </a>
         </p>
         <div class="city-title-row">
           {flag && <span class="city-flag" aria-hidden="true">{flag}</span>}
-          <h1 id="city-name">{city.name}</h1>
+          <h1 id="city-name" data-city-id={`${cc}/${slug}`} data-city-name={city.name}>{city.name}</h1>
         </div>
-        <ul class="city-meta" aria-label="City facts">
+        <ul class="city-meta" aria-label="City facts" data-i18n-aria-label-source="City facts">
           <li>
             <svg class="icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d={UI_ICONS.globe} /></svg>
             <span><b>{city.country}</b></span>
@@ -75,13 +80,16 @@ const totalPlaces = city.places.length + osmPlaces.length;
         >
           <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
         </div>
-        <button id="share-btn" class="btn btn-ghost share-btn" type="button" aria-label="Share this city page">
+        <button id="share-btn" class="btn btn-ghost share-btn" type="button" aria-label="Share this city page" data-i18n-aria-label-source="Share this city page">
           <svg class="icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false">
             <path fill="currentColor" d={UI_ICONS.share} />
           </svg>
           Share
         </button>
         <span id="share-status" class="share-status" role="status" aria-live="polite"></span>
+        <button class="btn btn-ghost" type="button" data-print-city>Print city card</button>
+        <a class="btn btn-ghost" href={`${base}city/compare/`}>Compare cities</a>
+        <Favourites city={{ cc, slug, name: city.name, country: city.country }} />
       </div>
     </section>
 
@@ -97,6 +105,7 @@ const totalPlaces = city.places.length + osmPlaces.length;
         </button>
         <div class="links-panel-body" id="links-panel-body" hidden>
           <LinksPanel links={city.links} />
+          {country && <CountryLinks country={country} />}
         </div>
       </aside>
 
@@ -115,6 +124,7 @@ const totalPlaces = city.places.length + osmPlaces.length;
         }
       </section>
     </div>
+    <PrintCityCard city={city} cc={cc} slug={slug} totalPlaces={totalPlaces} />
   </div>
 
   <script>
@@ -136,6 +146,8 @@ const totalPlaces = city.places.length + osmPlaces.length;
         if (shareStatus) shareStatus.textContent = url;
       }
     });
+
+    document.querySelector("[data-print-city]")?.addEventListener("click", () => window.print());
 
     // Mini-map: branded style, a single marker, and a smooth fly-to on load.
     const mini = document.getElementById("mini-map");
@@ -226,3 +238,19 @@ const totalPlaces = city.places.length + osmPlaces.length;
     sync();
   </script>
 </BaseLayout>
+
+<style>
+  @media print {
+    :global(.site-header),
+    :global(.site-footer),
+    .city-hero,
+    .city-layout {
+      display: none !important;
+    }
+    .city-page {
+      width: 100%;
+      max-width: none;
+      padding: 0;
+    }
+  }
+</style>

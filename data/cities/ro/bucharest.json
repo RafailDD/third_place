@@ -12,7 +12,7 @@
       "language": "ro",
       "description": "Events agenda of the official Bucharest city guide.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events in Bucharest — bucharest.ro",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "English-language events guide: what's on in Bucharest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ARCUB",
@@ -30,25 +30,25 @@
       "language": "ro",
       "description": "ARCUB — institution organising cultural events and performances in Bucharest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Bucharest",
-      "url": "https://www.meetup.com/find/?location=Bucharest%2C%20Romania",
+      "url": "https://www.meetup.com/find/ro--bucharest/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Bucharest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "FDSC — Fundația pentru Dezvoltarea Societății Civile",
-      "url": "https://www.fdsc.ro/en/",
+      "url": "https://www.fdsc.ro/en/home/",
       "type": "associations",
       "language": "en",
       "description": "Federation of Romanian NGOs with a directory of civil society organisations.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Voluntariat.ro",
@@ -57,7 +57,7 @@
       "language": "ro",
       "description": "National Romanian portal for volunteering information and opportunities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Bucharest",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community and guides for expats living in Bucharest.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN UniBucharest",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Erasmus Student Network section at the University of Bucharest for international students.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

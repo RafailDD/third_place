@@ -1,0 +1,51 @@
+{
+  "name": "Argentina",
+  "code": "AR",
+  "links": [
+    {
+      "title": "Biblioteca Nacional Mariano Moreno",
+      "url": "https://www.bn.gov.ar/",
+      "type": "libraries",
+      "language": "es",
+      "description": "National Library of Argentina in Buenos Aires: catalogues, digital collections and public events.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "TECHO",
+      "url": "https://www.techo.org/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Latin American NGO running housing and community volunteering programmes across Argentina.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "TECHO Argentina — Voluntariado",
+      "url": "https://argentina.techo.org/voluntariado/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Sign up for TECHO's national volunteering campaigns and local projects in Argentina.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Cáritas Argentina",
+      "url": "https://www.caritas.org.ar/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "National Caritas network: volunteering and community support programmes in every province.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Buenos Aires",
+      "url": "https://www.meetup.com/find/?location=Buenos%20Aires%2C%20Argentina",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening anywhere in Argentina.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ]
+}

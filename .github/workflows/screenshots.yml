@@ -1,0 +1,52 @@
+name: Screenshots
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+  pull_request:
+    paths:
+      - "scripts/screenshots*"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  SCREENSHOTS_OUTPUT_DIR: ${{ github.event_name == 'pull_request' && 'screenshots-artifact' || 'public/screenshots' }}
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: Capture real maps and interactions
+        run: npm run screenshots
+      - name: Upload pull request screenshots
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: third-place-screenshots
+          path: screenshots-artifact/
+          retention-days: 14
+      - name: Open a pull request with real screenshots
+        if: github.event_name != 'pull_request'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          base: develop
+          branch: chore/update-screenshots
+          title: Update real landing screenshots
+          commit-message: Update real landing screenshots
+          body: |
+            Automated Playwright captures from the built site.
+            Vector tile responses were verified before publishing.
+          labels: automated
+          delete-branch: false

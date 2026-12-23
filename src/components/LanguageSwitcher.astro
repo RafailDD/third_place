@@ -1,0 +1,73 @@
+---
+import { LOCALES, LOCALE_LABELS } from "../i18n/config";
+---
+
+<label class="language-switcher">
+  <span data-i18n-source="Language">Language</span>
+  <select
+    data-locale-switcher
+    aria-label="Language"
+    data-i18n-aria-label-source="Language"
+  >
+    {LOCALES.map((locale) => <option value={locale}>{LOCALE_LABELS[locale]}</option>)}
+  </select>
+</label>
+
+<script>
+  import { LOCALE_STORAGE_KEY, isLocale, localizedUrl } from "../i18n/config";
+  import { applyLocale, startI18n } from "../i18n";
+
+  const select = document.querySelector<HTMLSelectElement>("[data-locale-switcher]");
+  const persistLocale = (locale: string) => {
+    try {
+      localStorage.setItem(LOCALE_STORAGE_KEY, locale);
+      return true;
+    } catch {
+      return false;
+    }
+  };
+  if (select) {
+    void startI18n().then((locale) => {
+      select.value = locale;
+    });
+    select.addEventListener("change", () => {
+      const locale = select.value;
+      if (!isLocale(locale)) return;
+      persistLocale(locale);
+      history.replaceState(null, "", localizedUrl(new URL(window.location.href), locale));
+      void applyLocale(locale);
+      window.dispatchEvent(new CustomEvent("tp:locale", { detail: { locale } }));
+    });
+  }
+</script>
+
+<style>
+  .language-switcher {
+    display: flex;
+    align-items: center;
+    gap: var(--s-1);
+    color: var(--text-muted);
+    font-size: 0.8rem;
+  }
+  .language-switcher select {
+    max-width: 7.5rem;
+    padding: var(--s-1);
+    border: 1px solid var(--border);
+    border-radius: var(--r-sm);
+    background: var(--bg-raised);
+    color: var(--text);
+    font: inherit;
+  }
+  @media (max-width: 700px) {
+    .language-switcher > span {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+    }
+    .language-switcher select {
+      max-width: 6.5rem;
+    }
+  }
+</style>

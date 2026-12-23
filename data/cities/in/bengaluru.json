@@ -1,0 +1,118 @@
+{
+  "name": "Bengaluru",
+  "country": "IN",
+  "slug": "bengaluru",
+  "lat": 12.9716,
+  "lon": 77.5946,
+  "links": [
+    {
+      "title": "What's On Bengaluru — events calendar",
+      "url": "https://whatsonbengaluru.com/calendar",
+      "type": "events",
+      "language": "en",
+      "description": "Listing board of upcoming events in Bengaluru.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Events in Bengaluru this week — Oh BLR!",
+      "url": "https://ohblr.in/events-in-bengaluru/",
+      "type": "events",
+      "language": "en",
+      "description": "One calendar for gigs, comedy shows, festivals, pop-ups and workshops in Bengaluru.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "BookMyShow — Bengaluru events",
+      "url": "https://in.bookmyshow.com/explore/events-bengaluru",
+      "type": "events",
+      "language": "en",
+      "description": "Music, comedy, theatre, sports and workshops happening in Bengaluru.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "AllEvents — Bangalore/Bengaluru events",
+      "url": "https://allevents.in/bangalore",
+      "type": "events",
+      "language": "en",
+      "description": "Upcoming events and things to do in Bengaluru (Bangalore).",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Bangalore",
+      "url": "https://www.meetup.com/find/in--bangalore/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Bengaluru.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Bangalore",
+      "url": "https://www.internations.org/bangalore-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Bengaluru (Bangalore).",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "International Club of Bangalore",
+      "url": "https://www.internationalclubofbangalore.com/",
+      "type": "expats",
+      "language": "en",
+      "description": "Community for internationals new to Bengaluru: events, guides and networking.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "J.R.D. Tata Memorial Library — IISc",
+      "url": "https://library.iisc.ac.in/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Library of the Indian Institute of Science in Bengaluru: journals, books and databases.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "British Council India Library (digital)",
+      "url": "https://www.britishcouncil.in/library",
+      "type": "libraries",
+      "language": "en",
+      "description": "British Council India's digital library with e-books, audiobooks, films and learning resources.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Office of International Relations — IISc Bangalore",
+      "url": "https://oir.iisc.ac.in/",
+      "type": "students",
+      "language": "en",
+      "description": "Exchange, visiting and international programmes of the Indian Institute of Science.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteering — United Way Bengaluru",
+      "url": "https://www.uwbengaluru.org/impact-areas/volunteering",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Volunteering programmes of United Way Bengaluru for individuals and corporates.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "B.PAC — Bangalore Political Action Committee",
+      "url": "https://bpac.in/",
+      "type": "associations",
+      "language": "en",
+      "description": "Non-partisan citizens' group working for a better Bengaluru: civic engagement and community programmes.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Nicosia",
+  "country": "CY",
+  "slug": "nicosia",
+  "lat": 35.1856,
+  "lon": 33.3823,
+  "links": [
+    {
+      "title": "Events calendar — Visit Nicosia",
+      "url": "https://visitnicosia.com.cy/events-calendar/",
+      "type": "events",
+      "language": "en",
+      "description": "Nicosia Tourism Board's calendar of upcoming events in the capital.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Events in Nicosia — Cyprus.BZ",
+      "url": "https://cyprus.bz/events/nicosia",
+      "type": "events",
+      "language": "en",
+      "description": "Upcoming events in the Nicosia district: concerts, exhibitions and festivals.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Meetup — groups and events in Nicosia",
+      "url": "https://www.meetup.com/find/cy--nicosia/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Nicosia.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Nicosia Meetup and Explore the Community | Meetup",
+      "url": "https://www.meetup.com/nicosia-meetup-and-explore-the-community-meetup-group/",
+      "type": "community",
+      "language": "en",
+      "description": "Meetup group for discovering Nicosia and meeting new people in the city.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations Nicosia",
+      "url": "https://www.internations.org/nicosia-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, events and guides for expats living in Nicosia.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "ESN Cyprus (incl. ESN Nicosia)",
+      "url": "https://esncy.org/",
+      "type": "students",
+      "language": "en",
+      "description": "Erasmus Student Network Cyprus, with the ESN Nicosia section supporting exchange students.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Student Clubs — University of Nicosia",
+      "url": "https://www.unic.ac.cy/nicosia/student-clubs/",
+      "type": "students",
+      "language": "en",
+      "description": "List of student clubs and organisations at the University of Nicosia.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Nicosia Together — Municipality of Nicosia volunteering platform",
+      "url": "https://nicosiatogether.cyens.org.cy/home-english/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Municipal platform connecting volunteers with locally vetted organisations and actions.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Local voluntary organisations — Volunteerism Cyprus",
+      "url": "https://volunteerism-cc.org.cy/en/psse/meli/topikes-ethelontikes-organoseis-mko/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Directory of local voluntary organisations and NGOs in the Nicosia area.",
+      "free": true,
+      "verified": "2026-12-23"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Johannesburg",
+  "country": "ZA",
+  "slug": "johannesburg",
+  "lat": -26.2041,
+  "lon": 28.04729,
+  "links": [
+    {
+      "title": "City of Johannesburg Metropolitan Municipality",
+      "url": "https://www.joburg.org.za/",
+      "type": "official",
+      "language": "en",
+      "description": "Official website of the City of Johannesburg: services, news and city information.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's happening in Joburg — joburg.co.za",
+      "url": "https://joburg.co.za/events",
+      "type": "events",
+      "language": "en",
+      "description": "Events in Johannesburg: concerts, festivals, markets and community happenings.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "What's On Right Now — Joburg Tourism Company",
+      "url": "https://visit.joburg/leisure/whats-on-right-now/",
+      "type": "events",
+      "language": "en",
+      "description": "Official Joburg tourism what's-on guide for visitors and residents.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Johannesburg",
+      "url": "https://www.meetup.com/find/za--johannesburg/",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Johannesburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Find causes and NGOs in Johannesburg — forgood",
+      "url": "https://www.forgood.co.za/za/en/causes/filter/by-place/Gauteng/Johannesburg",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of charities, causes and NGOs operating in Johannesburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "NPO Directory — Trialogue Knowledge Hub",
+      "url": "https://trialogueknowledgehub.co.za/npo-directory-listings/",
+      "type": "associations",
+      "language": "en",
+      "description": "Searchable list of non-profit organisations in South Africa, including Gauteng.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Student Representative Council — Wits University",
+      "url": "https://www.wits.ac.za/students/src/",
+      "type": "students",
+      "language": "en",
+      "description": "The Wits SRC represents students of the University of the Witwatersrand in Johannesburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Johannesburg",
+      "url": "https://www.internations.org/johannesburg-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Johannesburg.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Volunteer — Ladles of Love",
+      "url": "https://ladlesoflove.org.za/individual-volunteer/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Johannesburg-based charity: sign up to volunteer time at community kitchens and warehouses.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

@@ -1,0 +1,122 @@
+---
+import type { FavouriteCity } from "./favourites";
+
+interface Props {
+  city: FavouriteCity;
+}
+
+const { city } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<div
+  class="favourites"
+  data-favourites
+  data-base={base}
+  data-cc={city.cc}
+  data-slug={city.slug}
+  data-name={city.name}
+  data-country={city.country}
+>
+  <button class="btn btn-ghost" type="button" data-favourite-button aria-pressed="false">
+    Add to my cities
+  </button>
+  <details class="my-cities">
+    <summary>My cities (<span data-favourite-count>0</span>)</summary>
+    <p data-favourites-empty>No favourite cities yet.</p>
+    <ul data-favourites-list></ul>
+  </details>
+  <p class="favourites-status" role="status" aria-live="polite" data-favourites-status></p>
+</div>
+
+<script>
+  import {
+    loadFavourites,
+    toggleFavourite,
+    type FavouriteCity,
+    type FavouriteStorage,
+  } from "./favourites";
+
+  const root = document.querySelector<HTMLElement>("[data-favourites]");
+  if (root) {
+    const button = root.querySelector<HTMLButtonElement>("[data-favourite-button]");
+    const count = root.querySelector<HTMLElement>("[data-favourite-count]");
+    const list = root.querySelector<HTMLUListElement>("[data-favourites-list]");
+    const empty = root.querySelector<HTMLElement>("[data-favourites-empty]");
+    const status = root.querySelector<HTMLElement>("[data-favourites-status]");
+    let storage: FavouriteStorage | undefined;
+    try {
+      storage = window.localStorage;
+    } catch {
+      storage = undefined;
+    }
+    const city: FavouriteCity = {
+      cc: root.dataset.cc ?? "",
+      slug: root.dataset.slug ?? "",
+      name: root.dataset.name ?? "",
+      country: root.dataset.country ?? "",
+    };
+
+    const render = () => {
+      const favourites = loadFavourites(storage);
+      const selected = favourites.some(
+        (candidate) => candidate.cc === city.cc && candidate.slug === city.slug,
+      );
+      button?.setAttribute("aria-pressed", String(selected));
+      if (button) button.textContent = selected ? "Remove from my cities" : "Add to my cities";
+      if (count) count.textContent = String(favourites.length);
+      if (empty) empty.hidden = favourites.length > 0;
+      if (list) {
+        list.textContent = "";
+        for (const favourite of favourites) {
+          const item = document.createElement("li");
+          const link = document.createElement("a");
+          link.href = `${root.dataset.base ?? "/"}city/${favourite.cc}/${favourite.slug}/`;
+          link.textContent = `${favourite.name}, ${favourite.country}`;
+          item.appendChild(link);
+          list.appendChild(item);
+        }
+      }
+    };
+
+    button?.addEventListener("click", () => {
+      const result = toggleFavourite(storage, city);
+      render();
+      if (status) {
+        status.textContent = result.saved
+          ? result.added
+            ? `${city.name} added to my cities.`
+            : `${city.name} removed from my cities.`
+          : "Favourites are unavailable in this browser.";
+      }
+    });
+    render();
+  }
+</script>
+
+<style>
+  .favourites {
+    display: grid;
+    gap: var(--s-2);
+    justify-items: start;
+  }
+  .my-cities {
+    max-width: 18rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+  .my-cities summary {
+    color: var(--text);
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .my-cities ul {
+    margin: var(--s-2) 0;
+    padding-left: var(--s-4);
+  }
+  .favourites-status {
+    min-height: 1.2em;
+    margin: 0;
+    font-size: 0.8rem;
+  }
+</style>

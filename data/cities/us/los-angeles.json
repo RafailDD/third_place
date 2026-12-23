@@ -1,0 +1,82 @@
+{
+  "name": "Los Angeles",
+  "country": "US",
+  "slug": "los-angeles",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "links": [
+    {
+      "title": "Events — LA Tourism & Convention Bureau",
+      "url": "https://www.discoverlosangeles.com/events/",
+      "type": "official",
+      "language": "en",
+      "description": "Official events calendar of Los Angeles, run by the city's tourism and convention bureau.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Time Out Los Angeles — Things to Do",
+      "url": "https://www.timeout.com/los-angeles/things-to-do",
+      "type": "events",
+      "language": "en",
+      "description": "Curated agenda of concerts, exhibitions, parties and outings in Los Angeles.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "LA Weekly — Events",
+      "url": "https://www.laweekly.com/events/",
+      "type": "events",
+      "language": "en",
+      "description": "Events archive of LA Weekly, the city's independent weekly newspaper.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "Meetup — groups and events in Los Angeles",
+      "url": "https://www.meetup.com/find/?location=Los%20Angeles%2C%20CA",
+      "type": "community",
+      "language": "en",
+      "description": "Find Meetup groups and events happening in Los Angeles.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "211 LA",
+      "url": "https://www.211la.org/",
+      "type": "associations",
+      "language": "en",
+      "description": "Free directory of community services and organizations in Los Angeles County, run by a local nonprofit.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "UCLA — Clubs, Organizations and Recreation",
+      "url": "https://www.ucla.edu/campus-life/clubs-organizations-and-recreation",
+      "type": "students",
+      "language": "en",
+      "description": "Search the clubs and student organizations at UCLA.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "InterNations Los Angeles",
+      "url": "https://www.internations.org/los-angeles-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats living in Los Angeles.",
+      "free": true,
+      "verified": "2026-12-18"
+    },
+    {
+      "title": "L.A. Works",
+      "url": "https://www.laworks.com/",
+      "type": "volunteering",
+      "language": "en",
+      "description": "Los Angeles' volunteer center: find and sign up for volunteer opportunities across the city.",
+      "free": true,
+      "verified": "2026-12-18"
+    }
+  ],
+  "places": []
+}

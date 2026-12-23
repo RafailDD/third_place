@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official website of the Bangkok Metropolitan Administration, English version.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Festival Calendar — Visit Bangkok (Tourism Authority of Thailand)",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Official tourism festival calendar: year-round festivals and events in Bangkok.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Bangkok",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Guide to the best events, attractions and what's on in Bangkok.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Things to Do — BK Magazine",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Insider's guide to Bangkok with weekly and seasonal event listings.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Bangkok",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Bangkok.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Bangkok",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community, forums and events for expats living in Bangkok.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer Thailand",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "English-language volunteer projects and programmes in Bangkok and across Thailand.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Activities and Clubs — Chulalongkorn University",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Student activities and clubs at Chulalongkorn University, including international student groups.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Associations and NGOs in Bangkok — Expat.com directory",
@@ -84,7 +84,25 @@
       "language": "en",
       "description": "Directory of associations and NGOs in Bangkok.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Neilson Hays Library — Bangkok's English-Language Library",
+      "url": "https://www.neilsonhayslibrary.org/",
+      "type": "libraries",
+      "language": "en",
+      "description": "Bangkok's historic English-language library on Surawong Road, with events, kids programs and a cafe.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "NGOs, Charities and Nonprofits in Bangkok — NGO Base",
+      "url": "https://ngobase.org/ci/TH.BA.BA/bangkok-ngos-charities",
+      "type": "associations",
+      "language": "en",
+      "description": "Browsable directory of NGOs, charities and nonprofit organisations in Bangkok.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -71,6 +71,19 @@ export const fr = {
   suggestPlace: "Suggérer un lieu",
   reportLink: "Signaler un lien",
   suggestActions: "Suggérer ou signaler une ressource pour cette ville",
+  nearMe: "Près de moi",
+  nearMePrivacy:
+    "Votre position est utilisée uniquement dans ce navigateur et n’est jamais stockée ni envoyée par Third Places.",
+  nearMeFinding: "Recherche de la ville référencée la plus proche…",
+  nearMeUnavailableBrowser:
+    "La localisation n’est pas disponible dans ce navigateur. Vous pouvez toujours rechercher une ville.",
+  nearMeRefused:
+    "L’autorisation de localisation a été refusée. Vous pouvez toujours rechercher une ville.",
+  nearMeUnavailable:
+    "Votre position est indisponible pour le moment. Réessayez ou recherchez une ville.",
+  nearMeNoNearby:
+    "Aucune ville référencée n’est proche pour le moment. Essayez de rechercher une ville.",
+  nearMeLoadError: "La ville la plus proche n’a pas pu être chargée. Veuillez réessayer.",
   emptyMapLabel: "Carte montrant la position de la ville",
   nearestCurated: "Villes référencées les plus proches",
   aboutMeta: "À propos — Third Places",

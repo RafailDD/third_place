@@ -72,6 +72,20 @@ export const de: Messages = {
   suggestPlace: "Ort vorschlagen",
   reportLink: "Link melden",
   suggestActions: "Eine Ressource für diese Stadt vorschlagen oder melden",
+  nearMe: "In meiner Nähe",
+  nearMePrivacy:
+    "Dein Standort wird nur in diesem Browser verwendet und von Third Places niemals gespeichert oder gesendet.",
+  nearMeFinding: "Die nächstgelegene kuratierte Stadt wird gesucht…",
+  nearMeUnavailableBrowser:
+    "Die Standortermittlung ist in diesem Browser nicht verfügbar. Du kannst weiterhin nach einer Stadt suchen.",
+  nearMeRefused:
+    "Die Standortfreigabe wurde abgelehnt. Du kannst weiterhin nach einer Stadt suchen.",
+  nearMeUnavailable:
+    "Dein Standort ist momentan nicht verfügbar. Versuche es erneut oder suche nach einer Stadt.",
+  nearMeNoNearby:
+    "Es ist noch keine kuratierte Stadt in der Nähe. Suche stattdessen nach einer Stadt.",
+  nearMeLoadError:
+    "Die nächstgelegene Stadt konnte nicht geladen werden. Bitte versuche es erneut.",
   emptyMapLabel: "Karte mit dem Standort der Stadt",
   nearestCurated: "Nächstgelegene kuratierte Städte",
   aboutMeta: "Über — Third Places",

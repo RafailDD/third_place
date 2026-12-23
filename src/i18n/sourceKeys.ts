@@ -68,6 +68,17 @@ export const sourceKeys: Record<string, string> = {
   "Suggest a place": "suggestPlace",
   "Report a link": "reportLink",
   "Suggest or report a city resource": "suggestActions",
+  "Near me": "nearMe",
+  "Your location is used only in this browser and is never stored or sent by Third Places.":
+    "nearMePrivacy",
+  "Finding the nearest curated city…": "nearMeFinding",
+  "Location is not available in this browser. You can still search for a city.":
+    "nearMeUnavailableBrowser",
+  "Location permission was refused. You can still search for a city.": "nearMeRefused",
+  "Your location is unavailable right now. Please try again or search for a city.":
+    "nearMeUnavailable",
+  "No curated city is nearby yet. Try searching for a city.": "nearMeNoNearby",
+  "The nearest city could not be loaded. Please try again.": "nearMeLoadError",
   "Map showing the city location": "emptyMapLabel",
   "Nearest curated cities": "nearestCurated",
   "About — Third Places": "aboutMeta",

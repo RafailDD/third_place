@@ -72,6 +72,17 @@ export const es: Messages = {
   suggestPlace: "Sugerir un lugar",
   reportLink: "Informar de un enlace",
   suggestActions: "Sugerir o informar de un recurso de esta ciudad",
+  nearMe: "Cerca de mí",
+  nearMePrivacy:
+    "Tu ubicación se usa solo en este navegador y Third Places nunca la almacena ni la envía.",
+  nearMeFinding: "Buscando la ciudad seleccionada más cercana…",
+  nearMeUnavailableBrowser:
+    "La ubicación no está disponible en este navegador. Puedes seguir buscando una ciudad.",
+  nearMeRefused: "Se denegó el permiso de ubicación. Puedes seguir buscando una ciudad.",
+  nearMeUnavailable:
+    "Tu ubicación no está disponible ahora. Inténtalo de nuevo o busca una ciudad.",
+  nearMeNoNearby: "Todavía no hay ninguna ciudad seleccionada cerca. Prueba a buscar una ciudad.",
+  nearMeLoadError: "No se pudo cargar la ciudad más cercana. Inténtalo de nuevo.",
   emptyMapLabel: "Mapa con la ubicación de la ciudad",
   nearestCurated: "Ciudades seleccionadas más cercanas",
   aboutMeta: "Acerca de — Third Places",

@@ -72,6 +72,18 @@ export const it: Messages = {
   suggestPlace: "Suggerisci un luogo",
   reportLink: "Segnala un link",
   suggestActions: "Suggerisci o segnala una risorsa per questa città",
+  nearMe: "Vicino a me",
+  nearMePrivacy:
+    "La tua posizione viene usata solo in questo browser e non viene mai salvata o inviata da Third Places.",
+  nearMeFinding: "Ricerca della città selezionata più vicina…",
+  nearMeUnavailableBrowser:
+    "La geolocalizzazione non è disponibile in questo browser. Puoi comunque cercare una città.",
+  nearMeRefused:
+    "Il permesso di geolocalizzazione è stato rifiutato. Puoi comunque cercare una città.",
+  nearMeUnavailable: "La tua posizione non è disponibile al momento. Riprova o cerca una città.",
+  nearMeNoNearby:
+    "Non ci sono ancora città selezionate nelle vicinanze. Prova a cercare una città.",
+  nearMeLoadError: "Impossibile caricare la città più vicina. Riprova.",
   emptyMapLabel: "Mappa con la posizione della città",
   nearestCurated: "Città selezionate più vicine",
   aboutMeta: "Informazioni — Third Places",

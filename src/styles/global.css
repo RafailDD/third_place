@@ -535,8 +535,23 @@ a:hover {
 /* top-right actions */
 .home-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--s-2);
+  align-items: flex-start;
   margin-left: auto;
+  max-width: 100%;
+}
+
+.home-actions .near-me {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  max-width: min(24rem, calc(100vw - 2 * var(--s-3)));
+}
+
+.home-actions .near-me [data-near-me-status] {
+  max-width: 100%;
 }
 
 .pill-btn {
@@ -1544,6 +1559,12 @@ a:hover {
 
   .home-actions {
     margin-left: 0;
+    width: 100%;
+  }
+
+  .home-actions .near-me {
+    flex-basis: 100%;
+    max-width: 100%;
   }
 
   .city-list {

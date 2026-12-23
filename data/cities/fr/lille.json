@@ -12,7 +12,7 @@
       "language": "fr",
       "description": "Agenda officiel de la Ville de Lille : les événements proposés à Lille et dans la métropole.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "OnVaSortir! Lille",
@@ -21,16 +21,16 @@
       "language": "fr",
       "description": "Agenda communautaire de sorties et de rencontres amicales à Lille.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda — Office de Tourisme de Lille",
-      "url": "https://lilletourism.com/explore/hello-culture/agenda/",
+      "url": "https://www.lilletourism.com/explorer/hello-culture/agenda/",
       "type": "events",
-      "language": "en",
+      "language": "fr",
       "description": "Agenda de l'Office de Tourisme de Lille : grands rendez-vous et événements à ne pas manquer.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Répertoire des associations — Maison des associations de Lille",
@@ -39,7 +39,7 @@
       "language": "fr",
       "description": "Annuaire en ligne des associations lilloises géré par la Maison des associations de la Ville de Lille.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Le réseau des bibliothèques de la MEL",
@@ -48,7 +48,7 @@
       "language": "fr",
       "description": "Réseau des bibliothèques de la Métropole européenne de Lille : 122 bibliothèques et médiathèques.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Université de Lille — vie des campus",
@@ -57,7 +57,7 @@
       "language": "fr",
       "description": "Vie des campus de l'Université de Lille : activités sportives, associations et services aux étudiants.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "JeVeuxAider.gouv.fr — bénévolat à Lille",
@@ -66,7 +66,7 @@
       "language": "fr",
       "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Lille.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats à Lille",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Communauté InterNations des expatriés à Lille : événements, groupes, guides pratiques.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat.com — réseau des expats à Lille",
@@ -84,16 +84,25 @@
       "language": "en",
       "description": "Rencontrez et échangez avec la communauté d'expatriés de Lille.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groupes et événements à Lille",
-      "url": "https://www.meetup.com/fr-FR/cities/fr/lille/",
+      "url": "https://www.meetup.com/find/fr--lille/",
       "type": "community",
       "language": "en",
       "description": "Trouvez des groupes Meetup et des événements à Lille.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Crous Lille Nord-Pas-de-Calais",
+      "url": "https://www.crous-lille.fr/",
+      "type": "students",
+      "language": "fr",
+      "description": "Services aux étudiants du Crous de Lille : logement, restauration, bourses et vie étudiante.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

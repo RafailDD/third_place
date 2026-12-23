@@ -12,7 +12,7 @@
       "language": "fr",
       "description": "Agenda officiel de Toulouse : festivals, expositions, concerts, matchs, visites et spectacles.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Tout l'agenda — Toulouse Tourisme",
@@ -21,7 +21,7 @@
       "language": "fr",
       "description": "Agenda des sorties de l'Office de Tourisme de Toulouse : concerts, expositions, festivals, théâtre.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "OnVaSortir! Toulouse",
@@ -30,16 +30,16 @@
       "language": "fr",
       "description": "Agenda communautaire de sorties et de rencontres amicales à Toulouse.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groupes et événements à Toulouse",
-      "url": "https://www.meetup.com/cities/fr/toulouse/",
+      "url": "https://www.meetup.com/find/fr--toulouse/",
       "type": "community",
       "language": "en",
       "description": "Trouvez des groupes Meetup et des événements à Toulouse.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "HelloAsso",
@@ -48,7 +48,7 @@
       "language": "fr",
       "description": "Plateforme française utilisée par plus de 450 000 associations : adhésions, dons, billetterie et événements locaux.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Université de Toulouse — vie étudiante",
@@ -57,7 +57,7 @@
       "language": "fr",
       "description": "Communauté d'universités et d'établissements de Toulouse : actualités et vie étudiante.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "JeVeuxAider.gouv.fr — bénévolat à Toulouse",
@@ -66,7 +66,7 @@
       "language": "fr",
       "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Toulouse.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "France Bénévolat",
@@ -75,7 +75,7 @@
       "language": "fr",
       "description": "Recherchez des missions de bénévolat auprès de milliers d'associations, par ville et par thème.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats à Toulouse",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Communauté InterNations des expatriés à Toulouse : événements, groupes, guides pratiques.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat.com — réseau des expats à Toulouse",
@@ -93,7 +93,25 @@
       "language": "en",
       "description": "Rencontrez et échangez avec la communauté d'expatriés de Toulouse.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Annuaire des associations — Toulouse Métropole",
+      "url": "https://metropole.toulouse.fr/associations/annuaire",
+      "type": "associations",
+      "language": "fr",
+      "description": "Annuaire officiel des associations toulousaines de la Ville et Métropole de Toulouse.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Crous Toulouse-Occitanie",
+      "url": "https://www.crous-toulouse.fr/",
+      "type": "students",
+      "language": "fr",
+      "description": "Services aux étudiants du Crous de Toulouse-Occitanie : logement, restauration, bourses et vie étudiante.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

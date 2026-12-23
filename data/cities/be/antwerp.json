@@ -6,13 +6,13 @@
   "lon": 4.4025,
   "links": [
     {
-      "title": "Agenda en tips — Stad Antwerpen",
-      "url": "https://www.antwerpen.be/nl/info/5a00b529b85c8dbbb22c73f6/agenda-en-tips",
+      "title": "Evenementen — Beleef Antwerpen (Stad Antwerpen)",
+      "url": "https://www.beleefantwerpen.be/evenementen",
       "type": "official",
       "language": "nl",
-      "description": "Officiële agenda van de Stad Antwerpen: evenementen, tips en wat te doen in de stad.",
+      "description": "Officiële evenementenagenda van de Stad Antwerpen: filter op categorie of datum en ontdek wat er gebeurt in de stad.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events & exhibitions — Visit Antwerpen",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Official tourism events agenda of Antwerp: exhibitions, festivals and city events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "in Antwerpen — agenda en evenementen",
@@ -30,7 +30,7 @@
       "language": "nl",
       "description": "Agenda van Antwerpen: concerten, expo's, markten en wat te doen vandaag en dit weekend.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Verenigingen — Stad Antwerpen",
@@ -39,7 +39,7 @@
       "language": "nl",
       "description": "Officiële gids van Antwerpse sport- en jeugdverenigingen van de Stad Antwerpen.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliotheken — Stad Antwerpen",
@@ -48,7 +48,7 @@
       "language": "nl",
       "description": "Overzicht van alle bibliotheken in Antwerpen en toegang tot het bibportaal.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Antwerp, a true student city — University of Antwerp",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Student life in Antwerp: STAN, student associations, leisure and engagement at the University of Antwerp.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Vrijwilligerswerk vinden — Stad Antwerpen",
@@ -66,7 +66,7 @@
       "language": "nl",
       "description": "Vind vrijwilligerswerk in Antwerpen: overzicht van vacatures bij organisaties en diensten van de stad.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats in Antwerp",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "InterNations expat community in Antwerp: events, groups and practical guides.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat.com — Antwerp expat network",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Meet and connect with the expat community in Antwerp.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — events and groups in Antwerpen",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "Find Meetup groups and events in Antwerpen, BE.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

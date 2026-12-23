@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official Auckland Council events listing: festivals, markets, workshops and neighbourhood events across the region.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's On in Auckland — AucklandNZ",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "What's on in Auckland: concerts, gigs, shows, sport and festivals.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Auckland",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Auckland.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Charities Register — Charities Services",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "New Zealand's official public register of charities and community organisations, searchable by location and cause.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Auckland Libraries — OverDrive e-collection",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Free e-books and audiobooks from Auckland Council Libraries via OverDrive/Libby.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Auckland University Students' Association (AUSA)",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Student association of the University of Auckland: advocacy, clubs, events and support services.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Auckland",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Auckland.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteering Auckland",
@@ -75,7 +75,25 @@
       "language": "en",
       "description": "Browse volunteering opportunities with Auckland non-profit organisations.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "What's On in Auckland — Explore Auckland (Auckland Unlimited)",
+      "url": "https://exploreauckland.nz/whats-on/",
+      "type": "events",
+      "language": "en",
+      "description": "What's-on calendar of Auckland Unlimited (council CCO): events, gigs and festivals across Auckland.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Neighbourly — New Zealand community platform",
+      "url": "https://www.neighbourly.co.nz/",
+      "type": "community",
+      "language": "en",
+      "description": "New Zealand community platform with neighbourhood groups, local news and organisations, including Auckland communities.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

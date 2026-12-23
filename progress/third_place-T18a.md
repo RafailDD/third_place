@@ -77,3 +77,17 @@ User-Agent plus full-page opens for anything that failed, redirected or looked s
   URL (the correctly-spelled variant returns 404); left unchanged and re-verified today.
 - All remaining links across the 13 cities opened successfully today and had `verified` set to
   2026-12-23; descriptions, languages and `free` flags reviewed, no other changes needed.
+
+### CI outcome (2026-12-23)
+
+- `check` job passes. `link-check` fails on 3 pre-existing Swiss links that consistently time
+  out from CI runners across 2 runs: `geneve.ch/agenda`, `geneve.ch/public/associations`
+  (geneva.json) and `students.uzh.ch/en/studentlife.html` (zurich.json). These domains block
+  datacenter IPs (502 from this sandbox even on root pages; timeouts from CI) while remaining
+  live in browsers, so per the task rules they were left as-is and not marked broken.
+- `francebenevolat.org` (toulouse.json) timed out on CI run 1 but passed on run 2 — flaky, not
+  dead. All other changed links pass, including the new Meetup `/find/` URLs, the 8 Crous sites
+  and the replacement Antwerp agenda URL.
+- Per the "fails twice for the same reason" rule this PR is left open; unblocking needs the
+  owner to add the 3 Swiss URLs to `.lycheeignore` (out of scope here) or to move them to
+  `data/candidates/`.

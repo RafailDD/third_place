@@ -4,7 +4,8 @@
  *
  * Usage: node scripts/link-report.mjs <report.json>
  *
- * Exit code 0: no dead links. Exit code 1: dead links found, or the report is
+ * Exit code 0: no dead links. Exit code 1: dead links found, the lychee run
+ * itself failed (LYCHEE_EXIT_CODE other than 0 or 2), or the report is
  * missing, broken or empty (the checker crashed or gave no result).
  *
  * Failing (certainly dead): HTTP 404 or 410, and DNS resolution failures
@@ -180,13 +181,33 @@ function writeSummary(markdown, summaryPath) {
 
 /**
  * Run the report evaluation. Returns the process exit code (0 or 1).
- * Options: { summaryPath } — where to append the job summary (defaults to
- * the GITHUB_STEP_SUMMARY environment variable; null disables the file).
+ * Options:
+ * - summaryPath — where to append the job summary (defaults to the
+ *   GITHUB_STEP_SUMMARY environment variable; null disables the file).
+ * - lycheeExitCode — exit code of the lychee run (defaults to the
+ *   LYCHEE_EXIT_CODE environment variable). lychee v0.24.2 exits 0 when all
+ *   links are fine and 2 when it found link errors; any other code means the
+ *   checker itself failed, so the job fails even if a report file exists.
  */
-export function run(reportPath, { summaryPath = process.env.GITHUB_STEP_SUMMARY ?? null } = {}) {
+export function run(
+  reportPath,
+  {
+    summaryPath = process.env.GITHUB_STEP_SUMMARY ?? null,
+    lycheeExitCode = process.env.LYCHEE_EXIT_CODE ?? null,
+  } = {},
+) {
   if (!reportPath) {
     console.error("Usage: node scripts/link-report.mjs <report.json>");
     return 1;
+  }
+  if (lycheeExitCode !== null && lycheeExitCode !== "") {
+    const code = Number(lycheeExitCode);
+    if (!Number.isInteger(code) || (code !== 0 && code !== 2)) {
+      const message = `Lychee exited with code ${lycheeExitCode}: the checker itself failed (only exit codes 0 and 2 produce a trustworthy report).`;
+      writeSummary(`## Link check\n\n${message}\n`, summaryPath);
+      console.error(message);
+      return 1;
+    }
   }
   let raw;
   try {

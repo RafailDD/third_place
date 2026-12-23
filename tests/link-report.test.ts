@@ -255,6 +255,24 @@ describe("run", () => {
     expect(readFileSync(summaryPath, "utf8")).toContain("crashed or gave no result");
   });
 
+  it("fails when lychee itself crashed, even with a valid-looking report", () => {
+    const file = writeReport("report.json", JSON.stringify(reportWith({})));
+    for (const code of ["1", "3", "126", "127"]) {
+      expect(run(file, { summaryPath, lycheeExitCode: code })).toBe(1);
+    }
+    expect(readFileSync(summaryPath, "utf8")).toContain("checker itself failed");
+  });
+
+  it("accepts lychee exit codes 0 and 2 (report content decides)", () => {
+    const okFile = writeReport("ok.json", JSON.stringify(reportWith({})));
+    expect(run(okFile, { summaryPath, lycheeExitCode: "0" })).toBe(0);
+    const deadFile = writeReport(
+      "dead.json",
+      JSON.stringify(reportWith({ "data/cities/fr/lyon.json": [deadEntry] })),
+    );
+    expect(run(deadFile, { summaryPath, lycheeExitCode: "2" })).toBe(1);
+  });
+
   it("passes when all links are fine", () => {
     const ok = reportWith({});
     const file = writeReport("report.json", JSON.stringify(ok));

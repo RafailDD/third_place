@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official Dubai Calendar from the city's tourism authority: concerts, festivals, sports and live shows.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "UAE Agenda — what's on",
@@ -21,16 +21,16 @@
       "language": "en",
       "description": "Verified upcoming events across the UAE, with a large Dubai listings section.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Dubai",
-      "url": "https://www.meetup.com/find/?location=Dubai%2C%20UAE",
+      "url": "https://www.meetup.com/find/ae--dubai/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Dubai.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Dubai Meetup Group",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Meetup community for locals and expats looking to meet people in Dubai.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "The Expats — Are you new in Dubai? | Meetup",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Large Meetup community for people who are new to Dubai.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Dubai",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Dubai.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Libraries in Dubai — Dubai Culture",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Dubai Culture's listing of public libraries in Dubai, including the Dubai Public Libraries network.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student Clubs & Organizations — University of Dubai",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Student clubs and organisations at the University of Dubai — join a club or start your own.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteers.ae — UAE Volunteer Platform",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "The UAE's official volunteer platform, with opportunities across Dubai.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteering — Dubai Government (dubai.ae)",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "Dubai government's page on volunteering opportunities and accredited organisations in the emirate.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "NGOs — Community Development Authority (Dubai)",
@@ -102,7 +102,7 @@
       "language": "en",
       "description": "Register of NGOs and civil society organisations licensed in Dubai, searchable by name and type.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

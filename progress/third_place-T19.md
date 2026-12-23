@@ -13,5 +13,5 @@
 - OSM GeoJSON tags are now retained by the loader, shown as localized badges on place cards, and applied to list and map filters for both curated and OSM places. Unknown or missing tags are ignored rather than inferred.
 - Added unit coverage for tag parsing/filtering and Playwright coverage for suggestion prefills, Near me permission/privacy states, keyboard tag filters, missing-tag behavior, and 360/390 px layouts in all seven locales.
 - Verification for this step: focused Vitest tests, `npm run lint`, `npm run typecheck`, `npm run build`, and `npx playwright test tests/playwright/t19-features.spec.ts` (20 passed) passed.
-- Added explicit rendered-translation assertions for suggestion labels, Near me statuses and OSM badges. The expanded focused spec passes 21 tests; the complete Playwright suite passed 57 tests before those additional assertions.
-- `npm run check` passed validation, lint, typecheck, all 132 Vitest tests and the 120-page production build. No files under `data/`, `.lycheeignore` or `.github/workflows/` were changed.
+- Added explicit rendered-translation assertions for suggestion labels, Near me statuses and OSM badges. The expanded focused spec passes 21 tests and the complete Playwright suite passes 58 tests.
+- Final `npm run check` exited 0 after validation, lint, typecheck, all 132 Vitest tests and the 120-page production build. No files under `data/`, `.lycheeignore` or `.github/workflows/` were changed.

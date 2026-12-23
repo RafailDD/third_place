@@ -95,6 +95,24 @@ describe("screenshot tile guard", () => {
     expect(hasRenderedMapTiles(await measureMapRender(rendered))).toBe(true);
   });
 
+  it("accepts a rendered two-tone map without relying on entropy", async () => {
+    const width = 358;
+    const height = 180;
+    const pixels = Buffer.alloc(width * height * 3);
+    for (let y = 0; y < height; y += 1) {
+      for (let x = 0; x < width; x += 1) {
+        const offset = (y * width + x) * 3;
+        pixels.set(x < width * 0.64 ? [35, 39, 42] : [92, 116, 128], offset);
+      }
+    }
+    const rendered = await sharp(pixels, { raw: { width, height, channels: 3 } })
+      .png()
+      .toBuffer();
+    const stats = await measureMapRender(rendered);
+    expect(stats.entropy).toBeLessThan(1.5);
+    expect(hasRenderedMapTiles(stats)).toBe(true);
+  });
+
   it("rejects captures too small to contain a readable map", async () => {
     const tiny = await sharp({
       create: { width: 2, height: 200, channels: 3, background: "#ffffff" },

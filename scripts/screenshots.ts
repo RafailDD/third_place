@@ -59,7 +59,7 @@ export async function measureMapRender(png: Buffer): Promise<MapRenderStats> {
 }
 
 export function hasRenderedMapTiles(stats: MapRenderStats): boolean {
-  return stats.dominantRatio <= 0.8 && stats.entropy >= 1.5;
+  return stats.dominantRatio <= 0.8;
 }
 
 function tileResponse(page: Page, label: string) {

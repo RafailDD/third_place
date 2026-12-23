@@ -1,9 +1,7 @@
 # Candidates — Sydney (AU)
 
-Links found but NOT verified by opening them in this session (2026-12-11). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://library.cityofsydney.nsw.gov.au/ — City of Sydney Library catalogue site. Could not be opened: blocks automated access.
-- https://www.sl.nsw.gov.au/ — State Library of New South Wales. Could not be opened: bot check requires JavaScript.
-- https://www.mycommunitydirectory.com.au/New_South_Wales/Sydney — community directory for Sydney. Could not be opened: blocks automated access.
-- https://www.broadsheet.com.au/sydney — Broadsheet Sydney city guide. Could not be opened: blocks automated access.
-- https://www.eventbrite.com.au/d/australia--sydney/events/ — Eventbrite Sydney events. Could not be opened: blocks automated access.
+- https://library.cityofsydney.nsw.gov.au/ — City of Sydney library catalogue. On 2026-12-23: HTTP 403 Forbidden. Could not be verified; the published City of Sydney libraries page covers this need.
+- https://www.eventbrite.com.au/d/australia--sydney/events/ — Eventbrite Sydney events. On 2026-12-23: HTTP 405 "Human Verification" challenge. Could not be verified.
+- https://www.mycommunitydirectory.com.au/New_South_Wales/Sydney — My Community Directory for Sydney. On 2026-12-23: HTTP 403 Cloudflare challenge. Could not be verified.

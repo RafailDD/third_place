@@ -1,10 +1,6 @@
 # Candidates — Cape Town (ZA)
 
-Links found but NOT verified by opening them in this session (2026-12-11). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://web1.capetown.gov.za/web1/cod — City of Cape Town community organisations database. Could not be opened: blocks automated access.
-- https://www.eventbrite.com/d/south-africa--cape-town/events/ — Eventbrite Cape Town events. Could not be opened: blocks automated access.
-
-## R2 recheck (2026-12-22)
-
-- https://www.dsd.gov.za/index.php/npo/search — Official NPO register search; previously verified on 2026-12-11, but two R2 lychee runs, two web-opener attempts and browser-style curl all returned HTTP 500 on 2026-12-22. Removed from city data pending owner verification; no replacement URL was invented.
+- https://web1.capetown.gov.za/web1/cod — City of Cape Town community organisations directory (legacy web1 host). On 2026-12-23: unreachable (proxy 502 via curl, reader timed out). Could not be verified; the DSD NPO search was promoted instead to cover the associations type.
+- https://www.eventbrite.com/d/south-africa--cape-town/events/ — Eventbrite Cape Town events. On 2026-12-23: HTTP 405 "Human Verification" challenge. Could not be verified.

@@ -12,7 +12,7 @@
       "language": "it",
       "description": "Official Bologna culture agenda: concerts, shows, cinema, exhibitions and workshops run by the Comune.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Tutti gli eventi a Bologna — BolognaToday",
@@ -21,7 +21,7 @@
       "language": "it",
       "description": "Daily-updated agenda of all events in Bologna and what to do today and at the weekend.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Biblioteche Bologna",
@@ -30,25 +30,25 @@
       "language": "it",
       "description": "Bologna's library system: 18 libraries of different types, catalogue search and digital resources.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Bologna",
-      "url": "https://www.meetup.com/find/?location=Bologna%2C%20Italy",
+      "url": "https://www.meetup.com/find/it--bologna/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Bologna.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Couchsurfing — Bologna",
-      "url": "https://www.couchsurfing.com/places/bologna",
+      "url": "https://www.couchsurfing.com/c/locations/bologna-emilia-romagna-italy",
       "type": "community",
       "language": "en",
       "description": "Couchsurfing hangouts and community events in Bologna to meet locals and travellers.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Bologna",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Erasmus Student Network Bologna: events, trips and support for international students.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Bologna",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Bologna.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Idealist — volunteering opportunities",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Global platform listing volunteering opportunities and non-profit organisations, including in Bologna.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

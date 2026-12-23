@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Visit Reykjavík's event calendar: all kinds of events happening in the city, filterable by venue.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events — The Reykjavík Grapevine",
@@ -21,16 +21,16 @@
       "language": "en",
       "description": "The Reykjavík Grapevine's events listings: music, arts and culture across Iceland.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Reykjavík",
-      "url": "https://www.meetup.com/find/?location=Reykjavik%2C%20Iceland",
+      "url": "https://www.meetup.com/find/is--reykjavik/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Reykjavík.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Associations — City of Reykjavík",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "The City of Reykjavík's information for associations (félagasamtök) and community groups.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Reykjavík City Library",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Borgarbókasafnið, the public library of Reykjavík: branches, opening hours, events and collections.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student clubs — University of Iceland",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "The University of Iceland Student Council's list of student clubs and societies.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Reykjavík",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "InterNations community for expats in Reykjavík: build a network and attend events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Get involved — Icelandic Red Cross",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "How to become a volunteer with the Icelandic Red Cross, with teams across Reykjavík.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

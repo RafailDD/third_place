@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Local magazine with the cultural agenda of Málaga: concerts, theatre, exhibitions and family plans.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliotecas Municipales de Málaga",
@@ -21,7 +21,7 @@
       "language": "es",
       "description": "Website of the Red de Bibliotecas Públicas Municipales de Málaga: 18 libraries, catalogue and activities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Consulta del registro de Asociaciones — Ayuntamiento de Málaga",
@@ -30,25 +30,25 @@
       "language": "es",
       "description": "Searchable municipal register of associations and entities of the Ayuntamiento de Málaga.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Málaga",
-      "url": "https://www.meetup.com/find/?location=Malaga%2C%20Spain",
+      "url": "https://www.meetup.com/find/es--malaga/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Málaga.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Couchsurfing — Málaga",
-      "url": "https://www.couchsurfing.com/places/malaga",
+      "url": "https://www.couchsurfing.com/c/locations/malaga-andalusia-spain",
       "type": "community",
       "language": "en",
       "description": "Couchsurfing hangouts and community events in Málaga to meet locals and travellers.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Málaga",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Erasmus Student Network Málaga: events, trips and support for international students.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Málaga",
@@ -66,7 +66,25 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Málaga.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Agenda — Ayuntamiento de Málaga",
+      "url": "https://www.malaga.eu/la-ciudad/agenda/",
+      "type": "official",
+      "language": "es",
+      "description": "Agenda oficial del Ayuntamiento de Málaga: eventos y actividades de la ciudad.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Voluntariado — Participa Málaga",
+      "url": "https://participa.malaga.eu/participacion-ciudadana/voluntariado/",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Portal municipal de voluntariado de Málaga: programas y cómo participar como voluntario.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

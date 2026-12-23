@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Events hosted by the Greater London Authority at City Hall and across London.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's on in London — Visit London",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "The official visitor guide's listing of exhibitions, theatre, festivals and events in London.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Things to do in London — Time Out",
@@ -30,16 +30,16 @@
       "language": "en",
       "description": "Time Out London's guide to the best events, attractions and things to do in the city.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in London",
-      "url": "https://www.meetup.com/find/?location=London%2C%20UK",
+      "url": "https://www.meetup.com/find/gb--london/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in London.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "NCVO",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "National Council for Voluntary Organisations, the umbrella body for charities and voluntary groups in England.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Libraries Connected",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "The membership body for England's public library services, including London boroughs.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "The British Library",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "The UK's national library in London: free exhibitions, reading rooms and events, open to everyone.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "NUS UK",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "National Union of Students: representation and support for students, including London student unions.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations London",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "InterNations community for expats in London: groups, events and city guides.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Doit Life — UK volunteering database",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "The UK's national volunteering database: search opportunities in London and nationwide.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

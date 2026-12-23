@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official upcoming-events agenda of the Tel Aviv-Yafo Municipality.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's On — Visit Tel Aviv",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Official tourism guide's events listings for Tel Aviv.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "English Events in Tel Aviv — AllEvents.in",
@@ -30,25 +30,25 @@
       "language": "en",
       "description": "List of upcoming English-language events in Tel Aviv: music, performances, parties.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Tel Aviv",
-      "url": "https://www.timeout.com/tel-aviv",
+      "url": "https://www.timeout.com/israel/tel-aviv",
       "type": "events",
       "language": "en",
       "description": "English-language city guide: top attractions, events and what's on in Tel Aviv.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Tel Aviv",
-      "url": "https://www.meetup.com/find/?location=Tel%20Aviv%2C%20Israel",
+      "url": "https://www.meetup.com/find/il--tel-aviv-yafo/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Tel Aviv.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Tel Aviv",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Tel Aviv.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Public Libraries — Tel Aviv-Yafo Municipality",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Municipal public library network of Tel Aviv-Yafo, centred on the Beit Ariela central library.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student Clubs & Communities — Tel Aviv University",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Student clubs and communities at Tel Aviv University, including international student groups.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteering — Tel Aviv-Yafo Municipality",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "The municipal Volunteer Unit: how to find and join volunteering opportunities in Tel Aviv-Yafo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteering in Israel — Secret Tel Aviv",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "Guide to volunteering organisations and one-day volunteering events in Tel Aviv.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Nonprofits in Tel Aviv-Yafo — Israel.com directory",
@@ -102,7 +102,7 @@
       "language": "en",
       "description": "Directory of registered nonprofit organisations in Tel Aviv-Yafo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

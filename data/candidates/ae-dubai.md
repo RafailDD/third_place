@@ -1,6 +1,8 @@
 # Candidates — Dubai (AE)
 
-Links found but NOT verified by opening them in this session (2026-12-18). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://www.timeoutdubai.com/ — Time Out Dubai events and city guide; blocks automated access.
-- https://dpl.dubaiculture.gov.ae/en/ — Dubai Public Libraries portal; could not be reached.
+## T18e recheck (2026-12-23)
+
+- https://www.timeoutdubai.com/ — Time Out Dubai; returns 405 to automated access today.
+- https://dpl.dubaiculture.gov.ae/en/ — Dubai Public Libraries portal; returns 502 today (the verified libraries link is dubaiculture.gov.ae/en/attractions/libraries).

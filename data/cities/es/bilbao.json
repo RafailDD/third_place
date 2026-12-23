@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Long-running local guide with a weekly agenda of leisure and culture in Bilbao.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bilbao hoy — qué hacer, agenda y planes",
@@ -21,7 +21,7 @@
       "language": "es",
       "description": "Agenda of free and paid plans and events in Bilbao for today and the coming days.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Catálogo en línea (OPAC) — Euskadi.eus Servicio de Bibliotecas",
@@ -30,25 +30,25 @@
       "language": "es",
       "description": "Online catalogue of the Basque public reading network, including the municipal libraries of Bilbao.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Bilbao",
-      "url": "https://www.meetup.com/find/?location=Bilbao%2C%20Spain",
+      "url": "https://www.meetup.com/find/es--bilbao/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Bilbao.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Couchsurfing — Bilbao",
-      "url": "https://www.couchsurfing.com/places/bilbao",
+      "url": "https://www.couchsurfing.com/c/locations/bilbao-basque-country-spain",
       "type": "community",
       "language": "en",
       "description": "Couchsurfing hangouts and community events in Bilbao to meet locals and travellers.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Spain — local sections",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Erasmus Student Network Spain sections, including ESN Bilbao: events and support for international students.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Bilbao",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Bilbao.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Idealist — volunteering opportunities",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Global platform listing volunteering opportunities and non-profit organisations, including in Bilbao.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Official Seville city agenda of events and activities published by the Ayuntamiento de Sevilla.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda — ICAS Sevilla",
@@ -21,7 +21,7 @@
       "language": "es",
       "description": "Agenda of the Instituto de la Cultura y las Artes de Sevilla: exhibitions, concerts and cultural events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Red de Bibliotecas Municipales de Sevilla",
@@ -30,7 +30,7 @@
       "language": "es",
       "description": "The 14 municipal libraries of Seville and their programme of activities, via ICAS.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Listado de entidades — Registro Municipal de Entidades",
@@ -39,25 +39,25 @@
       "language": "es",
       "description": "Searchable list of associations and civic entities registered with the Ayuntamiento de Sevilla.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Seville",
-      "url": "https://www.meetup.com/find/?location=Seville%2C%20Spain",
+      "url": "https://www.meetup.com/find/es--sevilla/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Seville.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Couchsurfing — Seville",
-      "url": "https://www.couchsurfing.com/places/seville",
+      "url": "https://www.couchsurfing.com/c/locations/seville-andalusia-spain",
       "type": "community",
       "language": "en",
       "description": "Couchsurfing hangouts and community events in Seville to meet locals and travellers.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Spain — local sections",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Erasmus Student Network Spain sections, including ESN Sevilla: events and support for international students.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Seville",
@@ -75,7 +75,25 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Seville.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Voluntariado — Ayuntamiento de Sevilla",
+      "url": "https://www.sevilla.org/servicios/servicios-sociales/servicios-prestaciones-y-programas/programas/voluntariado",
+      "type": "volunteering",
+      "language": "es",
+      "description": "Página oficial de voluntariado del Ayuntamiento de Sevilla: programas municipales de participación social.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Agenda de Sevilla — qué hacer en Sevilla",
+      "url": "https://www.agendadesevilla.com/",
+      "type": "events",
+      "language": "es",
+      "description": "Agenda local de Sevilla: conciertos, planes y eventos de la semana en la ciudad.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

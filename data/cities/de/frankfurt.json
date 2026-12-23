@@ -12,25 +12,25 @@
       "language": "en",
       "description": "Official tourism calendar of events in Frankfurt am Main.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Frankfurt",
-      "url": "https://www.meetup.com/find/?location=Frankfurt%2C%20Germany",
+      "url": "https://www.meetup.com/find/de--frankfurt/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Frankfurt.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "nebenan.de",
-      "url": "https://www.nebenan.de/",
+      "url": "https://nebenan.de/",
       "type": "community",
       "language": "de",
       "description": "Neighbourhood network to meet people around you, active in Frankfurt districts.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Katalog — Stadtbücherei Frankfurt am Main",
@@ -39,7 +39,7 @@
       "language": "de",
       "description": "Catalogue of the public libraries (Stadtbücherei) of Frankfurt am Main.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Frankfurt (Main)",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Erasmus Student Network section for international students in Frankfurt.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Frankfurt",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community and guides for expats living in Frankfurt.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Freiwilligenagentur — Bürgerinstitut Frankfurt",
@@ -66,16 +66,16 @@
       "language": "de",
       "description": "Volunteer agency matching people in Frankfurt with volunteering opportunities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "betterplace.org",
-      "url": "https://www.betterplace.org/",
+      "url": "https://www.betterplace.org/de",
       "type": "volunteering",
       "language": "de",
       "description": "Large donation and engagement platform with many local volunteering projects.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

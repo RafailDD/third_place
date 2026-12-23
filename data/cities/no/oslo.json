@@ -12,7 +12,7 @@
       "language": "en",
       "description": "City of Oslo's events for newcomers and residents: culture, language practice and introductions to Norwegian society.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's on in Oslo — VisitOSLO",
@@ -21,16 +21,16 @@
       "language": "en",
       "description": "VisitOSLO's event calendar: concerts, shows, markets, sports and festivals in Oslo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Oslo",
-      "url": "https://www.meetup.com/find/?location=Oslo%2C%20Norway",
+      "url": "https://www.meetup.com/find/no--oslo/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Oslo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Frivillighet Norge",
@@ -39,7 +39,7 @@
       "language": "no",
       "description": "The national umbrella organisation for Norway's 370+ voluntary organisations, with a member directory.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "The National Library of Norway",
@@ -48,7 +48,7 @@
       "language": "no",
       "description": "Nasjonalbiblioteket in Oslo: open to everyone, with exhibitions, reading rooms and events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "SiO — Student welfare in Oslo",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Studentsamskipnaden i Oslo og Akershus (SiO): housing, health, sports and student associations in Oslo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Oslo",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "InterNations community for expats in Oslo: groups, events and guides.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Frivillig.no — volunteer tasks in Norway",
@@ -75,7 +75,7 @@
       "language": "no",
       "description": "The national platform listing volunteer tasks across Norway — filter by Oslo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

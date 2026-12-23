@@ -12,16 +12,16 @@
       "language": "en",
       "description": "Official events calendar of the City of Miami.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Miami Events & Festivals — Greater Miami Convention & Visitors Bureau",
-      "url": "https://www.miamiandbeaches.com/events/",
+      "url": "https://www.miamiandbeaches.com/events",
       "type": "events",
       "language": "en",
       "description": "Official events and festivals calendar for Greater Miami & Miami Beach.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Miami — Things to Do",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Curated agenda of things to do and events in Miami.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Miami",
@@ -39,16 +39,16 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Miami.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "United Way Miami",
-      "url": "https://www.unitedwaymiami.org/",
+      "url": "https://unitedwaymiami.org/",
       "type": "associations",
       "language": "en",
       "description": "United Way Miami connects people to local nonprofits, services and volunteer opportunities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Miami-Dade Public Library System",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "The Miami-Dade library network: catalogue, opening hours and addresses of all branches.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Panther Connect — FIU student organizations",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Directory of registered student organizations at Florida International University.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Miami",
@@ -75,16 +75,16 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Miami.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "VolunteerMiami — United Way Miami",
-      "url": "https://www.unitedwaymiami.org/volunteer/",
+      "url": "https://unitedwaymiami.org/volunteermiami/",
       "type": "volunteering",
       "language": "en",
       "description": "Volunteer opportunities across Miami-Dade County, listed by United Way Miami.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

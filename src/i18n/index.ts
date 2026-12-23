@@ -1,6 +1,6 @@
 import { DEFAULT_LOCALE, type Locale } from "./config";
 import { loadCityNames, localizedCityName } from "./cityNames";
-import { normalizeSource, translateWithWhitespace } from "./translate";
+import { formatNumber, normalizeSource, translateWithWhitespace } from "./translate";
 
 const textSources = new WeakMap<Text, string>();
 const textOutputs = new WeakMap<Text, string>();
@@ -34,8 +34,12 @@ function translateTextNode(node: Text): void {
   }
   const cityElement = parent?.closest<HTMLElement>("[data-city-id]");
   const cityId = cityElement?.dataset.cityId;
+  const numberSource = parent?.dataset.i18nNumber;
   let translated: string;
-  if (cityId && cityElement) {
+  if (numberSource !== undefined) {
+    const value = Number(numberSource);
+    translated = Number.isFinite(value) ? formatNumber(value, currentLocale) : source;
+  } else if (cityId && cityElement) {
     const leading = source.match(/^\s*/)?.[0] ?? "";
     const trailing = source.match(/\s*$/)?.[0] ?? "";
     const englishName = cityElement.dataset.cityName ?? normalizeSource(source);

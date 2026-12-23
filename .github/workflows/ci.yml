@@ -66,9 +66,26 @@ jobs:
             printf '%s\n' "${files[@]}"
             echo "EOF"
           } >> "${GITHUB_OUTPUT}"
-      - uses: lycheeverse/lychee-action@v2
+      - name: Install lychee v0.24.2
         if: steps.changed.outputs.count != '0'
-        with:
-          args: |
-            --verbose --no-progress --max-retries 5 --retry-wait-time 5 --timeout 45 --accept '200..=299, 429'
-            ${{ steps.changed.outputs.files }}
+        run: |
+          curl -sSL -o /tmp/lychee.tar.gz https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-gnu.tar.gz
+          tar xzf /tmp/lychee.tar.gz -C /tmp
+          echo "/tmp/lychee-x86_64-unknown-linux-gnu" >> "${GITHUB_PATH}"
+      - name: Run lychee (JSON report)
+        id: lychee
+        if: steps.changed.outputs.count != '0'
+        env:
+          CHANGED_FILES: ${{ steps.changed.outputs.files }}
+        run: |
+          set +e
+          lychee --verbose --no-progress --max-retries 5 --retry-wait-time 5 --timeout 45 \
+            --accept '200..=299' --format json --output /tmp/lychee-report.json \
+            ${CHANGED_FILES}
+          echo "exitcode=$?" >> "${GITHUB_OUTPUT}"
+          exit 0
+      - name: Report link check results
+        if: steps.changed.outputs.count != '0'
+        env:
+          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exitcode }}
+        run: node scripts/link-report.mjs /tmp/lychee-report.json

@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official events calendar of the City of Vancouver (hosted on Trumba).",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Vancouver Events Calendar — Destination Vancouver",
@@ -21,16 +21,16 @@
       "language": "en",
       "description": "Official visitor events calendar for Vancouver.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Vancouver",
-      "url": "https://www.meetup.com/find/?location=Vancouver%2C%20BC",
+      "url": "https://www.meetup.com/find/ca--vancouver/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Vancouver.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "CharityVillage — charities and nonprofits",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Canada's largest charity and nonprofit directory — search by Vancouver, BC.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "List of Vancouver Clubs — UBC Wiki",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "List of student clubs at UBC and around Vancouver.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Vancouver",
@@ -57,16 +57,16 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Vancouver.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ISSofBC — Immigrant Services Society of BC",
-      "url": "https://www.issbc.org/",
+      "url": "https://issbc.org/",
       "type": "expats",
       "language": "en",
       "description": "Services and programs for newcomers and immigrants in Vancouver and British Columbia.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer BC",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Provincial hub for volunteering in British Columbia: find opportunities near Vancouver.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official events agenda of Prague City Tourism.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Kudy z nudy — Prague event calendar",
@@ -21,16 +21,16 @@
       "language": "cs",
       "description": "Long-running Czech event portal with a calendar of events in Prague.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Prague",
-      "url": "https://www.meetup.com/find/?location=Prague%2C%20Czechia",
+      "url": "https://www.meetup.com/find/cz--prague/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Prague.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Internationals in Prague | Meetup",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Meetup community for internationals, expats and locals in Prague.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Municipal Library of Prague",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Prague's public library network: branches, catalogue and events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Adresář neziskových organizací v ČR",
@@ -57,7 +57,7 @@
       "language": "cs",
       "description": "Directory of non-profit organisations in the Czech Republic.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expats.cz",
@@ -66,16 +66,16 @@
       "language": "en",
       "description": "News, jobs, housing and community for expats in Prague and the Czech Republic.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "dobrovolnik.cz",
-      "url": "https://www.dobrovolnik.cz/",
+      "url": "https://dobrovolnik.cz/",
       "type": "volunteering",
       "language": "cs",
       "description": "The largest Czech platform for volunteering opportunities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Prague United",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Erasmus Student Network sections at Prague universities for international students.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -12,7 +12,7 @@ const patterns: { regex: RegExp; key: string }[] = [
   { regex: /^(?<cc>[A-Z]{2}) · (?<km>\d+) km away$/, key: "empty.away" },
   {
     regex:
-      /^No places curated for (?<city>.+) yet — check the links panel for event agendas and community platforms\.$/,
+      /^No places added for (?<city>.+) yet — check the links for event agendas and community platforms\.$/,
     key: "places.emptyCity",
   },
   { regex: /^Mini map showing (?<city>.+)$/, key: "city.miniMap" },
@@ -52,4 +52,9 @@ export function translateWithWhitespace(source: string, locale: Locale): string 
   const leading = source.match(/^\s*/)?.[0] ?? "";
   const trailing = source.match(/\s*$/)?.[0] ?? "";
   return `${leading}${translateText(source, locale)}${trailing}`;
+}
+
+/** Format a count with the visitor's locale grouping separators (e.g. 12 345 vs 12,345). */
+export function formatNumber(value: number, locale: Locale): string {
+  return new Intl.NumberFormat(locale).format(value);
 }

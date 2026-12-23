@@ -24,3 +24,5 @@
 - Coordination: T16b was not open as of the latest check. Do not merge T17 until T16b merges into `develop`; then merge `develop`, preserve T16b content/screenshots, regenerate 720 px images, and rerun all checks.
 - Final local verification: `npm run check`, all 8 Playwright tests, and Lighthouse CI passed. Latest mobile scores: first home 100/100/100/100, returning home 96/100/100/100, Tokyo 100/100/100/100 (performance/accessibility/best-practices/SEO).
 - Coordination blocker: T16b is PR #41 (`Real screenshots, correct statistics, phone header`). Its `check` and `link-check` jobs are green and GitHub reports `CLEAN`, but it remains an open draft. T17 is verified and pushed at `d6744f9`; no T17 PR has been opened and nothing has been merged while waiting for T16b to merge into `develop`.
+- Integrated T16b PR #41 after it merged into `develop` at `58515a1`. Resolved the sole `Landing.astro` conflict by keeping T16b copy/labeling with T17 lazy video behavior; retained T16b statistics, header fix, and real screenshots.
+- Reran `npm run optimize-images` against the real captures and regenerated every 720 px AVIF/WebP/JPEG variant.

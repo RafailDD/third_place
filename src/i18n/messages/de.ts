@@ -36,7 +36,7 @@ export const de: Messages = {
   website: "Webseite",
   noPlacesFilters:
     "Keine Orte entsprechen diesen Filtern — entferne einen Tag oder eine Kategorie.",
-  noCityLinks: "Für diese Stadt sind noch keine Links kuratiert.",
+  noCityLinks: "Für diese Stadt wurden noch keine Links hinzugefügt.",
   free: "kostenlos",
   verified: "geprüft",
   "type.events": "Veranstaltungen und Kalender",
@@ -66,7 +66,7 @@ export const de: Messages = {
   emptyTitle: "Noch keine Links — Third Places",
   thisCity: "Diese Stadt",
   emptyCopy:
-    "Noch keine Links — diese Stadt wurde noch nicht kuratiert. Wenn du einen guten Drittort oder einen lokalen Veranstaltungskalender kennst, kannst du ihn über einen Pull Request auf GitHub hinzufügen.",
+    "Noch keine Links — diese Stadt wurde noch nicht hinzugefügt. Wenn du einen guten Drittort oder einen lokalen Veranstaltungskalender kennst, kannst du ihn auf GitHub vorschlagen.",
   suggestSoon: "Link vorschlagen (demnächst)",
   emptyMapLabel: "Karte mit dem Standort der Stadt",
   nearestCurated: "Nächstgelegene kuratierte Städte",
@@ -83,7 +83,7 @@ export const de: Messages = {
   aboutIntroEnd:
     "— Orte, an denen sich Menschen außerhalb von Zuhause und Arbeit treffen: Cafés, Bibliotheken, Gemeinschaftszentren, Makerspaces, Brettspielcafés, Parks, Clubs und Vereine — sowie Websites mit lokalen Veranstaltungen jeder Stadt.",
   aboutStaticStart:
-    "Die Website ist vollständig statisch: kein Server, keine Datenbank, keine API-Schlüssel, kein Tracking. Öffne die",
+    "Alles funktioniert in deinem Browser: keine Konten, kein Tracking. Öffne die",
   aboutStaticEnd: ", suche nach einer Stadt und öffne ihre Seite.",
   aboutGeoStart: "Die Stadtsuche verwendet den Datensatz",
   aboutGeoMid: ", ©",
@@ -107,7 +107,7 @@ export const de: Messages = {
   "map.meta": "{links} Links · {places} Orte",
   "empty.away": "{cc} · {km} km entfernt",
   "places.emptyCity":
-    "Für {city} sind noch keine Orte kuratiert — sieh im Linkbereich nach Veranstaltungskalendern und Communities.",
+    "Für {city} wurden noch keine Orte hinzugefügt — siehe die Links für Veranstaltungskalender und Communities.",
   "city.miniMap": "Mini-Karte von {city}",
   "meta.cityDescription": "Drittorte und lokale Veranstaltungskalender in {city}.",
   "compare.status": "{count} Städte werden verglichen.",

@@ -12,7 +12,7 @@
       "language": "tr",
       "description": "Event calendar of Istanbul Metropolitan Municipality City Theatres: plays, concerts and children's shows.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "İstanbul Events — Go Türkiye",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Official tourism guide's monthly pick of events in Istanbul: concerts, exhibitions and festivals.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Istanbul",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "English-language guide to what's on in Istanbul: events, food, drink and attractions.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "İstanbul Foundation for Culture and Arts (İKSV)",
@@ -39,16 +39,16 @@
       "language": "en",
       "description": "Organiser of Istanbul's festivals and biennials, with a year-round events programme.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Istanbul",
-      "url": "https://www.meetup.com/find/?location=Istanbul%2C%20Turkey",
+      "url": "https://www.meetup.com/find/tr--istanbul/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Istanbul.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "eSTK — civil society registry",
@@ -57,16 +57,16 @@
       "language": "en",
       "description": "Registry data of Turkish associations and foundations, compiled from official Directorate General data.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "SALT — library and research collections",
-      "url": "https://saltonline.org/",
+      "url": "https://saltonline.org/tr",
       "type": "libraries",
       "language": "en",
       "description": "SALT's public library and research archives at SALT Galata in Beyoğlu, open to everyone.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Existanbul",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Erasmus Student Network section helping exchange students in Istanbul with events and support.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Istanbul",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Istanbul.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "TEGV — Education Volunteers Foundation of Türkiye",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "Volunteer with primary-school children through TEGV's programmes, active in Istanbul and nationwide.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Genç Kızılay — Turkish Red Crescent Youth",
@@ -102,7 +102,7 @@
       "language": "tr",
       "description": "Youth volunteering arm of the Turkish Red Crescent, active in 81 provinces and 150 universities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

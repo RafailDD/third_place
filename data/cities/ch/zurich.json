@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Ultimativer Veranstaltungskalender für Zürich: Partys, Konzerte, Kultur und Sport.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events — Zürich Tourismus",
@@ -34,12 +34,12 @@
     },
     {
       "title": "Vereinsverzeichnis — Vereine in der Stadt Zürich",
-      "url": "https://www.vereinsverzeichnis.ch/vereine-kanton/category/zuerichstadtzuerichzuerich",
+      "url": "https://vereinsverzeichnis.ch/vereine-kanton/category/zuerichstadtzuerichzuerich",
       "type": "associations",
       "language": "de",
       "description": "Grösstes Vereinsverzeichnis der Schweiz: Organisationen, Clubs und Verbände in der Stadt Zürich.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "PBZ — Public Library of Zurich",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Öffentliche Bibliotheken der Stadt Zürich (PBZ): Katalog, Standorte und digitale Angebote.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Life at UZH — Universität Zürich",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "ETH Zurich student portal: housing, services and everyday student life in Zurich.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "benevol-jobs.ch — volunteering in Zurich",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Swiss volunteering platform: find volunteer opportunities with non-profits in Zurich.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats in Zurich",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "InterNations expat community in Zurich: events, groups and practical guides.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat.com — Zurich expat network",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "Meet and connect with the expat community in Zurich.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — events and groups in Zürich",
@@ -102,7 +102,7 @@
       "language": "en",
       "description": "Find Meetup groups and events in Zürich, CH.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

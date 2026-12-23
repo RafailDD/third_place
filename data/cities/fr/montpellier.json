@@ -12,7 +12,7 @@
       "language": "fr",
       "description": "Agenda officiel de Montpellier et sa métropole : concerts, expositions, festivals et spectacles.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda — Montpellier Tourisme",
@@ -21,7 +21,7 @@
       "language": "fr",
       "description": "Agenda de l'Office de Tourisme de Montpellier Méditerranée : sorties, concerts et événements.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "OnVaSortir! Montpellier",
@@ -30,7 +30,7 @@
       "language": "fr",
       "description": "Agenda communautaire de sorties et de rencontres amicales à Montpellier.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Annuaire associatif municipal — Ville de Montpellier",
@@ -39,16 +39,16 @@
       "language": "fr",
       "description": "Annuaire associatif de la Ville de Montpellier pour valoriser et rechercher les associations locales.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Médiathèques Montpellier Méditerranée Métropole",
-      "url": "https://mediatheques.montpellier3m.fr/",
+      "url": "https://mediatheques.montpellier.fr/",
       "type": "libraries",
       "language": "fr",
       "description": "Portail du réseau des 15 médiathèques de Montpellier et des communes de la métropole.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Université de Montpellier — vie étudiante",
@@ -57,7 +57,7 @@
       "language": "fr",
       "description": "Guide étudiant et services de la vie étudiante de l'Université de Montpellier.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "JeVeuxAider.gouv.fr — bénévolat à Montpellier",
@@ -66,7 +66,7 @@
       "language": "fr",
       "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Montpellier.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats à Montpellier",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Communauté InterNations des expatriés à Montpellier : événements, groupes, guides pratiques.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat.com — réseau des expats à Montpellier",
@@ -84,16 +84,25 @@
       "language": "en",
       "description": "Rencontrez et échangez avec la communauté d'expatriés de Montpellier.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groupes et événements à Montpellier",
-      "url": "https://www.meetup.com/cities/fr/montpellier/",
+      "url": "https://www.meetup.com/find/fr--montpellier/",
       "type": "community",
       "language": "en",
       "description": "Trouvez des groupes Meetup et des événements à Montpellier.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Crous Montpellier-Occitanie",
+      "url": "https://www.crous-montpellier.fr/",
+      "type": "students",
+      "language": "fr",
+      "description": "Services aux étudiants du Crous de Montpellier-Occitanie : logement, restauration, bourses et vie étudiante.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -30,7 +30,12 @@ export const linkSchema = z.object({
   description: z.string().min(1).max(300),
   free: z.boolean(),
   verified: isoDate,
+  status: z.enum(["broken"]).optional(),
 });
+
+export function isLinkVisible(link: { status?: string }): boolean {
+  return link.status !== "broken";
+}
 
 export const placeSchema = z
   .object({

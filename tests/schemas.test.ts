@@ -49,6 +49,16 @@ describe("linkSchema", () => {
     expect(linkSchema.safeParse({ ...validLink, verified: "11-12-2026" }).success).toBe(false);
     expect(linkSchema.safeParse({ ...validLink, verified: "2026-13-40" }).success).toBe(false);
   });
+
+  it("accepts the broken status and keeps it on the parsed link", () => {
+    const parsed = linkSchema.safeParse({ ...validLink, status: "broken" });
+    expect(parsed.success).toBe(true);
+    if (parsed.success) expect(parsed.data.status).toBe("broken");
+  });
+
+  it("rejects unknown status values", () => {
+    expect(linkSchema.safeParse({ ...validLink, status: "hidden" }).success).toBe(false);
+  });
 });
 
 describe("placeSchema", () => {

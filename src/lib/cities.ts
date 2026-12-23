@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { citySchema, type City } from "./schemas";
+import { citySchema, isLinkVisible, type City } from "./schemas";
 import {
   dedupeOsmPlaces,
   osmFeatureToPlace,
@@ -35,6 +35,7 @@ export function loadCuratedCityFiles(
       const slug = entry.name.replace(/\.json$/, "");
       const raw = JSON.parse(readFileSync(filePath, "utf8")) as unknown;
       const city = citySchema.parse(raw);
+      city.links = city.links.filter(isLinkVisible);
       out.push({ cc, slug, path: filePath, city });
     }
   }

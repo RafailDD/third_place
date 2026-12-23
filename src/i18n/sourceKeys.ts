@@ -60,6 +60,10 @@ export const sourceKeys: Record<string, string> = {
   Club: "cat.club",
   Coworking: "cat.coworking",
   "Back to the world map": "backMap",
+  "Page not found — Third Places": "notFoundMeta",
+  "Page not found": "notFoundTitle",
+  "This address doesn’t match any page here. It may have moved, or the link may be mistyped.":
+    "notFoundCopy",
   "City facts": "cityFacts",
   "Share this city page": "shareCityLabel",
   Share: "share",

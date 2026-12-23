@@ -45,7 +45,12 @@ export async function serveDist(): Promise<StaticSite> {
       const body = await readFile(file);
       response.writeHead(200, { "Content-Type": contentType(file) }).end(body);
     } catch {
-      response.writeHead(404).end("Not found");
+      try {
+        const notFound = await readFile(path.join(distRoot, "404.html"));
+        response.writeHead(404, { "Content-Type": "text/html" }).end(notFound);
+      } catch {
+        response.writeHead(404).end("Not found");
+      }
     }
   });
   await new Promise<void>((resolve, reject) => {

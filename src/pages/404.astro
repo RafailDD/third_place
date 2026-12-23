@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CitySearch from "../components/CitySearch.astro";
+import { UI_ICONS } from "../lib/icons";
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Page not found — Third Places"
+  description="This address does not match any page on Third Places. Search for a city or return to the world map."
+  noindex
+>
+  <section class="empty-state" aria-labelledby="not-found-title">
+    <span class="empty-art" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="44" height="44"><path fill="currentColor" d={UI_ICONS.pin} /></svg>
+    </span>
+    <h1 id="not-found-title" data-i18n-source="Page not found">Page not found</h1>
+    <p class="empty-copy" data-i18n-source="This address doesn’t match any page here. It may have moved, or the link may be mistyped.">
+      This address doesn’t match any page here. It may have moved, or the link may be mistyped.
+    </p>
+    <CitySearch />
+    <p><a class="btn" href={base} data-i18n-source="Back to the world map">Back to the world map</a></p>
+  </section>
+</BaseLayout>

@@ -1,12 +1,14 @@
 # Candidates — Hong Kong (HK)
 
-Links found but NOT verified by opening them in this session (2026-12-18). Never shown on the site.
+Links found but NOT verified by opening them in this session. Never shown on the site.
 
-- https://www.timeout.hk/ — Time Out Hong Kong events and listings. Could not be opened: the site blocks automated access.
-- https://www.volunteering.org.hk/eng/home — Agency for Volunteer Service V-HK portal (alternate domain). Could not be opened: the site blocks automated access.
-- https://www.discoverhongkong.com/eng/events.html — Hong Kong Tourism Board events & festivals page. Could not be opened: the site blocks automated access.
-- https://www.gov.hk/en/residents/culture/events/index.htm — GovHK major events & activities. Could not be opened: returned no readable content.
-- https://www.gov.hk/en/events/ — GovHK events page. Could not be opened: returned no readable content.
-- https://intlaffairs.hku.hk/hku-worldwide-student-exchange — HKU worldwide student exchange page. Could not be opened: network failure.
-- https://ngo.hkcss.org.hk/en — HKCSS Smart NGO map. Could not be opened: returned no readable content.
-- https://www.performing-arts.gov.hk/en/e-calendar.html — Hong Kong City Hall e-calendar. Could not be opened: page not found.
+- https://www.timeout.hk/ — Time Out Hong Kong; still blocks automated access on 2026-12-23, could not be verified.
+- https://www.volunteering.org.hk/eng/home — Agency for Volunteer Service V-HK portal (alternate domain); still Cloudflare 403 on 2026-12-23 (the published avs.org.hk page works).
+- https://www.discoverhongkong.com/eng/events.html — Hong Kong Tourism Board events page; still blocks automated access on 2026-12-23, could not be verified.
+- https://ngo.hkcss.org.hk/en — HKCSS Smart NGO map; still returns no readable content on 2026-12-23, could not be verified.
+
+Promoted on 2026-12-23: https://www.gov.hk/en/residents/culture/events/index.htm (GovHK Major
+Events & Activities, HTTP 200) and https://intlaffairs.hku.hk/hku-worldwide-student-exchange
+(HKU Worldwide Student Exchange, HTTP 200).
+
+Dropped on 2026-12-23: https://www.gov.hk/en/events/ — confirmed 404 "Page Not Found".

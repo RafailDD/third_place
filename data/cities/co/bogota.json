@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Official cultural agenda of the city: concerts, theatre, exhibitions and free events across Bogotá's localities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda — Idartes",
@@ -21,7 +21,7 @@
       "language": "es",
       "description": "Events agenda of the Instituto Distrital de las Artes: exhibitions, concerts and performing arts in Bogotá.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Bogotá",
@@ -30,34 +30,34 @@
       "language": "en",
       "description": "Curated English-language guide to the best events, food and nightlife in Bogotá.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Qué hacer en Bogotá — agenda por mes",
       "url": "https://quehacer.enbogota.app/en/agenda",
       "type": "events",
-      "language": "es",
+      "language": "en",
       "description": "Independent Bogotá events agenda organized by month, with plans and concerts around the city.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
-      "title": "Event agenda — Visit Bogotá",
-      "url": "https://www.visitbogota.co/en/event-agenda",
+      "title": "Agenda — Visit Bogotá",
+      "url": "https://visitbogota.co/es/conecta/agenda",
       "type": "events",
-      "language": "en",
-      "description": "Official tourism board event agenda for Bogotá, in English and Spanish.",
+      "language": "es",
+      "description": "Official tourism board events agenda for Bogotá: upcoming concerts, festivals and cultural events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Bogotá",
-      "url": "https://www.meetup.com/find/?location=Bogota%2C+Colombia",
+      "url": "https://www.meetup.com/find/co--bogota/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Bogotá: language exchanges, tech, hiking and more.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "BibloRed — Red Distrital de Bibliotecas Públicas",
@@ -66,7 +66,7 @@
       "language": "es",
       "description": "Bogotá's district network of free public libraries, with locations, catalogues and cultural programming.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Biblioteca Digital de Bogotá",
@@ -75,7 +75,7 @@
       "language": "es",
       "description": "Free digital library of Bogotá with e-books, audiobooks and online collections.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Cómo ser voluntario en Bogotá — Alcaldía de Bogotá",
@@ -84,7 +84,7 @@
       "language": "es",
       "description": "The city's official volunteering programme: how to sign up and help in Bogotá.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats in Bogotá",
@@ -93,7 +93,7 @@
       "language": "es",
       "description": "Community, guides and events for expats and internationals living in Bogotá.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda cultural — Bibliotecas Universidad Nacional de Colombia",

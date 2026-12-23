@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Festivals, concerts, exhibitions and other events in Delhi.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "AllEvents — New Delhi events",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Upcoming events and activities in Delhi (New Delhi).",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "BookMyShow — Delhi events",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Music, comedy, theatre, sports and workshops happening in Delhi.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Delhi",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Delhi.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Expat groups in Delhi — Meetup",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Meetup groups for expats and internationals in Delhi.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "British Council New Delhi library",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "British Council library in New Delhi with membership, collections and events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer — Goonj",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Volunteer with Goonj, an NGO with a Delhi office working on clothing, education and disaster relief.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "International Students — Jawaharlal Nehru University",
@@ -75,7 +75,25 @@
       "language": "en",
       "description": "Admission procedures and support for international students at JNU in New Delhi.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Delhi Tourism — official website (Government of NCT of Delhi)",
+      "url": "https://delhitourism.gov.in/",
+      "type": "official",
+      "language": "en",
+      "description": "Official tourism website of the Government of NCT of Delhi: attractions, events and visitor information.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "InterNations New Delhi",
+      "url": "https://www.internations.org/new-delhi-expats",
+      "type": "expats",
+      "language": "en",
+      "description": "Community, guides and events for expats and internationals living in New Delhi.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

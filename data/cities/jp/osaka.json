@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official Osaka tourism events and festivals list, searchable by month and category.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Osaka Events Calendar — Roam Osaka",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "English-language calendar of festivals and events happening in Osaka.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events Calendar — Osaka Metro NiNE",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Upcoming events and things to do in Osaka from the Osaka Metro information magazine.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Event Calendar — International House, Osaka",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Event calendar of International House Osaka, a hub for international exchange.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Osaka",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Osaka.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "International House, Osaka",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "International House Osaka: programmes, information services and volunteering for residents and newcomers.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Osaka",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Osaka.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "English pages — Osaka Municipal Library",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "English pages of the Osaka Municipal Library network: central library, 23 branches and book-mobiles.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "A Guide to the Osaka Prefectural Central Library",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "English guide to the Osaka Prefectural Central Library: catalog, address and visiting information.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Osaka Voluntary Action Center (English)",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "English pages of the Osaka Voluntary Action Center, NPO supporting volunteer activity in Osaka since 1965.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Exchange Students — The University of Osaka",
@@ -102,16 +102,25 @@
       "language": "en",
       "description": "How to become an exchange student at the University of Osaka, including support programmes.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
-      "title": "International exchange associations — OFIX links",
-      "url": "https://www.ofix.or.jp/english/links/",
+      "title": "Link collection — OFIX (Osaka Foundation of International Exchange)",
+      "url": "https://ofix.or.jp/links/",
+      "type": "associations",
+      "language": "ja",
+      "description": "Link collection of the Osaka Foundation of International Exchange (OFIX) with international exchange organizations and support services in Osaka (page in Japanese).",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "International Student Associations at UOsaka",
+      "url": "https://iii.osaka-u.ac.jp/en/support/exchange-association/associations/",
       "type": "associations",
       "language": "en",
-      "description": "Osaka Foundation of International Exchange directory of international exchange associations in Osaka.",
+      "description": "List of international student associations and circles at the University of Osaka, with contacts and activities.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

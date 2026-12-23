@@ -12,25 +12,25 @@
       "language": "en",
       "description": "Official list of major local and international events in Hong Kong from the Leisure and Cultural Services Department.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
-      "title": "Performing Arts Event Calendar — LCSD",
-      "url": "https://www.lcsd.gov.hk/en/stth/programmes/eventcalendar.html",
+      "title": "Event Calendar — Sha Tin Town Hall (LCSD)",
+      "url": "https://www.performing-arts.gov.hk/en/e-calendar.html?subscribe_code=STTH",
       "type": "events",
       "language": "en",
-      "description": "LCSD performing arts event calendar covering venues across Hong Kong.",
+      "description": "Performing arts event calendar of Sha Tin Town Hall (LCSD): this month and upcoming programmes.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
-      "title": "Event Calendar — Hong Kong Cultural Centre",
-      "url": "https://www.lcsd.gov.hk/en/hkcc/programmes/currentmonth.html",
+      "title": "Event Calendar — Hong Kong Cultural Centre (LCSD)",
+      "url": "https://www.performing-arts.gov.hk/en/e-calendar.html?subscribe_code=HKCC",
       "type": "events",
       "language": "en",
-      "description": "Current month event calendar of the Hong Kong Cultural Centre.",
+      "description": "Performing arts event calendar of the Hong Kong Cultural Centre (LCSD): this month and upcoming programmes.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Hong Kong Public Libraries — English",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "English site of Hong Kong Public Libraries: 71 static libraries, mobile libraries and self-service points.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agency for Volunteer Service — English",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Hong Kong's Agency for Volunteer Service (founded 1970): volunteer registration and the V-HK portal.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Hong Kong",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Hong Kong.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Hong Kong",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Hong Kong.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student Societies — The University of Hong Kong",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "List of HKU student societies, including the International Cultural Exchange association.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Hong Kong Council of Social Service — English",
@@ -84,7 +84,25 @@
       "language": "en",
       "description": "Federation of non-governmental social welfare organizations in Hong Kong, with an NGO directory.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Major Events & Activities — GovHK",
+      "url": "https://www.gov.hk/en/residents/culture/events/index.htm",
+      "type": "events",
+      "language": "en",
+      "description": "Hong Kong government portal listing of major events and activities across the city.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "HKU Worldwide Student Exchange",
+      "url": "https://intlaffairs.hku.hk/hku-worldwide-student-exchange",
+      "type": "students",
+      "language": "en",
+      "description": "Worldwide student exchange programmes of the University of Hong Kong (HKU International Affairs).",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

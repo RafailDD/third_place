@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Official cultural agenda of the city of Guadalajara: concerts, theatre, exhibitions and festivals.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda de Eventos — Visita GDL",
@@ -21,25 +21,25 @@
       "language": "es",
       "description": "Events agenda of Guadalajara's official tourism board.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Qué hacer en Guadalajara — Visita GDL",
-      "url": "https://visitagdl.com/que-hacer/",
+      "url": "https://visitagdl.com/guias/que-hacer-en-guadalajara",
       "type": "events",
       "language": "es",
       "description": "What to do in Guadalajara: curated plans, events and attractions by the city's tourism board.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
-      "title": "Turismo Guadalajara — eventos",
-      "url": "https://turismo.guadalajara.gob.mx/",
+      "title": "Eventos — Turismo Guadalajara",
+      "url": "https://tequiero.guadalajara.gob.mx/eventos",
       "type": "events",
       "language": "es",
-      "description": "Official tourism site of Guadalajara with event listings and visitor information.",
+      "description": "Official tourism events listing for Guadalajara: festivals, concerts and exhibitions.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Hoy Guadalajara — agenda de ocio y cultura",
@@ -48,16 +48,16 @@
       "language": "es",
       "description": "Daily leisure and culture agenda for Guadalajara.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Guadalajara",
-      "url": "https://www.meetup.com/find/?location=Guadalajara%2C+Mexico",
+      "url": "https://www.meetup.com/find/mx--guadalajara/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Guadalajara.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda Universitaria — Universidad de Guadalajara",
@@ -66,7 +66,7 @@
       "language": "es",
       "description": "University agenda of the University of Guadalajara, including public cultural events.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations — expats in Guadalajara",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Community, guides and events for expats and internationals living in Guadalajara.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Involúcrate — Fundación UDG",
@@ -84,7 +84,7 @@
       "language": "es",
       "description": "Volunteering and social involvement programmes of the University of Guadalajara Foundation.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

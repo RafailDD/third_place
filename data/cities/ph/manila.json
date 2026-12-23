@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official national tourism events listing covering Manila and the rest of the Philippines.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "What's On Manila — events calendar",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "English-language calendar of concerts, food, art and sport events in Manila.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events & Nightlife — When In Manila",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Events and nightlife listings from When In Manila, a long-running Manila events guide.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Manila",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Manila.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Manila City Library",
@@ -48,7 +48,8 @@
       "language": "en",
       "description": "Official site of the Manila City Library, serving the city since 1946.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-18",
+      "status": "broken"
     },
     {
       "title": "Inbound Student Exchange — UP Office of International Linkages",
@@ -57,7 +58,7 @@
       "language": "en",
       "description": "Guidelines for inbound international and exchange students at the University of the Philippines.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Manila",
@@ -66,7 +67,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Manila.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "iVolunteer Philippines",
@@ -75,7 +76,7 @@
       "language": "en",
       "description": "Volunteer hub connecting Filipinos and expats with NGOs and causes in Manila and nationwide.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "American Chamber of Commerce of the Philippines",
@@ -84,7 +85,7 @@
       "language": "en",
       "description": "AmCham Philippines, a business association in Manila since 1920, with events and a membership directory.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

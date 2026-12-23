@@ -78,8 +78,7 @@ export const sourceKeys: Record<string, string> = {
   "Third Places is a free, global, map-based website for finding": "aboutIntroStart",
   "— the spots where people meet outside home and work: cafés, libraries, community centres, makerspaces, board-game cafés, parks, clubs and associations — plus the websites where each city's local events are listed.":
     "aboutIntroEnd",
-  "Everything works in your browser: no accounts, no tracking. Open the":
-    "aboutStaticStart",
+  "Everything works in your browser: no accounts, no tracking. Open the": "aboutStaticStart",
   ", search for any city, and open its page.": "aboutStaticEnd",
   "City search uses the": "aboutGeoStart",
   "dataset, ©": "aboutGeoMid",

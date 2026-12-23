@@ -56,10 +56,7 @@ describe("computeSiteStats", () => {
   });
 
   it("adds deduplicated OSM places to the curated count", () => {
-    const stats = computeSiteStats(
-      [city({ name: "Lyon", places: [place("p1")] })],
-      7,
-    );
+    const stats = computeSiteStats([city({ name: "Lyon", places: [place("p1")] })], 7);
     expect(stats.places).toBe(8);
   });
 });

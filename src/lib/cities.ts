@@ -1,7 +1,12 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { citySchema, type City } from "./schemas";
-import { dedupeOsmPlaces, osmFeatureToPlace, type OsmGeojsonFeature, type OsmPlace } from "./places";
+import {
+  dedupeOsmPlaces,
+  osmFeatureToPlace,
+  type OsmGeojsonFeature,
+  type OsmPlace,
+} from "./places";
 
 export interface CuratedCityFile {
   cc: string;

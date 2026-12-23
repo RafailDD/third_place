@@ -2,7 +2,7 @@
 
 ## 2026-12-23 — SEO and social sharing
 
-Pull request: [#28](https://github.com/RafailDD/third_place/pull/28) — **CI pending**.
+Pull request: [#28](https://github.com/RafailDD/third_place/pull/28) — **merged** at `7c2fd82`; CI run `51314722285` passed.
 
 - Added canonical URLs, robots directives, hreflang alternates, Open Graph and Twitter card metadata, and JSON-LD to `BaseLayout.astro`.
 - Structured data links a `WebSite` to each `WebPage`; curated city pages use `CollectionPage` and link a `City` entity. The dynamic empty-city page is `noindex, follow` and is excluded from the sitemap.

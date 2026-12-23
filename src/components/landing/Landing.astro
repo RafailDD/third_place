@@ -1,6 +1,7 @@
 ---
 import Screenshot from "./Screenshot.astro";
 import type { LandingStats } from "./stats";
+import { formatNumber } from "../../i18n/translate";
 
 interface Props {
   stats: LandingStats;
@@ -37,7 +38,7 @@ const issuesUrl = "https://github.com/RafailDD/third_place/issues";
       </div>
     </div>
     <div class="hero-visual">
-      <Screenshot name="home-light" caption="World map, light" eager />
+      <Screenshot name="home-light" caption="World map, light" />
       <Screenshot name="mobile-home" caption="World map, light" mobile />
     </div>
   </div>
@@ -74,10 +75,10 @@ const issuesUrl = "https://github.com/RafailDD/third_place/issues";
   <section class="landing-stats" aria-labelledby="stats-title">
     <h2 id="stats-title" data-i18n-source="Site statistics">Site statistics</h2>
     <dl>
-      <div><dt data-i18n-source="cities">cities</dt><dd data-i18n-number={stats.cities}>{stats.cities}</dd></div>
-      <div><dt data-i18n-source="links">links</dt><dd data-i18n-number={stats.links}>{stats.links}</dd></div>
-      <div><dt data-i18n-source="places">places</dt><dd data-i18n-number={stats.places}>{stats.places}</dd></div>
-      <div><dt data-i18n-source="countries">countries</dt><dd data-i18n-number={stats.countries}>{stats.countries}</dd></div>
+      <div><dt data-i18n-source="cities">cities</dt><dd data-i18n-number={stats.cities}>{formatNumber(stats.cities, "en")}</dd></div>
+      <div><dt data-i18n-source="links">links</dt><dd data-i18n-number={stats.links}>{formatNumber(stats.links, "en")}</dd></div>
+      <div><dt data-i18n-source="places">places</dt><dd data-i18n-number={stats.places}>{formatNumber(stats.places, "en")}</dd></div>
+      <div><dt data-i18n-source="countries">countries</dt><dd data-i18n-number={stats.countries}>{formatNumber(stats.countries, "en")}</dd></div>
     </dl>
   </section>
 
@@ -121,11 +122,12 @@ const issuesUrl = "https://github.com/RafailDD/third_place/issues";
       loop
       playsinline
       preload="none"
-      poster={`${base}screenshots/search.jpg`}
+      data-lazy-video
+      data-poster={`${base}screenshots/search.jpg`}
       aria-label="Search for a city and open its page"
       data-i18n-aria-label-source="Search for a city and open its page"
     >
-      <source src={`${base}screenshots/search-demo.webm`} type="video/webm" />
+      <source data-src={`${base}screenshots/search-demo.webm`} type="video/webm" />
     </video>
   </section>
 
@@ -153,6 +155,32 @@ const issuesUrl = "https://github.com/RafailDD/third_place/issues";
 </section>
 
 <script>
+  const lazyVideos = document.querySelectorAll<HTMLVideoElement>("[data-lazy-video]");
+  const loadVideo = (video: HTMLVideoElement) => {
+    if (video.dataset.loaded) return;
+    video.dataset.loaded = "true";
+    if (video.dataset.poster) video.poster = video.dataset.poster;
+    video.querySelectorAll<HTMLSourceElement>("source[data-src]").forEach((source) => {
+      source.src = source.dataset.src ?? "";
+    });
+    video.load();
+  };
+  if ("IntersectionObserver" in window) {
+    const videoObserver = new IntersectionObserver(
+      (entries, observer) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          loadVideo(entry.target as HTMLVideoElement);
+          observer.unobserve(entry.target);
+        }
+      },
+      { rootMargin: "300px 0px" },
+    );
+    lazyVideos.forEach((video) => videoObserver.observe(video));
+  } else {
+    lazyVideos.forEach(loadVideo);
+  }
+
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reducedMotion) {
     let scheduled = false;

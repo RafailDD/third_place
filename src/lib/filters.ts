@@ -1,4 +1,5 @@
-import { PLACE_CATEGORIES, PLACE_TAGS, type Place } from "./schemas";
+import { PLACE_CATEGORIES, PLACE_TAGS } from "./constants";
+import type { Place } from "./schemas";
 
 export interface PlaceFilter {
   category: string;

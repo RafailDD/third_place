@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Cairo 360's English-language events guide: concerts, exhibitions, theatre and nightlife in Cairo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "AllEvents — Cairo",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Upcoming events in Cairo: concerts, parties, conferences and performances.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Cairo",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Cairo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Egypt charity and NGO database — Giveradar",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Database of Egyptian charities and NGOs, searchable by cause and location.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Misr Public Library — branches across Cairo",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Misr Public Library network with branches across Cairo's neighbourhoods.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Cairo Public Library",
@@ -57,16 +57,16 @@
       "language": "en",
       "description": "Independent public library in Cairo with a community room and open spaces.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "AUC Libraries — American University in Cairo",
-      "url": "https://library.aucegypt.edu/",
+      "url": "https://library.aucegypt.edu/auc-libraries-and-learning-technologies",
       "type": "libraries",
       "language": "en",
       "description": "American University in Cairo library in New Cairo: large English-language collection and research services.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student activities — Cairo University",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Cairo University student life and activities, including student union news.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Cairo",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Cairo.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer with Resala Charity Organization",
@@ -93,7 +93,16 @@
       "language": "ar",
       "description": "Egypt's largest volunteer-based charity, founded in Cairo: sign up for volunteering missions.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "NGObase — directory of NGOs and charities in Egypt",
+      "url": "https://ngobase.org/c/EG/egypt-ngos-charities",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of NGOs, charities and non-profits in Egypt, including Cairo-based organisations.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

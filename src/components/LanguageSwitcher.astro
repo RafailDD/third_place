@@ -14,8 +14,14 @@ import { LOCALES, LOCALE_LABELS } from "../i18n/config";
 </label>
 
 <script>
-  import { LOCALE_STORAGE_KEY, isLocale, localizedUrl } from "../i18n/config";
-  import { applyLocale, startI18n } from "../i18n";
+  import {
+    DEFAULT_LOCALE,
+    type Locale,
+    LOCALE_STORAGE_KEY,
+    detectLocale,
+    isLocale,
+    localizedUrl,
+  } from "../i18n/config";
 
   const select = document.querySelector<HTMLSelectElement>("[data-locale-switcher]");
   const persistLocale = (locale: string) => {
@@ -26,16 +32,25 @@ import { LOCALES, LOCALE_LABELS } from "../i18n/config";
       return false;
     }
   };
+  const loadLocale = (locale: Locale) =>
+    import("../i18n").then(({ applyLocale }) => applyLocale(locale));
   if (select) {
-    void startI18n().then((locale) => {
-      select.value = locale;
-    });
+    let stored: string | null = null;
+    try {
+      stored = localStorage.getItem(LOCALE_STORAGE_KEY);
+    } catch {
+      stored = null;
+    }
+    const locale = detectLocale(window.location.search, stored, navigator.language);
+    select.value = locale;
+    document.documentElement.lang = locale;
+    if (locale !== DEFAULT_LOCALE) void loadLocale(locale);
     select.addEventListener("change", () => {
       const locale = select.value;
       if (!isLocale(locale)) return;
       persistLocale(locale);
       history.replaceState(null, "", localizedUrl(new URL(window.location.href), locale));
-      void applyLocale(locale);
+      void loadLocale(locale);
       window.dispatchEvent(new CustomEvent("tp:locale", { detail: { locale } }));
     });
   }

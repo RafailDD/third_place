@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Accra's events agenda: music, art, food and community happenings around the city.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Things to Do in Accra — events and festivals",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Events and festivals calendar for Accra: what's on this year, month by month.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Accra",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Accra.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Local NGO directory — BusinessGhana",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Directory of Ghanaian NGOs and associations, searchable by region and cause.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Ghana Library Authority",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "National public library service of Ghana, running branch libraries across Greater Accra.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student Services — University of Ghana",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "University of Ghana student services and Students' Representative Council (SRC) information.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Accra",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Accra.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer — Ghana Red Cross Society",
@@ -75,7 +75,25 @@
       "language": "en",
       "description": "Become a volunteer with the Ghana Red Cross Society, headquartered in Accra.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Events Calendar — Ministry of Tourism, Culture & Creative Arts",
+      "url": "https://www.motcca.gov.gh/events-calender/",
+      "type": "official",
+      "language": "en",
+      "description": "Official events calendar of Ghana's Ministry of Tourism, Culture and Creative Arts, covering Accra and national events.",
+      "free": true,
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "NGObase — directory of NGOs and charities in Ghana",
+      "url": "https://ngobase.org/c/GH/ghana-ngos-charities",
+      "type": "associations",
+      "language": "en",
+      "description": "Directory of NGOs, charities and non-profits in Ghana, including Accra-based organisations.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

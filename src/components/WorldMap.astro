@@ -20,17 +20,22 @@ const base = import.meta.env.BASE_URL;
 <div
   id="world-map"
   class="map"
-  role="application"
+  role="region"
   aria-label="World map with clustered markers for curated cities. Use the city search or the curated cities list as a text alternative."
   data-i18n-aria-label-source="World map with clustered markers for curated cities. Use the city search or the curated cities list as a text alternative."
   data-base={base}
   data-cities={JSON.stringify(cities)}
 >
+  <div class="map-skeleton" aria-hidden="true"><span class="sk sk-pin"></span></div>
+  <button class="btn map-load" type="button" data-map-load data-i18n-source="Open the map">
+    Open the map
+  </button>
 </div>
 
 <script>
   import type * as maplibregl from "maplibre-gl";
   import { countryCodeToFlag } from "../lib/flags";
+  import { loadMaplibre } from "../lib/loadMaplibre";
 
   interface MapCity {
     name: string;
@@ -54,7 +59,8 @@ const base = import.meta.env.BASE_URL;
     const container: HTMLElement = el;
     const base = el.dataset.base ?? "/";
     const cities = JSON.parse(el.dataset.cities ?? "[]") as MapCity[];
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const reduceMotion = () => motionPreference.matches;
 
     const theme = () => document.documentElement.dataset.theme === "dark" ? "dark" : "light";
     const styleUrl = () => `${base}styles/map-${theme()}.json`;
@@ -66,7 +72,7 @@ const base = import.meta.env.BASE_URL;
 
     function markerColors() {
       return {
-        fill: cssVar("--accent") || "#c14e24",
+        fill: cssVar("--accent") || "#b54720",
         stroke: cssVar("--bg-raised") || "#fffdf8",
         text: cssVar("--on-accent") || "#fff8f2",
       };
@@ -148,7 +154,7 @@ const base = import.meta.env.BASE_URL;
         const source = m.getSource("cities") as maplibregl.GeoJSONSource;
         void source.getClusterExpansionZoom(clusterId).then((zoom) => {
           const coords = (features[0].geometry as GeoJSON.Point).coordinates as [number, number];
-          if (reduceMotion) m.jumpTo({ center: coords, zoom });
+          if (reduceMotion()) m.jumpTo({ center: coords, zoom });
           else m.easeTo({ center: coords, zoom, duration: 600 });
         });
       });
@@ -166,8 +172,7 @@ const base = import.meta.env.BASE_URL;
     async function init() {
       if (started) return;
       started = true;
-      const ml = await import("maplibre-gl");
-      await import("maplibre-gl/dist/maplibre-gl.css");
+      const ml = await loadMaplibre();
 
       map = new ml.Map({
         container,
@@ -180,10 +185,15 @@ const base = import.meta.env.BASE_URL;
       const m = map;
       m.addControl(new ml.AttributionControl({ compact: true }), "bottom-right");
       m.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
-      m.getCanvas().setAttribute("aria-label", "World map. Markers show curated cities.");
+      m.getCanvas().setAttribute("tabindex", "0");
+      m.getCanvas().setAttribute("role", "application");
+      m.getCanvas().setAttribute(
+        "aria-label",
+        "Interactive world map. Use arrow keys to pan and plus or minus to zoom. City search and the Cities list provide the same destinations.",
+      );
 
       const growIn = () => {
-        if (reduceMotion) return;
+        if (reduceMotion()) return;
         const t0 = performance.now();
         const dur = 550;
         const tick = (t: number) => {
@@ -200,6 +210,8 @@ const base = import.meta.env.BASE_URL;
       const wireLayers = () => {
         if (m.getSource("cities")) return;
         addCityLayers(m);
+        container.classList.remove("map-loading");
+        container.querySelector(".map-skeleton")?.classList.add("done");
         growIn();
       };
       m.on("load", wireLayers);
@@ -245,7 +257,7 @@ const base = import.meta.env.BASE_URL;
         m.flyTo({
           center: [d.lon, d.lat],
           zoom: d.zoom ?? 10,
-          duration: reduceMotion ? 0 : 1300,
+          duration: reduceMotion() ? 0 : 1300,
         });
         if (d.href) {
           m.once("moveend", () => {
@@ -277,19 +289,39 @@ const base = import.meta.env.BASE_URL;
       });
     }
 
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver(
-        (entries) => {
-          if (entries.some((en) => en.isIntersecting)) {
-            void init();
-            io.disconnect();
-          }
-        },
-        { rootMargin: "200px" },
-      );
-      io.observe(container);
-    } else {
-      void init();
-    }
+    const loadButton = container.querySelector<HTMLButtonElement>("[data-map-load]");
+    let pendingFlyTo: FlyToDetail | null = null;
+    const flushPending = () => {
+      if (!pendingFlyTo || !map) return;
+      if (!map.getSource("cities")) {
+        map.once("load", flushPending);
+        return;
+      }
+      const detail = pendingFlyTo;
+      pendingFlyTo = null;
+      window.dispatchEvent(new CustomEvent("tp:flyto-city", { detail }));
+    };
+    const start = () => {
+      if (started) return;
+      container.classList.add("map-loading");
+      if (loadButton) loadButton.hidden = true;
+      void init()
+        .then(flushPending)
+        .catch(() => {
+          started = false;
+          container.classList.remove("map-loading");
+          if (loadButton) loadButton.hidden = false;
+          const href = pendingFlyTo?.href;
+          pendingFlyTo = null;
+          if (href) window.location.href = href;
+        });
+    };
+    window.addEventListener("tp:flyto-city", (event) => {
+      if (map) return;
+      pendingFlyTo = (event as CustomEvent<FlyToDetail>).detail ?? null;
+      window.dispatchEvent(new CustomEvent("tp:flyto-city-ack"));
+      start();
+    });
+    loadButton?.addEventListener("click", start);
   }
 </script>

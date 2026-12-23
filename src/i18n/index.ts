@@ -1,4 +1,4 @@
-import { DEFAULT_LOCALE, LOCALE_STORAGE_KEY, detectLocale, type Locale } from "./config";
+import { DEFAULT_LOCALE, type Locale } from "./config";
 import { loadCityNames, localizedCityName } from "./cityNames";
 import { formatNumber, normalizeSource, translateWithWhitespace } from "./translate";
 
@@ -7,6 +7,7 @@ const textOutputs = new WeakMap<Text, string>();
 const attributeSources = new WeakMap<Element, Map<string, string>>();
 const attributeOutputs = new WeakMap<Element, Map<string, string>>();
 const translatedAttributes = ["aria-label", "placeholder", "title", "content"] as const;
+const skippedTrees = "script, style, noscript, template, svg, .print-card, [data-no-i18n]";
 
 let currentLocale: Locale = DEFAULT_LOCALE;
 let observer: MutationObserver | undefined;
@@ -17,7 +18,7 @@ function shouldSkip(element: Element | null): boolean {
   if (element.hasAttribute("data-city-id")) return false;
   return Boolean(
     element.closest(
-      "script, style, noscript, .link-title, .link-desc, .place-name, .place-note, .place-tags, .print-url, .print-meta, [data-no-i18n]",
+      `${skippedTrees}, .link-title, .link-desc, .place-name, .place-note, .place-tags, .print-url, .print-meta`,
     ),
   );
 }
@@ -83,18 +84,28 @@ function translateAttribute(
 }
 
 export function translateTree(root: ParentNode): void {
-  if (root instanceof Text) translateTextNode(root);
-  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  if (root instanceof Text) {
+    translateTextNode(root);
+    return;
+  }
+  if (root instanceof Element) {
+    if (root.matches(skippedTrees)) return;
+    for (const attribute of translatedAttributes) translateAttribute(root, attribute);
+  }
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      return node instanceof Element && node.matches(skippedTrees)
+        ? NodeFilter.FILTER_REJECT
+        : NodeFilter.FILTER_ACCEPT;
+    },
+  });
   let node = walker.nextNode();
   while (node) {
-    translateTextNode(node as Text);
+    if (node instanceof Text) translateTextNode(node);
+    if (node instanceof Element) {
+      for (const attribute of translatedAttributes) translateAttribute(node, attribute);
+    }
     node = walker.nextNode();
-  }
-  const elements: Element[] = [];
-  if (root instanceof Element) elements.push(root);
-  elements.push(...root.querySelectorAll("*"));
-  for (const element of elements) {
-    for (const attribute of translatedAttributes) translateAttribute(element, attribute);
   }
 }
 
@@ -122,18 +133,6 @@ export async function applyLocale(locale: Locale): Promise<void> {
       attributeFilter: [...translatedAttributes],
     });
   }
-}
-
-export async function startI18n(): Promise<Locale> {
-  let stored: string | null = null;
-  try {
-    stored = localStorage.getItem(LOCALE_STORAGE_KEY);
-  } catch {
-    stored = null;
-  }
-  const locale = detectLocale(window.location.search, stored, navigator.language);
-  await applyLocale(locale);
-  return locale;
 }
 
 export function getCurrentLocale(): Locale {

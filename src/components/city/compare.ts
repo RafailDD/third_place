@@ -1,4 +1,5 @@
-import { LINK_TYPES, PLACE_CATEGORIES, type City } from "../../lib/schemas";
+import { LINK_TYPES, PLACE_CATEGORIES } from "../../lib/constants";
+import type { City } from "../../lib/schemas";
 import type { OsmPlace } from "../../lib/places";
 
 export interface CompareCity {

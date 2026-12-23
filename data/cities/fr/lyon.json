@@ -12,7 +12,7 @@
       "language": "fr",
       "description": "Official agenda of the City of Lyon: concerts, exhibitions, workshops and neighbourhood events.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "OnVaSortir Lyon",
@@ -21,16 +21,16 @@
       "language": "fr",
       "description": "Community agenda of concerts, parties and outings in Lyon.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Lyon",
-      "url": "https://www.meetup.com/find/?location=Lyon%2C%20France",
+      "url": "https://www.meetup.com/find/fr--lyon/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Lyon.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "HelloAsso",
@@ -39,7 +39,7 @@
       "language": "fr",
       "description": "French platform used by hundreds of thousands of associations: memberships, donations, tickets and local events.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Associations — Ville de Lyon",
@@ -48,7 +48,7 @@
       "language": "fr",
       "description": "Search the official directory of associations in Lyon by name, activity or district.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Portail des associations de la métropole de Lyon",
@@ -57,7 +57,7 @@
       "language": "fr",
       "description": "Directory of associations across the Lyon metropolitan area.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliothèque municipale de Lyon",
@@ -66,7 +66,7 @@
       "language": "fr",
       "description": "The Lyon public library network: catalogue, opening hours and addresses of all branches.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Lyon",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Community and guides for expats settling in Lyon.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "France Bénévolat",
@@ -93,7 +93,10 @@
       "category": "park",
       "lat": 45.7754,
       "lon": 4.8545,
-      "tags": ["free", "family"],
+      "tags": [
+        "free",
+        "family"
+      ],
       "note": "Large English-style park with a lake and a zoo, in the 6th arrondissement.",
       "source": "curated",
       "verified": "2026-12-11"
@@ -104,7 +107,11 @@
       "lat": 45.7542,
       "lon": 4.858,
       "url": "https://www.bm-lyon.fr/",
-      "tags": ["free", "quiet", "laptop-friendly"],
+      "tags": [
+        "free",
+        "quiet",
+        "laptop-friendly"
+      ],
       "note": "Main city library next to Part-Dieu station; open seven days a week.",
       "source": "curated",
       "verified": "2026-12-11"

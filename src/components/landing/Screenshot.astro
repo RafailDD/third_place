@@ -1,0 +1,91 @@
+---
+interface Props {
+  name: string;
+  caption: string;
+  mobile?: boolean;
+  eager?: boolean;
+}
+
+const { name, caption, mobile = false, eager = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const width = mobile ? 390 : 1440;
+const height = mobile ? 844 : 900;
+---
+
+<figure
+  class:list={["landing-shot", mobile && "landing-shot-mobile"]}
+  aria-label={caption}
+  data-i18n-aria-label-source={caption}
+>
+  <div class="device-frame" aria-hidden="true">
+    <div class="device-speaker"></div>
+    <picture>
+      <source type="image/avif" srcset={`${base}screenshots/${name}.avif`} />
+      <source type="image/webp" srcset={`${base}screenshots/${name}.webp`} />
+      <img
+        src={`${base}screenshots/${name}.jpg`}
+        alt=""
+        width={width}
+        height={height}
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+        fetchpriority={eager ? "high" : "auto"}
+      />
+    </picture>
+  </div>
+  <figcaption data-i18n-source={caption}>{caption}</figcaption>
+</figure>
+
+<style>
+  .landing-shot {
+    --parallax: 0;
+    min-width: 0;
+    margin: 0;
+    transform: translateY(calc(var(--parallax) * 1px));
+    transition: transform 180ms ease-out;
+  }
+  .device-frame {
+    padding: 12px;
+    border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+    border-radius: 24px;
+    background: var(--bg-raised);
+    box-shadow: 0 24px 70px rgb(55 35 20 / 14%);
+  }
+  .device-speaker {
+    width: 42px;
+    height: 5px;
+    margin: 0 auto 10px;
+    border-radius: 999px;
+    background: var(--border);
+  }
+  picture,
+  img {
+    display: block;
+    width: 100%;
+  }
+  img {
+    height: auto;
+    border-radius: 14px;
+    background: var(--bg-sunken);
+  }
+  figcaption {
+    margin-top: var(--s-3);
+    color: var(--text-muted);
+    font-size: 0.86rem;
+    text-align: center;
+  }
+  .landing-shot-mobile {
+    width: min(100%, 260px);
+    margin-inline: auto;
+  }
+  .landing-shot-mobile .device-frame {
+    padding: 9px;
+    border-radius: 30px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .landing-shot {
+      transform: none;
+      transition: none;
+    }
+  }
+</style>

@@ -12,7 +12,7 @@
       "language": "pt",
       "description": "Events section of Porto's official city news portal, with the latest events in the city.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Agenda Porto",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Independent English-language agenda of concerts, exhibitions and events in Porto.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bibliotecas do Porto",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "English page of Porto's municipal library network, including Biblioteca Pública Municipal do Porto and Almeida Garrett.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Bolsa do Voluntariado",
@@ -39,25 +39,25 @@
       "language": "pt",
       "description": "National volunteering platform where you can register and search volunteering opportunities, including in Porto.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Porto",
-      "url": "https://www.meetup.com/find/?location=Porto%2C%20Portugal",
+      "url": "https://www.meetup.com/find/pt--porto/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Porto.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Couchsurfing — Porto",
-      "url": "https://www.couchsurfing.com/places/oporto",
+      "url": "https://www.couchsurfing.com/c/locations/porto-porto-district-portugal",
       "type": "community",
       "language": "en",
       "description": "Couchsurfing hangouts and community events in Porto to meet locals and travellers.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "ESN Porto",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Erasmus Student Network Porto: events, trips and ESNcard discounts for international students.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Porto",
@@ -75,7 +75,16 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Porto.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "Agenda Cultural — Câmara Municipal do Porto",
+      "url": "https://cultura.cm-porto.pt/agenda",
+      "type": "events",
+      "language": "pt",
+      "description": "Agenda cultural oficial da Câmara Municipal do Porto: teatro, música, museus e eventos da cidade.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

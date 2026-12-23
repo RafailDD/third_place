@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import { createServer, type Server } from "node:http";
 import type { AddressInfo } from "node:net";
 import path from "node:path";
+import { landingMessages } from "../../src/i18n/landing";
 
 const basePath = "/third_place/";
 const distRoot = path.resolve(process.cwd(), "dist");
@@ -107,6 +108,7 @@ test("built site assets and maps are healthy", async ({ page }) => {
   });
 
   await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
+  await page.locator("#world-map").scrollIntoViewIfNeeded();
   await page.waitForSelector("#world-map.maplibregl-map canvas", { timeout: 30_000 });
   await page.waitForFunction(() => {
     const map = document.querySelector("#world-map");
@@ -127,4 +129,20 @@ test("built site assets and maps are healthy", async ({ page }) => {
 
   expect(notFound).toEqual([]);
   expect(styleErrors).toEqual([]);
+});
+
+test("landing remembers visits and translates new copy", async ({ page }) => {
+  await page.goto(siteUrl, { waitUntil: "domcontentloaded" });
+  await expect(page.locator("#welcome")).toBeVisible();
+  await expect(page.locator("h1").first()).toHaveText("Find your third place, anywhere");
+  expect(await page.evaluate(() => localStorage.getItem("third-places:welcome-seen"))).toBe("1");
+
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(page.locator("#welcome")).toBeHidden();
+
+  await page.evaluate(() => localStorage.removeItem("third-places:welcome-seen"));
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await page.locator("[data-locale-switcher]").selectOption("fr");
+  await expect(page.locator("h1").first()).toHaveText(landingMessages.fr.heroTitle);
+  await expect(page.getByText(landingMessages.fr.openMap, { exact: true }).first()).toBeVisible();
 });

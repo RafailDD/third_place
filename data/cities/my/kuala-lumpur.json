@@ -9,10 +9,10 @@
       "title": "Kuala Lumpur City Hall (DBKL) — English portal",
       "url": "https://www.dbkl.gov.my/en/",
       "type": "official",
-      "language": "ms",
+      "language": "en",
       "description": "Official English portal of Dewan Bandaraya Kuala Lumpur (Kuala Lumpur City Hall).",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "News & Events — DBKL",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "News and events listing of the Kuala Lumpur City Hall.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Kuala Lumpur",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Guide to events, restaurants, nightlife and things to do in Kuala Lumpur.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Kuala Lumpur",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Kuala Lumpur.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Kuala Lumpur",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Kuala Lumpur.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Hati.my — Malaysia NGO and social organisation directory",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Open directory of NGOs, charities and social organisations in Malaysia, filterable by city.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "International Relations Office — Universiti Malaya",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "International relations and exchange programmes of Universiti Malaya in Kuala Lumpur.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer with Kechara Soup Kitchen — Kuala Lumpur",
@@ -75,7 +75,16 @@
       "language": "en",
       "description": "Volunteer sign-up for Kechara Soup Kitchen, serving underprivileged communities in Kuala Lumpur since 2008.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "What's on KL — events guide",
+      "url": "https://whatsonkl.com/",
+      "type": "events",
+      "language": "en",
+      "description": "Kuala Lumpur events guide: what's on this week and this weekend, concerts, markets and community events.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official City of Cape Town page for finding events in the city.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Events — Cape Town Tourism",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Official Cape Town tourism events listing: what's on now and coming up.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Cape Town",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Guide to the best events and things to do in Cape Town.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Cape Town Events Calendar — Cape Town Is Awesome",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Editorial calendar of music, food, art and sport events in Cape Town.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Cape Town",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Cape Town.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Cape Town",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Cape Town.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer — City of Cape Town",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Official City of Cape Town page on volunteering with the city and local organisations.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Libraries — City of Cape Town",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "The City of Cape Town's 100+ public library service points and their facilities.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "UCT Societies — University of Cape Town",
@@ -84,7 +84,16 @@
       "language": "en",
       "description": "Directory of student societies at the University of Cape Town.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
+    },
+    {
+      "title": "NPO Search — Department of Social Development (South Africa)",
+      "url": "https://www.dsd.gov.za/index.php/npo/search",
+      "type": "associations",
+      "language": "en",
+      "description": "Search registered non-profit organisations (NPOs) via the South African Department of Social Development.",
+      "free": true,
+      "verified": "2026-12-23"
     }
   ],
   "places": []

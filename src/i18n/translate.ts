@@ -53,3 +53,8 @@ export function translateWithWhitespace(source: string, locale: Locale): string 
   const trailing = source.match(/\s*$/)?.[0] ?? "";
   return `${leading}${translateText(source, locale)}${trailing}`;
 }
+
+/** Format a count with the visitor's locale grouping separators (e.g. 12 345 vs 12,345). */
+export function formatNumber(value: number, locale: Locale): string {
+  return new Intl.NumberFormat(locale).format(value);
+}

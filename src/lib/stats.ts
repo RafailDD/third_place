@@ -7,11 +7,11 @@ export interface SiteStats {
   places: number;
 }
 
-export function computeSiteStats(cities: City[]): SiteStats {
+export function computeSiteStats(cities: City[], osmPlaces = 0): SiteStats {
   return {
     cities: cities.length,
     links: cities.reduce((n, c) => n + c.links.length, 0),
-    places: cities.reduce((n, c) => n + c.places.length, 0),
+    places: cities.reduce((n, c) => n + c.places.length, 0) + osmPlaces,
   };
 }
 

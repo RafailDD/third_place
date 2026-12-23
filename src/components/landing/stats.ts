@@ -8,9 +8,9 @@ export interface LandingStats {
   countries: number;
 }
 
-export function computeLandingStats(cities: City[]): LandingStats {
+export function computeLandingStats(cities: City[], osmPlaces = 0): LandingStats {
   return {
-    ...computeSiteStats(cities),
+    ...computeSiteStats(cities, osmPlaces),
     countries: new Set(cities.map((city) => city.country)).size,
   };
 }

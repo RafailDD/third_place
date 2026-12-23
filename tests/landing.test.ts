@@ -24,6 +24,10 @@ describe("landing statistics", () => {
       countries: 2,
     });
   });
+
+  it("includes deduplicated OSM places in the places count", () => {
+    expect(computeLandingStats([city("FR", 2, 3)], 10).places).toBe(13);
+  });
 });
 
 describe("landing translations", () => {

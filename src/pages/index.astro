@@ -4,7 +4,7 @@ import WorldMap from "../components/WorldMap.astro";
 import CitySearch from "../components/CitySearch.astro";
 import Landing from "../components/landing/Landing.astro";
 import { computeLandingStats } from "../components/landing/stats";
-import { loadCuratedCityFiles } from "../lib/cities";
+import { countDedupedOsmPlaces, loadCuratedCityFiles } from "../lib/cities";
 import { computeSiteStats, pickFeaturedCities } from "../lib/stats";
 import { countryCodeToFlag } from "../lib/flags";
 import { UI_ICONS } from "../lib/icons";
@@ -20,8 +20,9 @@ const mapCities = files.map((f) => ({
   nLinks: f.city.links.length,
   nPlaces: f.city.places.length,
 }));
-const stats = computeSiteStats(files.map((f) => f.city));
-const landingStats = computeLandingStats(files.map((f) => f.city));
+const osmPlaces = countDedupedOsmPlaces(files);
+const stats = computeSiteStats(files.map((f) => f.city), osmPlaces);
+const landingStats = computeLandingStats(files.map((f) => f.city), osmPlaces);
 const featured = pickFeaturedCities(files.map((f) => f.city), 6);
 ---
 
@@ -73,9 +74,9 @@ const featured = pickFeaturedCities(files.map((f) => f.city), 6);
         ))}
       </div>
       <div class="stats-strip" aria-label="Site statistics" data-i18n-aria-label-source="Site statistics">
-        <div class="stat"><b>{stats.cities}</b><span data-i18n-source="cities">cities</span></div>
-        <div class="stat"><b>{stats.links}</b><span data-i18n-source="links">links</span></div>
-        <div class="stat"><b>{stats.places}</b><span data-i18n-source="places">places</span></div>
+        <div class="stat"><b data-i18n-number={stats.cities}>{stats.cities}</b><span data-i18n-source="cities">cities</span></div>
+        <div class="stat"><b data-i18n-number={stats.links}>{stats.links}</b><span data-i18n-source="links">links</span></div>
+        <div class="stat"><b data-i18n-number={stats.places}>{stats.places}</b><span data-i18n-source="places">places</span></div>
       </div>
     </div>
   </div>

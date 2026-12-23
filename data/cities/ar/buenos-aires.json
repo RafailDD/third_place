@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Official tourism site of the City of Buenos Aires: thousands of concerts, shows and cultural events each year.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Time Out Buenos Aires — Things to Do",
@@ -21,11 +21,11 @@
       "language": "en",
       "description": "Curated agenda of the best things to do, eat and see in Buenos Aires.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Buenos Aires",
-      "url": "https://www.meetup.com/find/?location=Buenos+Aires%2C+Argentina",
+      "url": "https://www.meetup.com/find/ar--buenos-aires/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Buenos Aires.",
@@ -34,7 +34,7 @@
     },
     {
       "title": "Registro de Organizaciones de la Sociedad Civil (CIOBA) — Buenos Aires Ciudad",
-      "url": "https://www.buenosaires.gob.ar/tramites/inscripcion-registro-organizaciones-de-la-sociedad-civil-cioba",
+      "url": "https://buenosaires.gob.ar/tramites/inscripcion-registro-organizaciones-de-la-sociedad-civil-cioba",
       "type": "associations",
       "language": "es",
       "description": "The City of Buenos Aires' official registry of civil society organizations (CIOBA).",
@@ -43,7 +43,7 @@
     },
     {
       "title": "Bibliotecas Públicas de la Ciudad — Buenos Aires",
-      "url": "https://www.buenosaires.gob.ar/bibliotecas",
+      "url": "https://buenosaires.gob.ar/cultura/bibliotecas-publicas-de-la-ciudad",
       "type": "libraries",
       "language": "es",
       "description": "The Red de Bibliotecas Públicas de la Ciudad: locations, hours and services of the city's public libraries.",
@@ -66,11 +66,11 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Buenos Aires.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Programas de voluntariado (Voluntarios BA) — Buenos Aires Ciudad",
-      "url": "https://www.buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/programas-de-voluntariado",
+      "url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/programas-de-voluntariado",
       "type": "volunteering",
       "language": "es",
       "description": "The City of Buenos Aires' volunteering programs: join Voluntarios BA and take part in city initiatives.",

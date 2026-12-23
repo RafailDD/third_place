@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official calendar of City-produced and community-run festivals and events across Toronto.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "NOW Toronto — Events",
@@ -21,16 +21,16 @@
       "language": "en",
       "description": "Long-running Toronto magazine's agenda of concerts, parties and cultural events.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Meetup — groups and events in Toronto",
-      "url": "https://www.meetup.com/find/?location=Toronto%2C+ON",
+      "url": "https://www.meetup.com/find/ca--toronto/",
       "type": "community",
       "language": "en",
       "description": "Find Meetup groups and events happening in Toronto.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Discover Community Organizations — Toronto Foundation",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Directory of high-impact community organizations and charities in Toronto.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Toronto Public Library — City of Toronto",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Official city page for the Toronto Public Library, the largest public library system in Canada.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Student Organization Portal — University of Toronto",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Central hub where U of T's recognized student clubs and groups manage their activities.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "InterNations Toronto",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Toronto.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     },
     {
       "title": "Volunteer with the City — City of Toronto",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Official city volunteering portal: browse and apply for opportunities with City of Toronto programs.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-23"
     }
   ],
   "places": []

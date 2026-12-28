@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official tourist information website of Budapest.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Events calendar — Budapest Info",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Official events calendar of Budapest.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "We Love Budapest",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "News, restaurants and events guide for Budapest.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Meetup — groups and events in Budapest",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Budapest.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "NGOs, charities and nonprofits in Budapest — ngobase",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Directory of NGOs, charities and nonprofits based in Budapest.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "InterNations Budapest",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community and guides for expats living in Budapest.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "ESN Hungary — sections incl. Budapest",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Erasmus Student Network sections at Budapest universities.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "betterplace.org",
@@ -75,7 +75,7 @@
       "language": "de",
       "description": "Deutschsprachige Spenden- und Engagementplattform mit Volunteering-Projekten, auch internationalen.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     }
   ],
   "places": []

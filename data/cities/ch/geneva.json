@@ -21,7 +21,7 @@
       "language": "fr",
       "description": "Agenda des sorties à Genève : spectacles, concerts, expositions, festivals et manifestations.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Informations pour les associations — Ville de Genève",
@@ -39,7 +39,7 @@
       "language": "fr",
       "description": "Liste et horaires des bibliothèques municipales de la Ville de Genève dans le réseau swisscovery.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Student life — HES-SO Genève",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Vie étudiante à la HES-SO Genève : activités, associations et services pour les étudiants.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Bénévolat Genève",
@@ -57,7 +57,7 @@
       "language": "fr",
       "description": "Plateforme de référence pour faire du bénévolat à Genève : consultez les missions et organisations.",
       "free": true,
-      "verified": "2026-12-18"
+      "verified": "2026-12-28"
     },
     {
       "title": "InterNations — expats à Genève",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Communauté InterNations des expatriés à Genève : événements, groupes, guides pratiques.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Expat.com — réseau des expats à Genève",
@@ -84,7 +84,7 @@
       "language": "en",
       "description": "Trouvez des groupes Meetup et des événements à Genève.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     }
   ],
   "places": []

@@ -12,7 +12,7 @@
       "language": "fr",
       "description": "Agenda officiel de la Ville de Bordeaux : spectacles, concerts, expositions et loisirs.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Agenda — Bordeaux Tourisme",
@@ -30,7 +30,7 @@
       "language": "fr",
       "description": "Agenda communautaire de sorties et de rencontres amicales à Bordeaux.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Annuaire des associations — Bordeaux.fr",
@@ -39,7 +39,7 @@
       "language": "fr",
       "description": "Annuaire officiel des associations de Bordeaux : publiez les missions de votre association et trouvez des bénévoles.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Bibliothèques de Bordeaux",
@@ -48,7 +48,7 @@
       "language": "fr",
       "description": "Portail du réseau des bibliothèques municipales de Bordeaux : catalogues, horaires et services numériques.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Université de Bordeaux — vie quotidienne",
@@ -57,7 +57,7 @@
       "language": "fr",
       "description": "Guide étudiant de l'Université de Bordeaux : logement, aides et vie pratique sur les campus.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "JeVeuxAider.gouv.fr — bénévolat à Bordeaux",
@@ -66,7 +66,7 @@
       "language": "fr",
       "description": "Plateforme publique de la Réserve civique : trouvez une mission de bénévolat à Bordeaux.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "InterNations — expats à Bordeaux",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Communauté InterNations des expatriés à Bordeaux : événements, groupes, guides pratiques.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Expat.com — réseau des expats à Bordeaux",
@@ -93,7 +93,7 @@
       "language": "en",
       "description": "Trouvez des groupes Meetup et des événements à Bordeaux.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Crous Bordeaux-Aquitaine",
@@ -102,7 +102,7 @@
       "language": "fr",
       "description": "Services aux étudiants du Crous de Bordeaux-Aquitaine : logement, restauration, bourses et vie étudiante.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     }
   ],
   "places": []

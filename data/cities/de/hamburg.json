@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Hamburg.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "nebenan.de",
@@ -30,7 +30,7 @@
       "language": "de",
       "description": "Neighbourhood network to meet people around you, active in Hamburg districts.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Vereine — Branchenbuch hamburg.de",
@@ -48,7 +48,7 @@
       "language": "de",
       "description": "Hamburg's public library network: 32+ branches, catalogue and events.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "ESN Hamburg",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Erasmus Student Network section for international students in Hamburg.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "InterNations Hamburg",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community and guides for expats living in Hamburg.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "freiwillig.hamburg",
@@ -75,7 +75,7 @@
       "language": "de",
       "description": "City volunteering portal connecting helpers with associations across Hamburg.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "betterplace.org",
@@ -84,7 +84,7 @@
       "language": "de",
       "description": "Large donation and engagement platform with many local volunteering projects.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     }
   ],
   "places": []

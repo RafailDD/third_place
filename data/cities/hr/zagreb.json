@@ -12,7 +12,7 @@
       "language": "en",
       "description": "Official portal of the City of Zagreb with city news, events and services.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Događanja u Zagrebu — Kultura Zagreb",
@@ -21,7 +21,7 @@
       "language": "hr",
       "description": "City culture portal's agenda of what's on in Zagreb: concerts, exhibitions, theatre and festivals.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Events — Infozagreb (Zagreb Tourist Board)",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Zagreb Tourist Board's events calendar for the city.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Events — Meet in Zagreb",
@@ -39,7 +39,7 @@
       "language": "en",
       "description": "Events listings from the official Zagreb convention and visitors bureau.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Meetup — groups and events in Zagreb",
@@ -48,7 +48,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Zagreb.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "InterNations Zagreb",
@@ -57,7 +57,7 @@
       "language": "en",
       "description": "Community, events and guides for expats living in Zagreb.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Zagreb City Libraries (KGZ)",
@@ -75,7 +75,7 @@
       "language": "en",
       "description": "Erasmus Student Network Zagreb, run by University of Zagreb students for exchange students.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Volonterski centar Zagreb (Volunteer Centre)",
@@ -84,7 +84,7 @@
       "language": "hr",
       "description": "Zagreb volunteer centre promoting volunteering and running the Volonteka matching platform.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Volonteka — volunteering in Zagreb",
@@ -93,7 +93,7 @@
       "language": "hr",
       "description": "Online platform listing current volunteering opportunities in Zagreb and the surrounding area.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Udruge i zaklade — City of Zagreb",
@@ -102,7 +102,7 @@
       "language": "en",
       "description": "City of Zagreb's associations and foundations (udruge i zaklade) section on the official portal.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     }
   ],
   "places": []

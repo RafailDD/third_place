@@ -12,7 +12,7 @@
       "language": "es",
       "description": "Official tourism site of the City of Buenos Aires: thousands of concerts, shows and cultural events each year.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Time Out Buenos Aires — Things to Do",
@@ -21,7 +21,7 @@
       "language": "en",
       "description": "Curated agenda of the best things to do, eat and see in Buenos Aires.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Meetup — groups and events in Buenos Aires",
@@ -30,7 +30,7 @@
       "language": "en",
       "description": "Find Meetup groups and events happening in Buenos Aires.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-28"
     },
     {
       "title": "Registro de Organizaciones de la Sociedad Civil (CIOBA) — Buenos Aires Ciudad",
@@ -39,7 +39,7 @@
       "language": "es",
       "description": "The City of Buenos Aires' official registry of civil society organizations (CIOBA).",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-28"
     },
     {
       "title": "Bibliotecas Públicas de la Ciudad — Buenos Aires",
@@ -48,7 +48,7 @@
       "language": "es",
       "description": "The Red de Bibliotecas Públicas de la Ciudad: locations, hours and services of the city's public libraries.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-28"
     },
     {
       "title": "Comunidad UBA — Universidad de Buenos Aires",
@@ -57,7 +57,7 @@
       "language": "es",
       "description": "University of Buenos Aires community portal: sports, activities and student life for UBA students.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-28"
     },
     {
       "title": "InterNations Buenos Aires",
@@ -66,7 +66,7 @@
       "language": "en",
       "description": "Community, guides and events for expats living in Buenos Aires.",
       "free": true,
-      "verified": "2026-12-23"
+      "verified": "2026-12-28"
     },
     {
       "title": "Programas de voluntariado (Voluntarios BA) — Buenos Aires Ciudad",
@@ -75,7 +75,7 @@
       "language": "es",
       "description": "The City of Buenos Aires' volunteering programs: join Voluntarios BA and take part in city initiatives.",
       "free": true,
-      "verified": "2026-12-11"
+      "verified": "2026-12-28"
     }
   ],
   "places": []
